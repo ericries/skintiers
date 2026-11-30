@@ -31,6 +31,18 @@ tier_list:
   title: Ingrown-hair treatments by evidence
 type: condition
 updated: '2026-09-30'
+videos:
+- title: How to Get Rid of Razor Bumps and Ingrown Hairs
+  creator: Dr Alexis Stephens
+  creator_slug: alexis-stephens
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=oPtWFc-uasU
+  posted: '2021-01-30'
+  related: [post-inflammatory-hyperpigmentation, folliculitis]
+  thesis: 'Board-certified dermatologist Dr Alexis Stephens explains pseudofolliculitis barbae, the ingrown hairs and razor bumps that commonly follow shaving, waxing, tweezing and threading, and she opens by rejecting five widespread beliefs about it, among them that it affects only men and that it happens only to people who shave. Her account of the mechanism is the useful part: a tightly curled hair curves back into the skin, the skin treats it as a foreign body, and that inflammatory response is what produces the painful papules and then the dark marks, and sometimes scarring. She separates two routes, the transepidermal one where the hair exits and re-enters, which she describes as the more common, and the transfollicular one where it never exits at all and curves back beneath the surface, which she links to the deeper and more painful bumps.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 An ingrown hair is a hair that curls back or grows sideways into the skin instead of out of the follicle, producing a small inflamed bump. It happens most after shaving, waxing, or plucking, and anywhere body hair is removed. When ingrown hairs cluster in the shaved beard and neck they are the specific condition [[pseudofolliculitis-barbae]] (razor bumps), which is where the clinical evidence has been studied; this page covers the general phenomenon.

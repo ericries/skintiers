@@ -5,7 +5,7 @@ name: Beauty of Joseon
 slug: beauty-of-joseon
 status: published
 type: brand
-updated: '2026-09-13'
+updated: '2026-11-30'
 ---
 
 Beauty of Joseon is a South Korean skincare brand built around a "hanbang" (traditional Korean herbal medicine) positioning, sold internationally by the privately held company Goodai Global Inc.[^1][^2]
@@ -24,7 +24,7 @@ Rice is the ingredient the brand foregrounds most. Its US sunscreen listing desc
 
 ## Independent testing of the sunscreens
 
-The brand markets its Relief Sun sunscreens on the reputation of Korean sun protection. An independent Consumer Reports lab comparison in July 2026 tested Beauty of Joseon's Korean Relief Sun: Rice + Probiotics formula against the brand's US reformulation and reported that "all three Korean formulas provided better protection than their U.S. counterparts." It scored the Korean Relief Sun at the top of its UVA and UVB scales with an average measured SPF of 36, while the brand's US "Day Dew Sunscreen SPF 50" measured an average SPF of 19.[^4] The two are different formulas: the imported SPF50+ version is built on modern organic UV filters, while the brand's US OTC sunscreens use the older US-monograph filters avobenzone, homosalate, octisalate, and octocrylene.[^1] The imported version's modern-filter set and its independently tested UVA and UVB protection are detailed on [[beauty-of-joseon-relief-sun-rice-probiotics-spf50]].
+The brand markets its Relief Sun sunscreens on the reputation of Korean sun protection. An independent Consumer Reports lab comparison in July 2026 tested Beauty of Joseon's Korean Relief Sun: Rice + Probiotics formula against the brand's US reformulation and reported that "all three Korean formulas provided better protection than their U.S. counterparts." It scored the Korean Relief Sun at the top of its UVA and UVB scales with an average measured SPF of 36, while the brand's US [[beauty-of-joseon-day-dew-sunscreen-spf-50|Day Dew Sunscreen SPF 50]] measured an average SPF of 19.[^4] The two are different formulas: the imported SPF50+ version is built on modern organic UV filters, while the brand's US OTC sunscreens use the older US-monograph filters avobenzone, homosalate, octisalate, and octocrylene.[^1] The imported version's modern-filter set and its independently tested UVA and UVB protection are detailed on [[beauty-of-joseon-relief-sun-rice-probiotics-spf50]].
 
 ## Portfolio
 
@@ -35,6 +35,7 @@ The brand's official store groups its products into sunscreens, cleansers, exfol
 - [[beauty-of-joseon-relief-sun-rice-probiotics-spf50]]: the brand's imported Korean daily sunscreen, SPF50+ PA++++, built on modern organic UV filters, with strong independently tested UVA and UVB protection.
 - [[beauty-of-joseon-light-on-serum-centella-vita-c]]: a lightweight serum whose vitamin C is the water-stable derivative 3-O-ethyl ascorbic acid, paired with centella asiatica extract.
 - [[beauty-of-joseon-aqua-fresh-sun-serum]]: a lightweight chemical daily sunscreen, SPF50+ PA++++, in the Relief Sun line.
+- [[beauty-of-joseon-day-dew-sunscreen-spf-50]]: the brand's US-market daily sunscreen, built on the older US monograph filters, whose independently measured average SPF of 19 sits well below its label.
 - [[beauty-of-joseon-revive-eye-serum-ginseng-retinal]]: an under-eye serum pairing panthenol and ginseng with retinal (a retinoid).
 
 ## Sources

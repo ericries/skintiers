@@ -903,3 +903,29 @@
     two of its six ''unlinked'' products turned out to be DUPLICATE PAGES of products
     the page already linked, not missing links; that is filed separately at priority
     2. Worst remaining: naturium 6, cerave 5, tower-28 4'
+- name: 'Brand pages over the 180-word lean standard: 19 of 98'
+  type: brand
+  priority: 3
+  status: pending
+  discovered_from: beauty-of-joseon
+  source: 'MEASURED 2026-11-30 while linking a product on beauty-of-joseon. The BRAND
+    type is specified as a DISCOVERY AID ONLY, <=180 words: what it is, founder in
+    one line, and a linked list of its products already on the site, with NO founding-history
+    or positioning essay. 19 of 98 published brand pages exceed that, the worst being
+    the-ordinary 674, prequel 658, skinmedica 648, la-roche-posay 616, beauty-of-joseon
+    600, cetaphil 567, youth-to-the-people 533, cerave 528 (prose words, excluding
+    Sources).
+
+
+    CAUTION, this is not a blind trim. Some of that length is load-bearing and belongs
+    SOMEWHERE even if not here: beauty-of-joseon carries an independent Consumer Reports
+    lab comparison finding the brand''s US formula measured an average SPF of 19 against
+    a label of 50, which is a real sourced finding with a cache entry, not positioning
+    copy. Trimming it away would lose evidence; the right move is usually to move
+    such a finding to the PRODUCT page that owns it and leave one linked clause behind.
+    Check what each page''s prose is actually doing before cutting, and never drop
+    a cited claim to hit a word count.
+
+
+    Pairs with the person-page row filed the same day: 41 of 80 person pages exceed
+    their own 150-word standard. Same shape of problem, same caution'
