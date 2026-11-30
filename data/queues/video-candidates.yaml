@@ -12,6 +12,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'REJECT (sponsorship gate): affiliate laser-cap links (Hairmax/iRestore/Capillus) + personalized discount code DRAAMNA + own-brand Rhute links = product-sales push, not clean educational; product_recs=restricted creator. Medical AGA content itself sound.'
+  duration: 939
 - id: ZM_2ypYsgIY
   title: 5 Affordable Hair Products That ACTUALLY Work | Dermatologist Explains
   creator: Dr Aamna Adel
@@ -54,6 +55,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: micellar water vs dry shampoo for greasy hair; haircare, no matching page; own-brand+affiliate creator
+  duration: 545
 - id: wwVXaNX96-o
   title: 'comments I would make on your hair from my burner account #dermatologist #unfiltered #haircare'
   creator: Dr Aamna Adel
@@ -147,6 +149,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: sponsored by FSA Store (sent Colorescience product)
+  duration: 2162
 - id: L55r4XiQLrU
   title: Clear Acne With Benzoyl Peroxide (Dermatologist Guide)
   creator: Dr. Abigail Waldman (Dr. Abby)
@@ -161,6 +164,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: sponsored (La Roche-Posay Effaclar BPO partnership, flagged at creator vetting)
+  duration: 1045
 - id: yJ4_IUmdBlM
   title: You’re Applying Minoxidil WRONG! Start Doing This Instead (Dermatologist Explains)
   creator: Dr. Abigail Waldman (Dr. Abby)
@@ -281,6 +285,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: multi-topic hair-trends (relaxers/alopecia/tape-ins), affiliate conflict, no single-topic skincare page match
+  duration: 1247
 - id: ckA3Ty8hqTM
   title: Body Care Recs by A Dermatologist
   creator: Dr. Adeline Kikam (Brown Skin Derm)
@@ -295,6 +300,7 @@
   feed_rank: 6
   status: skipped
   skip_reason: Shorts-format clip, 'if you have this use this' with no product or claim named; nothing citable
+  duration: 13
 - id: 0zhXWNROhwo
   title: Favorite Neck Creams
   creator: Dr. Adeline Kikam (Brown Skin Derm)
@@ -308,6 +314,7 @@
   posted: ''
   feed_rank: 8
   status: pending
+  duration: 9
 - id: ThV_GgirGoQ
   title: 'Derm Fav Dark Under Eye Creams #skincare #skintips #undereyecare'
   creator: Dr. Adeline Kikam (Brown Skin Derm)
@@ -321,6 +328,7 @@
   posted: ''
   feed_rank: 11
   status: pending
+  duration: 10
 - id: '7684850750291250446'
   title: Tbh I feel guilty that I don’t miss them. 🤷🏻‍♀️ People will ask me ‘i...
   creator: Dr. Aegean Chan
@@ -401,6 +409,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript available
+  duration: 989
 - id: Ux2YmcoQcak
   title: You're Using These 7 Skincare Products Wrong | Dermatologist Explains
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -429,6 +438,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 665
 - id: 6uCfE9yppCI
   title: 5 Perimenopause Skin Changes You Didn’t See Coming
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -508,6 +518,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: embedded scripted La Roche-Posay Mela B3 branded segment (co-host product Q&A); roster flags LRP partner content
+  duration: 790
 - id: bkWqPy9k2cM
   title: Top 10 Dermatologist-Approved Summer Essentials
   creator: Dr. Alexis Stephens
@@ -522,6 +533,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: multi-product roundup + paid partnerships (Dermatica code)
+  duration: 729
 - id: 7G_3NBL7G04
   title: 'Resveratrol: The Non-Vitamin C Antioxidant for Brighter Skin!'
   creator: Dr. Alexis Stephens
@@ -536,6 +548,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: sponsored (Medik8 partnership disclosed in-video)
+  duration: 510
 - id: ZMGm5PmWzF0
   title: 'Microneedling: What you need to know, from a dermatologist and Skin of color Expert'
   creator: Dr. Alexis Stephens
@@ -550,6 +563,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: microneedling (no on-site page) + affiliate-code conflict
+  duration: 1058
 - id: 1bE6rhP2uXs
   title: Dermatologist's Favorite Facial Skincare Products of 2023| Hyperpigmentation and Antiaging Edition
   creator: Dr. Alexis Stephens
@@ -564,6 +578,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: favorites/picks video (2023 faves); affiliate conflict (Dermatica/LRP/SkinBetter), picks effectively paid
+  duration: 603
 - id: UACo81FiPXs
   title: How to Boost Collagen and Erase Wrinkles | Evidence Based
   creator: Dr. Alexis Stephens
@@ -578,6 +593,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: collagen-supplement promo with overstated 'proven effective' efficacy + 'highly recommend/details below' CTA (affiliate-conflicted creator); ingestible supplements off-core + overstated claims
+  duration: 496
 - id: E14yJVDP8bM
   title: 4 Signs Your Scalp Is Aging
   creator: Dr. Alexis Stephens
@@ -618,6 +634,7 @@
   posted: ''
   feed_rank: 8
   status: pending
+  duration: 52
 - id: AXyzhdcS16U
   title: Target Dark Spots and Aging Skin Concerns
   creator: Dr. Alexis Stephens
@@ -631,6 +648,7 @@
   posted: ''
   feed_rank: 9
   status: pending
+  duration: 23
 - id: sHiWh66rXFQ
   title: Dull, brassy, damaged? It's probably hard water
   creator: Dr. Alexis Stephens
@@ -644,6 +662,7 @@
   posted: ''
   feed_rank: 10
   status: pending
+  duration: 49
 - id: K6KBDR1y7Wo
   title: Do You Really Need a 7-Step Skincare Routine? Dermatologist Q&A
   creator: Andrea Suarez (Dr Dray)
@@ -714,6 +733,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: 'personal #shorts clip (''I''m 37!''), not single-topic education'
+  duration: 297
 - id: G5mZ87eu5xU
   title: 'My makeup looks like WHAT?!!?  #dermreacts  #makeup  #dermatologist #dermangelo    '
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -728,6 +748,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: '#dermreacts makeup-reaction Short; makeup not skincare, not single-topic'
+  duration: 356
 - id: 6RH2NsKgU34
   title: 'Her husband CANNOT KISS HER #dermreacts  #skincare  #dermatologist #dermangelo  #reactionvideo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -821,6 +842,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: own-brand (BTWN) promo + vague product-rating vlog, not single-topic
+  duration: 1613
 - id: _ni8fV6a2hQ
   title: 'Would one of these be a horror story for you? #skincaretrends'
   creator: Dr. Brooke Jeffy (Brooke Jeffy, MD)
@@ -835,6 +857,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: vague skincare-trends clip + own-brand (BTWN), not single-topic
+  duration: 15
 - id: -XXStBcUKWU
   title: No From Me
   creator: Dr. Brooke Jeffy (Brooke Jeffy, MD)
@@ -863,6 +886,7 @@
   feed_rank: 6
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 8
 - id: HCb9hRG0lx8
   title: Why I Chose a Mineral SPF for BTWN
   creator: Dr. Brooke Jeffy (Brooke Jeffy, MD)
@@ -876,6 +900,7 @@
   posted: ''
   feed_rank: 7
   status: pending
+  duration: 45
 - id: twsWsbAdGW4
   title: Hills I'll Die on as a Derm Pt. 2
   creator: Dr. Brooke Jeffy (Brooke Jeffy, MD)
@@ -889,6 +914,7 @@
   posted: ''
   feed_rank: 8
   status: pending
+  duration: 8
 - id: eLH-b2pSiM8
   title: 'Chats with C: Sarah Creal - Founder of Sarah Creal Beauty | Caroline Hirons'
   creator: Caroline Hirons
@@ -917,6 +943,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: empties haul + own-brand (Skin Rocks)
+  duration: 636
 - id: sAHcgJ-wcCc
   title: What's New In Beauty - June PR Unboxing | Caroline Hirons
   creator: Caroline Hirons
@@ -931,6 +958,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: PR-gifted unboxing haul, not single-topic educational
+  duration: 1325
 - id: 2AmMB_Q4AhI
   title: May Empties | Caroline Hirons
   creator: Caroline Hirons
@@ -945,6 +973,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: monthly empties/haul (Caroline Hirons); own-brand + PR-gifted, not single-topic education
+  duration: 507
 - id: cCwAH9BUVNc
   title: Japan Haul | Caroline Hirons
   creator: Caroline Hirons
@@ -959,6 +988,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: shopping haul, not single-topic education
+  duration: 581
 - id: OwY7SfQvOsA
   title: Skincare Q & A
   creator: Caroline Hirons
@@ -973,6 +1003,7 @@
   feed_rank: 6
   status: skipped
   skip_reason: sponsorship disclosures present in transcript (sponsor/sponsored/sent me)
+  duration: 3657
 - id: X0FLOxsdUUY
   title: If you're feeling mum guilt then watch this!
   creator: Caroline Hirons
@@ -986,6 +1017,7 @@
   posted: ''
   feed_rank: 7
   status: pending
+  duration: 40
 - id: Dnc2b_kPP8I
   title: Giovanna Fletcher on raising breast cancer awareness
   creator: Caroline Hirons
@@ -999,6 +1031,7 @@
   posted: ''
   feed_rank: 8
   status: pending
+  duration: 43
 - id: qTYZQZyCGp8
   title: Giovanna Fletcher on the realities of raising kids in the public eye
   creator: Caroline Hirons
@@ -1012,6 +1045,7 @@
   posted: ''
   feed_rank: 9
   status: pending
+  duration: 43
 - id: 9abJPmF-NkY
   title: Rochelle Humes on setting boundaries with a band member
   creator: Caroline Hirons
@@ -1025,6 +1059,7 @@
   posted: ''
   feed_rank: 10
   status: pending
+  duration: 46
 - id: -hEK9XXNKCI
   title: Rochelle Humes talks motherhood and the inspiration behind her baby skincare brand
   creator: Caroline Hirons
@@ -1038,6 +1073,7 @@
   posted: ''
   feed_rank: 11
   status: pending
+  duration: 46
 - id: vYDC_r96VVA
   title: Rochelle Humes on being a child star in S Club Juniors
   creator: Caroline Hirons
@@ -1065,6 +1101,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: routine/picks roundup from a creator with a shopmy affiliate storefront in nearly every description and product_recs restricted; treated as effectively promotional
+  duration: 722
 - id: W9ITdf6VgkY
   title: Why You Always Look Tired
   creator: Dr. Caroline Robinson
@@ -1078,6 +1115,7 @@
   posted: ''
   feed_rank: 10
   status: pending
+  duration: 37
 - id: X4h364JPPVc
   title: The Truth About LED Face Masks (& How a Vacuum Company Worked w/ Dermatologists to Change The Convo)
   creator: Cassandra Bankson
@@ -1092,6 +1130,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'LED face masks: no on-site LED/device page + device-brand promotional framing'
+  duration: 1093
 - id: csCdlDhAgso
   title: The 3 Types Of Facial Puffiness & How To Treat It Like An Esthetician
   creator: Cassandra Bankson
@@ -1106,6 +1145,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: facial puffiness overview, no matching page (dark-circles is a distinct concern)
+  duration: 759
 - id: WVRBOxXT4cA
   title: 'Esthetician Reacts: Do Full Body Red LED Panels Work? Get Nerdy With Me (LED Medical Studies)!!'
   creator: Cassandra Bankson
@@ -1120,6 +1160,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: 'red-light/LED panel topic: no LED or light-therapy page on site'
+  duration: 1981
 - id: 7a_ZLoHvC-A
   title: Why Your Body Shape Will Never Be Good Enough
   creator: Cassandra Bankson
@@ -1134,6 +1175,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: off-topic (body image), no skincare page
+  duration: 587
 - id: cId2-n9MMzY
   title: 'Guess The Price Challenge + NEW KITTENS: Amazon Prime Day BEST & WORST Skincare / Wellness Deals'
   creator: Cassandra Bankson
@@ -1148,6 +1190,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: Amazon Prime Day price-challenge haul; affiliate-shaped and not single-topic
+  duration: 2116
 - id: '7684364220804189453'
   title: 'I stand with these 🙌 #dermatologist #doctor #fyp '
   creator: Dr. Chris Tomassian
@@ -1162,6 +1205,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Not skincare: 7s meme/trend clip with no dermatology content'
+  duration: 7
 - id: '7684144732838104334'
   title: 'Night time routine #dermatologist #doctor #nightroutine'
   creator: Dr. Chris Tomassian
@@ -1216,6 +1260,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: vague multi-item roundup (Six Skincare Upgrades), not single-topic
+  duration: 565
 - id: Y5nP7bndCvE
   title: Salmon DNA Skincare - A Dermatologist Reviews PDRN
   creator: Dr. Daniel Sugai
@@ -1230,6 +1275,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: no PDRN/polynucleotide page on site to embed on
+  duration: 715
 - id: VWgPj3cAZe0
   title: 12 Nail Changes You Shouldn’t Ignore | Dermatologist Explains
   creator: Dr. Daniel Sugai
@@ -1244,6 +1290,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: nail changes; no matching page on site
+  duration: 1017
 - id: 0SS9iw2PSTU
   title: Oily Skin & Clogged Pores? Dermatologist Explains What Actually Works
   creator: Dr. Daniel Sugai
@@ -1258,6 +1305,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: explicit paid partnership with La Roche-Posay, stated twice in the transcript
+  duration: 657
 - id: neJuCreiliI
   title: How to glow up your skin in the morning
   creator: Dr. Daniel Sugai
@@ -1351,6 +1399,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: LED device + hair growth (procedure/device, later-phase scope), no page
+  duration: 498
 - id: BaGJU4fbiVI
   title: Using SkinCeuticals RGN-6 in Your Post-Laser Routine
   creator: Dr. Davin Lim
@@ -1365,6 +1414,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: 'SkinCeuticals RGN-6 / post-laser: no matching product or laser page on site'
+  duration: 232
 - id: Dfz2P8hey4Q
   title: 'Red Light Therapy: An Adjunct to Minoxidil | Dr Davin Lim'
   creator: Dr. Davin Lim
@@ -1379,6 +1429,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: no red-light-therapy/minoxidil page; hair-loss focus
+  duration: 753
 - id: JkWqeKMQRIU
   title: How to Get Microneedling Benefits Without the Needles
   creator: Dr. Davin Lim
@@ -1393,6 +1444,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: microneedling-alternative; no microneedling page on site
+  duration: 394
 - id: QzXhNECwok4
   title: 'Laser vs LED vs Microcurrent: Which Anti-Aging Device Actually Works?'
   creator: Doctorly
@@ -1407,6 +1459,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: 'SPONSORED: transcript thanks Tria for sponsoring the video three times and adds ''we''ll put a link below for the fractionated laser. And we do have a discount for you''. This site covers Tria devices, so it would have placed a sponsored endorsement on a page about the sponsor''s own hardware'
+  duration: 1714
 - id: cGw20h6usvo
   title: You're Spending WAY Too Much on Skincare
   creator: Doctorly
@@ -1449,6 +1502,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: sponsored by Medicube, stated twice in the transcript
+  duration: 1192
 - id: 1Ii6QSdN_Yg
   title: 'PART 2: 2025 BEST BLACK FRIDAY CYBER MONDAY SKINCARE AND DEVICE DEALS LIVE'
   creator: Doctorly
@@ -1635,6 +1689,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript available
+  duration: 682
 - id: m8cNCvMByNw
   title: When does drinking become an addiction | How much alcohol is too much Ft. Psychiatrist Dr.Sood
   creator: Dr. Aanchal MD
@@ -1663,6 +1718,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: affiliate-storefront (Nykaa) picks/routine video; incentivized
+  duration: 1522
 - id: RI3j1JUf9Lg
   title: Answering most googled hair loss questions | hair oil, shampoo, serum for hair loss
   creator: Dr. Aanchal MD
@@ -1677,6 +1733,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: auto-captions come back as untranslatable fragments ('Minoxidil oxide', '20% hair transplant is the only option'); no coherent claim can be grounded in them
+  duration: 797
 - id: Czfwxy1pPxs
   title: 'What are the best treatments available in India to treat pigmentation Ft. Dr Geetanjali Shetty #skin'
   creator: Dr. Aanchal MD
@@ -1691,6 +1748,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: 63-min interview whose auto-captions are fragmented by [music] and truncate answers mid-claim; not quotable
+  duration: 3791
 - id: F62GaKOALE4
   title: FAQ skin & hair
   creator: Dr. Aanchal MD
@@ -1838,6 +1896,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: device supplied by the brand for testing ('the same brand asked me to test their newest device'), a gifted-product arrangement
+  duration: 713
 - id: hMGEPRFFKuQ
   title: '#collagen #collagenpeptides What happened after she took collagen supplements #dermatologist'
   creator: Dr. Sarah Sheu
@@ -1893,6 +1952,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: sponsored (Clarins Double Serum Eye paid partnership mid-video)
+  duration: 800
 - id: '7684261559320792333'
   title: Turns out the secret to aging naturally isn't doing nothing, it's sta...
   creator: Fatima Fahs
@@ -1907,6 +1967,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript, and it is an 8-second teaser clip
+  duration: 8
 - id: '7683884477961080077'
   title: People sometimes ask how I balance being a dermatologist, mom, conten...
   creator: Fatima Fahs
@@ -2000,6 +2061,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: multi-product body routine + sponsorships
+  duration: 1119
 - id: DyAGwKdb_kY
   title: Targeting Expression Lines - The Slow-Aging Peptide Formulas That Work
   creator: Gothamista
@@ -2014,6 +2076,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: MED creator (does sponsorships, product_recs none) peptide-formulas picks roundup, not eligible (educational-only)
+  duration: 307
 - id: SC8RmzGXVGQ
   title: My Shibui J-Beauty Morning Ritual with Shiseido All-Time Faves
   creator: Gothamista
@@ -2028,6 +2091,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: MED-tier favorites + sponsorships; ineligible for picks
+  duration: 444
 - id: oqRBwiKAfDs
   title: My Heatwave Survival Must-Haves!
   creator: Gothamista
@@ -2042,6 +2106,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: heatwave must-haves favorites/haul; MED creator, sponsorships, not single-topic education
+  duration: 870
 - id: h3iFE8q917E
   title: 'LED vs Laser Masks : Which One Fits Your Skin?'
   creator: Gothamista
@@ -2056,6 +2121,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: 'explicit paid partnership: ''This video is partnered with JOOVV''s'' plus a viewer discount deal'
+  duration: 466
 - id: '7685171686328569108'
   title: because sometimes you want a non orange blush that’s not a hot pink o...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -2148,6 +2214,7 @@
   posted: '2026-05-12'
   feed_rank: 3
   status: pending
+  duration: 50
 - id: '7636814223166754061'
   title: HORROR MOVIES AS A DERMATOLOGIST🚨 HERE'S WHY⬇️ 🍋Using lemon juice to ...
   creator: Dr. Heather Woolery-Lloyd (drheathermd)
@@ -2174,6 +2241,7 @@
   posted: '2026-05-04'
   feed_rank: 5
   status: pending
+  duration: 128
 - id: vtfG3f6fkNw
   title: Reacting to America Ferrera's Skin Care Routine
   creator: Hyram (Skincare by Hyram)
@@ -2202,6 +2270,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: celebrity routine feature, own-brand + sponsorships
+  duration: 1290
 - id: v2IBIBN6IT0
   title: Underrated Korean Skin Care You Need To Try
   creator: Hyram (Skincare by Hyram)
@@ -2216,6 +2285,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: MED creator (own-brand Selfless + sponsorships) vague K-beauty picks roundup, not eligible
+  duration: 1181
 - id: bM0JmNqMFjM
   title: How You Can Quit Nicotine for Good (Vapes + Zyn)
   creator: Hyram (Skincare by Hyram)
@@ -2230,6 +2300,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: quitting nicotine/vapes/Zyn; off-topic (not skincare), no matching page
+  duration: 2817
 - id: '7684416041555954957'
   title: Social media gives you trends. Your dermatologist gives you a treatme...
   creator: Dr. Ife Rodney (@driferodney)
@@ -2244,6 +2315,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: vague see-your-dermatologist clip; this creator's clips have also returned no English transcript on two attempts
+  duration: 156
 - id: '7683263275655515422'
   title: Not every mole, DPN, or skin tag has to be “a problem” to be somethin...
   creator: Dr. Ife Rodney (@driferodney)
@@ -2352,6 +2424,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: well-aging favorites roundup; Beakman 1802 sponsored segment (paid)
+  duration: 1002
 - id: EA5YDSpwfHY
   title: From Bugs to Beat
   creator: Javon Ford
@@ -2366,6 +2439,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'off-topic: ''From Bugs to Beat'' is not a skincare topic'
+  duration: 84
 - id: jOjg-vx3o-I
   title: Green Beauty Night Panel Discussion 2020
   creator: Jen Novakovich (The Eco Well)
@@ -2380,6 +2454,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: 2020 green-beauty panel discussion; not single-topic, off-topic, stale
+  duration: 4201
 - id: PT6xP_ULkUo
   title: Green Beauty Night Panel Discussion 2019
   creator: Jen Novakovich (The Eco Well)
@@ -2394,6 +2469,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: 2019 panel discussion, not single-topic skincare education
+  duration: 4725
 - id: WCnlNh38bRo
   title: The Science of Science Communication E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2408,6 +2484,7 @@
   feed_rank: 6
   status: skipped
   skip_reason: science-communication summit, not a skincare topic with a matching page
+  duration: 29276
 - id: a1vwQheMEWE
   title: The Product Development E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2421,6 +2498,7 @@
   posted: ''
   feed_rank: 7
   status: pending
+  duration: 30460
 - id: jGuSCupmvQI
   title: The Science in Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2434,6 +2512,7 @@
   posted: ''
   feed_rank: 8
   status: pending
+  duration: 31325
 - id: FB6UXGbZs7A
   title: The Truth in Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2447,6 +2526,7 @@
   posted: ''
   feed_rank: 9
   status: pending
+  duration: 30235
 - id: HFqKfqUOo98
   title: The Beauty Claims E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2460,6 +2540,7 @@
   posted: ''
   feed_rank: 10
   status: pending
+  duration: 29915
 - id: BNO5pVJ3A6w
   title: The Sustainable Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2473,6 +2554,7 @@
   posted: ''
   feed_rank: 11
   status: pending
+  duration: 29305
 - id: bkJKjI8dE0o
   title: Is the anti-plastic movement harming science literacy???
   creator: Jen Novakovich (The Eco Well)
@@ -2487,6 +2569,7 @@
   feed_rank: 13
   status: skipped
   skip_reason: '''brought to you by'' sponsorship marker, and topic (anti-plastic movement / science literacy) has no matching site page'
+  duration: 89
 - id: ikFT5R49S24
   title: What it really takes to launch a beauty product (the right way)
   creator: Jen Novakovich (The Eco Well)
@@ -2500,6 +2583,7 @@
   posted: ''
   feed_rank: 14
   status: pending
+  duration: 82
 - id: '7685099882675195150'
   title: Thank you @sunnyfromsunnybread for being authentically you and also t...
   creator: Jenn Lexi (@jennlexi_)
@@ -2593,6 +2677,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript available
+  duration: 709
 - id: Cf0wItXKXgA
   title: Why Your Eye Cream Isn’t Fixing Your Dark Circles | Dermatologist Explains
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -2607,6 +2692,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: sponsored by Clarins (in-video sponsor read + product tie-in)
+  duration: 1264
 - id: wYWEDChnYVk
   title: The Reedle Shot Myth Everyone Gets Wrong | Dermatologist Explains Spicules
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -2621,6 +2707,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: spicules/Reedle Shot myth; no matching page on site
+  duration: 939
 - id: shE6M5dCRNM
   title: '#skincare #cosmeticdermatology #skincareroutine #skincaretips # #dermatologist #tretinoin'
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -2779,6 +2866,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: AAD conference vlog, not single-topic; ShopMy affiliate + own-brand conflict
+  duration: 950
 - id: Pzbg8YiKfSs
   title: 'Inside AAD with CHANEL Beauty: A Derm’s Behind-the-Scenes'
   creator: Dr. Joyce Park (Tea with MD)
@@ -2793,6 +2881,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: brand event vlog (Chanel/AAD) + affiliate, not single-topic educational
+  duration: 255
 - id: BRBo_vhkMXw
   title: How to Get Fuller, Thicker-Looking Hair | Dermatologist Tips
   creator: Dr. Joyce Park (Tea with MD)
@@ -2938,6 +3027,7 @@
   posted: '2026-09-09'
   feed_rank: 4
   status: pending
+  duration: 59
 - id: '7683241067101048077'
   title: 'My face when I opened the jar to find a capsule cream: 😮 I was about ...'
   creator: Kristin Leite (kristingl)
@@ -2965,6 +3055,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: vague podcast title; RoC paid spokesperson conflict
+  duration: 194
 - id: 22iaWfJguhg
   title: '#larocheposaypartner Be honest...who got this right? 👀 ⁠@LaRochePosayUSA'
   creator: Dr. Lindsey Zubritsky (DermGuru)
@@ -3063,6 +3154,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Favorites/product-rec roundup (body retinols) from a creator who is tier MED with product_recs: restricted, so fails both eligibility gates; transcript itself was clean of sponsorship'
+  duration: 78
 - id: '7683207203947334942'
   title: Your skin changes with every decade, and your skincare procedure rout...
   creator: ''
@@ -3077,6 +3169,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 143
 - id: '7681346071053864222'
   title: Who’s been here since 2020?! 🍌 What started as a simple video of my m...
   creator: ''
@@ -3371,6 +3464,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: sponsored (title self-identifies as Clarins ad)
+  duration: 1033
 - id: HViQVEobv88
   title: 'New K-Beauty finds: PDRN, TECA, lip tint and more (AD)'
   creator: Michelle Wong (Lab Muffin)
@@ -3385,6 +3479,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: sponsored (title marked (AD)); PDRN/TECA topics have no page
+  duration: 908
 - id: GBTdWi_2DD0
   title: Innovative new beauty favourites (Nooance AD)
   creator: Michelle Wong (Lab Muffin)
@@ -3413,6 +3508,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: news/vlog roundup (resolutions, devices, bans), not single-topic
+  duration: 3187
 - id: 8lpUfKW4N5w
   title: Daylight Savings, Pamela Anderson Makeup-Free, CeraVe Hair Care & Buy Now Pay Later Plastic Surgery
   creator: Dr. Muneeb Shah (DermDoctor)
@@ -3427,6 +3523,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: grab-bag news vlog, not single-topic education
+  duration: 3563
 - id: TZbg1Z5pWG8
   title: 'how to lighten dark armpits! stitch with @Jina The Gorgeous #skincare'
   creator: Dr. Neera Nathan
@@ -3441,6 +3538,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: product-rec-heavy 64s stitch reel with brand plug (Marencia); restricted product_recs, picks not surfaceable
+  duration: 64
 - id: knWILsebOtM
   title: '10/10 shaving hacks 👌🏾 stitch with heidipatterson5 #skincare'
   creator: Dr. Neera Nathan
@@ -3551,6 +3649,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 10
 - id: '7173712484312878379'
   title: '👩🏻‍⚕️ Botox for Hair Loss?   #dermatology #dermatologynews #hairloss ...'
   creator: Ranella Hirsch
@@ -3565,6 +3664,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 30
 - id: '7169227469730581806'
   title: '#thanksgiving #thanksgivingrecipes #thanksgivingfoods  #skincare #ski...'
   creator: Ranella Hirsch
@@ -3592,6 +3692,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 17
 - id: '7165161577350483242'
   title: '🥊Debunking: INDOOR TANNING ☀️Ultraviolet (UV) radiation is KNOWN huma...'
   creator: Ranella Hirsch
@@ -3606,6 +3707,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 5
 - id: t9G6LMigZLE
   title: The Acid Body Wash You Didn’t Know You Needed | Keratosis Pilaris, Ingrown Hairs + Body Acne
   creator: Dr. Sam Bunting
@@ -3620,6 +3722,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: 'own-brand launch: entirely promotes Dr Sam''s Flawless Body Cleanser'
+  duration: 262
 - id: 5xALFP27VRM
   title: Wake Up to Better Skin - My Exact Night Routine | Dr Sam Bunting
   creator: Dr. Sam Bunting
@@ -3634,6 +3737,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: 'own-brand demonstration: applies three Dr Sam''s products incl. one she says she formulated, with a mechanism story for it'
+  duration: 454
 - id: oX2bweRz6PY
   title: Introducing Prequel's NEW Multi-Acid Milk Peel AHA Exfoliating Wipes | Dr. Sam Ellis
   creator: Dr. Sam Ellis
@@ -3662,6 +3766,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: multi-product anti-recommendation roundup + own-brand (Prequel)
+  duration: 994
 - id: BLXQNvc-vBU
   title: What I Eat, How I Train + the Only 2 Supplements I Take | Aging Well
   creator: Dr. Sam Ellis
@@ -3676,6 +3781,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: diet/supplements/fitness vlog, off-topic for topical skincare + own-brand
+  duration: 1652
 - id: pafNVTgsy5A
   title: Korean Makeup I Can't Stop Talking About as a Dermatologist | Dr. Sam Ellis
   creator: Dr. Sam Ellis
@@ -3690,6 +3796,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: Korean makeup favorites roundup; makeup not skincare + own-brand Prequel conflict
+  duration: 975
 - id: KLK3TRLrG6c
   title: Introducing Prequel's NEW Multi-Quench Gel Cream Moisturizer | Dr. Sam Ellis
   creator: Dr. Sam Ellis
@@ -3718,6 +3825,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: '''disney rash'' hashtag clip, no matching site page'
+  duration: 77
 - id: '7684680581380132127'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -3811,6 +3919,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: HRT/perimenopause systemic hormone therapy; deferred non-topical scope
+  duration: 1152
 - id: W8Ca90PO1Bc
   title: Manufacturing safety — Kylie tie up your hair please.
   creator: Stephen Alain Ko (KindofStephen)
@@ -3825,6 +3934,7 @@
   feed_rank: 3
   status: skipped
   skip_reason: commentary on a manufacturing-hygiene incident; not single-topic ingredient/condition education, no matching page
+  duration: 58
 - id: TFla3znxkLA
   title: Menopause Essentials – Before You Lose More Hair…with Dr. Tanya Kormeili
   creator: Tanya Kormeili, MD, FAAD
@@ -3881,6 +3991,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: men's skincare but pivots to own-practice pitch (medical-grade/procedures/'put together a program'); no substantive single-topic education, no named actives
+  duration: 87
 - id: bvsiZ9TM4NM
   title: When you’re explaining insurance to the client 😅
   creator: Tanya Kormeili, MD, FAAD
@@ -3974,6 +4085,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: own-product promo + paid teledermatology subscription plug
+  duration: 756
 - id: 0QAEwPvd-w8
   title: Choosing Between 3 Cleansing Balm and Oil Options! @Soko Glam
   creator: Chemist Confessions (Victoria Fu and Gloria Lu)
@@ -3988,6 +4100,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: own-brand promo (Pink/Blank Slate) + Soko Glam retailer collaboration
+  duration: 536
 - id: rs75l5p3LYk
   title: How much RETINOL should you apply?
   creator: Chemist Confessions (Victoria Fu and Gloria Lu)
@@ -4002,6 +4115,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: own-brand promo (Chemist Confessions Double Play Retinal); creator conflict says skip own-brand promos
+  duration: 308
 - id: x0-bRLmjqgA
   title: Reviewing 5 Soko Glam Sunscreens! | Chemist Confessions @Soko Glam
   creator: Chemist Confessions (Victoria Fu and Gloria Lu)
@@ -4016,6 +4130,7 @@
   feed_rank: 4
   status: skipped
   skip_reason: Soko Glam 5-sunscreen roundup with '@Soko Glam' collaboration tag; brand collab, + own-brand creator
+  duration: 681
 - id: jHuuvPYdnC0
   title: Our products are now available @Soko Glam !
   creator: Chemist Confessions (Victoria Fu and Gloria Lu)
@@ -4030,6 +4145,7 @@
   feed_rank: 5
   status: skipped
   skip_reason: own-brand retail announcement (Chemist Confessions products at Soko Glam), not education
+  duration: 489
 - id: SqExZCgPCZE
   title: The Burning Truth | Trailer
   creator: Dr. Whitney Bowe
@@ -4057,6 +4173,7 @@
   posted: '2026-09-13'
   feed_rank: 1
   status: pending
+  duration: 231
 - id: '7684648081773710606'
   title: Skincare - especially acne - is not one size fits all, do what’s best...
   creator: Ella (@your.estie.ella)
@@ -4150,6 +4267,7 @@
   feed_rank: 6
   status: skipped
   skip_reason: 25s rapid-fire score list, no stated reasoning for any rating; products queued instead
+  duration: 25
 - id: cdTCrew8qbA
   title: 'Alix on Accutane #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -4257,6 +4375,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'own-brand promo: plugs Remedy Rich Cream (his brand) + YesStyle retailer callout in a favorites retrospective'
+  duration: 919
 - id: sH4HjxzDiS0
   title: Dandruff Myths busted |  hair loss, hair oil, antidandruff shampoo
   creator: Dr. Aanchal MD
@@ -4271,6 +4390,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available
+  duration: 593
 - id: '7685741625930173709'
   title: This is a judgement free zone. Okay?? 🫠
   creator: Fatima Fahs
@@ -4421,6 +4541,7 @@
   posted: '2026-09-15'
   feed_rank: 1
   status: pending
+  duration: 71
 - id: '7685446784394579213'
   title: As someone who strongly dislikes online shopping, to be able to find ...
   creator: Ella (@your.estie.ella)
@@ -4583,6 +4704,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: promotes Xtresse gummies she stocks in office; ShopMy + link in bio
+  duration: 32
 - id: '7686015371568041237'
   title: daily calm foundation balm in light, from clinique also wearing the l...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -4831,6 +4953,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available
+  duration: 1370
 - id: WAggviR1Zfs
   title: 2026 Viral Skincare Report Card
   creator: Dr. Daniel Sugai
@@ -4859,6 +4982,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 13s, no English transcript available
+  duration: 13
 - id: nvjFO8hRuIU
   title: '#skincare #cosmeticdermatology #skincareroutine #skincaretips #tretinoin #azelaicacid'
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -4943,6 +5067,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'brand-tagged single-product promotion (@epii Global, #epii #hpt6 in caption) with sustained on-camera recommendation of that brand''s serum'
+  duration: 127
 - id: Bc5HyfvNhww
   title: 'dermatologist shows underrated product in boots #dermatologist #haircare #shampoo #dryscalp'
   creator: Dr Aamna Adel
@@ -5229,6 +5354,7 @@
   feed_rank: 6
   status: skipped
   skip_reason: 15-second Short, too thin for a thesis
+  duration: 15
 - id: '7686560811887660302'
   title: Would I actually buy this? Honest thoughts from a beauty product deve...
   creator: Kristin Leite (kristingl)
@@ -5312,6 +5438,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available
+  duration: 2189
 - id: '7686648188261928206'
   title: One more chance on September 18th!! @Murad Skincare @Ulta Beauty  @Li...
   creator: Ella (@your.estie.ella)
@@ -5502,6 +5629,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: No English captions, cached negative
+  duration: 845
 - id: NEhoD-6m4BY
   title: Does Your Skin Get Used to Retinol? The Truth About Skincare “Resistance”
   creator: Andrea Suarez (Dr Dray)
@@ -5516,6 +5644,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: No English captions, cached negative
+  duration: 899
 - id: obS-wrpLXWI
   title: 'Forever young facial #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -5705,6 +5834,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available
+  duration: 781
 - id: -pnBdfW6OiQ
   title: 5 things you must know !
   creator: Dr. Aanchal MD
@@ -6004,6 +6134,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available
+  duration: 1782
 - id: '7687277491223907614'
   title: 🖇️ Comment HAIR for my favorite hair regrowth products One of the mos...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -6111,6 +6242,7 @@
   posted: '2026-09-19'
   feed_rank: 3
   status: pending
+  duration: 462
 - id: '7687066447255768334'
   title: 'Anti-aging benefits from every step of your routine ✨ @epii Global #e...'
   creator: Ella (@your.estie.ella)
@@ -6360,6 +6492,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: no genuine transcript (10-word fragment)
+  duration: 194
 - id: MqNkw_fBCQ0
   title: 'The Progressive Peel [DermTV.com Epi #562]'
   creator: Dr. Neal Schultz (DermTV)
@@ -6497,6 +6630,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'No English captions. Cached negative, not a throttle: a fetch succeeded and found none, so it can never be carded'
+  duration: 1018
 - id: -DrMSPsl_k0
   title: 'Full of sh*t #dermreacts  #skincare  #dermatologist #dermangelo    '
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -6755,6 +6889,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'launch-day review of two seeded products: both launched 2026-09-22 yet she had tested one for ~3 weeks; pre-release access is materially gifting'
+  duration: 189
 - id: '7688447637736934670'
   title: My 9 year old loves to play dress-up and sometimes that includes blue...
   creator: Ella (@your.estie.ella)
@@ -6940,6 +7075,7 @@
   posted: '2026-09-23'
   feed_rank: 1
   status: pending
+  duration: 75
 - id: '7688735393931480334'
   title: If you’re obsessed with skincare or even lost or overwhelmed, save th...
   creator: Jenn Lexi (@jennlexi_)
@@ -7128,6 +7264,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: invalid/placeholder video id (Airtable rec-* not a YouTube id); no transcript
+  duration: 1287
 - id: EW-y5o-WNzs
   title: 'Your barrier SUPER BOOSTED! #CeraVePartner #skincare #dermatologist #dermangelo @CeraVe  @Target'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -7222,6 +7359,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no transcript; Reedle Shot spicule product has no matching page
+  duration: 806
 - id: '7689084565352172813'
   title: If you fell victim to one of those neck wrap contraptions promising t...
   creator: Fatima Fahs
@@ -7373,6 +7511,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available from TikTok, so it cannot be transcript-verified; caption alone is not enough to cite a multi-product comparison
+  duration: 71
 - id: 4iu_fYauhz8
   title: 'why kérastase may not be working for you #dermatologist #hairloss'
   creator: Dr Aamna Adel
@@ -7440,6 +7579,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no captions exist (cached has_transcript:false); not citable
+  duration: 997
 - id: Z3ZQwue3icc
   title: 'WILD BATHROOM #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -7547,6 +7687,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 204s but NO English transcript available; not citable
+  duration: 204
 - id: vpiU8-a9RIo
   title: Truth in Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -7614,6 +7755,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 19s (below the ~25s floor) AND no English transcript
+  duration: 19
 - id: B70sMjcCnEg
   title: Here are MY favorite remedies!
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -7709,6 +7851,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'product SEEDING not caught by the keyword gate: says of REMEDY azelaic serum ''I was lucky enough to try this early and I am absolutely obsessed'' - early access from the brand plus an endorsement, materially equivalent to gifted'
+  duration: 438
 - id: '7689497164736728334'
   title: Go-to morning skincare for clear, glowing skin✨ @Remedy Science @Then...
   creator: Ella (@your.estie.ella)
@@ -7790,6 +7933,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available (cached negative); not citable
+  duration: 888
 - id: 0ugi_-IfatE
   title: Can You Still Tan While Wearing Sunscreen? | Dermatologist Q&A
   creator: Andrea Suarez (Dr Dray)
@@ -7804,6 +7948,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no captions available (cached negative predates the 2026-10-15 rate-limit window, so it is a genuine result); cannot cite a video that cannot be read
+  duration: 862
 - id: MKaeOOa3WL4
   title: 'Realistic Morning Routine #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -8355,6 +8500,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: single-product eye-patch favorite tagging a brand (likely gifted); no transcript to verify
+  duration: 17
 - id: '7690553065732148493'
   title: Additional treatments like Salicylic Acid, Benzoyl Peroxide, and/or A...
   creator: Ella (@your.estie.ella)
@@ -8676,6 +8822,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: '9-product routine clip featuring Rejuall PDRN copper peptides; no disclosure, but Rejuall/PDRN appears across multiple rostered creators'' pending clips at once (jennlexi hashtags #rejuall and is flagged for #ad posts), so treated as probable undisclosed seeding'
+  duration: 273
 - id: 1lj9RiKV_SM
   title: 'the best way to apply tretinoin #dermatologist #tretinoin'
   creator: Dr Aamna Adel
@@ -9172,6 +9319,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: diet/nutrition podcast fragment; no diet page on site, not self-contained, transcript garbled on key claim
+  duration: 38
 - id: zjB5H5Iww2I
   title: Sunscreen of the day!!
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -9252,6 +9400,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no captions exist (cached has_transcript:false); not citable
+  duration: 723
 - id: U8ab2uTIX_A
   title: 'botox gone wrong #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -9456,6 +9605,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: 'sponsored: the caption tail carries the VTCosmeticsPartner tag for the product discussed, although the spoken transcript is purely educational'
+  duration: 38
 - id: 7fzCZS_3eUc
   title: Have you tried any of these?!
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -9632,6 +9782,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: SPONSORED. The transcript states 'this portion of the video is sponsored by' a named Korean skincare brand, and that segment carries the product claims including a 45-percent barrier-strength figure. The video also promotes her own PillowtalkDerm Major Fade Flash Mask ('this is literally why I made the Major Fade Flash Mask'), which her roster conflict says to skip. Mandatory sponsorship scan is absolute even though she discloses it clearly and the title looks purely educational
+  duration: 1273
 - id: mb78S9NQ9zc
   title: Everything you need to know about IPL Hair Removal | Dermatologist Explains | AD
   creator: Dr Aamna Adel
@@ -9848,6 +9999,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: 'Genuinely educational and sponsorship-clean, but NO good page to attach it to: it is a seven-product multi-topic roundup (tone, texture, under-eyes, dryness, acne marks, closed comedones) and the nearest hub, hyperpigmentation, already carries 27 cards while the clip is only partly about pigmentation. Skipped the card per the no-relevant-page rule and queued the named products instead, which is where the value was'
+  duration: 156
 - id: QrSV3YTpJgc
   title: 'deinfluencing you from more insecurities #dermatologist #deinfluencing'
   creator: Dr Aamna Adel
@@ -9875,6 +10027,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available; cannot cite a clip we cannot read
+  duration: 49
 - id: a9U2WRIG5e4
   title: Is the Retinoid Sandwich Method Dead?
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -9981,6 +10134,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: '15s clip, below the ~25s floor, AND no English transcript. NB: yesterday''s resolve reason (''no hair-loss page'') was WRONG, hair-loss-thinning exists; this is the correct reason'
+  duration: 15
 - id: RwW5EB7xuUo
   title: Setting Expectations with Topical Minoxidil for Hair Loss
   creator: Dr. Daniel Sugai
@@ -10415,6 +10569,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: '39-second stitch with four independent problems: it states ''you can find 100% azelaic acid at the drugstore for under $10'', which is wrong (OTC is typically 10%) and cannot be resolved as a caption garble from a 39s auto-transcript; it makes an unevidenced superlative claim that no product fades post-acne marks, dark spots, hormonal acne and mild melasma ''like azelaic acid''; it recommends an unnamed ''viral Korean azelaic acid serum'' from a creator who monetizes picks via an affiliate storefront; and azelaic-acid already carries 24 video cards, so a 25th from a 39s clip adds nothing'
+  duration: 39
 - id: '7693727087735196959'
   title: 🖇️ Comment NEWSLETTER to join my newsletter all about skin longevity....
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -10591,6 +10746,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 15s, below the ~25s minimum; Tomassian's catalog is almost entirely sub-25s clips
+  duration: 15
 - id: wcFALeoZ9uk
   title: Amazon Skincare Picks from a Dermatologist
   creator: Dr. Daniel Sugai
@@ -10632,6 +10788,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'promotional: single-brand SEEN product endorsement (''the entire line from Seen''), not an educational explainer'
+  duration: 36
 - id: '7694087267714862349'
   title: A flashlight and a UV camera might change how you think about sunscre...
   creator: Jenn Lexi (@jennlexi_)
@@ -10646,6 +10803,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 217s but NO English transcript available (manual or auto) - not citable
+  duration: 217
 - id: '7694024489503411470'
   title: 'The ingredient you should know about for breakouts👀 #magicmolecule #b...'
   creator: Jenn Lexi (@jennlexi_)
@@ -10660,6 +10818,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: 'promotional in shape: first hashtag is the brand name and it closes by naming that brand''s spray, and this creator''s roster says to treat her product recommendations as effectively promotional. The educational content (bacteria and inflammation rather than oil and clogging, benzoyl peroxide as the comparator) is already on the hypochlorous-acid page, which grades the ingredient weak'
+  duration: 31
 - id: k7LEwdYOazU
   title: '#skincare #cosmeticdermatology #asianskincare #asianhaircare #kbeauty dermatologist'
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -10973,6 +11132,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript, and 20 seconds; caption cites a 2021 sunscreen-coverage study whose figures cannot be verified from the clip
+  duration: 20
 - id: v2h1LkTeMMo
   title: What does Shakespeare have to do with the viral Kérastase Genesis serum?
   creator: Dr. Joyce Park (Tea with MD)
@@ -11163,6 +11323,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: Dollar Tree store-brand survey, not single-topic and no matching page. Products are store brands (Dermasil, Global Beauty Care, Be Pure, Spa Luxury) that the site does not cover, most are described rather than precisely named, and the auto-captions garble the main brand three ways (Dermacel / Dermasil / dermis all), so enumeration would require guessing. Sponsorship scan was clean
+  duration: 580
 - id: GCpxwJrAcKc
   title: 'Dermatologist’s EXTENDED Skincare Routine (Sponsored) #skincare #skincareroutine #dermatologist'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -11526,6 +11687,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available (60s vitamin C clip); not citable
+  duration: 60
 - id: 6UWYYNACpsE
   title: Are We Already OVER These Viral Eye Patches? Why Is EVERY Beauty Brand Launching the Same Product?
   creator: James Welsh
@@ -11909,6 +12071,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: caption promotes her own branded subscription box (@dermydocbox) with 'tap the link in my bio to grab yours'; own-brand funnel plus link-in-bio, even though the spoken transcript was clean education
+  duration: 31
 - id: '7696136615076416781'
   title: Just the essentials, obviously ✨️😅 What's the weirdest thing in your ...
   creator: Fatima Fahs
@@ -12045,6 +12208,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Deferred FIVE times and now resolved rather than left to churn: 84 minutes, three speakers, roundtable format. Transcript cost and speaker attribution make it unsuitable for a bounded daily tick, and attributing a claim to the wrong panelist is the exact failure mode to avoid. Re-queue deliberately with a real budget if formaldehyde-in-cosmetics becomes a page topic; do not re-list it here.'
+  duration: 5046
 - id: '7696258915511667981'
   title: 'Save this skincare cheat sheet #skincare #skincaretips #skincare101 '
   creator: Jenn Lexi (@jennlexi_)
@@ -12191,6 +12355,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: ingredient-explainer in form but favourable commentary on one newly launched brand-tagged product (@PURITO SEOUL), from a creator with an Amazon storefront who does sponsored posts; same shape as the SKIN1004 clip rejected 2026-11-15
+  duration: 51
 - id: '7695806407249087758'
   title: 'Acne-prone skin tip: AZULENE What I’ve been using on my skin as a bea...'
   creator: Kristin Leite (kristingl)
@@ -12407,6 +12572,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'near-duplicate: this creator already has ''Do not give up on azelaic acid too soon'' on azelaic-acid (23 cards) and ''Realistic timelines for retinoids'' on retinoids (19 cards); this clip is the union of those two theses and would be a third restatement'
+  duration: 132
 - id: '7696280420635266318'
   title: Master your base and everything builds beautifully!! @dieux @Paula's ...
   creator: Ella (@your.estie.ella)
@@ -12527,6 +12693,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Gifted product present, which STEP 3b rejects at video level. Transcript discloses at least three PR items: ''Kiehl''s sent me a body wash'', ''Vaseline, they send me PR'', and a hand cream with ''They sent this to me. As you guys know, I''m on their PR list.'' Note her treatment is critical and openly disclosed, so this is a rule-conformance rejection rather than a credibility finding'
+  duration: 1354
 - id: urJ5G1mE0Xo
   title: '“you don’t need botox” #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -12661,6 +12828,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available, and flat metadata reports 5s duration (below the ~25s floor)
+  duration: 5
 - id: '7697038823330516237'
   title: 'Day 5: What is a damaged skin barrier? part 1 #skinbarrier #damagedba...'
   creator: Jenn Lexi (@jennlexi_)
@@ -12675,6 +12843,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: unmarked product plug mid-explainer (Beauty Secrets nail glue); creator's roster conflict flags her product recs as effectively promotional
+  duration: 123
 - id: '7696734731185999118'
   title: Understanding the why behind what you’re doing can make a HUGE differ...
   creator: Jenn Lexi (@jennlexi_)
@@ -12689,6 +12858,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: 'evaluated in full: caption+transcript clean of sponsorship, names no product, but it is a motivational essay on self-education with no groundable mechanism; its one concrete claim (overloading products wrecked her barrier) is covered better by her existing card on skin-barrier-repair'
+  duration: 222
 - id: lnMZFt5Dkk4
   title: The new ASH 2026 guidelines increased the iron deficiency
   creator: Dr. Joyce Park (Tea with MD)
@@ -12744,6 +12914,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available (TikTok VTT absent); cannot cite a clip that cannot be read
+  duration: 55
 - id: rl8yUrY_jNI
   title: Cheap skincare hack👀 How to make a Bleach bath for improving eczema!
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -12958,6 +13129,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: 'spoken transcript is clean definitional education naming no products, but the DESCRIPTION is a product funnel: it names DermClick''s Red Mark Solution and DermClick''s Dark Spot Solution for two of the three categories and closes ''To find all the formulas, search DermClick marks'''
+  duration: 72
 - id: lUAT0mnJ0fU
   title: Your jock itch might actually be coming from your FEET! 🦶😳
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -13027,6 +13199,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: comment-bait lead magnet (Comment LONGEVITY for my guide), not single-topic education
+  duration: 5
 - id: sh7UfrGHuG4
   title: 'How To Prevent Skin Cancer | Lasers & Treatments from a Dermatologist '
   creator: Tanya Kormeili, MD, FAAD
@@ -13041,6 +13214,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Rejected: promotional for the creator''s own practice (closes on meeting her for a customized treatment plan) and makes unsupported efficacy claims presented as fact, that pulsed-dye laser achieves complete clinical clearance of basal cells under 2 cm and that Fraxel reduces squamous cell risk. Not relayable even from a HIGH-tier derm.'
+  duration: 139
 - id: '7697277821374205198'
   title: 'Simple skincare saves skin ✨ #azelaicacid #over30skincare #retinoid #...'
   creator: Ella (@your.estie.ella)
@@ -13055,6 +13229,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: unmarked product picks in an otherwise educational clip, including 'the Remedy Skin Moisturizers'; this creator has documented pre-release access to a Remedy azelaic product (already rejected once) and the roster records Remedy Science as another rostered creator's own-brand line
+  duration: 784
 - id: '7697727769421090062'
   title: 'Dermatologist morning skincare routine! #skincare #doctor #dad '
   creator: Dr. Chris Tomassian
@@ -13069,6 +13244,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 16s clip, under the 25s floor, and no English transcript available
+  duration: 16
 - id: '7697702546277780749'
   title: Both are excellent options for sensitive skin. The SKIN1004 is more e...
   creator: Kristin Leite (kristingl)
@@ -13097,6 +13273,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: comment-LONGEVITY lead magnet for the creator's own guide, and 'skin longevity' is not a single-topic match to an existing page
+  duration: 26
 - id: '7697711033003117838'
   title: 'Products used: @Proper Health Sleep Support Drink @reale actives Clea...'
   creator: Ella (@your.estie.ella)
@@ -13125,6 +13302,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript, and at 25 seconds it is at the floor for a thesis anyway; topic (bemotrizinol arriving in the US) is covered on the bemotrizinol page and the M020 list
+  duration: 25
 - id: GfJn2jUTvVo
   title: Which Scalp Serum Actually Grows Hair? Dermatologist Ranks 10 | Dr Adel
   creator: Dr Aamna Adel
@@ -13251,6 +13429,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Rejected under the gifting rule: in the transcript she says of one of the moisturizers ''Purito actually sent this to me. They sent me two bottles of it.'' That is a disclosed gift, and STEP 3b rejects gifted regardless of disclosure. Worth noting the perverse incentive, since disclosing is the behaviour the rule should reward; flagged for the user rather than overridden.'
+  duration: 855
 - id: hrxhjBimR3I
   title: 'Chiropractor comes for me #dermreacts  #skincare  #dermatologist #dermangelo  #reactionvideo  '
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -13279,6 +13458,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: diet/skin ground already covered better on diet-and-skin by Turegano 7696230227139251486 (which grades the evidence); Fahs's spoken claims (avocado plumping, omega-3 hydrating, berries boosting collagen) are mechanism assertions with no study named, so carding it would mean relaying unhedged efficacy claims
+  duration: 36
 - id: '7698550912507186453'
   title: 'not for nothing but it’s all I’ve worn since I got it: @Trinny London...'
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -13699,6 +13879,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 7 seconds and no English transcript available
+  duration: 7
 - id: OxKHKF5PAUg
   title: Biggest skin & hair care mistakes | What actually works with Dermatologist Dr. Geetanjali Shetty
   creator: Dr. Aanchal MD
@@ -13727,6 +13908,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: general laser-operator-training clip naming no modality, so no single matching page; also closes with a plug for the creator's own clinic
+  duration: 48
 - id: '7699738396779908372'
   title: AD | Do you have a foolproof skin combo for when you need things to j...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -13923,6 +14105,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: caption tail links favourites to the creator's ShopMy affiliate storefront
+  duration: 61
 - id: '7699776456146029844'
   title: nothing cheers you up like a blush try on! so we’re trying on the pur...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -13979,6 +14162,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no caption, placeholder title and no English transcript available
+  duration: 54
 - id: 5GE6-pHucFI
   title: 'best barrier cream for each skin type 🎥biancaagarzaa #skincare'
   creator: Dr. Neera Nathan
@@ -14133,6 +14317,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'clean of sponsorship but off-topic: a mobile-clinic vlog that pivots into US Medicare reimbursement advocacy (modifier 25, the RUC committee, a proposed cut), not skin-health education; its policy figures would need independent verification and no page here hosts that argument'
+  duration: 827
 - id: Z7JQXw89HCo
   title: Yoonchae, Your Skin Care Routine Makes Me So Proud 🥹
   creator: Hyram (Skincare by Hyram)
@@ -14426,6 +14611,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Rejected: the caption''s Mentioned section tags @dear, Klairs (Blue Youth Activating Drop) and @dr.althea (Retinol Serum) by product name, making this a two-product comparison rather than an ingredient explainer, from a creator with an Amazon affiliate storefront and sponsored-post history. Second clip of hers caught this way by reading the full caption; the truncated title looked educational both times.'
+  duration: 55
 - id: '7701411322923142430'
   title: Skin changes can happen for so many reasons, and sometimes it’s not a...
   creator: Dr. Mamina Turegano
@@ -14440,6 +14626,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Rejected: NO ENGLISH TRANSCRIPT available (yt_transcript returned the no-transcript marker), so the clip cannot be read and must not be cited. 252s and a clean caption with no conflict, so it is a genuine loss; re-queue if subtitles appear later.'
+  duration: 252
 - id: oBADC8iQgGg
   title: I used to believe these haircare myths...
   creator: Michelle Wong (Lab Muffin)
@@ -14510,6 +14697,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'promotional: transcript carries a discount-code callout, ''use code dr. abby for 10% off'', for the LED mask being discussed'
+  duration: 1537
 - id: '7701804120738368782'
   title: PREGNANT AND MISS YOUR RETINOID? Same, girl, same.  Good news, there ...
   creator: Dr. Aegean Chan
@@ -14524,6 +14712,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'NOT rejected on content: a pregnancy-safe retinoid-alternative clip is a genuine topic match for pregnancy-safe-skincare and 42s clears the floor. Deferred because the creator founds and owns the postpartum brand More Than Nine, making a pregnancy-adjacent alternatives clip the highest own-brand risk format she posts, and this tick had two cleaner cards. Re-queue and read the transcript if she posts a non-pregnancy explainer, or check this one when there is budget to verify no own-product landing.'
+  duration: 42
 - id: njk3f4HdnHU
   title: 'LED Light Therapy: What the Clinical Research Actually Shows | Dermatologist Explains'
   creator: Andrea Suarez (Dr Dray)
@@ -14538,6 +14727,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'SPONSORED: transcript says ''today''s video is sponsored by omnilux'' and closes with ''thank you omnilux for sponsoring'' plus a description link. Omnilux devices are covered on this site, so this would have put a sponsored endorsement on a page about the sponsor''s own device'
+  duration: 1224
 - id: '7701907268949822733'
   title: 'Just your friendly reminder #dermatologist #doctor #darkspots '
   creator: Dr. Chris Tomassian
@@ -14552,6 +14742,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'Rejected: 13 seconds, under the ~25s floor, and the caption is a generic ''friendly reminder'' with no single topic to card.'
+  duration: 13
 - id: j9VEmqAPH3w
   title: 'Moisturisers for normal to dry skin | Dermatologist recommended Moisturisers #skincareproducts'
   creator: Dr. Aanchal MD
@@ -14748,6 +14939,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: clean of sponsorship and the host discloses it, but the substantive claims on whether hair care products cause hair loss come from a guest the host introduces as a hair scientist working for the hair-care brand Ama; relaying an interested party's reassurance about its own product category onto a medical-condition page is not something a card can carry responsibly
+  duration: 4173
 - id: '7701311423330225421'
   title: Consistency, targeted actives, sun protection, and giving your skin t...
   creator: Jenn Lexi (@jennlexi_)
@@ -14818,6 +15010,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'own-brand promo inside the episode: ''if you''re [new] to our line and want to try our skin care like our new cryo goo, please use code cc podcast 2026 for 15% off your first order''. Their roster entry says skip own-brand promos'
+  duration: 2990
 - id: IZok7Zd3Mok
   title: The BEST Drugstore Skin Care Routine for Fall & Winter ❄️
   creator: Hyram (Skincare by Hyram)
@@ -15222,6 +15415,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: personal-routine reply, not single-topic; bio suggests managed brand partnerships
+  duration: 42
 - id: tU8s0ed2hls
   title: 'At Home Laser Skin Resurfacing: A Dermatologist Explains'
   creator: Dr. Davin Lim
@@ -15236,6 +15430,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'PAID PARTNERSHIP, disclosed only in the description: ''This video contains a paid partnership with Tria'', plus a DRDAVIN discount code, affiliate links tagged utm_medium=influencer, and an #Ad hashtag. The 543-second spoken transcript contains ZERO sponsorship markers and reads as pure dermatologist education'
+  duration: 543
 - id: sTdsFS7wFZA
   title: Retinol for Beginners - 3 Myths about how to Start Retinol
   creator: Dr. Aanchal MD
@@ -15404,6 +15599,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'out of scope and own-brand: subject is an ORAL supplement (pumpkin seed oil capsules, magnesium), which the cron playbook excludes; also pitches her own skincarebydrv.com androgen boost mid-video, and her two citations of the same trial disagree on dose (400mg then 500mg)'
+  duration: 351
 - id: VyZWDrGRMAI
   title: Yuka App Is Wrecking Your Skin
   creator: Dr. Vanita Rattan (Doctor V)
@@ -15432,6 +15628,7 @@
   feed_rank: 2
   status: skipped
   skip_reason: educational acne content, but the description routes to free e-book lead magnets that feed the mailing list for the skincare line she owns
+  duration: 393
 - id: lSsTvDb9BaA
   title: 'High-Protein Diwali Treats '
   creator: Dr. Vanita Rattan (Doctor V)
@@ -15593,6 +15790,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: No English transcript; caption also names her own brand More Than Nine among picks
+  duration: 36
 - id: fmJek3aHw0E
   title: 2026 Black Friday Skincare & Beauty Stock-Up Guide
   creator: Andrea Suarez (Dr Dray)
@@ -15663,6 +15861,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: promotional for a laser treatment the creator sells in her own practice (PicoSure Pro), with a book-with-me close and a practice hashtag; same shape as the UltraClear clip rejected 2026-11-07
+  duration: 59
 - id: '7704082621071953173'
   title: 'my second about tone water fit blush try on: w11 moody pink, a muted ...'
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -15691,6 +15890,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: Single-product favourable verdict (Isntree HA Aqua Gel Cream) framed as an ingredient explainer; creator runs an Amazon affiliate storefront and is the cron's named example of picks treated as effectively paid
+  duration: 61
 - id: '7703622014237445390'
   title: 'I would definitely buy these skin barrier serums with my own money: ✅...'
   creator: Kristin Leite (kristingl)
@@ -15952,6 +16152,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript, so the product claims cannot be read or verified
+  duration: 46
 - id: '7704327780124740877'
   title: Not all gift sets are gift-worthy 🎁 @Remedy Science @cocokind @target...
   creator: Ella (@your.estie.ella)
@@ -16077,6 +16278,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available on TikTok, so nothing can be quoted or verified
+  duration: 64
 - id: TFjaISTiY6M
   title: 'how to fade a scar from a skin cancer surgeon #skincare Inspo @DallinHolt'
   creator: Dr. Neera Nathan
@@ -16119,6 +16321,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: 'own-brand promotion throughout: every one of the five peptide categories ends in her own product (our Vitamin C Glow Serum, our Brightening Moisturizer, our Triple Action Eye Cream, our CeraPep brightening moisturizer, our renew retinol serum, our renew hyperpigmentation peptide serum). Her roster says treat all product mentions as own-brand promotion. Also states unsourced timelines and trial claims as fact, which her roster separately warns about'
+  duration: 532
 - id: '7704786520586325261'
   title: 'It’s a Pink Christmas baby 🎀🎄✨ '
   creator: Ella (@your.estie.ella)
@@ -16203,6 +16406,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: no English transcript available, so nothing can be read or quoted; the caption is also a clinic-booking promo for the creator's own practice
+  duration: 157
 - id: '7704446462297525518'
   title: 'What is it and why does it happen? #collagen #elastin #weightloss #an...'
   creator: Jenn Lexi (@jennlexi_)
@@ -16357,6 +16561,7 @@
   feed_rank: 1
   status: skipped
   skip_reason: no English transcript available
+  duration: 102
 - id: zAOJ_f6Bulc
   title: Are Peptides and Growth Factors in Skincare Safe? Dermatologist Q&A
   creator: Andrea Suarez (Dr Dray)
@@ -16385,6 +16590,7 @@
   feed_rank: 0
   status: skipped
   skip_reason: clean dermatologist education on how long to give a product (one month minimum, three months ideally) with no sponsorship anywhere, but the site has no page on judging whether a product is working; gap queued instead
+  duration: 26
 - id: 7bLZ4t-oyuE
   title: Affordable Skincare I'd Actually Buy in My 40s
   creator: Dr. Daniel Sugai
