@@ -385,3 +385,32 @@ the same id, stop choosing it and pick a different candidate, even a less ideal 
 otherwise one unreachable video can absorb a tick a day indefinitely. Do NOT resolve it
 as transcript-less, because that is still unproven, and a cached negative remains the
 only evidence for that.
+
+## The caption 429 is looking persistent, not bursty (2026-11-30)
+
+Two consecutive days, the FIRST caption attempt returned 429 and wrote the
+cooldown:
+
+- 2026-11-29: the first network caption attempt of the day 429'd after seven
+  ordinary metadata calls (four view lookups, two upload-date probes, one
+  playlist listing). I noted at the time that this was consistent with metadata
+  drawing on the same budget, while saying the single observation could not
+  separate that from a window spent elsewhere.
+- 2026-11-30: the same video 429'd again on the first attempt, with NO yt-dlp
+  calls before it in the session at all. `video_scan --list-pending` reads the
+  local queue file and makes no network call.
+
+That second day WEAKENS the metadata hypothesis. If a bare first attempt fails
+with nothing before it, the limit is not being spent by this session's own
+metadata calls; it looks longer-lived, and plausibly tied to the host or account
+rather than to a per-session burst. Machine load is not the explanation either:
+load was 94 to 132 on the 29th but 9 on the 30th, and the result was identical.
+
+Practical consequence, which is the part that matters: YouTube caption fetching
+may be unavailable from this host for days at a stretch, not minutes. A lane that
+cannot read a transcript cannot card a video, so repeated empty video-pull and
+backfill ticks are an EXPECTED outcome in that state and not a fault to chase.
+Do not pass `--ignore-cooldown` to find out; do not mark anything
+transcript-less; and prefer reporting the block plainly over burning the tick.
+The TikTok lane is unaffected and fetched fine without cookies on 2026-11-27, so
+it is the better bet while this lasts.
