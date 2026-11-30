@@ -1161,7 +1161,7 @@
 - name: 'Toners: what the category actually is and whether any of it matters'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: kristin-leite
   source: 'REAL GAP found 2026-11-19: the site carries NINE toner product pages (naturium-multi-bright-milky-toner,
     pixi-glow-tonic, haruharu-wonder-black-rice-hyaluronic-toner, isntree-hyaluronic-acid-toner,
@@ -1170,7 +1170,33 @@
     nine graded products have nowhere to be compared and a video about toners had
     no page to attach to. The category is also genuinely confused: toner covers astringents,
     acid exfoliants, hydrating essences and milky lotions, which share a name and
-    nothing else. Prefer a tier_list over an essay'
+    nothing else. Prefer a tier_list over an essay RESOLVED 2026-11-29, but NOT as
+    filed. The row''s premise was that nine toner products had no hub tying them together.
+    That is no longer true: data/lists/best-facial-toners-by-evidence.md is published,
+    406 words, and already does the category work the row asked for. It groups toners
+    into hydrating/soothing versus exfoliating acid toners, explains what each one
+    leads with, and closes on the point that matters, that the value is in the specific
+    active rather than the toner format. Writing a separate goal hub would have competed
+    with it for the same reader.
+
+
+    What was ACTUALLY missing was narrower and is now fixed: the list ranked 8 products
+    while the site carries 10 toner pages. Pixi Glow Tonic and Thayers Rose Petal
+    Facial Toner were both graded and both absent, so two graded toners had nowhere
+    to be compared. Both are now in the tier_list and in the prose, placed on their
+    own pages'' existing evidence rather than on new research. Pixi sits below The
+    Ordinary''s 7% glycolic because sodium hydroxide neutralises it and the brand
+    publishes neither pH nor free-acid content. Thayers ranks last because its hero
+    ingredient, witch hazel, is graded weak here while glycerin sits second, and because
+    it markets itself for sensitive skin while declaring parfum plus geraniol and
+    citronellol. Naturium''s note was edited from ''ranks last'' to ''ranks below
+    the acids'', since it no longer is.
+
+
+    LESSON, the third time this week: a queue row''s description of a gap can be stale.
+    The PDRN row claimed a missing page that had existed since September, and this
+    one claimed a missing hub that exists. Check the premise with sk find before building
+    anything from it'
 - name: 'The EU declarable fragrance allergens: what the list is and what being on
     it means'
   type: goal

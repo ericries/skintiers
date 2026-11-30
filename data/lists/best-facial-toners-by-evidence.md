@@ -17,10 +17,12 @@ tier_list:
   - beauty-of-joseon-ginseng-essence-water
   - cosrx-aha-bha-clarifying-treatment-toner
   - the-ordinary-glycolic-acid-7-toning-solution
+  - pixi-glow-tonic
   - naturium-multi-bright-milky-toner
+  - thayers-rose-petal-facial-toner
   title: Facial toners by evidence
 type: list
-updated: '2026-08-30'
+updated: '2026-11-29'
 ---
 
 "Toner" is a legacy word. The old astringent, alcohol-based, pore-stripping toner meant to undo the damage of harsh bar-soap cleansing is mostly gone from modern formulas; what is sold as a toner today is either a humectant hydrating step (glycerin, hyaluronic acid, soothing plant extracts) or a diluted acid exfoliant in liquid form. A toner is only as good as what is actually in it, so this list ranks each product by its real category rather than by the marketing name, and links out to the ingredient pages that own the evidence.
@@ -43,7 +45,11 @@ updated: '2026-08-30'
 
 **[[the-ordinary-glycolic-acid-7-toning-solution|The Ordinary Glycolic Acid 7% Toning Solution]]** is a straightforward 7% glycolic acid liquid exfoliant labeled as a toner; the AHA evidence is on [[glycolic-acid]].
 
-**[[naturium-multi-bright-milky-toner|Naturium Multi-Bright Milky Toner]]** lists an azelaic acid derivative alongside niacinamide but discloses no percentage for the azelaic ingredient, so it ranks last: a plausible brightening blend with the least verifiable dosing of the group. See [[azelaic-acid]] and [[niacinamide]].
+**[[pixi-glow-tonic|Pixi Glow Tonic]]** is the same idea at 5%, and ranks below it for a specific reason: sodium hydroxide sits sixth on the list to neutralise the acid, and the brand publishes neither the pH nor the free-acid content that would say how much acid is actually active. Its three published percentages are consumer-perception figures, which record opinion rather than effect.
+
+**[[naturium-multi-bright-milky-toner|Naturium Multi-Bright Milky Toner]]** lists an azelaic acid derivative alongside niacinamide but discloses no percentage for the azelaic ingredient, so it ranks below the acids: a plausible brightening blend with the least verifiable dosing of the actives group. See [[azelaic-acid]] and [[niacinamide]].
+
+**[[thayers-rose-petal-facial-toner|Thayers Rose Petal Facial Toner]]** ranks last, and it is the clearest illustration of the point this list keeps making. Witch hazel is the hero ingredient and is graded `weak` on [[witch-hazel]], while [[glycerin]], a well-evidenced humectant, sits second, so the hydration a user notices is most likely the glycerin. It also markets itself for irritated or sensitive skin while declaring parfum plus [[geraniol]] and [[citronellol]], two individually labelled fragrance allergens, which is a tension on its own label.
 
 If a toner's only ingredients are water, glycerin, and fragrance, it is not doing anything an inexpensive moisturizer or the following serum step would not already cover. The value here is in the specific active, not the format.
 

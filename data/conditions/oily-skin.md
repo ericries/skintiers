@@ -28,63 +28,134 @@ tier_list:
       so treat oil-control claims skeptically.
     slug: niacinamide
     tier: weak
+  - note: 'Lowering sebum in oily skin is the one benefit its own evidence actually
+      supports, which is why it sits here at all rather than among the mattifying
+      agents. The support is thin: a single small manufacturer study is the best of
+      it, and the broader claims made for it rest on combination formulas. Evidence
+      on [[l-carnitine]].'
+    slug: l-carnitine
+    tier: weak
   title: Oily-skin actives by evidence
+tier_list_reviewed:
+- anua-heartleaf-pore-control-cleansing-oil
+- banila-co-clean-it-zero-pore-clarifying-cleansing-balm
+- bentonite
+- cetaphil-daily-oil-free-facial-moisturizer-spf-35
+- ethylhexyl-palmitate
+- kaolin
+- krave-beauty-matcha-hemp-hydrating-cleanser
 type: condition
-updated: '2026-08-30'
+updated: '2026-11-29'
 videos:
-- title: Oily but dehydrated skin, explained
-  creator: Dr. Jenny Liu
+- creator: Dr. Jenny Liu
   creator_slug: jenny-liu
   credential: Board-certified dermatologist
-  platform: YouTube
-  url: https://www.youtube.com/watch?v=bHnahCxFeDs
   duration: 1268
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+  platform: YouTube
   posted: '2026-03-01'
-  related: [dry-skin, hyaluronic-acid, moisturizing]
-  thesis: Board-certified dermatologist Dr. Jenny Liu explains that oily skin can still be dehydrated, because oil and water are not the same thing and higher oil production does not protect the skin from water loss. She frames dehydration as a temporary status that any skin type can develop, distinct from dry skin as a type, and the idea behind the trending Korean 'soobooji' term for skin that is oily yet lacks water. Her takeaway is that oily, dehydrated skin needs water-based hydration rather than only oil control.
-  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: Oily skin is not what it seems
-  creator: Kristin Leite
+  related:
+  - dry-skin
+  - hyaluronic-acid
+  - moisturizing
+  thesis: Board-certified dermatologist Dr. Jenny Liu explains that oily skin can
+    still be dehydrated, because oil and water are not the same thing and higher oil
+    production does not protect the skin from water loss. She frames dehydration as
+    a temporary status that any skin type can develop, distinct from dry skin as a
+    type, and the idea behind the trending Korean 'soobooji' term for skin that is
+    oily yet lacks water. Her takeaway is that oily, dehydrated skin needs water-based
+    hydration rather than only oil control.
+  title: Oily but dehydrated skin, explained
+  url: https://www.youtube.com/watch?v=bHnahCxFeDs
+- creator: Kristin Leite
   creator_slug: kristin-leite
-  credential: Beauty product developer and skincare educator (not a dermatologist or cosmetic chemist)
-  platform: TikTok
-  url: https://www.tiktok.com/@kristingl/video/7690987162719997198
+  credential: Beauty product developer and skincare educator (not a dermatologist
+    or cosmetic chemist)
   duration: 54
-  posted: '2026-09-29'
-  related: [moisturizing, hyaluronic-acid]
-  thesis: 'Skincare educator Kristin Leite explains that oily skin does not necessarily need only super-lightweight products. Her point is that oily skin still needs a balance of hydration (water content) and moisture (oil content), and that the right textures depend on the person and the climate: she reaches for gel creams in humid New York summers but thicker creams in dry winters. The practical takeaway is not to box oily skin into a lightweight-only routine, especially if that approach is not working.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: If your skin isn't clean, your products won't work
-  creator: Ella (@your.estie.ella)
+  platform: TikTok
+  posted: '2026-09-29'
+  related:
+  - moisturizing
+  - hyaluronic-acid
+  thesis: 'Skincare educator Kristin Leite explains that oily skin does not necessarily
+    need only super-lightweight products. Her point is that oily skin still needs
+    a balance of hydration (water content) and moisture (oil content), and that the
+    right textures depend on the person and the climate: she reaches for gel creams
+    in humid New York summers but thicker creams in dry winters. The practical takeaway
+    is not to box oily skin into a lightweight-only routine, especially if that approach
+    is not working.'
+  title: Oily skin is not what it seems
+  url: https://www.tiktok.com/@kristingl/video/7690987162719997198
+- creator: Ella (@your.estie.ella)
   creator_slug: your-estie-ella
   credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
-  platform: TikTok
-  url: https://www.tiktok.com/@your.estie.ella/video/7700624765488319757
-  posted: '2026-10-25'
-  related: [double-cleansing, blackheads-clogged-pores, acne, azelaic-acid, retinoids, sunscreen-uv-filters]
-  thesis: 'Licensed esthetician Ella argues that most people rush facial cleansing, and that throwing a cleanser on for twenty seconds and rinsing it away is not really washing the face. Her frequency guidance is by skin type: oily skin or clogged pores means cleansing twice a day, dry skin without clogging can skip the morning cleanse, and waking up oily or sweating overnight moves you back to twice daily. She presents the clip''s own run time of under two minutes as the duration to aim for, and notes separately that she works a cleanser in for about five minutes because she enjoys it rather than as a general rule; her framing that unclean skin stops products working is her own and no evidence is offered for it in the clip.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: How to work out your skin type in 30 minutes
-  creator: Fatima Fahs
+  platform: TikTok
+  posted: '2026-10-25'
+  related:
+  - double-cleansing
+  - blackheads-clogged-pores
+  - acne
+  - azelaic-acid
+  - retinoids
+  - sunscreen-uv-filters
+  thesis: 'Licensed esthetician Ella argues that most people rush facial cleansing,
+    and that throwing a cleanser on for twenty seconds and rinsing it away is not
+    really washing the face. Her frequency guidance is by skin type: oily skin or
+    clogged pores means cleansing twice a day, dry skin without clogging can skip
+    the morning cleanse, and waking up oily or sweating overnight moves you back to
+    twice daily. She presents the clip''s own run time of under two minutes as the
+    duration to aim for, and notes separately that she works a cleanser in for about
+    five minutes because she enjoys it rather than as a general rule; her framing
+    that unclean skin stops products working is her own and no evidence is offered
+    for it in the clip.'
+  title: If your skin isn't clean, your products won't work
+  url: https://www.tiktok.com/@your.estie.ella/video/7700624765488319757
+- creator: Fatima Fahs
   creator_slug: fatima-fahs
   credential: Dermatologist (MD)
-  platform: TikTok
-  url: https://www.tiktok.com/@dermydoctor/video/7699074851595668749
-  posted: '2026-10-21'
-  related: [dry-skin, minimalist-routine]
-  thesis: 'Dermatologist Fatima Fahs gives a simple test for working out your skin type: wash your face in the morning and see how it feels 30 minutes later. Tight, dry and itchy points to dry skin; normal with a little oiliness in the centre points to combination; oily or blotchy again soon after washing points to oily. She is candid that this is a rough sorting tool rather than a measurement, saying these are not specific scientific types, and frames its use as choosing suitable products or adjusting how often you use them so you do not end up with irritation.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: Lightweight hydration for oily, acne-prone skin
-  creator: Ella (@your.estie.ella)
+  platform: TikTok
+  posted: '2026-10-21'
+  related:
+  - dry-skin
+  - minimalist-routine
+  thesis: 'Dermatologist Fatima Fahs gives a simple test for working out your skin
+    type: wash your face in the morning and see how it feels 30 minutes later. Tight,
+    dry and itchy points to dry skin; normal with a little oiliness in the centre
+    points to combination; oily or blotchy again soon after washing points to oily.
+    She is candid that this is a rough sorting tool rather than a measurement, saying
+    these are not specific scientific types, and frames its use as choosing suitable
+    products or adjusting how often you use them so you do not end up with irritation.'
+  title: How to work out your skin type in 30 minutes
+  url: https://www.tiktok.com/@dermydoctor/video/7699074851595668749
+- creator: Ella (@your.estie.ella)
   creator_slug: your-estie-ella
   credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
-  platform: TikTok
-  url: https://www.tiktok.com/@your.estie.ella/video/7710717488467627277
-  posted: '2026-11-21'
-  related: [skin-barrier-repair, hyaluronic-acid, ceramides, beta-glucan, ectoin, panthenol, cholesterol, centella-asiatica, acne]
-  thesis: Licensed esthetician Ella argues that oily and acne-prone skin still needs hydration as the weather turns colder, and that the way to add it is thin layers rather than thick, rich creams. Her practical version is watery toners rather than milky ones, lighter serums, a light gel cream moisturiser that keeps skin hydrated from morning until evening, and a hydrating sunscreen used as one more layer. She tells viewers to look for ceramides to lock the layers in, and names beta glucan, centella, PDRN, ectoin, panthenol and cholesterol as the sorts of things she reads labels for.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-
+  platform: TikTok
+  posted: '2026-11-21'
+  related:
+  - skin-barrier-repair
+  - hyaluronic-acid
+  - ceramides
+  - beta-glucan
+  - ectoin
+  - panthenol
+  - cholesterol
+  - centella-asiatica
+  - acne
+  thesis: Licensed esthetician Ella argues that oily and acne-prone skin still needs
+    hydration as the weather turns colder, and that the way to add it is thin layers
+    rather than thick, rich creams. Her practical version is watery toners rather
+    than milky ones, lighter serums, a light gel cream moisturiser that keeps skin
+    hydrated from morning until evening, and a hydrating sunscreen used as one more
+    layer. She tells viewers to look for ceramides to lock the layers in, and names
+    beta glucan, centella, PDRN, ectoin, panthenol and cholesterol as the sorts of
+    things she reads labels for.
+  title: Lightweight hydration for oily, acne-prone skin
+  url: https://www.tiktok.com/@your.estie.ella/video/7710717488467627277
 ---
 
 Oily skin (the clinical term is seborrhea) is skin that produces more sebum, the oily secretion of the skin's oil glands, than average. Sakuma and Maibach describe it as oversized sebaceous glands that "produce excessive amounts of sebum giving the appearance of shiny and greasy skin."[^sakuma] It is a skin type and a cosmetic complaint rather than a disease, though the same excess sebum feeds [[acne]] and [[seborrheic-dermatitis|seborrhoeic dermatitis]].
