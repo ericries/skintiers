@@ -8653,34 +8653,23 @@ lotrimin-af-antifungal-cream:
     character-exact against three staged primary sources (openFDA NDC queries, the
     full SPL XML, the DailyMed title listing). No Apify call.'
 lotrimin-ultra-athletes-foot-cream:
-  last_reviewed: '2026-10-19'
-  note: 'The queue called this "mostly assembly" since the butenafine page already
-    carries the Drug Facts, and the page respects that by linking out rather than
-    re-running the pharmacology. 36 substantive quotes verified verbatim against the
-    DailyMed SPL, 0 misses. THE ANGLE, exactly as the queue predicted: this is genuinely
-    FDA-APPROVED, not monograph-accepted. I checked the SPL marketing-category code
-    rather than trusting the queue note, per the standing rule, and it reads C73594
-    displayName NDA with application NDA021307. So "FDA-approved" is earned here,
-    which is rare on this site. THE BETTER FINDING is the label''s own admission.
-    Immediately after "cures most athlete''s foot between the toes" it says "Effectiveness
-    on the bottom or sides of foot is unknown." A manufacturer volunteering a gap
-    in its own evidence, in the Uses section where buyers look, is worth more than
-    any marketing claim. The moccasin pattern is common, so the page grades that use
-    as effect:none / evidence:anecdotal and routes to a clinician rather than leaving
-    a reader to assume coverage. PACKAGE-SIZE TRAP AVOIDED. The printed display panel
-    shows only the 12 g tube, but the structured package quantities list 12 g, 15
-    g AND 30 g. The page takes the sizes from the structured listings and the footnote
-    states why, which is the lesson recorded from the earlier How-Supplied mistake.
-    PHOTO: the queue suggested DailyMed media before anything metered. Checked, and
-    this SPL has an EMPTY media list; inci_lookup then returned MISS, which is expected
-    for an OTC drug rather than a cosmetic. Marked image_unresolvable with both attempts
-    named. ZERO Apify spend, no gate call needed. Cross-feed: Lamisil AT and the regulatory-footing
-    list added; a moccasin-pattern MAINTENANCE item filed against the existing athletes-foot
-    page rather than as a duplicate hub; and the Lotrimin AF entry was ALREADY queued,
-    so the brand-confusion angle went on via sk queue-note instead of a second entry.
-    Both the Lamisil and Lotrimin AF notes say to verify the C-code from the SPL rather
-    than inferring approval status from this page. Self-verified in the main loop,
-    assurance sonnet, force-published.'
+  last_reviewed: '2026-11-30'
+  assurance: sonnet
+  note: 'Main-loop self-verification, no subagent. Found by the approval-basis audit
+    as the FOURTH instance of one error class. The page claimed this product has "the
+    strongest regulatory footing of any antifungal covered here", which several NDA-approved
+    antifungals on this site contradict: Lamisil AT returns 7 OTC listings all marketing
+    category NDA under 020980 and 021124, Loprox is NDA 021159, Jublia is NDA 203567.
+    Corrected to say it shares a reviewed approval rather than owning one, with those
+    three linked, and a second sentence added noting that on CLINICAL evidence rather
+    than regulatory route terbinafine is the better supported molecule (Cochrane,
+    48 randomised trials). The true parts were kept: it IS an NDA product, that IS
+    a higher bar than a monograph, and "one of the few products on this site that
+    is genuinely FDA-approved" was already hedged correctly and left alone. TWO SUSPICIONS
+    CHECKED AND DISMISSED in the same pass, which is why they are recorded: lamisil-at-cream-terbinafine-1
+    and lotrimin-af-antifungal-cream both cite NDA021307, which belongs to butenafine,
+    and in both cases the page cites it explicitly as a COMPARISON to Lotrimin Ultra
+    rather than as its own application. Correct as written; no change made.'
 loyal-2026-parallel-beam-vs-microfocused-ultrasound-arm-laxity-rct:
   last_reviewed: '2026-10-05'
   note: 'Study (device RCT). Opus critic unavailable (session 200-agent cap); main-loop
