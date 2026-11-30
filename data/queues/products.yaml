@@ -6998,7 +6998,35 @@
     but left on the list. TO FIX: for each, run inci_lookup.py --photo on the product
     name and compare the returned image against the committed file; if they match,
     that is the source. Where they do not match, either find the real origin or replace
-    the file with one whose origin is known'
+    the file with one whose origin is known PARTIAL 2026-11-30: 2 of 7 resolved, and
+    the method I filed with the row turned out NOT to work, which is worth recording.
+
+
+    The plan was to compare each committed file against what inci_lookup --photo returns
+    and treat a match as proof of origin. Both comparable files DIFFER substantially
+    in size (9,685 bytes local vs 77,775 remote; 7,636 vs 16,320), so they are either
+    recompressed copies or different images. A byte comparison can prove sameness
+    but cannot prove difference of ORIGIN, so this establishes nothing either way
+    and no attribution can be inferred from it.
+
+
+    What worked instead was replacing rather than recovering. For the two products
+    with a verified incidecoder page for the exact SKU (title and INCI checked, not
+    just a name match), I fetched the current photo, verified it is real image data
+    over 3KB, swapped the file in, deleted the unattributed original, and wrote a
+    true source and source_url. An unknowable attribution became a known one.
+
+
+    STILL UNATTRIBUTED (5): anua-nano-retinol-0-3-niacin-renewing-serum and cos-de-baha-az20-azelaic-acid-20-serum
+    both MISS on incidecoder, so there is nothing verified to swap in. la-roche-posay-anthelios-melt-in-milk-spf-60,
+    la-roche-posay-toleriane and the-ordinary-multi-peptide-copper-peptides-serum
+    were not attempted this tick. Note that la-roche-posay-toleriane is one of the
+    three duplicate-page pairs still awaiting the user''s decision, so its photo is
+    best left until that is settled.
+
+
+    The test''s UNATTRIBUTED_LEGACY list is trimmed from seven to five, which its
+    own second test required'
 - name: reVive Light Therapy Glo Acne (handheld blue-light acne device)
   type: product
   priority: 4

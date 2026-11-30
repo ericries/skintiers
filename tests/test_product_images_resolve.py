@@ -62,17 +62,16 @@ def test_every_image_is_referenced_by_its_built_page():
     assert not bad, "images declared in source but absent from the render:\n" + "\n".join(bad)
 
 
-# Seven photos predate the attribution convention and their provenance is not
+# Five photos predate the attribution convention (was seven; two were resolved on
+# 2026-11-30 by REPLACING the file with a freshly fetched incidecoder photo whose
+# origin is known, rather than by guessing where the original came from) and their provenance is not
 # recoverable: the commits that added them record no source, and inventing one
 # would be a fabricated factual claim about where an image came from, which is
 # worse than an acknowledged gap. They are listed so the rule binds every NEW
 # photo, and recovering their real sources is queued separately.
 UNATTRIBUTED_LEGACY = {
-    ("anua-azelaic-acid-serum", "anua-azelaic-acid-serum.jpg"),
     ("anua-nano-retinol-0-3-niacin-renewing-serum",
      "anua-nano-retinol-0-3-niacin-renewing-serum.jpg"),
-    ("beauty-of-joseon-light-on-serum-centella-vita-c",
-     "beauty-of-joseon-light-on-serum-centella-vita-c.jpg"),
     ("cos-de-baha-az20-azelaic-acid-20-serum", "cos-de-baha-az20-azelaic-acid-20-serum.jpg"),
     ("la-roche-posay-anthelios-melt-in-milk-spf-60",
      "la-roche-posay-anthelios-melt-in-milk-spf-60.png"),

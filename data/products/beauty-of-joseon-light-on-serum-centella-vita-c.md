@@ -16,21 +16,24 @@ grades:
     first-listed ingredients
   use: For soothing (centella asiatica)
 images:
-- file: beauty-of-joseon-light-on-serum-centella-vita-c.jpg
-name: 'Beauty of Joseon Light On Serum: Centella + Vita C'
-price:
-- amount: 17
-  currency: USD
-  size: "30 ml"
-  as_of: '2026-07-27'
-  source: "^1"
-slug: beauty-of-joseon-light-on-serum-centella-vita-c
-status: published
-type: product
-updated: '2026-07-27'
+- file: beauty-of-joseon-light-on-serum-centella-vita-c-incidecoder.jpg
+  source: incidecoder (front-of-bottle product photo on its ingredient page for this
+    exact product)
+  source_url: https://incidecoder.com/products/beauty-of-joseon-light-on-serum-centella-vita-c
 key_actives:
 - centella-asiatica
 - vitamin-c
+name: 'Beauty of Joseon Light On Serum: Centella + Vita C'
+price:
+- amount: 17
+  as_of: '2026-07-27'
+  currency: USD
+  size: 30 ml
+  source: ^1
+slug: beauty-of-joseon-light-on-serum-centella-vita-c
+status: published
+type: product
+updated: '2026-11-30'
 ---
 
 Beauty of Joseon Light On Serum: Centella + Vita C is a lightweight leave-on serum, 30 ml (1.01 fl oz), whose main vitamin C is the water-stable derivative 3-O-ethyl ascorbic acid, paired with centella asiatica extract.[^1]

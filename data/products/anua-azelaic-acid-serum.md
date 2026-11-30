@@ -15,27 +15,37 @@ grades:
     colour-correcting tint
   use: Facial redness / papulopustular rosacea
 images:
-- file: anua-azelaic-acid-serum.jpg
+- file: anua-azelaic-acid-serum-incidecoder.jpg
+  source: incidecoder (front-of-bottle product photo on its ingredient page for this
+    exact product)
+  source_url: https://incidecoder.com/products/anua-azelaic-acid-10-hyaluron-redness-soothing-serum
+key_actives:
+- azelaic-acid
 name: Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum
 slug: anua-azelaic-acid-serum
 status: published
 type: product
-updated: '2026-07-27'
-key_actives:
-- azelaic-acid
+updated: '2026-11-30'
 videos:
-- title: Anua Azelaic Acid REFORMULATED? Controversy Explained | Derm Q&A
-  creator: Andrea Suarez (Dr Dray)
+- creator: Andrea Suarez (Dr Dray)
   creator_slug: andrea-suarez-dr-dray
   credential: Board-certified dermatologist
-  platform: YouTube
-  url: https://www.youtube.com/watch?v=1b7nGYAIktw
   duration: 1126
-  posted: '2026-08-22'
-  related: [azelaic-acid]
-  thesis: Board-certified dermatologist Andrea Suarez (Dr Dray) addresses viewer questions about a TikTok-driven controversy claiming a pH and free-acid-value change to the Anua Azelaic Acid 10 Serum made the reformulated version ineffective. She explains that azelaic acid works mainly at the surface of the skin as an antimicrobial and anti-inflammatory, so the free-acid-value argument used against the product does not hold the same way it would for a pH-dependent exfoliant like glycolic acid. She says she has continued using the serum, including newer bottles, has not personally noticed a difference, and still recommends it.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-
+  platform: YouTube
+  posted: '2026-08-22'
+  related:
+  - azelaic-acid
+  thesis: Board-certified dermatologist Andrea Suarez (Dr Dray) addresses viewer questions
+    about a TikTok-driven controversy claiming a pH and free-acid-value change to
+    the Anua Azelaic Acid 10 Serum made the reformulated version ineffective. She
+    explains that azelaic acid works mainly at the surface of the skin as an antimicrobial
+    and anti-inflammatory, so the free-acid-value argument used against the product
+    does not hold the same way it would for a pH-dependent exfoliant like glycolic
+    acid. She says she has continued using the serum, including newer bottles, has
+    not personally noticed a difference, and still recommends it.
+  title: Anua Azelaic Acid REFORMULATED? Controversy Explained | Derm Q&A
+  url: https://www.youtube.com/watch?v=1b7nGYAIktw
 ---
 
 Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum is a lightweight, green-tinted Korean serum (30ml) that lists azelaic acid as its second ingredient at a labeled 10%, in a base of centella (cica), panthenol, niacinamide, hyaluronic acid, and ceramide NP.[^1][^2]
