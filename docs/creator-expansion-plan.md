@@ -117,3 +117,26 @@ equivalent sentinel yet, and a `rotation_skip: true` flag would be the clean fix
 `data/creator-vetting-log.yaml`: one entry per candidate ever vetted — verdict, reason,
 resolved platforms, rubric summary, date. Because additions are automatic, this log is how
 a human spot-checks the gate and catches a bad call after the fact.
+
+## Reject host-led channels and roster their guests instead (2026-11-30)
+
+A channel whose educational value comes from credentialed GUESTS rather than
+from the host is a reject, even when the content is genuinely good.
+
+Worked example, Mixed Makeup. Two cached transcripts showed real dermatologist
+content, one of them opening "we are joined by board certified dermatologist dr
+jenny liu from minneapolis minnesota". Dr Jenny Liu is already on this roster in
+her own right, so adding the host channel would card the same voice twice under
+a different banner. The host, meanwhile, plugs an own brand inside the
+educational segment, saying on camera "I'm going to plug my sunscreen for my
+brand". That is a conflict attached to the channel, not to the guest.
+
+So the test is: strip out the guests, and ask what credibility is left. If the
+answer is a presenter with no verifiable credential and a product line, roster
+the guests and reject the channel. This is not a judgment about the host's
+honesty; the plug was disclosed plainly on camera. It is that the channel adds
+a conflict without adding an independent expert.
+
+Do not name a host from a garbled auto-caption. In this case the only identity
+signal in the audio was a mangled social handle, which is not a basis for
+asserting who someone is.
