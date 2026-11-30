@@ -768,3 +768,26 @@
     when the gifted item is not the video''s subject and the creator''s treatment
     of it is not promotional, with the mention kept out of the thesis; (c) allow it
     only when the creator is critical of the gifted item'
+- name: 'Person pages that link nothing: 10 more creators with cards but no wikilinks'
+  type: person
+  priority: 3
+  status: pending
+  discovered_from: andrea-suarez-dr-dray
+  source: 'MEASURED 2026-11-30 across all 80 published person pages. The PERSON type''s
+    stated job is ''who they are, an honest credential, and the products/videos they
+    point to (linked)'', and 11 pages carried cards on this site while linking NOTHING.
+    Dr Dray was the worst at 66 cards and zero links; her page is fixed as the worked
+    example, which also added her own commissionable-links disclosure so a reader
+    knows how to read her picks. REMAINING 10, by cards: jenny-liu 40, daniel-sugai
+    34, dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe 14, muneeb-shah
+    9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2. The fix per page is mechanical
+    and cheap: count where that creator_slug''s cards sit, link the top handful of
+    topics plus any named product page, and add the roster''s verified conflict if
+    it has one. Keep prose under 150 words, and cite a conflict only from the creator''s
+    own published disclosure.
+
+
+    SEPARATE AND LARGER: 41 of the 80 pages exceed the 150-word lean standard, some
+    badly (zoe-diana-draelos 1059, perry-romanowski 801, ranella-hirsch 716, michelle-wong
+    585). That is a different job from linking and should be its own row; trimming
+    a sourced biography needs care not to drop a cited claim'
