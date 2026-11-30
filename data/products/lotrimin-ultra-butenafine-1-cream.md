@@ -44,7 +44,7 @@ name: Lotrimin Ultra (butenafine hydrochloride 1% cream)
 slug: lotrimin-ultra-butenafine-1-cream
 status: published
 type: product
-updated: '2026-11-27'
+updated: '2026-11-30'
 variant_note: 'NOT a duplicate, despite an earlier duplicate_of marker here. Verified
   against openFDA on 2026-11-09, the two pages cover two DIFFERENT SPL records with
   different set ids and different NDCs, and their labelled scope differs in the counterintuitive
@@ -94,6 +94,8 @@ What this page adds is the label itself, and the label is more informative than 
 No price is given here. The brand's own site returned HTTP 403 to two attempts on 2026-11-03, and no price was taken from a retailer, so this page carries none rather than an unverified figure. The 20 g tube is the pack size printed on the principal display panel of the Lotrimin Ultra label (NDC 11523-0082-1).[^dailymed]
 
 ## See Also
+
+[[mentax-butenafine-1-cream|Mentax]], the prescription presentation of the same active at the same strength, now without a current listing.
 
 - [[butenafine]] for the molecule's evidence, graded good
 - [[lotrimin-af-antifungal-cream]], the clotrimazole product with the confusingly similar name

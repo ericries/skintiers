@@ -21253,3 +21253,24 @@ linalool:
     the prevalence gap to them, because neither abstract does. Only abstracts were
     accessed; each footnote states that. tier: weak matches the rubric, which claims
     no skin benefit for a scent molecule.'
+mentax-butenafine-1-cream:
+  last_reviewed: '2026-11-30'
+  assurance: sonnet
+  note: 'Main-loop self-verification, no subagent (standing instruction). Every fact
+    comes from three openFDA endpoints queried 2026-11-30 and is reproduced in the
+    footnote with the exact search used. Drugs@FDA on products.brand_name:"MENTAX"
+    returned NDA020524 (Discontinued), NDA020663 (Prescription) and NDA021408 MENTAX-TC
+    (Discontinued), all butenafine hydrochloride 1%. The NDC directory on active_ingredients.name
+    returned 23 butenafine records, 17 OTC/ANDA, 4 OTC/NDA, 2 bulk, none Mentax and
+    none prescription. The label endpoint for prescription butenafine returned NOT_FOUND.
+    NOTE A SEARCH THAT FAILED: openfda.brand_name:"Mentax" returned NOT_FOUND while
+    products.brand_name:"MENTAX" returned three applications, so the page relies on
+    the field that works and the footnote records that the other does not. ABSENCE
+    SCOPED: the page states these databases return no current US listing or label,
+    and explicitly NOT that the product never existed, is unavailable from a compounding
+    pharmacy, or is unavailable outside the US. It also flags that Drugs@FDA marketing_status
+    and the NDC directory DISAGREE for NDA020663 and says which to believe and why.
+    No price, no composition beyond the 1% strength, and no efficacy claim: all evidence
+    routes to [[butenafine]]. image_unresolvable set honestly, since no label artwork
+    exists to attach. All three endpoints are primary FDA sources, so no cache entry
+    is required.'

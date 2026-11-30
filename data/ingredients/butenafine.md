@@ -13,12 +13,12 @@ slug: butenafine
 status: published
 tier: good
 type: ingredient
-updated: '2026-11-27'
+updated: '2026-11-30'
 ---
 
 Butenafine is an over-the-counter topical antifungal sold at 1% as Lotrimin Ultra. On the Bayer label its purpose is "Antifungal" and its stated uses are that it "cures most athlete's foot between the toes" and "cures most jock itch and ringworm".[^dailymed]
 
-> **It is the only antifungal on this site with no over-the-counter monograph route at all, and its label is unusually candid about where it has not been shown to work.** The DailyMed marketing category is **NDA, application number NDA021307**, not an OTC Monograph citation.[^dailymed] That puts it on the top rung of [[fda-approved-vs-cleared-skincare]], while [[clotrimazole]] and [[tolnaftate]] sit a rung below under monograph M005, all three sold in the same aisle and two of them under the same Lotrimin brand. [[terbinafine]] is NOT the contrast it might look like: every Lamisil AT listing in the FDA drug directory is also an NDA, NDA 020980 for the cream and NDA 021124, so butenafine is not alone in being NDA-approved. What is distinctive is narrower. Restricted to over-the-counter products, all 21 butenafine listings are an NDA or an ANDA referencing one and none is a monograph, whereas terbinafine's 37 listings run across all three routes.[^ndcotc] The candour is in the Uses section itself: after claiming it cures most athlete's foot between the toes, the label adds that "Effectiveness on the bottom or sides of foot is unknown".[^dailymed]
+> **It is the only antifungal on this site with no over-the-counter monograph route at all, and its label is unusually candid about where it has not been shown to work.** The DailyMed marketing category is **NDA, application number NDA021307**, not an OTC Monograph citation.[^dailymed] That puts it on the top rung of [[fda-approved-vs-cleared-skincare]], while [[clotrimazole]] and [[tolnaftate]] sit a rung below under monograph M005, all three sold in the same aisle and two of them under the same Lotrimin brand. [[terbinafine]] is NOT the contrast it might look like: every Lamisil AT listing in the FDA drug directory is also an NDA, NDA 020980 for the cream and NDA 021124, so butenafine is not alone in being NDA-approved. What is distinctive is narrower. Restricted to over-the-counter products, all 21 butenafine listings are an NDA or an ANDA referencing one and none is a monograph, whereas terbinafine's 37 listings run across all three routes.[^ndcotc] The prescription route it arrived by has since closed: [[mentax-butenafine-1-cream|Mentax]] holds three NDAs, two of them marked Discontinued, and no current listing or label. The candour is in the Uses section itself: after claiming it cures most athlete's foot between the toes, the label adds that "Effectiveness on the bottom or sides of foot is unknown".[^dailymed]
 
 ## The Rubric
 

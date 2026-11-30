@@ -6971,7 +6971,7 @@
 - name: Mentax (butenafine hydrochloride 1% cream, prescription)
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: lotrimin-ultra-butenafine-1-cream
   source: 'GROUNDED 2026-11-27 while verifying the OTC Lotrimin Ultra labels. Butenafine
     is graded good on [[butenafine]] and the site now covers the OTC presentation;
@@ -7013,3 +7013,17 @@
     need an FDA 510(k) check: look the clearance up in the openFDA device endpoint
     and state the cleared indication rather than the brand''s marketing one, as the
     other LED pages here do'
+- name: 'Butenafine 1% cream generics: 17 OTC ANDAs reference Lotrimin Ultra''s NDA'
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: mentax-butenafine-1-cream
+  source: 'GROUNDED 2026-11-30 in the openFDA NDC query behind data/products/mentax-butenafine-1-cream.md:
+    butenafine has 23 listings, of which 17 are OTC ANDAs (store-brand and generic
+    butenafine 1% creams) against 4 OTC NDAs. The site covers the brand (Lotrimin
+    Ultra) and now the dead prescription route, but not the generics most buyers actually
+    see on a shelf, and an ANDA by definition references the NDA so the active and
+    strength are the same. A single page on the generic category would be more useful
+    than one per labeler: name the strength, say that an ANDA references NDA021307,
+    and link the evidence to [[butenafine]]. Do NOT list individual NDC numbers as
+    products'
