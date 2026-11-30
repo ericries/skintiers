@@ -15,31 +15,30 @@
   priority: 5
   status: done
   discovered_from: video-harvest
-  source: Recurring goal across vitamin C / tranexamic acid / niacinamide videos;
-    anchor for pigment-evidence tier lists
+  source: Recurring goal across vitamin C / tranexamic acid / niacinamide videos; anchor for pigment-evidence
+    tier lists
 - name: Stretch marks (striae) evidence hub
   type: goal
   priority: 6
   status: done
   discovered_from: tasmannia-lanceolata-extract
-  source: Common skin concern the site lacks a hub for; would host Tasmannia lanceolata,
-    tretinoin (early striae), centella-asiatica + skeptical takes on Bio-Oil/cocoa
-    butter; small evidence base
+  source: Common skin concern the site lacks a hub for; would host Tasmannia lanceolata, tretinoin (early
+    striae), centella-asiatica + skeptical takes on Bio-Oil/cocoa butter; small evidence base
 - name: Dark circles (under-eye)
   type: goal
   priority: 5
   status: done
   discovered_from: goals
-  source: Recognized concern with a real evidence framework (vascular vs pigmentary
-    vs structural/tear-trough); actives include caffeine, retinoids, vitamin C, and
-    pigment-directed brighteners; refills empty goal queue
+  source: Recognized concern with a real evidence framework (vascular vs pigmentary vs structural/tear-trough);
+    actives include caffeine, retinoids, vitamin C, and pigment-directed brighteners; refills empty goal
+    queue
 - name: Fading dark spots & even tone
   type: goal
   priority: 5
   status: done
   discovered_from: null
   source: 'discover_hubs: 18 mentions across the video archive; no goal hub yet'
-- name: "Neck & chest (d\xE9colletage) care"
+- name: Neck & chest (décolletage) care
   type: goal
   priority: 5
   status: done
@@ -104,27 +103,26 @@
   priority: 5
   status: done
   discovered_from: skin-barrier-strengthening
-  source: Dr Dray face-washing video (4qDefRSO6Mg); recurring cleansing-frequency
-    topic with no on-site hub
-- name: 'Double cleansing (oil cleanser then water-based cleanser), the K-beauty two-step
-    method: is it necessary or just for heavy makeup/sunscreen days? Evidence-skeptical
-    hub linking to how-often-to-wash-your-face + cleanser lists'
+  source: Dr Dray face-washing video (4qDefRSO6Mg); recurring cleansing-frequency topic with no on-site
+    hub
+- name: 'Double cleansing (oil cleanser then water-based cleanser), the K-beauty two-step method: is it
+    necessary or just for heavy makeup/sunscreen days? Evidence-skeptical hub linking to how-often-to-wash-your-face
+    + cleanser lists'
   type: goal
   priority: 5
   status: done
   discovered_from: null
   source: https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101
-- name: 'Blackheads, comedones, and congestion (open vs closed comedones): what actually
-    clears them (salicylic acid/BHA, retinoids, avoid pore strips), skeptical hub
-    linking to salicylic-acid + acne'
+- name: 'Blackheads, comedones, and congestion (open vs closed comedones): what actually clears them (salicylic
+    acid/BHA, retinoids, avoid pore strips), skeptical hub linking to salicylic-acid + acne'
   type: goal
   priority: 5
   status: done
   discovered_from: null
   source: https://www.dermstore.com/p/paula-s-choice-skin-perfecting-2-bha-liquid-exfoliant-118ml/11174178/
-- name: 'Laser hair removal for razor bumps and unwanted hair (the emerging long-term
-    option for pseudofolliculitis barbae per Dalia 2023; reduces the hair that causes
-    the problem; source: Dalia 2023 Clin Exp Dermatol PMID 36840647)'
+- name: 'Laser hair removal for razor bumps and unwanted hair (the emerging long-term option for pseudofolliculitis
+    barbae per Dalia 2023; reduces the hair that causes the problem; source: Dalia 2023 Clin Exp Dermatol
+    PMID 36840647)'
   type: goal
   priority: 5
   status: done
@@ -135,53 +133,48 @@
   priority: 5
   status: done
   discovered_from: perez-bootello-2025-medipso-mediterranean-diet-psoriasis-rct
-  source: MEDIPSO RCT PMID 40991259 is the site's first diet-intervention trial; no
-    diet hub exists to host it
+  source: MEDIPSO RCT PMID 40991259 is the site's first diet-intervention trial; no diet hub exists to
+    host it
 - name: Microneedling (at-home and in-office)
   type: goal
   priority: 5
   status: done
   discovered_from: acne
-  source: 'Re-routed from the CONDITION queue, which was a type mismatch: microneedling
-    is a procedure, not a condition. Precedent is data/goals/laser-hair-removal.md,
-    so procedures are modelled as GOAL pages on this site. Originally surfaced from
-    the acne hub.'
+  source: 'Re-routed from the CONDITION queue, which was a type mismatch: microneedling is a procedure,
+    not a condition. Precedent is data/goals/laser-hair-removal.md, so procedures are modelled as GOAL
+    pages on this site. Originally surfaced from the acne hub.'
 - name: Subcision (for atrophic acne scars)
   type: goal
   priority: 5
   status: done
   discovered_from: microneedling
-  source: 'Named in Gupta-style NMAs as part of the best-performing combination for
-    atrophic acne scars: ''Fractional CO2 laser combined with subcision or PRP showed
-    the most consistent benefits'' (PMID 42429955). A procedure, so a GOAL page per
-    the laser-hair-removal precedent; no page exists'
+  source: 'Named in Gupta-style NMAs as part of the best-performing combination for atrophic acne scars:
+    ''Fractional CO2 laser combined with subcision or PRP showed the most consistent benefits'' (PMID
+    42429955). A procedure, so a GOAL page per the laser-hair-removal precedent; no page exists'
 - name: Home-use LED light therapy devices (blue, red, blue-red)
   type: goal
   priority: 5
   status: done
   discovered_from: microneedling
-  source: The GRADE-assessed home-device review (PMID 42545315) rates blue and blue-red
-    LED at Level B with Grade I recommendation for acne, in direct contrast to home
-    microneedling at Level D; the site has no LED page despite two IPL device product
-    pages existing
+  source: The GRADE-assessed home-device review (PMID 42545315) rates blue and blue-red LED at Level B
+    with Grade I recommendation for acne, in direct contrast to home microneedling at Level D; the site
+    has no LED page despite two IPL device product pages existing
 - name: Platelet-rich plasma (PRP) for acne scars
   type: goal
   priority: 5
   status: done
   discovered_from: subcision
-  source: Named in PMID 42429955 as part of the most consistent combination for atrophic
-    acne scars ('Fractional CO2 laser combined with subcision or PRP'); a procedure,
-    so GOAL per the laser-hair-removal precedent. No page exists, and both microneedling
-    and subcision now reference it as an ungraded comparator
+  source: Named in PMID 42429955 as part of the most consistent combination for atrophic acne scars ('Fractional
+    CO2 laser combined with subcision or PRP'); a procedure, so GOAL per the laser-hair-removal precedent.
+    No page exists, and both microneedling and subcision now reference it as an ungraded comparator
 - name: Fractional CO2 laser resurfacing
   type: goal
   priority: 5
   status: done
   discovered_from: subcision
-  source: The comparator that outperformed needling in PMID 42771826 and anchors the
-    best combination in PMID 42429955. Three pages now (microneedling, subcision,
-    acne-scars) reference lasers as an ungraded comparator, which is the biggest single
-    gap in the scar-treatment cluster
+  source: The comparator that outperformed needling in PMID 42771826 and anchors the best combination
+    in PMID 42429955. Three pages now (microneedling, subcision, acne-scars) reference lasers as an ungraded
+    comparator, which is the biggest single gap in the scar-treatment cluster
 - name: Smoothing skin texture
   type: goal
   priority: 5
@@ -193,1118 +186,1004 @@
   priority: 5
   status: done
   discovered_from: microneedling
-  source: 'Dermatologist Mamina Turegano (TikTok 7689251140923362590, 102s) corrects
-    a real myth: a burning sensation from lip-plumping products is irritation, not
-    plumping, and leaves lips dry and irritated. The site has NO lip-care page, so
-    that clip and any lip content has nowhere to attach'
+  source: 'Dermatologist Mamina Turegano (TikTok 7689251140923362590, 102s) corrects a real myth: a burning
+    sensation from lip-plumping products is irritation, not plumping, and leaves lips dry and irritated.
+    The site has NO lip-care page, so that clip and any lip content has nowhere to attach'
 - name: Chemical peels for acne scars and texture
   type: goal
   priority: 5
   status: done
   discovered_from: platelet-rich-plasma-acne-scars
   source: 'The add-on that actually WON in two of the three analyses behind platelet-rich-plasma-acne-scars,
-    and the site has no page for it. PMID 39110247 (24 studies, 1546 participants):
-    microneedling combined with chemical peels gave the best results on degree of
-    improvement, patient satisfaction AND treatment efficacy, beating microneedling
-    with PRP and PRP alone. PMID 41081097: laser plus chemical peels ranked best in
-    patient satisfaction (SUCRA 89.6%). Chemical peels are also far cheaper and more
-    widely available than laser or PRP, so this is a high-value gap. Resolve which
-    peel agents and depths the trials used before grading.'
+    and the site has no page for it. PMID 39110247 (24 studies, 1546 participants): microneedling combined
+    with chemical peels gave the best results on degree of improvement, patient satisfaction AND treatment
+    efficacy, beating microneedling with PRP and PRP alone. PMID 41081097: laser plus chemical peels ranked
+    best in patient satisfaction (SUCRA 89.6%). Chemical peels are also far cheaper and more widely available
+    than laser or PRP, so this is a high-value gap. Resolve which peel agents and depths the trials used
+    before grading.'
 - name: Home-use fractional nonablative laser devices
   type: goal
   priority: 5
   status: done
   discovered_from: home-use-skincare-devices-by-evidence
-  source: 'The HIGHEST-graded home device modality in PMID 42545315 and the only Level
-    A row on home-use-skincare-devices-by-evidence, described as showing ''high-quality
-    evidence (Level A) with consistent clinical improvement'' for facial rejuvenation.
-    The site cannot currently point a reader at the best-evidenced thing the review
-    found, which is the single largest gap in that ladder. MUST be kept distinct from
-    fractional-co2-laser-resurfacing: nonablative home device vs in-office ablative
-    procedure, different wavelength class, power and setting; the Level A grade does
-    not transfer. Resolve which specific home devices the review''s underlying studies
-    used before grading.'
+  source: 'The HIGHEST-graded home device modality in PMID 42545315 and the only Level A row on home-use-skincare-devices-by-evidence,
+    described as showing ''high-quality evidence (Level A) with consistent clinical improvement'' for
+    facial rejuvenation. The site cannot currently point a reader at the best-evidenced thing the review
+    found, which is the single largest gap in that ladder. MUST be kept distinct from fractional-co2-laser-resurfacing:
+    nonablative home device vs in-office ablative procedure, different wavelength class, power and setting;
+    the Level A grade does not transfer. Resolve which specific home devices the review''s underlying
+    studies used before grading.'
 - name: Home radiofrequency skin-tightening devices
   type: goal
   priority: 5
   status: done
   discovered_from: home-use-skincare-devices-by-evidence
-  source: Graded Level B for facial rejuvenation alongside LED in PMID 42545315, and
-    named in the review's conclusion among the modalities that 'demonstrate the most
-    favorable balance of efficacy and safety'. One of the six rungs on home-use-skincare-devices-by-evidence
-    with no page. Check whether any FDA 510(k) cleared home RF devices exist via the
-    openFDA device/510k API before drafting, as was done for the reVive LED device.
+  source: Graded Level B for facial rejuvenation alongside LED in PMID 42545315, and named in the review's
+    conclusion among the modalities that 'demonstrate the most favorable balance of efficacy and safety'.
+    One of the six rungs on home-use-skincare-devices-by-evidence with no page. Check whether any FDA
+    510(k) cleared home RF devices exist via the openFDA device/510k API before drafting, as was done
+    for the reVive LED device.
 - name: Mohs micrographic surgery
   type: goal
   priority: 5
   status: done
   discovered_from: keratinocyte-carcinoma
-  source: 'Listed by NCI PDQ as a treatment option for localized BCC and SCC, and
-    the procedure specifically indicated where margins matter most. Grounded directly
-    in the PDQ fact already on keratinocyte-carcinoma: high-risk recurrence sites
-    are ''the central face (e.g., periorbital region, eyelids, nasolabial fold, or
-    nose-cheek angle), postauricular region, pinna, ear canal, forehead, and scalp'',
-    and the morpheaform BCC subtype is hard to treat conventionally because of ''indistinct
-    clinical tumor margins''. That is the case for margin-controlled excision in one
-    sentence. The site covers subcision, microneedling and fractional CO2 as procedure
-    pages, so the format exists.'
+  source: 'Listed by NCI PDQ as a treatment option for localized BCC and SCC, and the procedure specifically
+    indicated where margins matter most. Grounded directly in the PDQ fact already on keratinocyte-carcinoma:
+    high-risk recurrence sites are ''the central face (e.g., periorbital region, eyelids, nasolabial fold,
+    or nose-cheek angle), postauricular region, pinna, ear canal, forehead, and scalp'', and the morpheaform
+    BCC subtype is hard to treat conventionally because of ''indistinct clinical tumor margins''. That
+    is the case for margin-controlled excision in one sentence. The site covers subcision, microneedling
+    and fractional CO2 as procedure pages, so the format exists.'
 - name: Thickened or scaly skin patches (hyperkeratosis)
   type: goal
   priority: 5
   status: done
   discovered_from: smoothing-skin-texture
-  source: The one texture problem the smoothing-skin-texture hub routes AWAY from
-    without having anywhere to send it. That page's medical note tells readers that
-    scaly patches fixed in one spot are worth showing a dermatologist rather than
-    exfoliating harder, and keratosis-pilaris covers only the upper-arm case. The
-    site has urea and ammonium-lactate as graded keratolytics with no condition hub
-    tying them to thickened skin. Build from dermatology references on hyperkeratosis;
-    keep actinic-keratosis strictly separate, since that one is a precursor lesion
-    covered under keratinocyte-carcinoma.
+  source: The one texture problem the smoothing-skin-texture hub routes AWAY from without having anywhere
+    to send it. That page's medical note tells readers that scaly patches fixed in one spot are worth
+    showing a dermatologist rather than exfoliating harder, and keratosis-pilaris covers only the upper-arm
+    case. The site has urea and ammonium-lactate as graded keratolytics with no condition hub tying them
+    to thickened skin. Build from dermatology references on hyperkeratosis; keep actinic-keratosis strictly
+    separate, since that one is a precursor lesion covered under keratinocyte-carcinoma.
 - name: 'LED dose: what J/cm2 and wavelength actually tell you'
   type: goal
   priority: 5
   status: done
   discovered_from: pulsaderm-acne-mask-28
-  source: 'Pulsaderm K170111 is the first home LED clearance on this site to publish
-    energy per session (20.44 and 22.72 J/cm2) alongside wavelengths and a 30-treatment
-    course, and the GRADE review behind the whole device ladder (PMID 42545315) reports
-    NO dose at all. That mismatch is the page: consumers are given dose numbers they
-    cannot check against the evidence. Collect the dosing actually used in the blue
-    and blue-red LED acne trials underpinning the Level B grade, and state plainly
-    if those doses are not recoverable from the available abstracts rather than implying
-    a comparison that cannot be made.'
+  source: 'Pulsaderm K170111 is the first home LED clearance on this site to publish energy per session
+    (20.44 and 22.72 J/cm2) alongside wavelengths and a 30-treatment course, and the GRADE review behind
+    the whole device ladder (PMID 42545315) reports NO dose at all. That mismatch is the page: consumers
+    are given dose numbers they cannot check against the evidence. Collect the dosing actually used in
+    the blue and blue-red LED acne trials underpinning the Level B grade, and state plainly if those doses
+    are not recoverable from the available abstracts rather than implying a comparison that cannot be
+    made.'
 - name: Chemical peels for acne scars (the combination that won patient satisfaction)
   type: goal
   priority: 5
   status: done
   discovered_from: acne-scar-procedures-by-evidence
-  source: PMID 41081097 ranks laser plus chemical peels BEST for patient satisfaction
-    at SUCRA 89.6%, and the site has no chemical-peel page at all, so the new acne-scar-procedures-by-evidence
-    list cannot include the satisfaction winner. That is the biggest hole in the list.
-    Grade the peel itself and the laser-plus-peel combination separately, and do not
-    let a satisfaction rank stand in for a severity rank.
+  source: PMID 41081097 ranks laser plus chemical peels BEST for patient satisfaction at SUCRA 89.6%,
+    and the site has no chemical-peel page at all, so the new acne-scar-procedures-by-evidence list cannot
+    include the satisfaction winner. That is the biggest hole in the list. Grade the peel itself and the
+    laser-plus-peel combination separately, and do not let a satisfaction rank stand in for a severity
+    rank.
 - name: Dermal filler injection for atrophic acne scars
   type: goal
   priority: 5
   status: done
   discovered_from: acne-scar-procedures-by-evidence
-  source: 'PMID 41081097 ranks laser plus filler injection BEST on the Goodman and
-    Baron Scale, though at a weakly separated SUCRA of 72.1%. No filler page exists,
-    so the list is missing one of its two severity winners. Note the SUCRA caveat
-    when grading: 72.1% is compatible with several options being nearly as good, unlike
-    the 98.4% for laser plus PRP.'
+  source: 'PMID 41081097 ranks laser plus filler injection BEST on the Goodman and Baron Scale, though
+    at a weakly separated SUCRA of 72.1%. No filler page exists, so the list is missing one of its two
+    severity winners. Note the SUCRA caveat when grading: 72.1% is compatible with several options being
+    nearly as good, unlike the 98.4% for laser plus PRP.'
 - name: Jessner and combination peels for post-acne texture
   type: goal
   priority: 5
   status: done
   discovered_from: chemical-peels-acne-scars
-  source: 'Grounded in the gap the new chemical-peels-acne-scars page names explicitly:
-    all three network meta-analyses treat ''chemical peel'' as a single node and none
-    states the agent or depth, so a reader cannot act on the finding. Only build this
-    if a primary source actually compares named peel formulations head to head; if
-    the literature genuinely does not support it, strengthen the agent-unknown section
-    on chemical-peels-acne-scars instead and resolve this entry with that note. NOT
-    created as a separate goal page: chemical-peels-acne-scars (1205 words, already
-    carries the tier_list, and is the page this item came FROM) owns the peel topic,
-    so a Jessner page would fragment it. Confirmed the gap was real before editing:
-    Jessner, TCA, trichloroacetic and resorcinol each appeared ZERO times on that
-    hub. Added a ''Which peel agent, and at what strength'' section covering the two
-    direct trials, both null: Puri 2015 (n=50) found Jessner plus 20% TCA not significantly
-    better than 20% TCA alone despite a 60% vs 28% marked-improvement split, and Soysal
-    2025 (n=40) found 70% vs 100% TCA CROSS equal on efficacy with longer crusting
-    at 100%. Left the existing partner-procedure tier_list untouched, since its axis
+  source: 'Grounded in the gap the new chemical-peels-acne-scars page names explicitly: all three network
+    meta-analyses treat ''chemical peel'' as a single node and none states the agent or depth, so a reader
+    cannot act on the finding. Only build this if a primary source actually compares named peel formulations
+    head to head; if the literature genuinely does not support it, strengthen the agent-unknown section
+    on chemical-peels-acne-scars instead and resolve this entry with that note. NOT created as a separate
+    goal page: chemical-peels-acne-scars (1205 words, already carries the tier_list, and is the page this
+    item came FROM) owns the peel topic, so a Jessner page would fragment it. Confirmed the gap was real
+    before editing: Jessner, TCA, trichloroacetic and resorcinol each appeared ZERO times on that hub.
+    Added a ''Which peel agent, and at what strength'' section covering the two direct trials, both null:
+    Puri 2015 (n=50) found Jessner plus 20% TCA not significantly better than 20% TCA alone despite a
+    60% vs 28% marked-improvement split, and Soysal 2025 (n=40) found 70% vs 100% TCA CROSS equal on efficacy
+    with longer crusting at 100%. Left the existing partner-procedure tier_list untouched, since its axis
     is what the peel is COMBINED with, not which peel agent to use.'
 - name: 'Exfoliation: chemical versus physical, and how it differs from cell turnover'
   type: goal
   priority: 5
   status: done
   discovered_from: retinoids
-  source: 'GENUINE GAP found while carding a TikTok clip: the site has salicylic-acid,
-    glycolic-acid, lactic-acid and mandelic-acid pages but NO hub for exfoliation
-    itself, so a clip whose whole point is the distinction between exfoliating acids
-    and retinoid-driven cell turnover had to be attached to retinoids instead. Checked
-    2026-10-19: nothing matches exfoliat* or cell-turnover under data/goals or data/ingredients.
-    A hub should grade AHA vs BHA vs PHA vs LHA by evidence and state plainly that
-    removing dead cells is not the same mechanism as increasing turnover. Shipped
-    as exfoliation (goal). Verified it was NOT a duplicate first: sk find ''exfoliation''
-    returned no match, and on the two closest pages the words physical, scrub, desquamation
-    and cell turnover each appeared ZERO times (exfoliating-acids-by-strength is a
-    624-word strength ranking; retinoids never uses the phrase cell turnover). Deliberately
-    did NOT add a tier_list: grading the acids here would duplicate exfoliating-acids-by-strength,
-    so the hub owns only the three-way mechanism distinction and links out for strength.
-    Physical exfoliation is explicitly NOT graded, because PubMed does have a small
-    mechanical-exfoliation literature plus a larger microdermabrasion one and I did
-    not read it; the gap is recorded on the page rather than filled or dismissed.'
+  source: 'GENUINE GAP found while carding a TikTok clip: the site has salicylic-acid, glycolic-acid,
+    lactic-acid and mandelic-acid pages but NO hub for exfoliation itself, so a clip whose whole point
+    is the distinction between exfoliating acids and retinoid-driven cell turnover had to be attached
+    to retinoids instead. Checked 2026-10-19: nothing matches exfoliat* or cell-turnover under data/goals
+    or data/ingredients. A hub should grade AHA vs BHA vs PHA vs LHA by evidence and state plainly that
+    removing dead cells is not the same mechanism as increasing turnover. Shipped as exfoliation (goal).
+    Verified it was NOT a duplicate first: sk find ''exfoliation'' returned no match, and on the two closest
+    pages the words physical, scrub, desquamation and cell turnover each appeared ZERO times (exfoliating-acids-by-strength
+    is a 624-word strength ranking; retinoids never uses the phrase cell turnover). Deliberately did NOT
+    add a tier_list: grading the acids here would duplicate exfoliating-acids-by-strength, so the hub
+    owns only the three-way mechanism distinction and links out for strength. Physical exfoliation is
+    explicitly NOT graded, because PubMed does have a small mechanical-exfoliation literature plus a larger
+    microdermabrasion one and I did not read it; the gap is recorded on the page rather than filled or
+    dismissed.'
 - name: Aftercare and recovery following ablative laser resurfacing
   type: goal
   priority: 5
   status: done
   discovered_from: karimi-2025-neurocosmetic-post-procedure-cream
-  source: 'The site has fractional-co2-laser-resurfacing for the procedure but nothing
-    on what to put on skin afterwards, which is the question patients actually ask
-    and the gap PMID 40911753 tried to address with an unnamed cream and no numbers.
-    Build it from real evidence: look for controlled trials of petrolatum or plain
-    occlusives versus branded post-procedure products, and state plainly if the controlled
-    evidence is thin, which the Karimi record suggests it is. petrolatum already has
-    a page. Do NOT cite PMID 40911753 as support for anything; the study page explains
-    why.'
+  source: 'The site has fractional-co2-laser-resurfacing for the procedure but nothing on what to put
+    on skin afterwards, which is the question patients actually ask and the gap PMID 40911753 tried to
+    address with an unnamed cream and no numbers. Build it from real evidence: look for controlled trials
+    of petrolatum or plain occlusives versus branded post-procedure products, and state plainly if the
+    controlled evidence is thin, which the Karimi record suggests it is. petrolatum already has a page.
+    Do NOT cite PMID 40911753 as support for anything; the study page explains why.'
 - name: Microneedling radiofrequency (RF microneedling) for acne scars
   type: goal
   priority: 5
   status: done
   discovered_from: acne-scar-treatments-by-downtime-and-pain
-  source: THE MOST INTERESTING UNRESOLVED THREAD in the acne-scar cluster, and the
-    site has no page for it. PMID 42771826 (27 studies, 1137 participants) reports
-    that microneedling radiofrequency 'appeared to provide efficacy closer to that
-    of ablative lasers in several individual studies and demonstrated a more favorable
-    safety profile'. If that holds it breaks the potency-versus-tolerability tradeoff
-    the new downtime list is built on. Note the review synthesized NARRATIVELY, so
-    that statement carries no pooled number; a page must find the individual studies.
-    The site already has microneedling and newa-skin-therapy-system (home RF), so
-    the in-office RF-needling gap sits between them.
+  source: THE MOST INTERESTING UNRESOLVED THREAD in the acne-scar cluster, and the site has no page for
+    it. PMID 42771826 (27 studies, 1137 participants) reports that microneedling radiofrequency 'appeared
+    to provide efficacy closer to that of ablative lasers in several individual studies and demonstrated
+    a more favorable safety profile'. If that holds it breaks the potency-versus-tolerability tradeoff
+    the new downtime list is built on. Note the review synthesized NARRATIVELY, so that statement carries
+    no pooled number; a page must find the individual studies. The site already has microneedling and
+    newa-skin-therapy-system (home RF), so the in-office RF-needling gap sits between them.
 - name: Erbium:YAG fractional laser resurfacing
   type: goal
   priority: 5
   status: done
   discovered_from: acne-scar-treatments-by-downtime-and-pain
-  source: 'The comparator in PMID 42720808 and the only arm of that meta-analysis
-    with no page here, which is why the new downtime list can grade fractional CO2
-    but not its alternative. The numbers to carry: against erbium, CO2 had greater
-    pain (MD 1.86, 95% CI 1.33-2.39) and longer downtime (MD 3.67 days, 95% CI 1.90-5.44),
-    while its efficacy edge did NOT survive the randomized-only analysis (RR 0.76,
-    95% CI 0.54-1.08). Five studies, 130 analyzed participants, so flag the small
-    n. Erbium is also the laser type named in PMID 40911753 for lower-eyelid work.'
+  source: 'The comparator in PMID 42720808 and the only arm of that meta-analysis with no page here, which
+    is why the new downtime list can grade fractional CO2 but not its alternative. The numbers to carry:
+    against erbium, CO2 had greater pain (MD 1.86, 95% CI 1.33-2.39) and longer downtime (MD 3.67 days,
+    95% CI 1.90-5.44), while its efficacy edge did NOT survive the randomized-only analysis (RR 0.76,
+    95% CI 0.54-1.08). Five studies, 130 analyzed participants, so flag the small n. Erbium is also the
+    laser type named in PMID 40911753 for lower-eyelid work.'
 - name: Punch excision and punch elevation for icepick and boxcar scars
   type: goal
   priority: 5
   status: done
   discovered_from: atrophic-acne-scar-subtypes
-  source: The gap the new subtype page exposes most sharply. Icepick scars are the
-    subtype with NO procedure page here, and the surgical options named in PMID 30856634
-    ('surgical modalities, such as subcision, and punch excision and elevation') are
-    the ones classically aimed at narrow deep scars. The site has subcision but nothing
-    on punch techniques. Source the technique and its evidence from a primary; expect
-    the evidence to be thin and say so, since PMID 30856634 itself reports few high-quality
-    studies and PMID 42745895 found no trial reporting results by scar morphology
-    at all.
+  source: The gap the new subtype page exposes most sharply. Icepick scars are the subtype with NO procedure
+    page here, and the surgical options named in PMID 30856634 ('surgical modalities, such as subcision,
+    and punch excision and elevation') are the ones classically aimed at narrow deep scars. The site has
+    subcision but nothing on punch techniques. Source the technique and its evidence from a primary; expect
+    the evidence to be thin and say so, since PMID 30856634 itself reports few high-quality studies and
+    PMID 42745895 found no trial reporting results by scar morphology at all.
 - name: Microdosing isotretinoin (low-dose Accutane)
   type: goal
   priority: 5
   status: done
   discovered_from: home-led-light-therapy
-  source: 'Grounded in the Barbieri back catalogue enumerated 2026-10-19, which contains
-    several single-topic isotretinoin explainers the site has no hub for: ''When Does
-    It Make Sense to Microdose Accutane (Isotretinoin)?'' (mHMIOuECdyQ), ''Why Acne
-    Comes Back After Accutane'' (Dwi5X24nKJo), ''How to avoid joint and muscle aches
-    from Accutane'' (2tLGldkDWyw) and ''Can topical isotretinoin replace oral isotretinoin?''
-    (jvuhQ3ZMsfs). The isotretinoin ingredient page exists; microdosing is a distinct
-    regimen question with its own evidence. Source it from primary literature, NOT
-    from the videos, then the videos can attach.'
+  source: 'Grounded in the Barbieri back catalogue enumerated 2026-10-19, which contains several single-topic
+    isotretinoin explainers the site has no hub for: ''When Does It Make Sense to Microdose Accutane (Isotretinoin)?''
+    (mHMIOuECdyQ), ''Why Acne Comes Back After Accutane'' (Dwi5X24nKJo), ''How to avoid joint and muscle
+    aches from Accutane'' (2tLGldkDWyw) and ''Can topical isotretinoin replace oral isotretinoin?'' (jvuhQ3ZMsfs).
+    The isotretinoin ingredient page exists; microdosing is a distinct regimen question with its own evidence.
+    Source it from primary literature, NOT from the videos, then the videos can attach.'
 - name: 'Home microneedling devices: the infection risk the evidence actually flags'
   type: goal
   priority: 5
   status: done
   discovered_from: home-fractional-nonablative-laser
-  source: 'The sharpest safety finding in PMID 42545315 and nothing on the site states
-    it: for facial rejuvenation, ''microneedling devices were supported by low-quality
-    evidence (Level D) and associated with infectious complications''. The microneedling
-    page covers the PROCEDURE and carries a dermatologist video recommending a home
-    stamping device, so the Level D plus infection finding needs to sit somewhere
-    a home-device shopper will see it. Decide whether this belongs as a section on
-    microneedling rather than a new page; if so, resolve this entry with that note.
-    Source the infection mechanism from a primary, not from the scoping review abstract,
-    which gives no detail.'
-- name: 'How to read a sunscreen label: actives versus inactives, and what a mineral
-    claim does not guarantee'
+  source: 'The sharpest safety finding in PMID 42545315 and nothing on the site states it: for facial
+    rejuvenation, ''microneedling devices were supported by low-quality evidence (Level D) and associated
+    with infectious complications''. The microneedling page covers the PROCEDURE and carries a dermatologist
+    video recommending a home stamping device, so the Level D plus infection finding needs to sit somewhere
+    a home-device shopper will see it. Decide whether this belongs as a section on microneedling rather
+    than a new page; if so, resolve this entry with that note. Source the infection mechanism from a primary,
+    not from the scoping review abstract, which gives no detail.'
+- name: 'How to read a sunscreen label: actives versus inactives, and what a mineral claim does not guarantee'
   type: goal
   priority: 5
   status: done
   discovered_from: zinc-oxide
-  source: 'Grounded in video Q6CcxuAGbb8 and in a real regulatory asymmetry the site
-    has not explained anywhere: in the US an organic UV-filter-like molecule regulated
-    as a COSMETIC ingredient appears in the inactive list, while FDA-recognised sunscreen
-    filters appear as actives, so a product can be front-labelled mineral and still
-    contain organic filters. The site has sunscreen-uv-filters, zinc-oxide and titanium-dioxide
-    but nothing that teaches label reading. Source the regulatory distinction from
+  source: 'Grounded in video Q6CcxuAGbb8 and in a real regulatory asymmetry the site has not explained
+    anywhere: in the US an organic UV-filter-like molecule regulated as a COSMETIC ingredient appears
+    in the inactive list, while FDA-recognised sunscreen filters appear as actives, so a product can be
+    front-labelled mineral and still contain organic filters. The site has sunscreen-uv-filters, zinc-oxide
+    and titanium-dioxide but nothing that teaches label reading. Source the regulatory distinction from
     the FDA sunscreen monograph rather than from the video, then the video can attach.'
 - name: 'Oral supplements for skin: the scope decision this site keeps deferring'
   type: goal
   priority: 5
   status: done
   discovered_from: amin-2025-oral-hyaluronic-acid-meta-analysis
-  source: 'A DECISION ITEM, not a page to draft blind. Oral-supplement content has
-    now arrived three times and been handled three different ways: the oral HA meta-analysis
-    was recorded as a study with cautions, a Dr Dray collagen-peptides-vs-gelatin
-    video was SKIPPED for having no attachable page, and the standing note says non-topical
-    anti-aging (supplements, HRT, devices, procedures) is full-coverage but LATER
-    phase. Either the site opens a supplements lane with its own evidence bar, or
-    it states the exclusion somewhere a reader and a future tick can both see. Right
-    now each tick re-decides. Resolve this entry by recording whichever choice is
-    made rather than by writing an essay.'
+  source: 'A DECISION ITEM, not a page to draft blind. Oral-supplement content has now arrived three times
+    and been handled three different ways: the oral HA meta-analysis was recorded as a study with cautions,
+    a Dr Dray collagen-peptides-vs-gelatin video was SKIPPED for having no attachable page, and the standing
+    note says non-topical anti-aging (supplements, HRT, devices, procedures) is full-coverage but LATER
+    phase. Either the site opens a supplements lane with its own evidence bar, or it states the exclusion
+    somewhere a reader and a future tick can both see. Right now each tick re-decides. Resolve this entry
+    by recording whichever choice is made rather than by writing an essay.'
 - name: Light-based hair removal in deeper skin tones (Fitzpatrick IV to VI)
   type: goal
   priority: 5
   status: done
   discovered_from: hair-removal-devices-by-evidence
-  source: 'The one actionable skin-tone finding on the new list, and the site has
-    no page for it: PMID 23332016 states that ''Because of its longer wavelength,
-    the Nd:YAG is the best laser system to use for pigmented skin.'' That is a wavelength-specific
-    recommendation pointing to an IN-OFFICE device, and neither home IPL product on
-    the site offers it. Burns and pigment change are the real risks here, so source
-    the risk profile from a primary and keep the clinician routing prominent. Note
-    the 2013 review is now dated; look for newer guidance on Nd:YAG versus diode in
-    Fitzpatrick IV to VI before grading. Shipped 2026-11-02 as data/goals/light-based-hair-removal-deeper-skin-tones.md;
-    linked from laser-hair-removal, hair-removal-devices-by-evidence and both home
-    IPL product pages.'
+  source: 'The one actionable skin-tone finding on the new list, and the site has no page for it: PMID
+    23332016 states that ''Because of its longer wavelength, the Nd:YAG is the best laser system to use
+    for pigmented skin.'' That is a wavelength-specific recommendation pointing to an IN-OFFICE device,
+    and neither home IPL product on the site offers it. Burns and pigment change are the real risks here,
+    so source the risk profile from a primary and keep the clinician routing prominent. Note the 2013
+    review is now dated; look for newer guidance on Nd:YAG versus diode in Fitzpatrick IV to VI before
+    grading. Shipped 2026-11-02 as data/goals/light-based-hair-removal-deeper-skin-tones.md; linked from
+    laser-hair-removal, hair-removal-devices-by-evidence and both home IPL product pages.'
 - name: Blue light and eye safety in home skincare devices
   type: goal
   priority: 5
   status: done
   discovered_from: neutrogena-light-therapy-acne-mask-plus
-  source: 'RE-TYPED from condition to goal on 2026-10-20. It was queued as a condition
-    but it is not one: a condition page must open with a ''How to know you have this''
-    section (enforced by sk lint), and device eye safety has no self-diagnosis. Filing
-    it as a goal keeps the lint contract honest instead of forcing an empty section.
-    ORIGINAL NOTE PRESERVED VERBATIM: Grounded in a gap the Neutrogena page had to
-    leave open. Its K180847 summary cites consensus standards including a collateral
-    standard for non-laser light sources and one for the home healthcare environment,
-    and the reVive K223482 summary separately claims its optics ''limit light scattering
-    and exposure to the eyes'' and that it ''has gone through all the clinical testing
-    for eye safety''. Two cleared home LED devices both treat ocular exposure as the
-    safety question, and the site has no page on it. STRICT SOURCING REQUIRED: build
-    only from FDA clearance documents and standards bodies. Do NOT assert or repeat
-    the widely-reported Neutrogena eye-safety withdrawal, which could not be confirmed
-    in openFDA recall, enforcement or registration data on 2026-10-16. ADDITIONAL
-    ANCHOR found since: the illuMask K123999 summary cites IEC 62471 photobiological
-    safety testing by name, which is the actual standard governing ocular exposure
-    from non-laser light sources, so three devices in the cluster now point at it.
-    Shipped 2026-11-03 as data/goals/blue-light-eye-safety-home-devices.md. CORRECTION
-    TO THIS ENTRY, and the same wrong claim sits in data/queues/conditions.yaml line
-    392: the two eye-safety quotes attributed here to the reVive K223482 summary are
-    NOT in that document. Read in full 2026-11-03, its 13,526 characters contain zero
-    occurrences of eye, ocular, goggle, scatter, photobio, 62471 or 60601, and its
-    Testing section covers software validation only. Those phrases are brand marketing
-    copy that was misattributed to an FDA filing; do not reuse them as a filing quote
-    anywhere. The entry''s OTHER anchor was correct: K123999 does name the standard,
-    OCR-rendered as ''lEG 62471''.'
+  source: 'RE-TYPED from condition to goal on 2026-10-20. It was queued as a condition but it is not one:
+    a condition page must open with a ''How to know you have this'' section (enforced by sk lint), and
+    device eye safety has no self-diagnosis. Filing it as a goal keeps the lint contract honest instead
+    of forcing an empty section. ORIGINAL NOTE PRESERVED VERBATIM: Grounded in a gap the Neutrogena page
+    had to leave open. Its K180847 summary cites consensus standards including a collateral standard for
+    non-laser light sources and one for the home healthcare environment, and the reVive K223482 summary
+    separately claims its optics ''limit light scattering and exposure to the eyes'' and that it ''has
+    gone through all the clinical testing for eye safety''. Two cleared home LED devices both treat ocular
+    exposure as the safety question, and the site has no page on it. STRICT SOURCING REQUIRED: build only
+    from FDA clearance documents and standards bodies. Do NOT assert or repeat the widely-reported Neutrogena
+    eye-safety withdrawal, which could not be confirmed in openFDA recall, enforcement or registration
+    data on 2026-10-16. ADDITIONAL ANCHOR found since: the illuMask K123999 summary cites IEC 62471 photobiological
+    safety testing by name, which is the actual standard governing ocular exposure from non-laser light
+    sources, so three devices in the cluster now point at it. Shipped 2026-11-03 as data/goals/blue-light-eye-safety-home-devices.md.
+    CORRECTION TO THIS ENTRY, and the same wrong claim sits in data/queues/conditions.yaml line 392: the
+    two eye-safety quotes attributed here to the reVive K223482 summary are NOT in that document. Read
+    in full 2026-11-03, its 13,526 characters contain zero occurrences of eye, ocular, goggle, scatter,
+    photobio, 62471 or 60601, and its Testing section covers software validation only. Those phrases are
+    brand marketing copy that was misattributed to an FDA filing; do not reuse them as a filing quote
+    anywhere. The entry''s OTHER anchor was correct: K123999 does name the standard, OCR-rendered as ''lEG
+    62471''.'
 - name: Skin longevity (the marketing term)
   type: goal
   priority: 5
   status: done
   discovered_from: anti-aging
-  source: 'Grounded in the Dr. Aegean Chan clip carded on anti-aging 2026-10-21 (TikTok
-    7688853543263948062), where a board-certified dermatologist argues skin longevity
-    is repackaged anti-aging and that ''the science is far behind how confident the
-    marketing claims are''. The term is now widespread in brand copy and the site
-    has no page for it, so there is nothing to route a searcher to. A hub would exist
-    to do one job: separate what the phrase is claimed to mean from what has actually
-    been measured, and route readers to anti-aging. BUILD CAUTIOUSLY: do not accept
-    the category''s own framing, and do not assert that no evidence exists either.
-    Her petri-dish-biomarker objection is the right spine; find the actual claims
-    brands make and check what each rests on. REAL-WORLD EXAMPLE worth adding when
-    this page is next touched: dermatologist Sheila Farhang''s own 2026 cosmetics
-    line is built on a ''proprietary TriBiome Longevity Complex'' of peptides, exosomes
-    and microbiome support (her own TikTok caption, cached research-cache/web/8979f7383a01d232.md,
-    disclosed on [[sheila-farhang]]). It is a clean instance of the page''s thesis:
-    the longevity label attached to a peptide-and-exosome blend, both of which this
-    site grades thin. Attribute to her caption and do not assess the product.'
+  source: 'Grounded in the Dr. Aegean Chan clip carded on anti-aging 2026-10-21 (TikTok 7688853543263948062),
+    where a board-certified dermatologist argues skin longevity is repackaged anti-aging and that ''the
+    science is far behind how confident the marketing claims are''. The term is now widespread in brand
+    copy and the site has no page for it, so there is nothing to route a searcher to. A hub would exist
+    to do one job: separate what the phrase is claimed to mean from what has actually been measured, and
+    route readers to anti-aging. BUILD CAUTIOUSLY: do not accept the category''s own framing, and do not
+    assert that no evidence exists either. Her petri-dish-biomarker objection is the right spine; find
+    the actual claims brands make and check what each rests on. REAL-WORLD EXAMPLE worth adding when this
+    page is next touched: dermatologist Sheila Farhang''s own 2026 cosmetics line is built on a ''proprietary
+    TriBiome Longevity Complex'' of peptides, exosomes and microbiome support (her own TikTok caption,
+    cached research-cache/web/8979f7383a01d232.md, disclosed on [[sheila-farhang]]). It is a clean instance
+    of the page''s thesis: the longevity label attached to a peptide-and-exosome blend, both of which
+    this site grades thin. Attribute to her caption and do not assess the product.'
 - name: Surgical excision (standard excision for skin cancer)
   type: goal
   priority: 5
   status: done
   discovered_from: mohs-micrographic-surgery
   source: 'The comparator arm in the van Loo 2014 trial (PMID 25262378) that the mohs-micrographic-surgery
-    page is built on, shipped 2026-10-21. It is described in that trial as the standard
-    treatment for BCC, and the site has NO page for it, which is why the Mohs page
-    carries no tier_list: there is nothing to rank against. Building it would let
-    a real treatment comparison live on keratinocyte-carcinoma. Use the SAME trial
-    as the spine and keep the p-values straight: 10-year recurrence 12.2% for excision
-    vs 4.4% for Mohs in high-risk PRIMARY facial BCC at p=0.100 (not significant),
-    and 13.5% vs 3.9% in RECURRENT facial BCC at p=0.023 (significant).'
+    page is built on, shipped 2026-10-21. It is described in that trial as the standard treatment for
+    BCC, and the site has NO page for it, which is why the Mohs page carries no tier_list: there is nothing
+    to rank against. Building it would let a real treatment comparison live on keratinocyte-carcinoma.
+    Use the SAME trial as the spine and keep the p-values straight: 10-year recurrence 12.2% for excision
+    vs 4.4% for Mohs in high-risk PRIMARY facial BCC at p=0.100 (not significant), and 13.5% vs 3.9% in
+    RECURRENT facial BCC at p=0.023 (significant).'
 - name: Periorbital wrinkles (crow's feet) as a treatment target
   type: goal
   priority: 5
   status: done
   discovered_from: dpl-nuve
-  source: 'THREE separate device pages now turn on this distinction and the site has
-    no hub for it: dpl-nuve is cleared for PERIORBITAL wrinkles rather than facial
-    ones (K101382), home-fractional-nonablative-laser documents that the only cleared
-    OTC fractional laser claims periorbital wrinkles (crow''s feet) alone, and revive-light-therapy-lux-lip-care
-    covers a perioral clearance that readers confuse with it. A short hub would define
-    the periorbital region, explain why devices get cleared for it specifically (thin
-    skin, a small well-defined area, and proximity to the eye), and route to the device
-    pages. Note the site already has dark-circles and neck-chest-decolletage-care,
-    so keep the scope to lines around the eye and do not duplicate those.'
+  source: 'THREE separate device pages now turn on this distinction and the site has no hub for it: dpl-nuve
+    is cleared for PERIORBITAL wrinkles rather than facial ones (K101382), home-fractional-nonablative-laser
+    documents that the only cleared OTC fractional laser claims periorbital wrinkles (crow''s feet) alone,
+    and revive-light-therapy-lux-lip-care covers a perioral clearance that readers confuse with it. A
+    short hub would define the periorbital region, explain why devices get cleared for it specifically
+    (thin skin, a small well-defined area, and proximity to the eye), and route to the device pages. Note
+    the site already has dark-circles and neck-chest-decolletage-care, so keep the scope to lines around
+    the eye and do not duplicate those.'
 - name: Micro-coring (skin tissue removal procedure)
   type: goal
   priority: 5
   status: done
   discovered_from: skin-firmness-elasticity
-  source: 'Named by Dr. Brooke Jeffy in the crepey-skin explainer carded on skin-firmness-elasticity
-    2026-10-09 (video E1YXUAjcv9g): she describes it as removing columns of skin,
-    giving some immediate tightening plus collagen production from the controlled
-    injury over time, and says it is the one non-surgical option that can remove SMALL
-    amounts of excess skin where lasers and microneedling cannot. The site has no
-    page and covers microneedling, subcision, PRP and CO2 resurfacing, so this is
-    a real gap in the procedure set. Resolve it from primary sources before drafting:
-    micro-coring is FDA-cleared under a specific device (check openFDA, noting api.fda.gov
-    was 500ing on 2026-10-22) and find the trial evidence rather than relying on her
-    description.'
+  source: 'Named by Dr. Brooke Jeffy in the crepey-skin explainer carded on skin-firmness-elasticity 2026-10-09
+    (video E1YXUAjcv9g): she describes it as removing columns of skin, giving some immediate tightening
+    plus collagen production from the controlled injury over time, and says it is the one non-surgical
+    option that can remove SMALL amounts of excess skin where lasers and microneedling cannot. The site
+    has no page and covers microneedling, subcision, PRP and CO2 resurfacing, so this is a real gap in
+    the procedure set. Resolve it from primary sources before drafting: micro-coring is FDA-cleared under
+    a specific device (check openFDA, noting api.fda.gov was 500ing on 2026-10-22) and find the trial
+    evidence rather than relying on her description.'
 - name: RF microneedling (radiofrequency microneedling)
   type: goal
   priority: 5
   status: done
   discovered_from: skin-firmness-elasticity
-  source: 'Named by Dr. Brooke Jeffy (video E1YXUAjcv9g, 2026-10-09) among the energy-based
-    options that use heat to create controlled injury and stimulate remodeling. ALREADY
-    GROUNDED TWICE MORE on the site: Dr. Ife Rodney''s card on the microneedling page
-    compares plain versus RF microneedling, and the Draelos 2025 study queued under
-    studies used RF microneedling as one of its two procedure arms. Three independent
-    anchors and no page. Keep it DISTINCT from home-radiofrequency-skin-tightening,
-    which covers OTC devices; this is the in-office procedure. The Rodney card''s
-    auto-transcript inverts her comparison, so use her written caption or primary
-    sources, not that transcript.'
-  resolved_reason: 'auto-reconciled: a goal page already exists for ''RF microneedling
-    (radiofrequency microneedling)'' (queue_reconcile)'
+  source: 'Named by Dr. Brooke Jeffy (video E1YXUAjcv9g, 2026-10-09) among the energy-based options that
+    use heat to create controlled injury and stimulate remodeling. ALREADY GROUNDED TWICE MORE on the
+    site: Dr. Ife Rodney''s card on the microneedling page compares plain versus RF microneedling, and
+    the Draelos 2025 study queued under studies used RF microneedling as one of its two procedure arms.
+    Three independent anchors and no page. Keep it DISTINCT from home-radiofrequency-skin-tightening,
+    which covers OTC devices; this is the in-office procedure. The Rodney card''s auto-transcript inverts
+    her comparison, so use her written caption or primary sources, not that transcript.'
+  resolved_reason: 'auto-reconciled: a goal page already exists for ''RF microneedling (radiofrequency
+    microneedling)'' (queue_reconcile)'
 - name: Skin type (dry, combination, oily) and what the label does not mean
   type: goal
   priority: 5
   status: done
   discovered_from: moisturizing
-  source: 'Grounded in the Fatima Fahs clip carded on moisturizing 2026-10-22 (TikTok
-    7699074851595668749), where a dermatologist gives the 30-minutes-after-washing
-    test for sorting yourself into dry, combination or oily AND then says plainly
-    that ''these are not specific scientific types''. The site has dry-skin, oily-skin
-    and sensitive-skin pages but NO hub for the type framework itself, so the single
-    most common question a reader brings (what is my skin type) has nowhere to land.
-    Build it the way sensitive-skin now handles its own label: state what the categories
-    are used for, state that they are a shopping heuristic rather than a measured
-    classification, and route to the three existing pages. DO NOT create a fourth
-    type page; this is a hub about the framework, and the site already has five near-duplicate
-    page pairs from exactly this kind of drift. MERGED 2026-11-06 with a duplicate
-    row (''How to work out your skin type'', discovered_from oily-skin) that was grounded
-    in the SAME clip 7699074851595668749. Extra detail from it: there is no combination-skin
-    page at all, which is why a clip about the distinction had to be carded on one
-    of the two existing pages.'
+  source: 'Grounded in the Fatima Fahs clip carded on moisturizing 2026-10-22 (TikTok 7699074851595668749),
+    where a dermatologist gives the 30-minutes-after-washing test for sorting yourself into dry, combination
+    or oily AND then says plainly that ''these are not specific scientific types''. The site has dry-skin,
+    oily-skin and sensitive-skin pages but NO hub for the type framework itself, so the single most common
+    question a reader brings (what is my skin type) has nowhere to land. Build it the way sensitive-skin
+    now handles its own label: state what the categories are used for, state that they are a shopping
+    heuristic rather than a measured classification, and route to the three existing pages. DO NOT create
+    a fourth type page; this is a hub about the framework, and the site already has five near-duplicate
+    page pairs from exactly this kind of drift. MERGED 2026-11-06 with a duplicate row (''How to work
+    out your skin type'', discovered_from oily-skin) that was grounded in the SAME clip 7699074851595668749.
+    Extra detail from it: there is no combination-skin page at all, which is why a clip about the distinction
+    had to be carded on one of the two existing pages.'
 - name: Sclerotherapy for spider veins
   type: goal
   priority: 5
   status: done
   discovered_from: vitamin-c
-  source: Dr Dray answers a reader question on leg spider veins in the Q&A carded
-    2026-10-10 (video U0cXvfQ8h60), describing sclerotherapy as injecting a sclerosant
-    to clot off the vein so the body absorbs it, with compression stockings afterwards,
-    and noting that oral contraceptives, estrogen-based medications and pregnancy
-    can all make leg spider veins more common. The site has NO sclerotherapy or spider-veins
-    page and already covers several in-office procedures (subcision, PRP, microneedling,
-    Mohs, CO2 resurfacing), so this fits the existing set. Source the technique and
-    evidence from primary dermatology or vascular literature, not from her answer,
-    and keep the hormonal-risk point attributed until verified.
+  source: Dr Dray answers a reader question on leg spider veins in the Q&A carded 2026-10-10 (video U0cXvfQ8h60),
+    describing sclerotherapy as injecting a sclerosant to clot off the vein so the body absorbs it, with
+    compression stockings afterwards, and noting that oral contraceptives, estrogen-based medications
+    and pregnancy can all make leg spider veins more common. The site has NO sclerotherapy or spider-veins
+    page and already covers several in-office procedures (subcision, PRP, microneedling, Mohs, CO2 resurfacing),
+    so this fits the existing set. Source the technique and evidence from primary dermatology or vascular
+    literature, not from her answer, and keep the hormonal-risk point attributed until verified.
 - name: Phototherapy for atopic dermatitis
   type: goal
   priority: 5
   status: done
   discovered_from: laurent-misery
-  source: 'The other half of PMID 42728529, Misery''s most recent indexed paper (title
-    read 2026-10-22, abstract NOT read). The site covers home LED and in-office lasers
-    extensively but has no page for medical phototherapy, which is a mainstream dermatology
-    treatment for eczema and psoriasis and is a real gap next to all the consumer-device
-    coverage. Build it from primary sources and keep it clearly distinct from the
-    home-LED pages: narrowband UVB in a clinic is not a red-light mask, and the site''s
+  source: 'The other half of PMID 42728529, Misery''s most recent indexed paper (title read 2026-10-22,
+    abstract NOT read). The site covers home LED and in-office lasers extensively but has no page for
+    medical phototherapy, which is a mainstream dermatology treatment for eczema and psoriasis and is
+    a real gap next to all the consumer-device coverage. Build it from primary sources and keep it clearly
+    distinct from the home-LED pages: narrowband UVB in a clinic is not a red-light mask, and the site''s
     existing device pages must not be allowed to borrow its evidence.'
 - name: UV-protective umbrellas and parasols
   type: goal
   priority: 5
   status: pending
   discovered_from: sun-damage-photoaging
-  source: 'Grounded in the Dr Dray Q&A carded 2026-10-11 (video 2bB4rw_Wy2A), which
-    gives usable figures: a dedicated lab-tested UV umbrella blocks 99 percent of
-    UV, an ordinary black rain umbrella 70 to 90 percent, a clear plastic one little,
-    and none prevent burning from light scattered off pavements, sand and water. The
-    site covers sun-protective clothing only in passing and has no page for shade
-    devices, which is a real gap in non-topical photoprotection. VERIFY THE PERCENTAGES
-    INDEPENDENTLY before publishing: they are hers, spoken, and UPF testing standards
-    for umbrellas are the primary source to find. Keep it distinct from sunscreen
-    pages; the point of the page is that shade is a supplement to sunscreen, which
-    is exactly what she says.'
+  source: 'Grounded in the Dr Dray Q&A carded 2026-10-11 (video 2bB4rw_Wy2A), which gives usable figures:
+    a dedicated lab-tested UV umbrella blocks 99 percent of UV, an ordinary black rain umbrella 70 to
+    90 percent, a clear plastic one little, and none prevent burning from light scattered off pavements,
+    sand and water. The site covers sun-protective clothing only in passing and has no page for shade
+    devices, which is a real gap in non-topical photoprotection. VERIFY THE PERCENTAGES INDEPENDENTLY
+    before publishing: they are hers, spoken, and UPF testing standards for umbrellas are the primary
+    source to find. Keep it distinct from sunscreen pages; the point of the page is that shade is a supplement
+    to sunscreen, which is exactly what she says.'
 - name: Red light therapy panels (full-body)
   type: goal
   priority: 5
   status: pending
   discovered_from: led-dose-j-per-cm2-and-wavelength
-  source: the dose page shows treatment area does not change J/cm2, which is exactly
-    the claim full-body panels are sold on; no hub covers them
+  source: the dose page shows treatment area does not change J/cm2, which is exactly the claim full-body
+    panels are sold on; no hub covers them
 - name: Needleless microsubcision (hyaluronic acid injector device)
   type: goal
   priority: 5
   status: pending
   discovered_from: lee-2026-microsubcision-ha-vs-co2-pinhole-atrophic-acne-scars
-  source: the intervention arm of Lee 2026 (PMID 40899732); a needle-free in-clinic
-    procedure for atrophic acne scars with no hub on the site, unlike its comparator
-    which is covered at fractional-co2-laser-resurfacing
+  source: the intervention arm of Lee 2026 (PMID 40899732); a needle-free in-clinic procedure for atrophic
+    acne scars with no hub on the site, unlike its comparator which is covered at fractional-co2-laser-resurfacing
 - name: Subcision for acne scars
   type: goal
   priority: 5
   status: pending
   discovered_from: lee-2026-microsubcision-ha-vs-co2-pinhole-atrophic-acne-scars
-  source: the conventional needle procedure that needleless microsubcision is named
-    against; acne-scars covers topicals and lasers but no page covers subcision itself
+  source: the conventional needle procedure that needleless microsubcision is named against; acne-scars
+    covers topicals and lasers but no page covers subcision itself
 - name: Light-heat energy (LHE) devices for acne
   type: goal
   priority: 5
   status: pending
   discovered_from: led-colours-for-acne-by-evidence
-  source: the GRADE review groups LHE devices with red LED at Level C; no page on
-    the site covers the modality, which leaves that Level C grade half-explained
+  source: the GRADE review groups LHE devices with red LED at Level C; no page on the site covers the
+    modality, which leaves that Level C grade half-explained
 - name: Photodynamic therapy (PDT) for precancerous skin
   type: goal
   priority: 5
   status: pending
   discovered_from: actinic-cheilitis
-  source: assessed throughout the 2025 actinic cheilitis SR/MA, including the one
-    genuine randomised finding (laser-primed MAL-PDT vs MAL-PDT alone, OR 0.22); no
-    hub covers the modality
+  source: assessed throughout the 2025 actinic cheilitis SR/MA, including the one genuine randomised finding
+    (laser-primed MAL-PDT vs MAL-PDT alone, OR 0.22); no hub covers the modality
 - name: Platelet-rich plasma (PRP) for skin
   type: goal
   priority: 5
   status: pending
   discovered_from: dermal-fillers-for-acne-scars
-  source: laser plus PRP is the top-ranked acne scar combination in the 68-RCT network
-    meta-analysis (SUCRA 98.4% on ECCA), ranking above the filler pairing this page
-    covers, and no hub exists for it
-- name: 'Physical and mechanical exfoliation: what the evidence actually is - the
-    gap exfoliation (goal) explicitly declines to fill. PubMed on 2026-10-26 returns
-    a small mechanical-exfoliation literature and a larger microdermabrasion one (16+
-    records), so the honest page is possible but needs that literature READ, not assumed
-    thin. Key distinction to preserve: microdermabrasion is a professional procedure,
-    not a home scrub, so do not let clinic evidence launder scrub claims. Source:
-    pubmed searches ''mechanical exfoliation skin clinical trial'' and ''microdermabrasion
-    randomized controlled trial skin'''
+  source: laser plus PRP is the top-ranked acne scar combination in the 68-RCT network meta-analysis (SUCRA
+    98.4% on ECCA), ranking above the filler pairing this page covers, and no hub exists for it
+- name: 'Physical and mechanical exfoliation: what the evidence actually is - the gap exfoliation (goal)
+    explicitly declines to fill. PubMed on 2026-10-26 returns a small mechanical-exfoliation literature
+    and a larger microdermabrasion one (16+ records), so the honest page is possible but needs that literature
+    READ, not assumed thin. Key distinction to preserve: microdermabrasion is a professional procedure,
+    not a home scrub, so do not let clinic evidence launder scrub claims. Source: pubmed searches ''mechanical
+    exfoliation skin clinical trial'' and ''microdermabrasion randomized controlled trial skin'''
   type: goal
   priority: 5
   status: pending
   discovered_from: null
   source: null
-- name: Infrared heat lamps versus LED skin devices (which kind of light device is
-    it)
+- name: Infrared heat lamps versus LED skin devices (which kind of light device is it)
   type: goal
   priority: 4
   status: done
   discovered_from: dpl-therapy-system
-  source: 'A boundary the site documents nowhere and that this tick made concrete:
-    FDA reviews infrared HEATING lamps and LED SKIN devices under different product
-    codes, different regulations and different advisory panels, and consumers conflate
-    them because both are marketed as red or infrared light. Verified today: the original
-    dpl device (K081570) sits under ILY, ''Lamp, Infrared, Therapeutic Heating'',
-    21 CFR 890.5500, PHYSICAL MEDICINE panel, cleared for muscle spasms and arthritis
-    stiffness, while every later dpl skin device sits under OHS or OLP with the General
-    and Plastic Surgery panel. The page''s job is to let a reader tell which kind
-    of device they are looking at and what each is actually cleared to do, routing
-    skin evidence to home-led-light-therapy and saying plainly that this site does
-    not grade pain outcomes. Build it SHORT and descriptive; do not imply heating
-    lamps are fraudulent, they are simply a different product with a different claim.'
+  source: 'A boundary the site documents nowhere and that this tick made concrete: FDA reviews infrared
+    HEATING lamps and LED SKIN devices under different product codes, different regulations and different
+    advisory panels, and consumers conflate them because both are marketed as red or infrared light. Verified
+    today: the original dpl device (K081570) sits under ILY, ''Lamp, Infrared, Therapeutic Heating'',
+    21 CFR 890.5500, PHYSICAL MEDICINE panel, cleared for muscle spasms and arthritis stiffness, while
+    every later dpl skin device sits under OHS or OLP with the General and Plastic Surgery panel. The
+    page''s job is to let a reader tell which kind of device they are looking at and what each is actually
+    cleared to do, routing skin evidence to home-led-light-therapy and saying plainly that this site does
+    not grade pain outcomes. Build it SHORT and descriptive; do not imply heating lamps are fraudulent,
+    they are simply a different product with a different claim.'
 - name: Pressure offloading, padding and footwear for foot hyperkeratosis
   type: goal
   priority: 5
   status: pending
   discovered_from: calluses-and-corns
-  source: The mechanism that causes corns and calluses, named in the new hub's tier_list_reviewed
-    but ungraded because no trial was read for it. PMID 30065787 (footwear fit and
-    foot disorders, systematic review) and PMID 23782557 (off-the-shelf footwear RCT)
-    are starting points
+  source: The mechanism that causes corns and calluses, named in the new hub's tier_list_reviewed but
+    ungraded because no trial was read for it. PMID 30065787 (footwear fit and foot disorders, systematic
+    review) and PMID 23782557 (off-the-shelf footwear RCT) are starting points
 - name: Erbium-glass non-ablative fractional lasers (1540/1550 nm)
   type: goal
   priority: 5
   status: pending
   discovered_from: erbium-yag-fractional-laser-resurfacing
-  source: Pooled together with Er:YAG in PMID 42720808, which did not separate them,
-    so the erbium page had to flag the conflation in tier_list_reviewed. A separate
-    hub would let the two be graded apart; the home-use end is already on home-fractional-nonablative-laser
+  source: Pooled together with Er:YAG in PMID 42720808, which did not separate them, so the erbium page
+    had to flag the conflation in tier_list_reviewed. A separate hub would let the two be graded apart;
+    the home-use end is already on home-fractional-nonablative-laser
 - name: Severe wrinkles and what no home device is cleared for
   type: goal
   priority: 5
   status: pending
   discovered_from: home-device-wrinkle-claims-by-cleared-scope
-  source: Every radiofrequency device on the new scope list is cleared only for MILD
-    TO MODERATE wrinkles; none is cleared for severe. The site has no page for the
-    gap between what severe-wrinkle patients want and what any over-the-counter device
-    may claim, where the in-office options (fractional-co2-laser-resurfacing, erbium-yag-fractional-laser-resurfacing)
-    actually live
+  source: Every radiofrequency device on the new scope list is cleared only for MILD TO MODERATE wrinkles;
+    none is cleared for severe. The site has no page for the gap between what severe-wrinkle patients
+    want and what any over-the-counter device may claim, where the in-office options (fractional-co2-laser-resurfacing,
+    erbium-yag-fractional-laser-resurfacing) actually live
 - name: 'Sonic cleansing brushes: what the evidence shows'
   type: goal
   priority: 5
   status: pending
   discovered_from: revive-light-therapy-lux-sonique
-  source: The Lux Sonique page had to grade sonic cleansing as unknown because nothing
-    on this site covers it and no clearance touches it (cleansing is not a treatment
-    claim). A whole product category rests on it, from this device to silicone brushes;
-    search PubMed for cleansing-brush RCTs on barrier function, sebum and acne rather
-    than relying on brand claims
+  source: The Lux Sonique page had to grade sonic cleansing as unknown because nothing on this site covers
+    it and no clearance touches it (cleansing is not a treatment claim). A whole product category rests
+    on it, from this device to silicone brushes; search PubMed for cleansing-brush RCTs on barrier function,
+    sebum and acne rather than relying on brand claims
 - name: 'Ointments versus creams versus lotions: why the vehicle matters'
   type: goal
   priority: 5
   status: pending
   discovered_from: urea
-  source: Dr Dray's second point in GKwS9hUfQuw is that people fixate on ingredient-list
-    position and ignore the vehicle, and that petrolatum-based ointments both occlude
-    and tend to improve penetration. Dr Onyeka Obioha's carded lotion-versus-cream
-    clip on moisturizing makes the same distinction. Two carded videos now argue it
-    and no page hosts the evidence
+  source: Dr Dray's second point in GKwS9hUfQuw is that people fixate on ingredient-list position and
+    ignore the vehicle, and that petrolatum-based ointments both occlude and tend to improve penetration.
+    Dr Onyeka Obioha's carded lotion-versus-cream clip on moisturizing makes the same distinction. Two
+    carded videos now argue it and no page hosts the evidence
 - name: Cryotherapy for skin lesions
   type: goal
   priority: 5
   status: pending
   discovered_from: warts
-  source: Named in warts tier_list_reviewed but ungraded for want of a page. Found
-    not superior to no treatment for plantar warts (PMID 38243639) and associated
-    with more blister formation (PMID 41686619), yet it is also a first-line office
-    treatment for actinic keratosis per Dr Waldman's carded video. One page should
-    hold the evidence by indication
+  source: Named in warts tier_list_reviewed but ungraded for want of a page. Found not superior to no
+    treatment for plantar warts (PMID 38243639) and associated with more blister formation (PMID 41686619),
+    yet it is also a first-line office treatment for actinic keratosis per Dr Waldman's carded video.
+    One page should hold the evidence by indication
 - name: Dermabrasion for acne scars
   type: goal
   priority: 5
   status: pending
   discovered_from: punch-excision-and-elevation
-  source: Named in the 2024 atrophic scar narrative review (PMID 38381492) among the
-    resurfacing options alongside chemical peels and lasers, and the 2025 Indian J
-    Dermatol technique paper pairs punch excision with shoulder dermabrasion. The
-    site covers peels and both ablative lasers but has no dermabrasion page
+  source: Named in the 2024 atrophic scar narrative review (PMID 38381492) among the resurfacing options
+    alongside chemical peels and lasers, and the 2025 Indian J Dermatol technique paper pairs punch excision
+    with shoulder dermabrasion. The site covers peels and both ablative lasers but has no dermabrasion
+    page
 - name: The sandwich method for retinoid tolerance
   type: goal
   priority: 5
   status: pending
   discovered_from: retinoids
-  source: Named by Dr Neera Nathan in l3hQo7RwnUE (2026-10-28) as moisturiser, then
-    retinoid, then barrier cream for sensitive skin, and Dr Abigail Waldman's carded
-    tretinoin video (Tq3NM18ti18) gives the every-third-night ramp as the alternative
-    approach. Two carded videos now describe retinoid-tolerance technique and no page
-    holds the evidence; search for buffering/short-contact RCTs rather than relaying
+  source: Named by Dr Neera Nathan in l3hQo7RwnUE (2026-10-28) as moisturiser, then retinoid, then barrier
+    cream for sensitive skin, and Dr Abigail Waldman's carded tretinoin video (Tq3NM18ti18) gives the
+    every-third-night ramp as the alternative approach. Two carded videos now describe retinoid-tolerance
+    technique and no page holds the evidence; search for buffering/short-contact RCTs rather than relaying
     either protocol as established
 - name: Hair pull test and what it does and does not measure
   type: goal
   priority: 5
   status: pending
   discovered_from: celleno-2025-dmg-na-caffeine-shampoo-hair-loss-rct
-  source: The primary endpoint of PMID 40820949 and a recurring outcome in hair-product
-    trials. It measures active shedding under traction rather than regrowth, a distinction
-    the site now needs because a published RCT headline rests on it. Source the test's
-    methodology and reliability directly
+  source: The primary endpoint of PMID 40820949 and a recurring outcome in hair-product trials. It measures
+    active shedding under traction rather than regrowth, a distinction the site now needs because a published
+    RCT headline rests on it. Source the test's methodology and reliability directly
 - name: Fatty acid synthase (FASN) inhibition as an acne mechanism
   type: goal
   priority: 5
   status: pending
   discovered_from: denifanstat
-  source: The denifanstat page deliberately does NOT assert what FASN inhibition does
-    to sebum, because neither the registry entry nor the openFDA check establishes
-    it and the trial rationale is not a finding. A goal page could hold the actual
-    sebum-pathway evidence, or establish that it is thin; start from the Chen 2026
-    paper's own reasoning and the sebaceous-lipid literature
+  source: The denifanstat page deliberately does NOT assert what FASN inhibition does to sebum, because
+    neither the registry entry nor the openFDA check establishes it and the trial rationale is not a finding.
+    A goal page could hold the actual sebum-pathway evidence, or establish that it is thin; start from
+    the Chen 2026 paper's own reasoning and the sebaceous-lipid literature
 - name: Dermatopathology (what a skin biopsy report actually tells you)
   type: goal
   priority: 5
   status: pending
   discovered_from: mamina-turegano
-  source: Three rostered dermatologists carded here hold dermatopathology training
-    (Turegano, Ife Rodney, and the credential appears on others); the site has skin-cancer-screening
-    but no hub for what happens after a biopsy is taken
+  source: Three rostered dermatologists carded here hold dermatopathology training (Turegano, Ife Rodney,
+    and the credential appears on others); the site has skin-cancer-screening but no hub for what happens
+    after a biopsy is taken
 - name: How to read a skincare study abstract
   type: goal
   priority: 5
   status: pending
   discovered_from: study-pages-recorded-as-unusable
-  source: The three transferable lessons on this list (publication type is not design,
-    significance without magnitude, withheld numbers) are reader-facing skills with
-    no hub; grounded in three existing study pages, not invented
+  source: The three transferable lessons on this list (publication type is not design, significance without
+    magnitude, withheld numbers) are reader-facing skills with no hub; grounded in three existing study
+    pages, not invented
 - name: Periorbital wrinkles (crow's feet)
   type: goal
   priority: 5
   status: done
   discovered_from: omnilux-new-u
-  source: The cleared indication of this device and of several other home LED units
-    covered here; the site has anti-aging but no hub for the eye area specifically
-  resolved_reason: 'auto-reconciled: a goal page already exists for "Periorbital wrinkles
-    (crow''s feet)" (queue_reconcile)'
+  source: The cleared indication of this device and of several other home LED units covered here; the
+    site has anti-aging but no hub for the eye area specifically
+  resolved_reason: 'auto-reconciled: a goal page already exists for "Periorbital wrinkles (crow''s feet)"
+    (queue_reconcile)'
 - name: Sunscreen SPF labelling and the Australian TGA reforms
   type: goal
   priority: 5
   status: pending
   discovered_from: sunscreen-uv-filters
-  source: 'Grounded in Hannah English''s sunscreengate clip carded on sunscreen-uv-filters
-    (7702605787041991957): the TGA''s proposed cap on SPF claims for cosmetic products,
-    and the gap between labelled SPF and applied dose. The site has no hub on how
-    much sunscreen to apply or what an SPF number is tested at'
+  source: 'Grounded in Hannah English''s sunscreengate clip carded on sunscreen-uv-filters (7702605787041991957):
+    the TGA''s proposed cap on SPF claims for cosmetic products, and the gap between labelled SPF and
+    applied dose. The site has no hub on how much sunscreen to apply or what an SPF number is tested at'
 - name: Blue light for acne (414 nm)
   type: goal
   priority: 5
   status: pending
   discovered_from: tanda-mini-skincare-system
   source: Three over-the-counter blue-light acne devices now have pages here (tanda-mini-skincare-system,
-    omnilux-clear-u, pulsaderm-acne-mask-28) and the site has no hub for the modality
-    itself; this device's file gives usable parameters (414 nm, 22.4 mW/cm2, 12 J/cm2)
-    to anchor it
+    omnilux-clear-u, pulsaderm-acne-mask-28) and the site has no hub for the modality itself; this device's
+    file gives usable parameters (414 nm, 22.4 mW/cm2, 12 J/cm2) to anchor it
 - name: Cryotherapy (liquid nitrogen, topical lesions)
   type: goal
   priority: 5
   status: pending
   discovered_from: morello-vicente-2025-cryotherapy-tirbanibulin-actinic-keratosis
-  source: The comparator arm in this trial and the standard first-line destructive
-    treatment for actinic keratosis; also named as an option on seborrhoeic-keratosis
-    and warts, with no hub anywhere on the site
+  source: The comparator arm in this trial and the standard first-line destructive treatment for actinic
+    keratosis; also named as an option on seborrhoeic-keratosis and warts, with no hub anywhere on the
+    site
 - name: Botox / botulinum toxin (cosmetic)
   type: goal
   priority: 5
   status: pending
   discovered_from: cerave-skin-renewing-retinol-serum
-  source: A rostered dermatologist's botox-safety clip (TikTok 7685889123852274957)
-    was rejected today solely because no page exists to attach it to; the site covers
-    many wrinkle treatments and has no neuromodulator hub
+  source: A rostered dermatologist's botox-safety clip (TikTok 7685889123852274957) was rejected today
+    solely because no page exists to attach it to; the site covers many wrinkle treatments and has no
+    neuromodulator hub
 - name: 'Cellulite: what the evidence actually supports'
   type: goal
   priority: 4
   status: done
   discovered_from: home-body-devices-by-whether-body-evidence-exists
-  source: 'Cellulite is a named target of the one home-use body RF trial (Boisnic
-    2010, PMID 20395192) and the site has no hub for it The site has no cellulite
-    hub despite covering three body-positioned devices and the body-acne and body-anti-aging
-    lists. Grounded in Boisnic 2010 (PMID 20395192), whose stated objective includes
-    cellulite improvement, though note the abstract reports circumference and laxity
-    outcomes and does NOT report a cellulite result, which is itself worth recording.
-    BUILD CAREFULLY: cellulite has a large low-quality literature and a strong marketing
-    pull, so prefer a tier_list over graded items already on the site and state plainly
-    where evidence is absent, the way [[home-body-devices-by-whether-body-evidence-exists]]
-    and [[cradle-cap]] do. Check for a systematic review before drafting rather than
-    assembling primary studies.'
+  source: 'Cellulite is a named target of the one home-use body RF trial (Boisnic 2010, PMID 20395192)
+    and the site has no hub for it The site has no cellulite hub despite covering three body-positioned
+    devices and the body-acne and body-anti-aging lists. Grounded in Boisnic 2010 (PMID 20395192), whose
+    stated objective includes cellulite improvement, though note the abstract reports circumference and
+    laxity outcomes and does NOT report a cellulite result, which is itself worth recording. BUILD CAREFULLY:
+    cellulite has a large low-quality literature and a strong marketing pull, so prefer a tier_list over
+    graded items already on the site and state plainly where evidence is absent, the way [[home-body-devices-by-whether-body-evidence-exists]]
+    and [[cradle-cap]] do. Check for a systematic review before drafting rather than assembling primary
+    studies.'
 - name: Everyday versus holiday UV exposure (does daily incidental sun matter?)
   type: goal
   priority: 5
   status: pending
   discovered_from: raynaud-2026-daily-photoprotection-seasonal-skin-changes-pmid-42574285
-  source: The Raynaud 2026 trial's own framing is that 'the detrimental effects of
-    intense sun exposure are well-recognized' while 'the cumulative impact of daily
-    moderate UV exposure remains less explored', and it is built as a real-life exposure
-    study in one city over one year rather than a holiday or solar-simulator model.
-    That distinction, incidental commuting-and-windows exposure versus deliberate
-    sun, is the question most readers actually have when deciding whether daily sunscreen
-    is worth it, and the site has no hub for it. CHECK FIRST that this is not already
-    answered inside [[sunscreen-uv-filters]] or [[anti-aging]]; if it is, close this
-    rather than splitting the topic. If built, it needs more than this one trial,
+  source: The Raynaud 2026 trial's own framing is that 'the detrimental effects of intense sun exposure
+    are well-recognized' while 'the cumulative impact of daily moderate UV exposure remains less explored',
+    and it is built as a real-life exposure study in one city over one year rather than a holiday or solar-simulator
+    model. That distinction, incidental commuting-and-windows exposure versus deliberate sun, is the question
+    most readers actually have when deciding whether daily sunscreen is worth it, and the site has no
+    hub for it. CHECK FIRST that this is not already answered inside [[sunscreen-uv-filters]] or [[anti-aging]];
+    if it is, close this rather than splitting the topic. If built, it needs more than this one trial,
     since a single n=59 study in Paris cannot carry a hub.
 - name: Combination skin, if it ever needs its own page
   type: goal
   priority: 8
   status: pending
   discovered_from: skin-type
-  source: 'DELIBERATE PLACEHOLDER, and the default answer is NO. [[skin-type]] states
-    that combination is a real enough description but sits between [[oily-skin]] and
-    [[dry-skin]] rather than needing a third page, and that position should stand
-    unless something changes it. Queued only so the gap is a recorded decision rather
-    than an oversight that a later tick rediscovers and silently fills: two separate
-    queue rows were already opened for the skin-type hub itself before it existed,
-    both from the same video. Reopen this ONLY if a reader-facing need appears that
-    the two existing pages cannot serve, and close it otherwise.'
+  source: 'DELIBERATE PLACEHOLDER, and the default answer is NO. [[skin-type]] states that combination
+    is a real enough description but sits between [[oily-skin]] and [[dry-skin]] rather than needing a
+    third page, and that position should stand unless something changes it. Queued only so the gap is
+    a recorded decision rather than an oversight that a later tick rediscovers and silently fills: two
+    separate queue rows were already opened for the skin-type hub itself before it existed, both from
+    the same video. Reopen this ONLY if a reader-facing need appears that the two existing pages cannot
+    serve, and close it otherwise.'
 - name: Vascular occlusion from facial filler (what the risk is and what reduces it)
   type: goal
   priority: 4
   status: done
   discovered_from: pourani-2025-facial-artery-doppler-mapping-pmid-40874402
-  source: 'The clinical question [[pourani-2025-facial-artery-doppler-mapping-pmid-40874402]]
-    exists to answer, with no hub on this site: sk find returns nothing for ''vascular
-    occlusion''. That study''s own framing is that mapping the facial artery before
-    injection averts ''ischemia and necrosis'', which is the most serious complication
-    of a cosmetic procedure the site already covers at [[dermal-fillers-for-acne-scars]].
-    BUILD IT CAREFULLY OR NOT AT ALL: this is an emergency-recognition topic, so it
-    needs the same handling [[bullous-pemphigoid]] got, pointing at urgent clinical
-    care rather than offering a self-assessment checklist, and it must not read as
-    instructions for injecting. Ground it in the surgical and dermatologic literature
-    on filler complications, not in the single anatomy meta-analysis, and confirm
-    first that it does not duplicate ground [[dermal-fillers-for-acne-scars]] already
-    holds.'
+  source: 'The clinical question [[pourani-2025-facial-artery-doppler-mapping-pmid-40874402]] exists to
+    answer, with no hub on this site: sk find returns nothing for ''vascular occlusion''. That study''s
+    own framing is that mapping the facial artery before injection averts ''ischemia and necrosis'', which
+    is the most serious complication of a cosmetic procedure the site already covers at [[dermal-fillers-for-acne-scars]].
+    BUILD IT CAREFULLY OR NOT AT ALL: this is an emergency-recognition topic, so it needs the same handling
+    [[bullous-pemphigoid]] got, pointing at urgent clinical care rather than offering a self-assessment
+    checklist, and it must not read as instructions for injecting. Ground it in the surgical and dermatologic
+    literature on filler complications, not in the single anatomy meta-analysis, and confirm first that
+    it does not duplicate ground [[dermal-fillers-for-acne-scars]] already holds.'
 - name: Fractional radiofrequency microneedling
   type: goal
   priority: 4
   status: done
   discovered_from: gold-2019-stratacel-vs-aquaphor-microneedling-pmid-30756451
   source: 'A real hub gap, not an invented one: [[microneedling]] and [[fractional-co2-laser-resurfacing]]
-    both exist, but RF microneedling is neither, and sk find scores it 66 against
-    both, which is the signal that nothing owns it. It is already referenced by [[gold-2019-stratacel-vs-aquaphor-microneedling-pmid-30756451]],
+    both exist, but RF microneedling is neither, and sk find scores it 66 against both, which is the signal
+    that nothing owns it. It is already referenced by [[gold-2019-stratacel-vs-aquaphor-microneedling-pmid-30756451]],
     whose entire population underwent it, and the aftercare question routes to [[post-ablative-laser-aftercare]].
-    KEEP IT TIGHT per the condition/goal scope: prefer a tier_list of the graded interventions
-    over an essay, and link rather than re-explain what the two neighbouring hubs
-    already own. The honest framing to check is whether RF microneedling''s evidence
-    is actually separable from plain microneedling''s, or whether the literature mostly
-    assumes the radiofrequency adds something; do not assert the former without finding
-    head-to-head comparisons.'
+    KEEP IT TIGHT per the condition/goal scope: prefer a tier_list of the graded interventions over an
+    essay, and link rather than re-explain what the two neighbouring hubs already own. The honest framing
+    to check is whether RF microneedling''s evidence is actually separable from plain microneedling''s,
+    or whether the literature mostly assumes the radiofrequency adds something; do not assert the former
+    without finding head-to-head comparisons.'
 - name: How long to give a skincare product before deciding it does not work
   type: goal
   priority: 3
   status: done
   discovered_from: sun-damage-photoaging
-  source: 'THE FIFTH VIDEO CANDIDATE IN THREE DAYS REJECTED PURELY FOR HAVING NO PAGE,
-    after collagen, elastin, skin laxity and beef tallow. This one is the most basic
-    of them: how long before you judge a product is among the commonest consumer skincare
-    questions and the site answers it nowhere. The clip that surfaced it is board-certified
-    dermatologist Dr Chris Tomassian, 2026-11-08, clean education with no sponsorship
-    in transcript or caption, saying you need at least one month and that three months
-    is the number he would use. Carding it once this page exists would close the loop.
-    WHAT THE PAGE NEEDS, and it should be tight: the biological floor is epidermal
-    turnover and the collagen timeline, so the honest frame is that different claims
-    have different clocks, a humectant works in hours while a retinoid''s photoaging
-    data runs months. Route the per-ingredient timelines to the pages that own them
-    rather than restating them. THE HARD PART, and where it earns its place, is PURGING,
-    which also has no page: the site should say how to tell early irritation that
-    will settle from a product that simply does not suit you, because that is the
-    decision a reader is actually making at week two. Check [[retinoids]] and [[tretinoin]]
-    first, which already carry creator cards on exactly this question.'
-- name: Microcurrent for facial skin (what the cleared indications and the evidence
-    actually say)
+  source: 'THE FIFTH VIDEO CANDIDATE IN THREE DAYS REJECTED PURELY FOR HAVING NO PAGE, after collagen,
+    elastin, skin laxity and beef tallow. This one is the most basic of them: how long before you judge
+    a product is among the commonest consumer skincare questions and the site answers it nowhere. The
+    clip that surfaced it is board-certified dermatologist Dr Chris Tomassian, 2026-11-08, clean education
+    with no sponsorship in transcript or caption, saying you need at least one month and that three months
+    is the number he would use. Carding it once this page exists would close the loop. WHAT THE PAGE NEEDS,
+    and it should be tight: the biological floor is epidermal turnover and the collagen timeline, so the
+    honest frame is that different claims have different clocks, a humectant works in hours while a retinoid''s
+    photoaging data runs months. Route the per-ingredient timelines to the pages that own them rather
+    than restating them. THE HARD PART, and where it earns its place, is PURGING, which also has no page:
+    the site should say how to tell early irritation that will settle from a product that simply does
+    not suit you, because that is the decision a reader is actually making at week two. Check [[retinoids]]
+    and [[tretinoin]] first, which already carry creator cards on exactly this question.'
+- name: Microcurrent for facial skin (what the cleared indications and the evidence actually say)
   type: goal
   priority: 3
   status: done
   discovered_from: el-global-trade-deepskin-dep100
-  source: 'https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252621.pdf EIGHTEEN product
-    pages on this site mention microcurrent and there is no hub for the modality anywhere,
-    in goals, ingredients or lists. Grounded in el-global-trade-deepskin-dep100, whose
-    filing shows why a hub is needed: its cleared indication is facial stimulation
-    for cosmetic use and the word wrinkle appears nowhere in the ten-page summary,
-    while microcurrent devices reach shoppers on lift and contour. THE HUB SHOULD
-    CARRY THE GAP between what these clearances permit and what the category advertises,
-    and can anchor a tier list across nuface-trinity-microcurrent-device, nuface-mini-microcurrent-device
-    and the DEP100. Note also that these devices require a separately cleared conductive
-    gel, which nuface-gel-primer covers, so the running cost belongs in the hub too.
-    Check for independent trial evidence before grading; do not inherit a grade from
-    the device filings, which contain none.'
-- name: 'blue-light-eye-safety-home-devices: fold in the photobiological-standard
-    split'
+  source: 'https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252621.pdf EIGHTEEN product pages on this site
+    mention microcurrent and there is no hub for the modality anywhere, in goals, ingredients or lists.
+    Grounded in el-global-trade-deepskin-dep100, whose filing shows why a hub is needed: its cleared indication
+    is facial stimulation for cosmetic use and the word wrinkle appears nowhere in the ten-page summary,
+    while microcurrent devices reach shoppers on lift and contour. THE HUB SHOULD CARRY THE GAP between
+    what these clearances permit and what the category advertises, and can anchor a tier list across nuface-trinity-microcurrent-device,
+    nuface-mini-microcurrent-device and the DEP100. Note also that these devices require a separately
+    cleared conductive gel, which nuface-gel-primer covers, so the running cost belongs in the hub too.
+    Check for independent trial evidence before grading; do not inherit a grade from the device filings,
+    which contain none.'
+- name: 'blue-light-eye-safety-home-devices: fold in the photobiological-standard split'
   type: goal
   priority: 5
   status: pending
   discovered_from: home-led-devices-by-photobiological-standard
-  source: 'GROUNDED IN THE RUNG-2 FINDING shipped 2026-11-11: K212947 reports Optical
-    Safety testing but names no standard, verified by the string IEC never appearing
-    in that filing. [[blue-light-eye-safety-home-devices]] already exists and already
-    holds two data points on this axis, so this is a NOTE not a new hub: it should
-    absorb the new three-rung split from [[home-led-devices-by-photobiological-standard]]
-    rather than restate it, and in particular the finding that one manufacturer names
-    the standard on only its eye-area device. Do not duplicate the list; link to it
-    and keep the goal page about the reader question.'
+  source: 'GROUNDED IN THE RUNG-2 FINDING shipped 2026-11-11: K212947 reports Optical Safety testing but
+    names no standard, verified by the string IEC never appearing in that filing. [[blue-light-eye-safety-home-devices]]
+    already exists and already holds two data points on this axis, so this is a NOTE not a new hub: it
+    should absorb the new three-rung split from [[home-led-devices-by-photobiological-standard]] rather
+    than restate it, and in particular the finding that one manufacturer names the standard on only its
+    eye-area device. Do not duplicate the list; link to it and keep the goal page about the reader question.'
 - name: Q-switched Nd:YAG laser
   type: goal
   priority: 5
   status: pending
   discovered_from: axillary-hyperpigmentation
-  source: Named by PMID 40843925 as the most frequently used laser for axillary hyperpigmentation,
-    effective across three studies with no severe adverse effect; the site covers
-    several other lasers as goal pages but not this one
+  source: Named by PMID 40843925 as the most frequently used laser for axillary hyperpigmentation, effective
+    across three studies with no severe adverse effect; the site covers several other lasers as goal pages
+    but not this one
 - name: How much sunscreen people actually apply (the 2 mg/cm2 question)
   type: goal
   priority: 5
   status: pending
   discovered_from: horsham-2021-uv-photography-sunscreen-coverage-pmid-37632801
-  source: PMID 37632801 shows products at 2 and 1 mg/cm2 clearly visible under UV
-    and 0.4 mg/cm2 showing lower coverage, which is the application-rate question
-    in miniature. SPF is tested at 2 mg/cm2 and the site has no page on what real-world
-    application does to it. CHECK FIRST whether reading-a-sunscreen-label already
-    owns this
+  source: PMID 37632801 shows products at 2 and 1 mg/cm2 clearly visible under UV and 0.4 mg/cm2 showing
+    lower coverage, which is the application-rate question in miniature. SPF is tested at 2 mg/cm2 and
+    the site has no page on what real-world application does to it. CHECK FIRST whether reading-a-sunscreen-label
+    already owns this
 - name: PUVA (psoralen plus ultraviolet A)
   type: goal
   priority: 6
   status: pending
   discovered_from: phototherapy-atopic-dermatitis
-  source: One of eleven modalities in the 2021 Cochrane review (PMID 34709669), with
-    2 trials there, and a long-established treatment with its own distinct safety
-    profile that the site does not cover. Note the review rates NB-UVB versus PUVA
-    comparisons VERY LOW certainty, so do not build it as a ranking
+  source: One of eleven modalities in the 2021 Cochrane review (PMID 34709669), with 2 trials there, and
+    a long-established treatment with its own distinct safety profile that the site does not cover. Note
+    the review rates NB-UVB versus PUVA comparisons VERY LOW certainty, so do not build it as a ranking
 - name: How to tell a real clinical claim from a fabricated one
   type: goal
   priority: 3
   status: done
   discovered_from: sunscreen-uv-filters
-  source: 'A REAL VIDEO IS WAITING ON THIS PAGE. Cosmetic chemist Michelle Wong''s
-    18-minute investigation (YouTube sU-LcLySvPY, transcript verified and sponsorship-clean
-    2026-11-16) dissects a marketing site called British Beauty Review promoting a
-    brand called Cellexia, built on AI-generated studies and expert endorsements:
-    it claims ''only five of 127 face creams measurably worked below the surface in
-    lab testing'' and cites ''based on analysis of 857 clinical studies''. She walks
-    through how she checked it, which is the transferable part. The site has NO page
-    about evaluating marketing science claims, so the video could not be carded; the
-    nearest pages are reading-a-sunscreen-label (format-specific) and how-long-before-a-product-works
-    (different question). This page would be squarely core: the site already distinguishes
-    consumer-perception surveys from measured endpoints on several product pages and
-    has nowhere to state the method once. VERIFY HER FACTUAL CLAIMS INDEPENDENTLY
-    before repeating any, including her hedged remark about a brand having been caught
-    writing fake reviews'
+  source: 'A REAL VIDEO IS WAITING ON THIS PAGE. Cosmetic chemist Michelle Wong''s 18-minute investigation
+    (YouTube sU-LcLySvPY, transcript verified and sponsorship-clean 2026-11-16) dissects a marketing site
+    called British Beauty Review promoting a brand called Cellexia, built on AI-generated studies and
+    expert endorsements: it claims ''only five of 127 face creams measurably worked below the surface
+    in lab testing'' and cites ''based on analysis of 857 clinical studies''. She walks through how she
+    checked it, which is the transferable part. The site has NO page about evaluating marketing science
+    claims, so the video could not be carded; the nearest pages are reading-a-sunscreen-label (format-specific)
+    and how-long-before-a-product-works (different question). This page would be squarely core: the site
+    already distinguishes consumer-perception surveys from measured endpoints on several product pages
+    and has nowhere to state the method once. VERIFY HER FACTUAL CLAIMS INDEPENDENTLY before repeating
+    any, including her hedged remark about a brand having been caught writing fake reviews'
 - name: 'ISO certification in skincare marketing: what the certificates actually cover'
   type: goal
   priority: 5
   status: pending
   discovered_from: spotting-a-fabricated-clinical-claim
-  source: 'Grounded in the shipped page: Wong found a cited ISO protocol was for good
-    manufacturing practice and ''it''s not for testing skincare on skin''. ISO-certified
-    lab is a common marketing phrase and the site has no page explaining what those
-    certifications do and do not attest to. Verify against the actual ISO standard
-    numbers before drafting'
+  source: 'Grounded in the shipped page: Wong found a cited ISO protocol was for good manufacturing practice
+    and ''it''s not for testing skincare on skin''. ISO-certified lab is a common marketing phrase and
+    the site has no page explaining what those certifications do and do not attest to. Verify against
+    the actual ISO standard numbers before drafting'
 - name: Steroid phobia (fear of topical corticosteroids) and treatment adherence
   type: goal
   priority: 4
   status: pending
   discovered_from: choi-2026-topical-corticosteroid-withdrawal-systematic-review-pmid-42170112
-  source: 'Choi 2026 frames its own motivation around steroid phobia spreading on
-    social media and ''potentially influenced their treatment adherence'', but measures
-    nothing about it. The site covers topical-steroid-withdrawal as a condition and
-    has no page on the much more common problem of people undertreating eczema out
-    of fear. Needs its own primary sources, probably the TOPICOP scale literature;
-    do NOT cite Choi for anything quantitative here SECOND SOURCE AVAILABLE 2026-11-18:
-    the Kamsiah Zemlok Delphi consensus (PMID 41090229) found that of 12 agreed management
-    outcomes, the emphasis was on cessation of topical and systemic corticosteroids
-    AND psychosocial support, which is directly relevant to this page''s subject.
-    Note the tension worth writing about honestly: a consensus panel including patient
-    advocates agreeing on corticosteroid cessation sits awkwardly beside the concern
-    that fear of steroids drives undertreatment of eczema. Present both, do not resolve
-    it by picking a side.'
-- name: 'Alcohol-free, fragrance-free and hypoallergenic: what the label words are
-    allowed to mean'
+  source: 'Choi 2026 frames its own motivation around steroid phobia spreading on social media and ''potentially
+    influenced their treatment adherence'', but measures nothing about it. The site covers topical-steroid-withdrawal
+    as a condition and has no page on the much more common problem of people undertreating eczema out
+    of fear. Needs its own primary sources, probably the TOPICOP scale literature; do NOT cite Choi for
+    anything quantitative here SECOND SOURCE AVAILABLE 2026-11-18: the Kamsiah Zemlok Delphi consensus
+    (PMID 41090229) found that of 12 agreed management outcomes, the emphasis was on cessation of topical
+    and systemic corticosteroids AND psychosocial support, which is directly relevant to this page''s
+    subject. Note the tension worth writing about honestly: a consensus panel including patient advocates
+    agreeing on corticosteroid cessation sits awkwardly beside the concern that fear of steroids drives
+    undertreatment of eczema. Present both, do not resolve it by picking a side.'
+- name: 'Alcohol-free, fragrance-free and hypoallergenic: what the label words are allowed to mean'
   type: goal
   priority: 3
   status: done
   discovered_from: benzyl-alcohol
-  source: 'Grounded in the Altreno case recorded on this page and on altreno-tretinoin-0-05-lotion:
-    a product marketed alcohol-free whose FDA label lists benzyl alcohol, because
-    the claim excludes drying alcohols rather than every alcohol-derived excipient.
-    The site has reading-a-sunscreen-label but nothing on these three claims, which
-    are unregulated or loosely regulated and mislead by default. Needs FDA labelling
-    guidance as the primary source'
+  source: 'Grounded in the Altreno case recorded on this page and on altreno-tretinoin-0-05-lotion: a
+    product marketed alcohol-free whose FDA label lists benzyl alcohol, because the claim excludes drying
+    alcohols rather than every alcohol-derived excipient. The site has reading-a-sunscreen-label but nothing
+    on these three claims, which are unregulated or loosely regulated and mislead by default. Needs FDA
+    labelling guidance as the primary source'
 - name: 'Skin Cancer Foundation Seal of Recommendation: what it attests to'
   type: goal
   priority: 4
   status: pending
   discovered_from: beauty-of-joseon-day-dew-sunscreen-spf-50
-  source: 'Grounded in this page: the Day Dew marketing imagery carries the seal marked
-    EFFECTIVE SUN PROTECTION while an independent lab measured its SPF at 19 against
-    a label of 50. The seal is a programme application rather than a measurement,
-    a distinction no page here explains. Source it from the Foundation''s own published
-    criteria, and do NOT assert the seal was improperly awarded'
+  source: 'Grounded in this page: the Day Dew marketing imagery carries the seal marked EFFECTIVE SUN
+    PROTECTION while an independent lab measured its SPF at 19 against a label of 50. The seal is a programme
+    application rather than a measurement, a distinction no page here explains. Source it from the Foundation''s
+    own published criteria, and do NOT assert the seal was improperly awarded'
 - name: 'Delphi consensus studies: what they are and how much weight to give them'
   type: goal
   priority: 4
   status: pending
   discovered_from: kamsiah-zemlok-2026-topical-steroid-withdrawal-delphi-consensus-pmid-41090229
-  source: The site now cites at least one Delphi consensus (PMID 41090229) and will
-    cite more, since dermatology uses them wherever trial evidence is thin. No page
-    explains that a Delphi result is structured expert opinion rather than measurement,
-    or that a consensus threshold counting agreement AND disagreement makes the headline
-    count ambiguous. Pairs with spotting-a-fabricated-clinical-claim as evidence-literacy
+  source: The site now cites at least one Delphi consensus (PMID 41090229) and will cite more, since dermatology
+    uses them wherever trial evidence is thin. No page explains that a Delphi result is structured expert
+    opinion rather than measurement, or that a consensus threshold counting agreement AND disagreement
+    makes the headline count ambiguous. Pairs with spotting-a-fabricated-clinical-claim as evidence-literacy
     content
-- name: 'Reading a brand''s clinical claim: sample size, control arm, and whether
-    it is citeable'
+- name: 'Reading a brand''s clinical claim: sample size, control arm, and whether it is citeable'
   type: goal
   priority: 3
   status: done
   discovered_from: ingredient-evidence-by-who-ran-the-only-trial
-  source: 'Grounded in the four cases on this list. spotting-a-fabricated-clinical-claim
-    covers outright fabrication; this is the much commoner case where the study is
-    real but uncontrolled, supplier-run, or simply not referenced. The three checks
-    are concrete and need no expertise: is there a control arm, who employs the authors,
-    and can you find the study at all'
+  source: 'Grounded in the four cases on this list. spotting-a-fabricated-clinical-claim covers outright
+    fabrication; this is the much commoner case where the study is real but uncontrolled, supplier-run,
+    or simply not referenced. The three checks are concrete and need no expertise: is there a control
+    arm, who employs the authors, and can you find the study at all'
 - name: 'Off-label prescribing: what it means and why it is not the same as unproven'
   type: goal
   priority: 3
   status: done
   discovered_from: dupilumab
-  source: 'Grounded in the dupilumab TSW finding: a Delphi panel recommends it first-line
-    for a condition absent from its FDA label. The site will keep meeting this, since
-    dermatology prescribes off-label routinely. No page explains that off-label is
-    lawful and common, nor the distinction between off-label (not on the label) and
-    unproven (no evidence), which are different things people conflate. Source from
-    FDA''s own guidance'
+  source: 'Grounded in the dupilumab TSW finding: a Delphi panel recommends it first-line for a condition
+    absent from its FDA label. The site will keep meeting this, since dermatology prescribes off-label
+    routinely. No page explains that off-label is lawful and common, nor the distinction between off-label
+    (not on the label) and unproven (no evidence), which are different things people conflate. Source
+    from FDA''s own guidance'
 - name: 'Fragrance-free versus unscented: what each is allowed to contain'
   type: goal
   priority: 3
   status: done
   discovered_from: label-words-alcohol-free-fragrance-free-hypoallergenic
-  source: 'The gap this page could only point at. FDA''s Cosmetics Labeling Claims
-    section defines five terms and fragrance-free is not among them, so the definition
-    has to come from elsewhere, probably 21 CFR labelling rules or FTC guidance. The
-    practical distinction is that an unscented product may contain a MASKING fragrance.
-    Needs its own primary sourcing; do not cite the two claims pages for it, they
-    say nothing on the subject DONE 2026-11-27, but as a SECTION rather than a new
-    page, which is the deviation worth recording. data/goals/label-words-alcohol-free-fragrance-free-hypoallergenic.md
-    is titled ''What the Label Words Are Allowed to mean'' and already owned a ''Fragrance-free:
-    the FDA does not define it here'' subsection, so a second hub on the same distinction
-    would have competed with it for the same reader and split the topic. It now carries
-    ''Unscented: a masking fragrance is still fragrance'' instead.
+  source: 'The gap this page could only point at. FDA''s Cosmetics Labeling Claims section defines five
+    terms and fragrance-free is not among them, so the definition has to come from elsewhere, probably
+    21 CFR labelling rules or FTC guidance. The practical distinction is that an unscented product may
+    contain a MASKING fragrance. Needs its own primary sourcing; do not cite the two claims pages for
+    it, they say nothing on the subject DONE 2026-11-27, but as a SECTION rather than a new page, which
+    is the deviation worth recording. data/goals/label-words-alcohol-free-fragrance-free-hypoallergenic.md
+    is titled ''What the Label Words Are Allowed to mean'' and already owned a ''Fragrance-free: the FDA
+    does not define it here'' subsection, so a second hub on the same distinction would have competed
+    with it for the same reader and split the topic. It now carries ''Unscented: a masking fragrance is
+    still fragrance'' instead.
 
 
-    Net gain beyond relocation. The page previously asserted that a product can be
-    marketed as unscented while containing a masking fragrance with NO citation attached;
-    that claim is now sourced to the FDA''s Fragrances in Cosmetics page, which states
-    the masking mechanism outright. Two further sourced points were genuinely new:
-    that a US ingredient list may compress a whole mixture into the single word Fragrance,
-    because the Fair Packaging and Labeling Act cannot be used to compel a trade secret,
-    and that the FDA says in its own words it lacks food-style authority to require
-    cosmetic allergen labelling. That is the concrete reason the four oxidised-terpene
-    pages matter: on a US label none of them need appear by name.
+    Net gain beyond relocation. The page previously asserted that a product can be marketed as unscented
+    while containing a masking fragrance with NO citation attached; that claim is now sourced to the FDA''s
+    Fragrances in Cosmetics page, which states the masking mechanism outright. Two further sourced points
+    were genuinely new: that a US ingredient list may compress a whole mixture into the single word Fragrance,
+    because the Fair Packaging and Labeling Act cannot be used to compel a trade secret, and that the
+    FDA says in its own words it lacks food-style authority to require cosmetic allergen labelling. That
+    is the concrete reason the four oxidised-terpene pages matter: on a US label none of them need appear
+    by name.
 
 
-    Five quotes verified verbatim against the fetched page. EU allergen disclosure
-    is deliberately NOT claimed anywhere on the page, because the FDA source says
-    nothing about it and I did not read the regulation this tick; it is queued separately'
+    Five quotes verified verbatim against the fetched page. EU allergen disclosure is deliberately NOT
+    claimed anywhere on the page, because the FDA source says nothing about it and I did not read the
+    regulation this tick; it is queued separately'
 - name: Pressure garment therapy for burn scars
   type: goal
   priority: 4
   status: pending
   discovered_from: strataderm-silicone-scar-gel
-  source: The comparator arm in Wiseman 2020 (PMID 31565952), which found it no different
-    from silicone gel. The site covers silicone for scars but has no page on pressure
-    garments at all, so the trial's central comparison has only one side documented
-    here. Hospital-prescribed rather than retail, which is itself worth explaining
+  source: The comparator arm in Wiseman 2020 (PMID 31565952), which found it no different from silicone
+    gel. The site covers silicone for scars but has no page on pressure garments at all, so the trial's
+    central comparison has only one side documented here. Hospital-prescribed rather than retail, which
+    is itself worth explaining
 - name: 'Toners: what the category actually is and whether any of it matters'
   type: goal
   priority: 3
   status: done
   discovered_from: kristin-leite
   source: 'REAL GAP found 2026-11-19: the site carries NINE toner product pages (naturium-multi-bright-milky-toner,
-    pixi-glow-tonic, haruharu-wonder-black-rice-hyaluronic-toner, isntree-hyaluronic-acid-toner,
-    cosrx-aha-bha-clarifying-treatment-toner, anua-heartleaf-77-soothing-toner, thayers-rose-petal-facial-toner,
-    anua-rice-70-glow-milky-toner and one more) with NO hub tying them together, so
-    nine graded products have nowhere to be compared and a video about toners had
-    no page to attach to. The category is also genuinely confused: toner covers astringents,
-    acid exfoliants, hydrating essences and milky lotions, which share a name and
-    nothing else. Prefer a tier_list over an essay RESOLVED 2026-11-29, but NOT as
-    filed. The row''s premise was that nine toner products had no hub tying them together.
-    That is no longer true: data/lists/best-facial-toners-by-evidence.md is published,
-    406 words, and already does the category work the row asked for. It groups toners
-    into hydrating/soothing versus exfoliating acid toners, explains what each one
-    leads with, and closes on the point that matters, that the value is in the specific
-    active rather than the toner format. Writing a separate goal hub would have competed
-    with it for the same reader.
+    pixi-glow-tonic, haruharu-wonder-black-rice-hyaluronic-toner, isntree-hyaluronic-acid-toner, cosrx-aha-bha-clarifying-treatment-toner,
+    anua-heartleaf-77-soothing-toner, thayers-rose-petal-facial-toner, anua-rice-70-glow-milky-toner and
+    one more) with NO hub tying them together, so nine graded products have nowhere to be compared and
+    a video about toners had no page to attach to. The category is also genuinely confused: toner covers
+    astringents, acid exfoliants, hydrating essences and milky lotions, which share a name and nothing
+    else. Prefer a tier_list over an essay RESOLVED 2026-11-29, but NOT as filed. The row''s premise was
+    that nine toner products had no hub tying them together. That is no longer true: data/lists/best-facial-toners-by-evidence.md
+    is published, 406 words, and already does the category work the row asked for. It groups toners into
+    hydrating/soothing versus exfoliating acid toners, explains what each one leads with, and closes on
+    the point that matters, that the value is in the specific active rather than the toner format. Writing
+    a separate goal hub would have competed with it for the same reader.
 
 
-    What was ACTUALLY missing was narrower and is now fixed: the list ranked 8 products
-    while the site carries 10 toner pages. Pixi Glow Tonic and Thayers Rose Petal
-    Facial Toner were both graded and both absent, so two graded toners had nowhere
-    to be compared. Both are now in the tier_list and in the prose, placed on their
-    own pages'' existing evidence rather than on new research. Pixi sits below The
-    Ordinary''s 7% glycolic because sodium hydroxide neutralises it and the brand
-    publishes neither pH nor free-acid content. Thayers ranks last because its hero
-    ingredient, witch hazel, is graded weak here while glycerin sits second, and because
-    it markets itself for sensitive skin while declaring parfum plus geraniol and
-    citronellol. Naturium''s note was edited from ''ranks last'' to ''ranks below
+    What was ACTUALLY missing was narrower and is now fixed: the list ranked 8 products while the site
+    carries 10 toner pages. Pixi Glow Tonic and Thayers Rose Petal Facial Toner were both graded and both
+    absent, so two graded toners had nowhere to be compared. Both are now in the tier_list and in the
+    prose, placed on their own pages'' existing evidence rather than on new research. Pixi sits below
+    The Ordinary''s 7% glycolic because sodium hydroxide neutralises it and the brand publishes neither
+    pH nor free-acid content. Thayers ranks last because its hero ingredient, witch hazel, is graded weak
+    here while glycerin sits second, and because it markets itself for sensitive skin while declaring
+    parfum plus geraniol and citronellol. Naturium''s note was edited from ''ranks last'' to ''ranks below
     the acids'', since it no longer is.
 
 
-    LESSON, the third time this week: a queue row''s description of a gap can be stale.
-    The PDRN row claimed a missing page that had existed since September, and this
-    one claimed a missing hub that exists. Check the premise with sk find before building
-    anything from it'
-- name: 'The EU declarable fragrance allergens: what the list is and what being on
-    it means'
+    LESSON, the third time this week: a queue row''s description of a gap can be stale. The PDRN row claimed
+    a missing page that had existed since September, and this one claimed a missing hub that exists. Check
+    the premise with sk find before building anything from it'
+- name: 'The EU declarable fragrance allergens: what the list is and what being on it means'
   type: goal
   priority: 3
   status: pending
   discovered_from: geraniol
-  source: GROUNDED IN A GAP I HIT WHILE WRITING. The geraniol page wanted to say that
-    it is named individually on labels because EU rules require declaring certain
-    fragrance allergens, and I removed that claim because I could not verify it in
-    session. The site now covers three of those allergens (geraniol, benzyl-alcohol,
-    and hydroperoxides of limonene and linalool queued) without anywhere explaining
-    the labelling rule that makes them visible. Source it from the EU Cosmetics Regulation
-    Annex III directly, not from blog summaries
+  source: GROUNDED IN A GAP I HIT WHILE WRITING. The geraniol page wanted to say that it is named individually
+    on labels because EU rules require declaring certain fragrance allergens, and I removed that claim
+    because I could not verify it in session. The site now covers three of those allergens (geraniol,
+    benzyl-alcohol, and hydroperoxides of limonene and linalool queued) without anywhere explaining the
+    labelling rule that makes them visible. Source it from the EU Cosmetics Regulation Annex III directly,
+    not from blog summaries
 - name: 'Eye creams: whether the category is justified'
   type: goal
   priority: 4
   status: pending
   discovered_from: periorbital-wrinkles
-  source: Grounded in this hub. The site now grades five items for the eye area and
-    carries several dedicated eye products, without anywhere addressing the standing
-    question of whether eye-specific formulation is justified or whether a facial
-    moisturiser and retinoid do the same job. Depends on the eyelid-thickness study
-    queued alongside this; do not write it until that is resolved either way
-- name: 'Split-face and split-body study designs: why treating one side is strong
-    evidence'
+  source: Grounded in this hub. The site now grades five items for the eye area and carries several dedicated
+    eye products, without anywhere addressing the standing question of whether eye-specific formulation
+    is justified or whether a facial moisturiser and retinoid do the same job. Depends on the eyelid-thickness
+    study queued alongside this; do not write it until that is resolved either way
+- name: 'Split-face and split-body study designs: why treating one side is strong evidence'
   type: goal
   priority: 4
   status: pending
   discovered_from: reading-a-brands-clinical-claim
-  source: Grounded in two pages shipped this week. strataderm-silicone-scar-gel used
-    a split-scalp design and queille-roussel-2026-dermocosmetic-acne-split-face-rct
-    is a split-face RCT, so the site cites the design twice without explaining why
-    letting a patient serve as their own control removes most confounders at small
-    sample sizes. The clinical-claim method page names it in one clause and should
+  source: Grounded in two pages shipped this week. strataderm-silicone-scar-gel used a split-scalp design
+    and queille-roussel-2026-dermocosmetic-acne-split-face-rct is a split-face RCT, so the site cites
+    the design twice without explaining why letting a patient serve as their own control removes most
+    confounders at small sample sizes. The clinical-claim method page names it in one clause and should
     link out instead. Keep it short and concrete
-- name: 'Clinically proven, dermatologist tested, non-comedogenic: the marketing phrases
-    with no agreed definition'
+- name: 'Clinically proven, dermatologist tested, non-comedogenic: the marketing phrases with no agreed
+    definition'
   type: goal
   priority: 3
   status: pending
   discovered_from: reading-a-brands-clinical-claim
-  source: The phrase-level companion to label-words-alcohol-free-fragrance-free-hypoallergenic,
-    which covers single words with FDA positions. These three are claims ABOUT testing
-    rather than about contents, and none has an agreed definition. Non-comedogenic
-    in particular has a measurable-sounding history (the rabbit ear assay) that is
-    worth checking against what is actually required now. Source from FDA and FTC
-    guidance, not brand copy
-- name: 'Handpieces and accessories: why a named part often has no clearance of its
-    own'
+  source: The phrase-level companion to label-words-alcohol-free-fragrance-free-hypoallergenic, which
+    covers single words with FDA positions. These three are claims ABOUT testing rather than about contents,
+    and none has an agreed definition. Non-comedogenic in particular has a measurable-sounding history
+    (the rabbit ear assay) that is worth checking against what is actually required now. Source from FDA
+    and FTC guidance, not brand copy
+- name: 'Handpieces and accessories: why a named part often has no clearance of its own'
   type: goal
   priority: 4
   status: pending
   discovered_from: sciton-zoomscan
-  source: GROUNDED IN A VERIFIED FINDING. Sciton holds 23 clearances and none names
-    ZoomScan, because it is a handpiece sold within a Joule or Profile system; the
-    system carries the clearance. The site covers several devices marketed under a
-    part name, and readers searching that part name will find no FDA record and may
-    conclude the device is uncleared, which is the wrong inference. Explain the system-versus-accessory
-    distinction using the Sciton case, which is already verified
+  source: GROUNDED IN A VERIFIED FINDING. Sciton holds 23 clearances and none names ZoomScan, because
+    it is a handpiece sold within a Joule or Profile system; the system carries the clearance. The site
+    covers several devices marketed under a part name, and readers searching that part name will find
+    no FDA record and may conclude the device is uncleared, which is the wrong inference. Explain the
+    system-versus-accessory distinction using the Sciton case, which is already verified
 - name: Pressure garment therapy for burn and hypertrophic scars
   type: goal
   priority: 3
   status: pending
   discovered_from: wiseman-2020-silicone-gel-vs-pressure-garment-burn-scars-children-pmid-31565952
-  source: ALREADY QUEUED ONCE from strataderm-silicone-scar-gel; this study page is
-    a second route to the same gap, which is a signal. Wiseman 2020 (PMID 31565952)
-    found it no different from silicone gel across 153 children, so the trial's central
-    comparison has only one side documented here. Hospital-prescribed rather than
-    retail, which is itself worth explaining to a reader who will not find it on a
-    shelf
+  source: ALREADY QUEUED ONCE from strataderm-silicone-scar-gel; this study page is a second route to
+    the same gap, which is a signal. Wiseman 2020 (PMID 31565952) found it no different from silicone
+    gel across 153 children, so the trial's central comparison has only one side documented here. Hospital-prescribed
+    rather than retail, which is itself worth explaining to a reader who will not find it on a shelf
 - name: Menopause and skin
   type: goal
   priority: 3
   status: pending
   discovered_from: hormonal-acne
-  source: 'Dropped as an unresolved related-slug when carding Dr Sam Ellis on hormonal
-    acne (Cqa33QddQ0Y), which is substantially about the perimenopausal drop in estrogen
-    raising relative testosterone and weakening the barrier. No hub exists. NOTE SCOPE:
-    the site brackets HRT and other non-topical anti-ageing as a later phase, so this
-    hub should cover the SKIN changes and topical responses, and link out rather than
-    assess systemic hormone therapy'
+  source: 'Dropped as an unresolved related-slug when carding Dr Sam Ellis on hormonal acne (Cqa33QddQ0Y),
+    which is substantially about the perimenopausal drop in estrogen raising relative testosterone and
+    weakening the barrier. No hub exists. NOTE SCOPE: the site brackets HRT and other non-topical anti-ageing
+    as a later phase, so this hub should cover the SKIN changes and topical responses, and link out rather
+    than assess systemic hormone therapy'
 - name: 'EU fragrance allergen disclosure: why a label ever names linalool at all'
   type: goal
   priority: 3
   status: pending
   discovered_from: label-words-alcohol-free-fragrance-free-hypoallergenic
   source: 'GROUNDED 2026-11-27 in the gap I explicitly declined to fill on label-words-alcohol-free-fragrance-free-hypoallergenic.
-    That page now establishes, from the FDA, that a US label may hide every fragrance
-    component inside the single word Fragrance. Readers nonetheless DO see linalool,
-    limonene, geraniol and citronellol itemised, and the reason is EU disclosure rules
-    rather than US ones. Research the actual instrument (Regulation (EC) No 1223/2009
-    Annex III, and the 2023 amendment that expanded the list) from EUR-Lex itself,
-    not from secondary summaries, and get the concentration thresholds right: the
-    commonly cited 0.001% leave-on and 0.01% rinse-off figures must be read off the
-    regulation. This is the missing half of the labelling story and it links four
-    existing ingredient pages'
+    That page now establishes, from the FDA, that a US label may hide every fragrance component inside
+    the single word Fragrance. Readers nonetheless DO see linalool, limonene, geraniol and citronellol
+    itemised, and the reason is EU disclosure rules rather than US ones. Research the actual instrument
+    (Regulation (EC) No 1223/2009 Annex III, and the 2023 amendment that expanded the list) from EUR-Lex
+    itself, not from secondary summaries, and get the concentration thresholds right: the commonly cited
+    0.001% leave-on and 0.01% rinse-off figures must be read off the regulation. This is the missing half
+    of the labelling story and it links four existing ingredient pages'
 - name: 'Over-exfoliation: the gap the exfoliation hub points at but has no page for'
   type: goal
   priority: 3
   status: pending
   discovered_from: exfoliation
-  source: 'GROUNDED 2026-11-30: sk add-video dropped ''over-exfoliation'' as an unresolved
-    related slug while carding Ella''s exfoliant explainer, and sk find returns no
-    page for it under that name or ''physical exfoliation scrub''. The clip makes
-    the case directly: PHAs and LHAs appear in serums not marketed as exfoliants,
-    so a reader can exceed their tolerance without choosing to, and she treats scrubbing
-    acne as actively harmful. The site grades every individual acid but has no hub
-    for the failure mode of using too many at once, which is the single most common
-    self-inflicted problem an esthetician describes. Check first whether the existing
-    [[exfoliation]] goal hub should own this as a section rather than a new page,
-    per the toner and fragrance-free precedents'
+  source: 'GROUNDED 2026-11-30: sk add-video dropped ''over-exfoliation'' as an unresolved related slug
+    while carding Ella''s exfoliant explainer, and sk find returns no page for it under that name or ''physical
+    exfoliation scrub''. The clip makes the case directly: PHAs and LHAs appear in serums not marketed
+    as exfoliants, so a reader can exceed their tolerance without choosing to, and she treats scrubbing
+    acne as actively harmful. The site grades every individual acid but has no hub for the failure mode
+    of using too many at once, which is the single most common self-inflicted problem an esthetician describes.
+    Check first whether the existing [[exfoliation]] goal hub should own this as a section rather than
+    a new page, per the toner and fragrance-free precedents'
+- name: 'Verify the LED irradiance discrepancy: published 30 mW/cm2 measured at 18.5'
+  type: goal
+  priority: 3
+  status: pending
+  discovered_from: home-led-light-therapy
+  source: 'FOUND 2026-11-30 inside a video this site REJECTED as a brand segment, which is why the claim
+    is queued rather than carded. Dermatologist Dr Abigail Waldman (Dr. Abby, Harvard) states in her LED
+    mask explainer that one popular mask''s published irradiance of 30 mW/cm2 was measured at 18.5 mW/cm2
+    by an outside researcher, and works the dose arithmetic from the measured figure instead. If true
+    that is exactly the kind of fact the LED pages here need, because dose in J/cm2 is irradiance times
+    time and the site''s own [[led-dose-j-per-cm2-and-wavelength]] page turns on it: a 38 percent overstatement
+    of irradiance means a user hitting a third less dose than they think. DO NOT cite the video. Find
+    the outside measurement itself (a published paper or an independent lab report) and cite that, or
+    leave the claim out. She also gives 2 to 20 J/cm2 as the useful window and 630-660nm red, 830-850nm
+    near infrared, which should be checked against the existing page rather than assumed'
