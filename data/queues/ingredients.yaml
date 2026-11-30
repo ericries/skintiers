@@ -4802,3 +4802,19 @@
     how the original error happened. The butenafine page''s matching error was fixed
     the same day; this one was left for a careful pass rather than patched in a product
     tick'
+- name: 'Cholesterol in barrier repair: the third lipid, with a page and no cards'
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: best-ceramide-moisturizers
+  source: 'GROUNDED 2026-11-30 while adding SKIN1004 Centella Soothing Cream to the
+    ceramide list: its key-ingredient line pairs Ceramide NP with CHOLESTEROL, and
+    the barrier literature treats ceramides, cholesterol and free fatty acids as a
+    ratio rather than as separate actives. data/ingredients/cholesterol.md exists,
+    is graded weak, and carries zero video cards, while the ceramides page is graded
+    mid and is heavily linked. Check whether the cholesterol page actually covers
+    the ratio argument (the Man/Elias work on equimolar versus dominant-lipid ratios)
+    or only cholesterol in isolation, because a product declaring both is making a
+    ratio claim implicitly and the site currently has nowhere that explains it. If
+    the ceramides page already owns that argument, link rather than duplicate, per
+    the toner and fragrance-free precedents'

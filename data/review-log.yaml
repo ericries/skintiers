@@ -1745,31 +1745,20 @@ best-centella-cica-products:
   score: 9
   verdict: publish
 best-ceramide-moisturizers:
-  last_reviewed: '2026-08-05'
-  note: 'Best-of list filled from stub (Sonnet draft + controller lint/verify/style;
-    curatorial, no Opus critic).
-
-    Ranks 4 EXISTING product pages (CeraVe MC > Cetaphil MC [effective tie] > COSRX
-    oil-free lotion > LRP
-
-    Toleriane) drawn only from each product''s own grades; no off-site product/price/claim
-    introduced (verify
-
-    clean, zero warnings). Deflationary, honest thesis grounded in the site''s own
-    evidence: the Cochrane-level
-
-    moisturizer-class benefit does the work, not the ceramide label or brand; general
-    case linked out to
-
-    [[moisturizing]]/[[ceramides]]/[[niacinamide]]. Health (barrier) vs cosmetic (lighter
-    finish for COSRX)
-
-    separated. tier_list (''Ceramide moisturizers by evidence'') kept intact. assurance=sonnet
-    (--force).
-
-    '
-  score: 9
-  verdict: self-reviewed
+  last_reviewed: '2026-11-30'
+  assurance: sonnet
+  note: 'Main-loop self-verification, no subagent. Curatorial only: no new facts,
+    every claim taken from the two candidate pages own verified content. ADDED skin1004-centella-soothing-cream,
+    placed ABOVE the Lipikar balm because it declares a named ceramide (Ceramide NP
+    with cholesterol, from the brand own key-ingredient line) while the Lipikar is
+    led by niacinamide and Vitreoscilla, which this list already calls the most marginal
+    ceramide credential; and BELOW the creams above it because no trial tests the
+    product and its ceramide position is not disclosed. REJECTED kravebeauty-great-barrier-relief
+    on two independent grounds from its own page: its category is Serums rather than
+    Moisturizers, and its page records Ceramide NP sitting 39th of 40 on the brand
+    declared list, which is a token amount for a list titled best ceramide moisturizers.
+    Recorded in tier_list_reviewed so it is not re-offered. Composition checked from
+    the product pages rather than assumed from product names.'
 best-cerave-products:
   last_reviewed: '2026-08-30'
   note: 'LIST wave4. CeraVe brand roundup. Opus critic (91): all 17 slugs resolve,

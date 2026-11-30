@@ -13,10 +13,13 @@ tier_list:
   - cetaphil-moisturizing-cream
   - cosrx-oil-free-ultra-moisturizing-lotion-birch-sap
   - la-roche-posay-toleriane
+  - skin1004-centella-soothing-cream
   - la-roche-posay-lipikar-balm-ap-m
   title: Ceramide moisturizers by evidence
+tier_list_reviewed:
+- kravebeauty-great-barrier-relief
 type: list
-updated: '2026-08-14'
+updated: '2026-11-30'
 ---
 
 Moisturizing is one of the best-evidenced interventions in dermatology for dry, barrier-impaired, and eczema-prone skin: a Cochrane review of 77 randomized trials found moisturizer use reduced flares and spared topical corticosteroids, without reliable evidence that any one moisturizer beats another, the general case set out on [[moisturizing]]. Ceramides, the barrier lipids that eczema-prone skin is measurably short of, move barrier measurements like water loss when added to a cream, but the one randomized trial behind that finding showed no advantage over a matched base on eczema severity itself, detailed on [[ceramides]]. Three of the six moisturizers below clearly add ceramides; two rely on the same occlusive-and-humectant base without them, one adding [[niacinamide]] instead; and a sixth, a La Roche-Posay eczema balm, lists a single low-positioned ceramide in its US panel and none at all in the brand's own regional panel.
@@ -40,6 +43,10 @@ CeraVe also makes a lighter everyday version, [[cerave-daily-moisturizing-lotion
 ## A ceramide-and-niacinamide cream benchmarked against CeraVe
 
 [[la-roche-posay-toleriane|La Roche-Posay Toleriane Double Repair Face Moisturizer]] combines ceramide NP with niacinamide in a squalane-and-dimethicone base rather than CeraVe's petrolatum. Its category-level grade matches the two creams in the first group, a notable effect on solid evidence for moisturizing generally, drawing on the same Cochrane review. Its ceramide-and-niacinamide combination specifically grades a minimal effect on mixed evidence, the same grade CeraVe carries for its ceramides, and its own page names CeraVe Moisturizing Cream as the explicit comparator for that use without reporting a shown advantage over it. The same third-party trial, of a different maker's ceramide cream rather than this product, backs the ceramide-specific grade on both pages.
+
+## A gel-cream whose ceramides are the quiet half of the formula
+
+[[skin1004-centella-soothing-cream|SKIN1004 Madagascar Centella Soothing Cream]] is sold on centella, which this site grades `weak`, while the brand's own key-ingredient line also names Ceramide NP and cholesterol. That inverts the marketing: the ingredient it is named for has the thinner case and the ceramide-and-cholesterol pairing is the half with evidence behind it, per [[ceramides]]. It earns a place above the Lipikar balm on ceramide credential, since it declares a named ceramide rather than resting on niacinamide, and sits below the creams above it because no trial tests this product and its ceramide position is not disclosed.
 
 ## A richer balm for very dry, eczema-prone skin, with the most marginal ceramide credential
 

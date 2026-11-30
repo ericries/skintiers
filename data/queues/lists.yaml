@@ -1739,7 +1739,35 @@
     inci: list field populated at page creation by inci_lookup would make position
     claims testable, let a lint rule catch a page asserting alphabetical order over
     a list that is not, and is the precondition for the queued alphabetical-ordering
-    list. One real error has already been found by hand this way'
+    list. One real error has already been found by hand this way NEEDS THE USER''S
+    GO-AHEAD, and here is the cost, checked 2026-11-30 rather than guessed.
+
+
+    Why I did not just do it: adding an inci: field to every product page is a SCHEMA
+    decision, and CLAUDE.md says not to make those silently. The case in this row
+    is good and I am not disputing it; the call is yours.
+
+
+    The cost is higher than the row assumes. I checked whether incidecoder data is
+    already cached locally and it is NOT: 0 of the 628 source-cache entries are incidecoder
+    pages, despite inci_lookup.py calling source_cache.py put on each hit. So populating
+    the field means roughly 476 live incidecoder fetches, one per product page, not
+    a free pass over cached text. inci_lookup is one cheap HTTP call each and incidecoder
+    is server-side rendered, so this is feasible, but it is a batch job measured in
+    hundreds of requests and it will MISS for some products (two of seven missed in
+    an unrelated check today).
+
+
+    What I would suggest if you say yes: add the field as OPTIONAL so nothing breaks,
+    populate it only on pages that already cite an incidecoder URL (a bounded first
+    slice with a known hit rate), add the lint rule the row wants, and leave the rest
+    to be filled as pages are touched. That gets the alphabetical-order check working
+    on real data without a 476-request sweep.
+
+
+    Worth knowing separately: source_cache.py not storing incidecoder may itself be
+    a defect rather than a policy. The aggregator rule bars incidecoder as a FOOTNOTE
+    source, which is different from refusing to cache it for offline verification'
 - name: Make queue-reconcile match a page by slug across ALL types, not just the row's
     own type
   type: list
