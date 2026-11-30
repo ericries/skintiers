@@ -21274,3 +21274,22 @@ mentax-butenafine-1-cream:
     routes to [[butenafine]]. image_unresolvable set honestly, since no label artwork
     exists to attach. All three endpoints are primary FDA sources, so no cache entry
     is required.'
+meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358:
+  last_reviewed: '2026-11-30'
+  assurance: sonnet
+  note: 'Main-loop self-verification, no subagent (standing instruction). PubMed abstract
+    re-fetched and read in full 2026-11-30 rather than relying on an earlier read
+    in this session. All 19 quoted spans verified verbatim by normalised match against
+    the fetched text, 0 misses. The only numbers on the page beyond direct quotes
+    are r squared values computed here from the reported r (0.392 gives 0.1537, 0.241
+    gives 0.0581, matching the "about 15%" and "under 6%" on the page), and the footnote
+    labels them as computed rather than quoted. ABSENCE CHECKED AND STATED: the abstract
+    reports NO absolute thickness in millimetres, NO site-by-site ranking, and no
+    sex or age-group sample sizes, so the page asserts none and says explicitly that
+    it therefore neither confirms nor contradicts Ha 2005 on eyelid skin being thinnest.
+    That matters because the Ha page is the one readers reach for and a casual pairing
+    would imply corroboration that does not exist. Cross-sectional design flagged,
+    so its age findings are between-person rather than within-person. Single-centre
+    Shanghai sample stated as the generalisation limit. Only the abstract was accessed;
+    the PMCID is recorded so anyone extending the page knows a free full text exists.
+    pubmed.ncbi.nlm.nih.gov is primary, so no cache entry is required.'

@@ -12,7 +12,7 @@ name: 'Ha 2005: facial skin thickness at 15 sites, and the relative thickness in
 slug: ha-2005-facial-skin-thickness-relative-thickness-index-pmid-15861089
 status: published
 type: study
-updated: '2026-11-23'
+updated: '2026-11-30'
 ---
 
 The measurement study behind the claim that eyelid skin is the thinnest on the face. It supports the claim, and it is much smaller than the claim's popularity suggests.[^ha]
@@ -27,13 +27,14 @@ The measurement study behind the claim that eyelid skin is the thinnest on the f
 
 **Effect size, expressed as ratios rather than absolute thickness:** "the nasal tip skin thickness was 3.30 times thicker and the brow/forehead was 2.8 times thicker".[^ha] The paper's stated reason for working in ratios is that absolute values "have demonstrated variability among the different modalities", so numbers from different measurement methods cannot be compared directly.[^ha]
 
-**Generalizes to:** the ranking, cautiously. Three cadavers cannot establish a population distribution, and nothing here speaks to how thickness varies with age, sex or ethnicity. A larger in vivo study does exist, Meng 2022, which measured epidermal and dermal thickness by high-frequency ultrasound at eight facial sites including the eyelid in 118 healthy adults; its published abstract reports effects of gender, age and BMI and does NOT report which site is thinnest, so it neither confirms nor contradicts this ranking.[^meng]
+**Generalizes to:** the ranking, cautiously. Three cadavers cannot establish a population distribution, and nothing here speaks to how thickness varies with age, sex or ethnicity. A larger in vivo study does exist, [[meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358|Meng 2022]], which measured epidermal and dermal thickness by high-frequency ultrasound at eight facial sites including the eyelid in 118 healthy adults; its published abstract reports effects of gender, age and BMI and does NOT report which site is thinnest, so it neither confirms nor contradicts this ranking.[^meng]
 
 **Key limitation:** n = 3, and the tissue is post-mortem. Anyone citing `eyelid skin is the thinnest` as settled fact is resting a very common claim on a very small study.
 
 ## See Also
 
 - [[periorbital-wrinkles]], where the thinness claim is usually deployed
+- [[meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358]], the in vivo counterpart, which reports no site ranking and so does not corroborate the eyelid finding
 - [[sun-damage-photoaging]] for what actually drives change in this skin
 
 ## Sources

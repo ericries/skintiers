@@ -34,71 +34,68 @@
   priority: 5
   status: done
   discovered_from: video-harvest
-  source: 'Dr. Sam Ellis body-exfoliation video (transcript-verified): common condition;
-    urea/AHA/BHA body treatments'
+  source: 'Dr. Sam Ellis body-exfoliation video (transcript-verified): common condition; urea/AHA/BHA
+    body treatments'
 - name: Perioral dermatitis
   type: condition
   priority: 5
   status: done
   discovered_from: general-gap
-  source: Common condition absent from the site; distinct management (stop actives/steroids,
-    topical antibiotics) - high search interest
+  source: Common condition absent from the site; distinct management (stop actives/steroids, topical antibiotics)
+    - high search interest
 - name: Fungal acne (malassezia folliculitis)
   type: condition
   priority: 5
   status: done
   discovered_from: general-gap
-  source: Commonly confused with comedonal acne; different treatment (antifungals,
-    avoid oils/esters) - useful skeptical explainer
+  source: Commonly confused with comedonal acne; different treatment (antifungals, avoid oils/esters)
+    - useful skeptical explainer
 - name: PCOS polycystic ovary syndrome skin symptoms
   type: condition
   priority: 10
   status: done
   discovered_from: user-request
-  source: 'User request: PCOS skincare symptoms + how to address. Explain cystic/hormonal
-    acne vs comedonal clogged-pore acne and PROVEN ingredients for each; note hormonal
-    drivers and that systemic options are prescriber-managed. Sonnet draft + Opus
-    critic, primary sources.'
+  source: 'User request: PCOS skincare symptoms + how to address. Explain cystic/hormonal acne vs comedonal
+    clogged-pore acne and PROVEN ingredients for each; note hormonal drivers and that systemic options
+    are prescriber-managed. Sonnet draft + Opus critic, primary sources.'
 - name: 'atopic-dermatitis: add a graded topical tier_list'
   type: condition
   priority: 4
   status: done
   discovered_from: null
-  source: 'TOOLING/CONTENT: the atopic-dermatitis hub likely lacks a tier_list of
-    graded treatments; with colloidal-oatmeal, ceramides, tacrolimus/pimecrolimus,
-    crisaborole all now on the site, it could host a real evidence-graded tier list
-    and a concern->product feed (like keratosis-pilaris/perioral-dermatitis). Verify
-    current state at next condition cron.'
+  source: 'TOOLING/CONTENT: the atopic-dermatitis hub likely lacks a tier_list of graded treatments; with
+    colloidal-oatmeal, ceramides, tacrolimus/pimecrolimus, crisaborole all now on the site, it could host
+    a real evidence-graded tier list and a concern->product feed (like keratosis-pilaris/perioral-dermatitis).
+    Verify current state at next condition cron.'
 - name: Seborrheic dermatitis (and dandruff)
   type: condition
   priority: 5
   status: done
-  discovered_from: 'LIST cron gap: ketoconazole (built), ciclopirox, zinc pyrithione,
-    selenium sulfide all treat it but no condition hub exists to tie them together'
+  discovered_from: 'LIST cron gap: ketoconazole (built), ciclopirox, zinc pyrithione, selenium sulfide
+    all treat it but no condition hub exists to tie them together'
   source: https://pubmed.ncbi.nlm.nih.gov/25933684/
 - name: Malassezia folliculitis (fungal acne)
   type: condition
   priority: 4
   status: done
-  discovered_from: 'LIST cron gap: common Malassezia-driven condition, treated off-label
-    with ketoconazole/antifungals; distinct from acne'
+  discovered_from: 'LIST cron gap: common Malassezia-driven condition, treated off-label with ketoconazole/antifungals;
+    distinct from acne'
   source: https://pubmed.ncbi.nlm.nih.gov/
 - name: Psoriasis
   type: condition
   priority: 4
   status: done
   discovered_from: coal-tar
-  source: Major chronic inflammatory skin condition referenced by coal tar + many
-    treatments; genuine hub gap (no psoriasis page); would host a treatments tier_list
-    (topical steroids, vitamin D analogs, coal tar, biologics as context)
+  source: Major chronic inflammatory skin condition referenced by coal tar + many treatments; genuine
+    hub gap (no psoriasis page); would host a treatments tier_list (topical steroids, vitamin D analogs,
+    coal tar, biologics as context)
 - name: Contact dermatitis (allergic and irritant)
   type: condition
   priority: 5
   status: done
   discovered_from: atopic-dermatitis
-  source: Common eczematous condition distinct from atopic dermatitis (external trigger);
-    real treatment framework (avoidance + topical corticosteroids + emollients); refills
-    empty condition queue
+  source: Common eczematous condition distinct from atopic dermatitis (external trigger); real treatment
+    framework (avoidance + topical corticosteroids + emollients); refills empty condition queue
 - name: Body acne (back & chest)
   type: condition
   priority: 5
@@ -153,16 +150,15 @@
   status: done
   discovered_from: propylene-glycol
   source: https://pubmed.ncbi.nlm.nih.gov/8312142/
-- name: Vitiligo - autoimmune depigmentation; Opzelura (ruxolitinib) is FDA-approved
-    for it; needs a hub
+- name: Vitiligo - autoimmune depigmentation; Opzelura (ruxolitinib) is FDA-approved for it; needs a hub
   type: condition
   priority: 5
   status: done
   discovered_from: null
   source: null
-- name: Dandruff - the everyday mild-scalp form the site currently folds into seborrheic-dermatitis;
-    MG217 tar shampoo + Neutrogena T/Gel + Nizoral all treat it; decide whether it
-    warrants its own hub or a seb-derm redirect
+- name: Dandruff - the everyday mild-scalp form the site currently folds into seborrheic-dermatitis; MG217
+    tar shampoo + Neutrogena T/Gel + Nizoral all treat it; decide whether it warrants its own hub or a
+    seb-derm redirect
   type: condition
   priority: 5
   status: done
@@ -174,9 +170,9 @@
   status: done
   discovered_from: null
   source: 'discover_hubs: 2 mentions across the video archive; no condition hub yet'
-- name: Melasma in pregnancy (chloasma / mask of pregnancy) - hormone-driven facial
-    hyperpigmentation where the first-line brighteners (hydroquinone, retinoids) are
-    pregnancy-contraindicated, leaving azelaic acid + strict photoprotection
+- name: Melasma in pregnancy (chloasma / mask of pregnancy) - hormone-driven facial hyperpigmentation
+    where the first-line brighteners (hydroquinone, retinoids) are pregnancy-contraindicated, leaving
+    azelaic acid + strict photoprotection
   type: condition
   priority: 5
   status: done
@@ -199,8 +195,8 @@
   priority: 5
   status: done
   discovered_from: sunscreen-uv-filters
-  source: sunscreen-uv-filters prevention coverage + ABCDE recognition; grounded gap
-    (no skin-cancer hub despite heavy sunscreen coverage)
+  source: sunscreen-uv-filters prevention coverage + ABCDE recognition; grounded gap (no skin-cancer hub
+    despite heavy sunscreen coverage)
 - name: Basal cell carcinoma
   type: condition
   priority: 5
@@ -231,40 +227,37 @@
   status: done
   discovered_from: mens-skincare-routine
   source: shaving section of mens-skincare-routine goal hub
-- name: Actinic keratosis, rough scaly precancerous sun-damage growth that can progress
-    to squamous cell carcinoma (NCI Skin Cancer Treatment PDQ); physician-managed
-    hub, prevention link-out to sunscreen
+- name: Actinic keratosis, rough scaly precancerous sun-damage growth that can progress to squamous cell
+    carcinoma (NCI Skin Cancer Treatment PDQ); physician-managed hub, prevention link-out to sunscreen
   type: condition
   priority: 5
   status: done
   discovered_from: null
   source: https://www.cancer.gov/types/skin/patient/skin-treatment-pdq
-- name: Chronic hand eczema (CHE), common occupational skin condition distinct from
-    atopic dermatitis; ~10% global prevalence, higher in women; newer treatments delgocitinib
-    (topical JAK) and alitretinoin (oral) (Gupta 2025 NMA PMID 41277505)
+- name: Chronic hand eczema (CHE), common occupational skin condition distinct from atopic dermatitis;
+    ~10% global prevalence, higher in women; newer treatments delgocitinib (topical JAK) and alitretinoin
+    (oral) (Gupta 2025 NMA PMID 41277505)
   type: condition
   priority: 5
   status: done
   discovered_from: null
   source: https://pubmed.ncbi.nlm.nih.gov/41277505/
-- name: 'Prurigo nodularis (chronic intensely itchy papulonodular skin disease; dupilumab
-    is the first FDA-approved therapy; frequent atopic comorbidity; source: Kim 2026
-    Am J Clin Dermatol PMID 41219577)'
+- name: 'Prurigo nodularis (chronic intensely itchy papulonodular skin disease; dupilumab is the first
+    FDA-approved therapy; frequent atopic comorbidity; source: Kim 2026 Am J Clin Dermatol PMID 41219577)'
   type: condition
   priority: 5
   status: done
   discovered_from: null
   source: null
-- name: 'Ingrown hairs (hairs curling back into the skin; overlaps with but distinct
-    from pseudofolliculitis barbae; source: PFB treatment reviews)'
+- name: 'Ingrown hairs (hairs curling back into the skin; overlaps with but distinct from pseudofolliculitis
+    barbae; source: PFB treatment reviews)'
   type: condition
   priority: 5
   status: done
   discovered_from: null
   source: null
-- name: Basal cell carcinoma (most common skin cancer; nonmelanoma; NCI Skin Cancer
-    Treatment PDQ) - physician-managed hub, sibling to squamous-cell-carcinoma, prevention
-    link-out to sunscreen
+- name: Basal cell carcinoma (most common skin cancer; nonmelanoma; NCI Skin Cancer Treatment PDQ) - physician-managed
+    hub, sibling to squamous-cell-carcinoma, prevention link-out to sunscreen
   type: condition
   priority: 5
   status: done
@@ -275,405 +268,366 @@
   priority: 5
   status: done
   discovered_from: griseofulvin
-  source: Griseofulvin + terbinafine ingredient pages both treat tinea capitis; no
-    scalp-ringworm condition hub exists yet
+  source: Griseofulvin + terbinafine ingredient pages both treat tinea capitis; no scalp-ringworm condition
+    hub exists yet
 - name: Phytophotodermatitis (lime/margarita burn)
   type: condition
   priority: 5
   status: done
   discovered_from: body-acne
-  source: Dr. Sam Ellis video JWgs2fHYyz8; furanocoumarins plus UV, leaves long-lasting
-    dark marks in melanin-rich skin
+  source: Dr. Sam Ellis video JWgs2fHYyz8; furanocoumarins plus UV, leaves long-lasting dark marks in
+    melanin-rich skin
 - name: Hair loss (androgenetic alopecia) treatments by evidence
   type: condition
   priority: 5
   status: done
   discovered_from: best-gentle-cleansers-sensitive-skin
-  source: 'SCOPE QUESTION for the user: the site has ZERO hair-loss coverage (no hair-loss,
-    alopecia, minoxidil or finasteride page), yet it already covers scalp conditions
-    and rostered derms post about it regularly. A Chris Tomassian TikTok rating hair-loss
-    treatments had nowhere to attach. Queued as a proposal, not a commitment to expand
-    scope.'
+  source: 'SCOPE QUESTION for the user: the site has ZERO hair-loss coverage (no hair-loss, alopecia,
+    minoxidil or finasteride page), yet it already covers scalp conditions and rostered derms post about
+    it regularly. A Chris Tomassian TikTok rating hair-loss treatments had nowhere to attach. Queued as
+    a proposal, not a commitment to expand scope.'
 - name: Giant hogweed (Heracleum mantegazzianum) skin burns
   type: condition
   priority: 5
   status: done
   discovered_from: phytophotodermatitis
-  source: Named in Life 2024 PMID 39202761 as a leading phototoxic plant; a public-health-relevant
-    sub-case with no page
+  source: Named in Life 2024 PMID 39202761 as a leading phototoxic plant; a public-health-relevant sub-case
+    with no page
 - name: 'Skin cancer basics: what a dermatologist checks for'
   type: condition
   priority: 5
   status: done
   discovered_from: fluorouracil-topical
-  source: This drug is approved for superficial basal cell carcinoma and the site
-    has no skin-cancer hub; actinic-keratosis exists but BCC has nowhere to live
+  source: This drug is approved for superficial basal cell carcinoma and the site has no skin-cancer hub;
+    actinic-keratosis exists but BCC has nowhere to live
 - name: Microneedling (at-home and in-office)
   type: condition
   priority: 5
   status: done
   discovered_from: acne
-  source: 'A Dr. Ife Rodney TikTok on microneedling had nowhere to attach; the site
-    covers acne-scars and skin-firmness-elasticity but has no microneedling page.
-    SCOPE NOTE: this is a procedure, which the site has historically deferred'
+  source: 'A Dr. Ife Rodney TikTok on microneedling had nowhere to attach; the site covers acne-scars
+    and skin-firmness-elasticity but has no microneedling page. SCOPE NOTE: this is a procedure, which
+    the site has historically deferred'
 - name: Wild parsnip (Pastinaca sativa) burns
   type: condition
   priority: 5
   status: done
   discovered_from: giant-hogweed-burns
-  source: Named alongside hogweed in Life 2024 PMID 39202761 as a leading phototoxic
-    plant; common in North American roadsides. Check for duplication against phytophotodermatitis
-    before drafting, as hogweed was checked
+  source: Named alongside hogweed in Life 2024 PMID 39202761 as a leading phototoxic plant; common in
+    North American roadsides. Check for duplication against phytophotodermatitis before drafting, as hogweed
+    was checked
 - name: Eczema herpeticum
   type: condition
   priority: 5
   status: done
   discovered_from: delgocitinib
-  source: 'Named in the Anzupgo SPL warning: ''Eczema herpeticum was observed in a
-    subject treated topically with ANZUPGO'' (DailyMed setid a59bf36e-6f04-4b47-b385-8040c95f040c);
-    no hub exists'
+  source: 'Named in the Anzupgo SPL warning: ''Eczema herpeticum was observed in a subject treated topically
+    with ANZUPGO'' (DailyMed setid a59bf36e-6f04-4b47-b385-8040c95f040c); no hub exists'
 - name: Keratinocyte carcinoma (umbrella term for BCC and SCC)
   type: condition
   priority: 5
   status: done
   discovered_from: skin-cancer-screening
-  source: The term the NCI PDQ uses throughout for BCC+SCC combined (5.4M cases in
-    2012); the site has separate basal-cell-carcinoma and squamous-cell-carcinoma
-    pages but no page explaining the umbrella term readers will meet in the literature
+  source: The term the NCI PDQ uses throughout for BCC+SCC combined (5.4M cases in 2012); the site has
+    separate basal-cell-carcinoma and squamous-cell-carcinoma pages but no page explaining the umbrella
+    term readers will meet in the literature
 - name: Ringworm (tinea corporis)
   type: condition
   priority: 5
   status: done
   discovered_from: clotrimazole
-  source: The actual labelled indication of clotrimazole 1% ('cures most ringworm',
-    Bayer SPL b584e17f). The site has athletes-foot and fungal-acne hubs but no page
-    for body ringworm, so the ingredient page has no condition hub to route to
+  source: The actual labelled indication of clotrimazole 1% ('cures most ringworm', Bayer SPL b584e17f).
+    The site has athletes-foot and fungal-acne hubs but no page for body ringworm, so the ingredient page
+    has no condition hub to route to
 - name: Molluscum contagiosum
   type: condition
   priority: 5
   status: done
   discovered_from: eczema-herpeticum
-  source: 'A co-occurring viral skin infection in the cited case (PMID 42647319: the
-    child ''had a recent AD flare, molluscum contagiosum''), and PMID 42802835 reports
-    eczema molluscatum, its eczema-spread analogue, in an AD patient on upadacitinib.
-    No page exists'
+  source: 'A co-occurring viral skin infection in the cited case (PMID 42647319: the child ''had a recent
+    AD flare, molluscum contagiosum''), and PMID 42802835 reports eczema molluscatum, its eczema-spread
+    analogue, in an AD patient on upadacitinib. No page exists'
 - name: Atrophic acne scar subtypes (ice pick, boxcar, rolling)
   type: condition
   priority: 5
   status: done
   discovered_from: fractional-co2-laser-resurfacing
-  source: 'Every source behind the procedure pages conditions its advice on scar TYPE:
-    PMID 42429955 says selection ''should consider scar type, Fitzpatrick skin phototype,
-    downtime, pain, adverse-effect risk, and patient preference'', and subcision applies
-    only to tethered rolling scars. The site has acne-scars as a hub but no page distinguishing
-    the three atrophic subtypes, which is the first question a reader actually needs
-    answered before any of microneedling, subcision, PRP or fractional-co2-laser-resurfacing
+  source: 'Every source behind the procedure pages conditions its advice on scar TYPE: PMID 42429955 says
+    selection ''should consider scar type, Fitzpatrick skin phototype, downtime, pain, adverse-effect
+    risk, and patient preference'', and subcision applies only to tethered rolling scars. The site has
+    acne-scars as a hub but no page distinguishing the three atrophic subtypes, which is the first question
+    a reader actually needs answered before any of microneedling, subcision, PRP or fractional-co2-laser-resurfacing
     applies to them.'
 - name: Tinea corporis (ringworm of the body)
   type: condition
   priority: 5
   status: done
   discovered_from: tolnaftate
-  source: 'Named as a distinct indication on BOTH OTC antifungal labels the site now
-    carries: the Tinactin label covers ''ringworm (tinea corporis)'' and the Bayer
-    clotrimazole label says it ''cures most ringworm''. The site has athletes-foot
-    (tinea pedis) as a condition hub but nothing for body ringworm, even though it
-    is the indication both labels lead with. Note the evidence asymmetry worth building
-    the page on: Crawford 2007 covers the FOOT only, so the body-ringworm indication
-    rests on the monograph rather than on that pooled trial evidence.'
+  source: 'Named as a distinct indication on BOTH OTC antifungal labels the site now carries: the Tinactin
+    label covers ''ringworm (tinea corporis)'' and the Bayer clotrimazole label says it ''cures most ringworm''.
+    The site has athletes-foot (tinea pedis) as a condition hub but nothing for body ringworm, even though
+    it is the indication both labels lead with. Note the evidence asymmetry worth building the page on:
+    Crawford 2007 covers the FOOT only, so the body-ringworm indication rests on the monograph rather
+    than on that pooled trial evidence.'
 - name: Blue light and eye safety in home skincare devices
   type: condition
   priority: 5
   status: done
   discovered_from: neutrogena-light-therapy-acne-mask-plus
-  source: 'Grounded in a gap the Neutrogena page had to leave open. Its K180847 summary
-    cites consensus standards including a collateral standard for non-laser light
-    sources and one for the home healthcare environment, and the reVive K223482 summary
-    separately claims its optics ''limit light scattering and exposure to the eyes''
-    and that it ''has gone through all the clinical testing for eye safety''. Two
-    cleared home LED devices both treat ocular exposure as the safety question, and
-    the site has no page on it. STRICT SOURCING REQUIRED: build only from FDA clearance
-    documents and standards bodies. Do NOT assert or repeat the widely-reported Neutrogena
-    eye-safety withdrawal, which could not be confirmed in openFDA recall, enforcement
-    or registration data on 2026-10-16.'
-  note: 'CORRECTION 2026-11-03: the two eye-safety quotes attributed above to the
-    reVive K223482 510(k) summary are NOT in that document. Read in full on 2026-11-03,
-    its 13,526 characters contain zero occurrences of eye, ocular, goggle, scatter,
-    photobio, 62471 or 60601, and its Testing section covers software validation only.
-    They are brand marketing copy misattributed to an FDA filing. Do not reuse them
-    as a filing quote. Superseded by data/goals/blue-light-eye-safety-home-devices.md.'
+  source: 'Grounded in a gap the Neutrogena page had to leave open. Its K180847 summary cites consensus
+    standards including a collateral standard for non-laser light sources and one for the home healthcare
+    environment, and the reVive K223482 summary separately claims its optics ''limit light scattering
+    and exposure to the eyes'' and that it ''has gone through all the clinical testing for eye safety''.
+    Two cleared home LED devices both treat ocular exposure as the safety question, and the site has no
+    page on it. STRICT SOURCING REQUIRED: build only from FDA clearance documents and standards bodies.
+    Do NOT assert or repeat the widely-reported Neutrogena eye-safety withdrawal, which could not be confirmed
+    in openFDA recall, enforcement or registration data on 2026-10-16.'
+  note: 'CORRECTION 2026-11-03: the two eye-safety quotes attributed above to the reVive K223482 510(k)
+    summary are NOT in that document. Read in full on 2026-11-03, its 13,526 characters contain zero occurrences
+    of eye, ocular, goggle, scatter, photobio, 62471 or 60601, and its Testing section covers software
+    validation only. They are brand marketing copy misattributed to an FDA filing. Do not reuse them as
+    a filing quote. Superseded by data/goals/blue-light-eye-safety-home-devices.md.'
 - name: 'Sensitive skin: what the label means and what it does not'
   type: condition
   priority: 5
   status: done
   discovered_from: wang-2025-encorelane-sensitive-skin
-  source: 'The site has a sensitive-skin page, but this study surfaces a definitional
-    problem worth its own treatment: subjects were ''sensitive-skin subjects'' by
-    self-identification, and the in vitro arm models sensitivity by irritating a 3D
-    epidermal culture with sodium lauryl sulfate. Those are two very different constructs,
-    and cosmetic trials routinely slide between them. A page on how sensitive skin
-    is actually defined and measured (self-report, lactic acid sting test, SLS provocation,
-    capsaicin) would let every future sensitive-skin claim on the site be read against
-    a real definition. Check whether this belongs as a section on the existing sensitive-skin
-    page before creating a separate hub.'
+  source: 'The site has a sensitive-skin page, but this study surfaces a definitional problem worth its
+    own treatment: subjects were ''sensitive-skin subjects'' by self-identification, and the in vitro
+    arm models sensitivity by irritating a 3D epidermal culture with sodium lauryl sulfate. Those are
+    two very different constructs, and cosmetic trials routinely slide between them. A page on how sensitive
+    skin is actually defined and measured (self-report, lactic acid sting test, SLS provocation, capsaicin)
+    would let every future sensitive-skin claim on the site be read against a real definition. Check whether
+    this belongs as a section on the existing sensitive-skin page before creating a separate hub.'
 - name: Moccasin-type tinea pedis (sole and sides of the foot)
   type: condition
   priority: 5
   status: done
   discovered_from: butenafine
-  source: 'Grounded in a gap the butenafine label itself names: it claims to cure
-    athlete''s foot BETWEEN THE TOES and then states ''Effectiveness on the bottom
-    or sides of foot is unknown.'' The site has an athletes-foot hub but nothing distinguishing
-    interdigital from moccasin-type distribution, even though the OTC labels treat
-    them differently and at least one explicitly declines to claim the sole. That
-    distinction decides whether an OTC cream is even the right purchase. Crawford
-    2007 covers the foot broadly; check whether it or a newer review reports outcomes
-    by distribution before grading.'
+  source: 'Grounded in a gap the butenafine label itself names: it claims to cure athlete''s foot BETWEEN
+    THE TOES and then states ''Effectiveness on the bottom or sides of foot is unknown.'' The site has
+    an athletes-foot hub but nothing distinguishing interdigital from moccasin-type distribution, even
+    though the OTC labels treat them differently and at least one explicitly declines to claim the sole.
+    That distinction decides whether an OTC cream is even the right purchase. Crawford 2007 covers the
+    foot broadly; check whether it or a newer review reports outcomes by distribution before grading.'
 - name: Tinea cruris (jock itch)
   type: condition
   priority: 5
   status: done
   discovered_from: tinea-corporis-ringworm
-  source: 'The third body-site tinea named alongside corporis and pedis in PMID 41118183,
-    which groups them as the ones that ''generally respond to inexpensive topical
-    antifungal agents''. The site now has athletes-foot (pedis), tinea-capitis and
-    tinea-corporis-ringworm, leaving cruris as the obvious gap. THREE OTC labels already
-    transcribed on this site carry an explicit jock-itch indication with their own
-    dosing: butenafine (once daily, 2 weeks), plus the Lotrimin and Tinactin jock-itch
-    SPLs which are SEPARATE setids from the ones already cited. Pull those SPLs rather
-    than assuming the body-ringworm directions transfer.'
+  source: 'The third body-site tinea named alongside corporis and pedis in PMID 41118183, which groups
+    them as the ones that ''generally respond to inexpensive topical antifungal agents''. The site now
+    has athletes-foot (pedis), tinea-capitis and tinea-corporis-ringworm, leaving cruris as the obvious
+    gap. THREE OTC labels already transcribed on this site carry an explicit jock-itch indication with
+    their own dosing: butenafine (once daily, 2 weeks), plus the Lotrimin and Tinactin jock-itch SPLs
+    which are SEPARATE setids from the ones already cited. Pull those SPLs rather than assuming the body-ringworm
+    directions transfer.'
 - name: Actinic cheilitis (sun damage on the lip)
   type: condition
   priority: 5
   status: done
   discovered_from: lip-care
-  source: 'Grounded in PMID 35242781, already transcribed on lip-care: ''a precursor
-    of malignancy or even an in situ squamous cell carcinoma (SCC) of the lip, located
-    most frequently on the lower lip'', malignant transformation ''ranges from 10
-    to 30%'', and lip SCC called ''one of the deadliest non-melanoma skin cancers''.
-    The site has actinic-keratosis for ordinary skin and keratinocyte-carcinoma for
-    the cancers, but nothing for the lip precursor, which is the single highest-stakes
-    thing on the lip-care page and currently only gets a paragraph there. The review
-    also notes ''Optimal treatment has not been established yet'', so the page must
-    NOT imply a settled treatment hierarchy.'
+  source: 'Grounded in PMID 35242781, already transcribed on lip-care: ''a precursor of malignancy or
+    even an in situ squamous cell carcinoma (SCC) of the lip, located most frequently on the lower lip'',
+    malignant transformation ''ranges from 10 to 30%'', and lip SCC called ''one of the deadliest non-melanoma
+    skin cancers''. The site has actinic-keratosis for ordinary skin and keratinocyte-carcinoma for the
+    cancers, but nothing for the lip precursor, which is the single highest-stakes thing on the lip-care
+    page and currently only gets a paragraph there. The review also notes ''Optimal treatment has not
+    been established yet'', so the page must NOT imply a settled treatment hierarchy.'
 - name: Rolling acne scars (tethered scars treated by subcision)
   type: condition
   priority: 5
   status: done
   discovered_from: acne-scar-procedures-by-evidence
-  source: The new list had to note that the ECCA and Goodman and Baron severity scales
-    do not isolate tethered rolling scars, which is exactly why subcision's rank cannot
-    be read off a severity ranking. acne-scars covers all three post-acne categories
-    at once; the rolling subtype is the one with a specific mechanism (fibrous tethers)
-    and a specific procedure. Only build it if the subtype genuinely has its own evidence;
-    otherwise strengthen the section on acne-scars instead.
+  source: The new list had to note that the ECCA and Goodman and Baron severity scales do not isolate
+    tethered rolling scars, which is exactly why subcision's rank cannot be read off a severity ranking.
+    acne-scars covers all three post-acne categories at once; the rolling subtype is the one with a specific
+    mechanism (fibrous tethers) and a specific procedure. Only build it if the subtype genuinely has its
+    own evidence; otherwise strengthen the section on acne-scars instead.
 - name: Androgenetic alopecia (pattern hair loss)
   type: condition
   priority: 5
   status: done
   discovered_from: foreo-faq-led-masks
-  source: 'Surfaced because FAQ 302 (K242747) is cleared specifically ''to promote
-    hair growth in males with androgenetic alopecia'' and the site has no hub for
-    it, so the FOREO page cannot route readers anywhere. Note the site also lacks
-    a minoxidil page (checked 2026-10-18), and several rostered dermatology creators
-    have hair-loss videos that currently have nowhere to attach. If hair is in scope
-    this is the entry point; if it is not, resolve this entry with that decision recorded
-    so it stops resurfacing. NOT created as a separate page. The site already has
-    data/conditions/hair-loss-thinning.md (updated 2026-08-30), which covers pattern
-    loss, minoxidil 5% vs 2%, telogen effluvium, ketoconazole as an adjunct and PCOS,
-    and which already draws a scope line placing prescription systemics (finasteride,
-    spironolactone) and procedures outside this site''s scope. I drafted androgenetic-alopecia.md
-    before finding that hub via foreo-faq-302''s See Also, then removed it unshipped
-    rather than publish a duplicate whose oral-drug spine also crossed that existing
-    scope line. Folded the genuinely new, in-scope material into the existing hub
-    instead: the microneedling systematic review as an adjunct-only case with its
-    low-quality and conflicted-authorship caveats, the fact that the best comparative
-    drug analysis ranks orals above the one OTC option, that it is male-only, and
-    that no light or laser device appears in it so nothing ranks the site''s hair
-    devices against minoxidil.'
+  source: 'Surfaced because FAQ 302 (K242747) is cleared specifically ''to promote hair growth in males
+    with androgenetic alopecia'' and the site has no hub for it, so the FOREO page cannot route readers
+    anywhere. Note the site also lacks a minoxidil page (checked 2026-10-18), and several rostered dermatology
+    creators have hair-loss videos that currently have nowhere to attach. If hair is in scope this is
+    the entry point; if it is not, resolve this entry with that decision recorded so it stops resurfacing.
+    NOT created as a separate page. The site already has data/conditions/hair-loss-thinning.md (updated
+    2026-08-30), which covers pattern loss, minoxidil 5% vs 2%, telogen effluvium, ketoconazole as an
+    adjunct and PCOS, and which already draws a scope line placing prescription systemics (finasteride,
+    spironolactone) and procedures outside this site''s scope. I drafted androgenetic-alopecia.md before
+    finding that hub via foreo-faq-302''s See Also, then removed it unshipped rather than publish a duplicate
+    whose oral-drug spine also crossed that existing scope line. Folded the genuinely new, in-scope material
+    into the existing hub instead: the microneedling systematic review as an adjunct-only case with its
+    low-quality and conflicted-authorship caveats, the fact that the best comparative drug analysis ranks
+    orals above the one OTC option, that it is male-only, and that no light or laser device appears in
+    it so nothing ranks the site''s hair devices against minoxidil.'
 - name: 'Athlete''s foot: strengthen the interdigital versus moccasin-pattern distinction'
   type: condition
   priority: 5
   status: done
   discovered_from: lotrimin-ultra-athletes-foot-cream
-  source: 'MAINTENANCE, not a new hub: do NOT create a separate moccasin-tinea page,
-    strengthen the existing athletes-foot page. Grounded in a label admission: Lotrimin
-    Ultra claims to cure most athlete''s foot BETWEEN THE TOES and states that ''Effectiveness
-    on the bottom or sides of foot is unknown''. So the pattern on the sole and sides
-    is both common and outside what at least one FDA-approved product claims. The
-    athletes-foot page should say which products are labelled for which pattern, since
-    that determines whether a purchase can work at all. Check the other antifungal
-    labels for the same sentence before generalising. NOTE 2026-10-19: a second label
-    finding for the same section. The clotrimazole SKU branded Lotrimin AF (NDC 11523-6549)
-    claims ONLY ringworm in its Uses section, so a shopper reaching for an AF-branded
-    tube may buy a product that makes no athlete''s foot claim at all. Alongside Lotrimin
-    Ultra''s admission that effectiveness on the bottom or sides of the foot is unknown,
-    athletes-foot now has two sourced reasons to tell readers to read the Uses section
-    rather than the brand name. Done, with one correction to the premise: the queue
-    framed it as a TWO-pattern distinction, and the 2023 Drugs in Context review (PMID
-    37415917) says ''Three main clinical forms of tinea pedis are recognized: interdigital,
-    hyperkeratotic (moccasin-type) and vesiculobullous (inflammatory)''. The vesiculobullous
-    form is now named and flagged as the one the OTC labels do not address at all.
-    The hub already covered the locations well in lay terms but the words moccasin
-    and interdigital appeared ZERO times, which was the real discovery gap; added
-    as prose plus frontmatter aliases so clinical searches resolve. Also linked the
-    two product pages carrying the label split (lamisil-at vs lotrimin-ultra), which
-    the hub referenced only at active-ingredient level, and added the review''s ''The
-    accuracy of clinical diagnosis of tinea pedis is low'' to the diagnosis section.'
+  source: 'MAINTENANCE, not a new hub: do NOT create a separate moccasin-tinea page, strengthen the existing
+    athletes-foot page. Grounded in a label admission: Lotrimin Ultra claims to cure most athlete''s foot
+    BETWEEN THE TOES and states that ''Effectiveness on the bottom or sides of foot is unknown''. So the
+    pattern on the sole and sides is both common and outside what at least one FDA-approved product claims.
+    The athletes-foot page should say which products are labelled for which pattern, since that determines
+    whether a purchase can work at all. Check the other antifungal labels for the same sentence before
+    generalising. NOTE 2026-10-19: a second label finding for the same section. The clotrimazole SKU branded
+    Lotrimin AF (NDC 11523-6549) claims ONLY ringworm in its Uses section, so a shopper reaching for an
+    AF-branded tube may buy a product that makes no athlete''s foot claim at all. Alongside Lotrimin Ultra''s
+    admission that effectiveness on the bottom or sides of the foot is unknown, athletes-foot now has
+    two sourced reasons to tell readers to read the Uses section rather than the brand name. Done, with
+    one correction to the premise: the queue framed it as a TWO-pattern distinction, and the 2023 Drugs
+    in Context review (PMID 37415917) says ''Three main clinical forms of tinea pedis are recognized:
+    interdigital, hyperkeratotic (moccasin-type) and vesiculobullous (inflammatory)''. The vesiculobullous
+    form is now named and flagged as the one the OTC labels do not address at all. The hub already covered
+    the locations well in lay terms but the words moccasin and interdigital appeared ZERO times, which
+    was the real discovery gap; added as prose plus frontmatter aliases so clinical searches resolve.
+    Also linked the two product pages carrying the label split (lamisil-at vs lotrimin-ultra), which the
+    hub referenced only at active-ingredient level, and added the review''s ''The accuracy of clinical
+    diagnosis of tinea pedis is low'' to the diagnosis section.'
 - name: Actinic cheilitis
   type: condition
   priority: 5
   status: done
   discovered_from: jack-black-intense-therapy-lip-balm-spf-25
-  source: The condition that motivates buying an SPF lip balm at all, and the site
-    has only lip-care. Chronic UV exposure heads its risk factors, and the new Jack
-    Black page had to state that the product's label makes NO skin-cancer or long-term-damage
-    claim, which leaves a reader with nowhere to learn what the actual risk is. It
-    is a premalignant lesion, so source it from a primary (PubMed or an NCI PDQ page)
-    and keep the see-a-clinician routing prominent; the lip-care page already flags
-    chronic UV as the leading risk factor. ALREADY EXISTS as data/conditions/actinic-cheilitis.md,
-    'Actinic Cheilitis (sun damage on the lip)'. Resolved as a duplicate on 2026-10-27.
-    It is already linked from lip-care, jack-black-intense-therapy-lip-balm-spf-25
-    and trader-joes-sunscreen-lip-balm. Nothing to build. Queue items generated without
-    a sk find duplicate check keep proposing pages that exist; check with sk find
+  source: The condition that motivates buying an SPF lip balm at all, and the site has only lip-care.
+    Chronic UV exposure heads its risk factors, and the new Jack Black page had to state that the product's
+    label makes NO skin-cancer or long-term-damage claim, which leaves a reader with nowhere to learn
+    what the actual risk is. It is a premalignant lesion, so source it from a primary (PubMed or an NCI
+    PDQ page) and keep the see-a-clinician routing prominent; the lip-care page already flags chronic
+    UV as the leading risk factor. ALREADY EXISTS as data/conditions/actinic-cheilitis.md, 'Actinic Cheilitis
+    (sun damage on the lip)'. Resolved as a duplicate on 2026-10-27. It is already linked from lip-care,
+    jack-black-intense-therapy-lip-balm-spf-25 and trader-joes-sunscreen-lip-balm. Nothing to build. Queue
+    items generated without a sk find duplicate check keep proposing pages that exist; check with sk find
     before queueing a hub.
 - name: Dermatophytoma
   type: condition
   priority: 5
   status: done
   discovered_from: efinaconazole
-  source: Named as an EXCLUSION criterion in both efinaconazole phase 3 trials on
-    the DailyMed label read 2026-10-21 ('without dermatophytomas or lunula (matrix)
-    involvement'), and the site has no page for it. It matters because it is one of
-    the two features that put a nail outside the population where the 17.8% complete-cure
-    figure applies, so a reader with a dermatophytoma is reading the wrong number.
-    Confirm the clinical definition from a primary dermatology source before drafting;
-    keep it tight and route treatment to onychomycosis.
+  source: Named as an EXCLUSION criterion in both efinaconazole phase 3 trials on the DailyMed label read
+    2026-10-21 ('without dermatophytomas or lunula (matrix) involvement'), and the site has no page for
+    it. It matters because it is one of the two features that put a nail outside the population where
+    the 17.8% complete-cure figure applies, so a reader with a dermatophytoma is reading the wrong number.
+    Confirm the clinical definition from a primary dermatology source before drafting; keep it tight and
+    route treatment to onychomycosis.
 - name: Xerosis (dry, scaly skin) as a clinical term
   type: condition
   priority: 5
   status: done
   discovered_from: keratolytics-compared
-  source: 'The actual endpoint of every head-to-head keratolytic trial on keratolytics-compared,
-    and the term the FDA-approved ammonium lactate indication uses, yet the site has
-    only dry-skin as a lay-term page. CHECK FIRST whether dry-skin already covers
-    the clinical term adequately and resolve this item if it does, because a second
-    dry-skin page would be the sixth near-duplicate pair here. If it does not, the
-    useful content is narrow: what xerosis means clinically, that trials grade its
-    SEVERITY on scales the abstracts rarely explain, and that foot and body xerosis
-    is where the keratolytic evidence actually lives rather than the face.'
+  source: 'The actual endpoint of every head-to-head keratolytic trial on keratolytics-compared, and the
+    term the FDA-approved ammonium lactate indication uses, yet the site has only dry-skin as a lay-term
+    page. CHECK FIRST whether dry-skin already covers the clinical term adequately and resolve this item
+    if it does, because a second dry-skin page would be the sixth near-duplicate pair here. If it does
+    not, the useful content is narrow: what xerosis means clinically, that trials grade its SEVERITY on
+    scales the abstracts rarely explain, and that foot and body xerosis is where the keratolytic evidence
+    actually lives rather than the face.'
 - name: Calluses and corns
   type: condition
   priority: 5
   status: done
   discovered_from: null
-  source: smoothing-skin-texture names calluses and corns as a common cause of thickened
-    skin with no page on this site
+  source: smoothing-skin-texture names calluses and corns as a common cause of thickened skin with no
+    page on this site
 - name: Warts (verruca)
   type: condition
   priority: 5
   status: done
   discovered_from: null
-  source: smoothing-skin-texture names warts as a common cause of thickened skin with
-    no page on this site
+  source: smoothing-skin-texture names warts as a common cause of thickened skin with no page on this
+    site
 - name: Seborrhoeic keratosis
   type: condition
   priority: 5
   status: done
   discovered_from: null
-  source: smoothing-skin-texture names seborrhoeic keratoses as a common cause of
-    thickened skin with no page on this site
+  source: smoothing-skin-texture names seborrhoeic keratoses as a common cause of thickened skin with
+    no page on this site
 - name: Sebaceous filaments vs blackheads section for the blackheads hub
   type: condition
   priority: 5
   status: done
   discovered_from: null
-  source: mis-typed as an ingredient in the ingredient queue; it is a disambiguation
-    section for the blackheads hub, not an ingredient. Normal grey nose dots that
-    pore strips remove and that return, a common source of over-treatment
+  source: mis-typed as an ingredient in the ingredient queue; it is a disambiguation section for the blackheads
+    hub, not an ingredient. Normal grey nose dots that pore strips remove and that return, a common source
+    of over-treatment
 - name: Common warts (verruca vulgaris)
   type: condition
   priority: 5
   status: done
   discovered_from: verrica-pharmaceuticals
-  source: Verrica states it is developing YCANTH (VP-102) for common warts; the site
-    has no warts hub, and smoothing-skin-texture separately flags warts as a common
-    cause of thickened skin with no page
+  source: Verrica states it is developing YCANTH (VP-102) for common warts; the site has no warts hub,
+    and smoothing-skin-texture separately flags warts as a common cause of thickened skin with no page
 - name: Candidal intertrigo
   type: condition
   priority: 5
   status: done
   discovered_from: tinea-cruris-jock-itch
-  source: named on the new jock itch page as one of the look-alikes occupying the
-    same skin folds; no hub exists, and the AFP review warns clinical diagnosis without
-    testing may be unreliable
+  source: named on the new jock itch page as one of the look-alikes occupying the same skin folds; no
+    hub exists, and the AFP review warns clinical diagnosis without testing may be unreliable
 - name: Inverse psoriasis
   type: condition
   priority: 5
   status: done
   discovered_from: tinea-cruris-jock-itch
-  source: named on the new jock itch page as a groin-fold look-alike for tinea cruris;
-    the site has a psoriasis hub but nothing on the inverse/flexural form
+  source: named on the new jock itch page as a groin-fold look-alike for tinea cruris; the site has a
+    psoriasis hub but nothing on the inverse/flexural form
 - name: Cradle cap (infantile seborrhoeic dermatitis)
   type: condition
   priority: 5
   status: done
   discovered_from: stearyl-glycyrrhetinate
-  source: 'PMID 33934474 calls it a benign and self-limiting variant of seborrheic
-    dermatitis; the site has a seborrheic-dermatitis hub but nothing on the infant
-    form, which is where the self-limiting caveat matters most Shipped 2026-11-03
-    as data/conditions/cradle-cap.md with a deliberately flat tier_list. The entry
-    was right that the self-limiting caveat matters most here: Cochrane 2019 (PMID
-    30828791) found very low-certainty evidence for every comparison and says the
-    prognosis was favourable regardless of intervention, which is why the Micali study
-    this was discovered from cannot support its own conclusion. Linked from seborrheic-dermatitis.'
+  source: 'PMID 33934474 calls it a benign and self-limiting variant of seborrheic dermatitis; the site
+    has a seborrheic-dermatitis hub but nothing on the infant form, which is where the self-limiting caveat
+    matters most Shipped 2026-11-03 as data/conditions/cradle-cap.md with a deliberately flat tier_list.
+    The entry was right that the self-limiting caveat matters most here: Cochrane 2019 (PMID 30828791)
+    found very low-certainty evidence for every comparison and says the prognosis was favourable regardless
+    of intervention, which is why the Micali study this was discovered from cannot support its own conclusion.
+    Linked from seborrheic-dermatitis.'
 - name: Moccasin-type athlete's foot (plantar tinea pedis)
   type: condition
   priority: 5
   status: done
   discovered_from: lamisil-at-cream-terbinafine-1
-  source: 'the sole-and-sides pattern that splits the two leading OTC antifungal creams:
-    Lamisil AT claims it with a two-week course, Lotrimin Ultra says effectiveness
-    there is unknown. No page covers the pattern itself DIRECT SUPPORT NOW ON SITE,
-    verified 2026-11-03: the Lotrimin Ultra butenafine 1% label states in its own
-    Uses section ''Effectiveness on the bottom or sides of foot is unknown'', and
-    that sentence appears on three of the four current Lotrimin Ultra labels returned
-    by openFDA. Quoted and cited on [[lotrimin-ultra-butenafine-1-cream]]. That is
-    a manufacturer declining to claim this distribution, which is a stronger framing
-    for the hub than a third-party assertion. Confirm the Lamisil AT side of the contrast
-    from its own label before writing the comparison. RESOLVED 2026-11-04 WITHOUT
-    a new page, because data/conditions/athletes-foot.md already owns this material:
-    it names the three clinical forms including moccasin-type from Leung 2023, and
-    already states the exact label split this entry was built around (butenafine''s
-    ''effectiveness on the bottom or sides of foot is unknown'', terbinafine''s split
-    course of 1 week between the toes against 2 weeks on the sole, clotrimazole''s
-    four weeks regardless). A separate hub would have duplicated it. THE ENTRY''S
-    PREMISE WAS ALSO WRONG: it framed this as Lamisil claiming the sole while Lotrimin
-    disclaims it, a brand-versus-brand contrast. Reading all seven Lamisil labels
-    shows the split is by FORMAT, not brand: the Lamisil AT spray carries the same
-    between-the-toes restriction as butenafine, while the cream claims and doses the
-    sole at two weeks. That finding was added to athletes-foot with its own sourced
-    footnote rather than spun into a new page.'
-- name: 'Palmoplantar pustulosis (PPP) - sterile pustules on an erythematous base
-    over palms and soles, chronic and relapsing. The site has psoriasis but no PPP
-    hub, so hsu-2025-ethnic-differences-palmoplantar-pustulosis (now published) has
-    nothing condition-level to attach to. The review supplies the spine: incidence
-    highest in East Asian and especially Japanese populations, female-predominant
-    worldwide but male-predominant in Asia, IL36RN/CARD14/HLA genetics, and strong
-    smoking association. Treat the ethnic treatment-response data as hypothesis-generating
-    only. Source: pubmed.ncbi.nlm.nih.gov/40888828'
+  source: 'the sole-and-sides pattern that splits the two leading OTC antifungal creams: Lamisil AT claims
+    it with a two-week course, Lotrimin Ultra says effectiveness there is unknown. No page covers the
+    pattern itself DIRECT SUPPORT NOW ON SITE, verified 2026-11-03: the Lotrimin Ultra butenafine 1% label
+    states in its own Uses section ''Effectiveness on the bottom or sides of foot is unknown'', and that
+    sentence appears on three of the four current Lotrimin Ultra labels returned by openFDA. Quoted and
+    cited on [[lotrimin-ultra-butenafine-1-cream]]. That is a manufacturer declining to claim this distribution,
+    which is a stronger framing for the hub than a third-party assertion. Confirm the Lamisil AT side
+    of the contrast from its own label before writing the comparison. RESOLVED 2026-11-04 WITHOUT a new
+    page, because data/conditions/athletes-foot.md already owns this material: it names the three clinical
+    forms including moccasin-type from Leung 2023, and already states the exact label split this entry
+    was built around (butenafine''s ''effectiveness on the bottom or sides of foot is unknown'', terbinafine''s
+    split course of 1 week between the toes against 2 weeks on the sole, clotrimazole''s four weeks regardless).
+    A separate hub would have duplicated it. THE ENTRY''S PREMISE WAS ALSO WRONG: it framed this as Lamisil
+    claiming the sole while Lotrimin disclaims it, a brand-versus-brand contrast. Reading all seven Lamisil
+    labels shows the split is by FORMAT, not brand: the Lamisil AT spray carries the same between-the-toes
+    restriction as butenafine, while the cream claims and doses the sole at two weeks. That finding was
+    added to athletes-foot with its own sourced footnote rather than spun into a new page.'
+- name: 'Palmoplantar pustulosis (PPP) - sterile pustules on an erythematous base over palms and soles,
+    chronic and relapsing. The site has psoriasis but no PPP hub, so hsu-2025-ethnic-differences-palmoplantar-pustulosis
+    (now published) has nothing condition-level to attach to. The review supplies the spine: incidence
+    highest in East Asian and especially Japanese populations, female-predominant worldwide but male-predominant
+    in Asia, IL36RN/CARD14/HLA genetics, and strong smoking association. Treat the ethnic treatment-response
+    data as hypothesis-generating only. Source: pubmed.ncbi.nlm.nih.gov/40888828'
   type: condition
   priority: 5
   status: pending
   discovered_from: null
   source: null
-- name: 'Vesiculobullous (inflammatory) tinea pedis - the THIRD recognized clinical
-    form of athlete''s foot, named on athletes-foot from the 2023 review (PMID 37415917)
-    as the one the over-the-counter labels do not address at all. That gap is the
-    point: butenafine, terbinafine and clotrimazole OTC labels all write their claims
-    by LOCATION (between the toes, bottom or sides) and none claims the blistering
-    form, so a reader with it has no OTC claim to rely on. Needs its own hub or a
-    clearly flagged section. Source: pubmed.ncbi.nlm.nih.gov/37415917'
+- name: 'Vesiculobullous (inflammatory) tinea pedis - the THIRD recognized clinical form of athlete''s
+    foot, named on athletes-foot from the 2023 review (PMID 37415917) as the one the over-the-counter
+    labels do not address at all. That gap is the point: butenafine, terbinafine and clotrimazole OTC
+    labels all write their claims by LOCATION (between the toes, bottom or sides) and none claims the
+    blistering form, so a reader with it has no OTC claim to rely on. Needs its own hub or a clearly flagged
+    section. Source: pubmed.ncbi.nlm.nih.gov/37415917'
   type: condition
   priority: 5
   status: pending
@@ -684,344 +638,313 @@
   priority: 5
   status: done
   discovered_from: vahabi-2025-axillary-hyperpigmentation-systematic-review
-  source: 'The site has no hub for underarm darkening despite covering it in two places
-    already: cyperus-rotundus analyses the axillary pigmentation trials in detail,
-    and the new Vahabi 2025 study page (PMID 40843925) is a whole systematic review
-    of treatments for it. The review''s own framing is that it is ''a common dermatologic
-    complaint, with no standard treatment'', which is exactly the gap a hub should
-    fill. Content the hub owns that no existing page does: the mechanical causes specific
-    to the axilla (friction, shaving irritation, occlusion, deodorant contact dermatitis),
-    the differential with acanthosis nigricans (which is an insulin-resistance sign,
-    not a pigment-product problem, and is the single most important thing to route
-    out), and a tier_list over the graded topicals. Route facial pigment to hyperpigmentation
+  source: 'The site has no hub for underarm darkening despite covering it in two places already: cyperus-rotundus
+    analyses the axillary pigmentation trials in detail, and the new Vahabi 2025 study page (PMID 40843925)
+    is a whole systematic review of treatments for it. The review''s own framing is that it is ''a common
+    dermatologic complaint, with no standard treatment'', which is exactly the gap a hub should fill.
+    Content the hub owns that no existing page does: the mechanical causes specific to the axilla (friction,
+    shaving irritation, occlusion, deodorant contact dermatitis), the differential with acanthosis nigricans
+    (which is an insulin-resistance sign, not a pigment-product problem, and is the single most important
+    thing to route out), and a tier_list over the graded topicals. Route facial pigment to hyperpigmentation
     and melasma; route lasers and IPL out as procedures-phase.'
-  resolved_reason: 'auto-reconciled: a condition page already exists for ''Axillary
-    hyperpigmentation (underarm darkening)'' (queue_reconcile)'
+  resolved_reason: 'auto-reconciled: a condition page already exists for ''Axillary hyperpigmentation
+    (underarm darkening)'' (queue_reconcile)'
 - name: Bullous pemphigoid
   type: condition
   priority: 3
   status: done
   discovered_from: dupilumab
-  source: 'Autoimmune blistering disease of older adults and one of the nine indications
-    on the Dupixent label, with no hub on the site. Grounded because the dupilumab
-    page now lists it and a reader following that list finds nothing. The hub''s job
-    is small and specific: say what it is, that it is a disease requiring a clinician
-    rather than a skincare problem, and route to dupilumab as an approved systemic
-    option. Do NOT write a cosmetic angle; there is not one. Keep it tight and check
-    the label plus one dermatology review for the clinical description.'
+  source: 'Autoimmune blistering disease of older adults and one of the nine indications on the Dupixent
+    label, with no hub on the site. Grounded because the dupilumab page now lists it and a reader following
+    that list finds nothing. The hub''s job is small and specific: say what it is, that it is a disease
+    requiring a clinician rather than a skincare problem, and route to dupilumab as an approved systemic
+    option. Do NOT write a cosmetic angle; there is not one. Keep it tight and check the label plus one
+    dermatology review for the clinical description.'
 - name: Post-inflammatory hyperpigmentation (PIH)
   type: condition
   priority: 5
   status: done
   discovered_from: post-ablative-laser-aftercare
-  source: 'The site has post-inflammatory-erythema (PIE) but NOT post-inflammatory
-    hyperpigmentation, and PIH has now come up twice in one day from different directions:
-    the Vahabi 2025 axillary systematic review opens by calling it ''a common dermatologic
-    complaint that affects different parts of the body'', and PIH is the complication
-    that makes ablative laser recovery long rather than short. The hub''s job is the
-    distinction readers get wrong, PIE is red and vascular while PIH is brown and
-    pigmentary, and they respond to different things, so it should route to post-inflammatory-erythema
-    for the red version and to hyperpigmentation for the general pigment evidence
-    rather than re-explaining either. Also route the post-laser case to post-ablative-laser-aftercare
-    and check PMID 32979860, a post-ablative-laser PIH RCT that is separately queued
-    as fusidic acid.'
-  resolved_reason: 'auto-reconciled: a condition page already exists for ''Post-inflammatory
-    hyperpigmentation (PIH)'' (queue_reconcile)'
+  source: 'The site has post-inflammatory-erythema (PIE) but NOT post-inflammatory hyperpigmentation,
+    and PIH has now come up twice in one day from different directions: the Vahabi 2025 axillary systematic
+    review opens by calling it ''a common dermatologic complaint that affects different parts of the body'',
+    and PIH is the complication that makes ablative laser recovery long rather than short. The hub''s
+    job is the distinction readers get wrong, PIE is red and vascular while PIH is brown and pigmentary,
+    and they respond to different things, so it should route to post-inflammatory-erythema for the red
+    version and to hyperpigmentation for the general pigment evidence rather than re-explaining either.
+    Also route the post-laser case to post-ablative-laser-aftercare and check PMID 32979860, a post-ablative-laser
+    PIH RCT that is separately queued as fusidic acid.'
+  resolved_reason: 'auto-reconciled: a condition page already exists for ''Post-inflammatory hyperpigmentation
+    (PIH)'' (queue_reconcile)'
 - name: Acne mechanica (maskne, friction acne)
   type: condition
   priority: 5
   status: pending
   discovered_from: roessle-2025-incobotulinumtoxin-a-maskne-rct
-  source: 'Acne mechanica is the general condition that ''maskne'' is one instance
-    of, and the site has no hub for either term despite now carrying a placebo-controlled
-    trial about it (PMID 40847901). The hub''s job is the distinction a reader actually
-    needs: acne mechanica is driven by friction, pressure, occlusion and heat under
-    a mask, helmet, strap or sports gear, which makes it mechanical rather than hormonal,
-    and the management differs accordingly (barrier and friction reduction, changing
-    what sits against the skin) from the hormonal-acne route. Route ordinary facial
-    acne to acne, hormonal patterns to hormonal-acne, and the injectable evidence
-    to the Roessle study page with its limitation intact, that the trial measured
-    skin-quality surrogates and never counted a lesion. Do NOT build this as a COVID-era
-    topic; mask acne is the hook, friction acne is the subject.'
+  source: 'Acne mechanica is the general condition that ''maskne'' is one instance of, and the site has
+    no hub for either term despite now carrying a placebo-controlled trial about it (PMID 40847901). The
+    hub''s job is the distinction a reader actually needs: acne mechanica is driven by friction, pressure,
+    occlusion and heat under a mask, helmet, strap or sports gear, which makes it mechanical rather than
+    hormonal, and the management differs accordingly (barrier and friction reduction, changing what sits
+    against the skin) from the hormonal-acne route. Route ordinary facial acne to acne, hormonal patterns
+    to hormonal-acne, and the injectable evidence to the Roessle study page with its limitation intact,
+    that the trial measured skin-quality surrogates and never counted a lesion. Do NOT build this as a
+    COVID-era topic; mask acne is the hook, friction acne is the subject.'
 - name: Conjunctivitis and keratitis from IL-13 and IL-4 biologics
   type: condition
   priority: 5
   status: pending
   discovered_from: tralokinumab
-  source: The Adbry label reports conjunctivitis at 7.5% vs 3.1% placebo on monotherapy
-    and 13.6% vs 4.9% with topical steroid, and lists conjunctivitis and keratitis
-    as a named warning; the same ocular signal recurs on dupilumab. No hub covers
-    it and two graded ingredient pages now point at it
+  source: The Adbry label reports conjunctivitis at 7.5% vs 3.1% placebo on monotherapy and 13.6% vs 4.9%
+    with topical steroid, and lists conjunctivitis and keratitis as a named warning; the same ocular signal
+    recurs on dupilumab. No hub covers it and two graded ingredient pages now point at it
 - name: Warts (common and plantar)
   type: condition
   priority: 5
   status: done
   discovered_from: calluses-and-corns
-  source: 'A genuine gap the new hub ran into: 40% salicylic acid plasters carry the
-    single purpose line ''Corn Remover Wart remover'', so the same OTC product is
-    sold for both, and this site has no warts page to send readers to. openFDA brand_name
-    ''wart'' plus DailyMed SPLs are the primary route'
+  source: 'A genuine gap the new hub ran into: 40% salicylic acid plasters carry the single purpose line
+    ''Corn Remover Wart remover'', so the same OTC product is sold for both, and this site has no warts
+    page to send readers to. openFDA brand_name ''wart'' plus DailyMed SPLs are the primary route'
 - name: Underarm and body odor
   type: condition
   priority: 5
   status: pending
   discovered_from: surface-deep-anti-odorant-wipes
-  source: The claimed target of the new wipes page and of a whole product category,
-    with no hub here to host the evidence; the wipes page had to say that nothing
-    on glycolic-acid, body-acne or probiotics supports an odor claim. Primary route
-    is the axillary microbiome and antiperspirant literature on PubMed
+  source: The claimed target of the new wipes page and of a whole product category, with no hub here to
+    host the evidence; the wipes page had to say that nothing on glycolic-acid, body-acne or probiotics
+    supports an odor claim. Primary route is the axillary microbiome and antiperspirant literature on
+    PubMed
 - name: Epidermoid cyst
   type: condition
   priority: 5
   status: pending
   discovered_from: tretinoin
-  source: 'Dr Dray''s tretinoin-limitations video (JXatcmRLaUY, 2026-10-29) leads
-    with it: commonly mistaken for a blackhead, squeezed by patients, and unreachable
-    by any topical. No page here, and the tretinoin card now references it with nothing
-    to link to'
+  source: 'Dr Dray''s tretinoin-limitations video (JXatcmRLaUY, 2026-10-29) leads with it: commonly mistaken
+    for a blackhead, squeezed by patients, and unreachable by any topical. No page here, and the tretinoin
+    card now references it with nothing to link to'
 - name: Telangiectasia (broken capillaries)
   type: condition
   priority: 5
   status: pending
   discovered_from: tretinoin
-  source: Named in JXatcmRLaUY as something no topical of any kind will clear. The
-    site covers it only obliquely via rosacea-erythematotelangiectatic and facial-redness-relief;
-    a hub would let the device and laser evidence (PDL, IPL) be graded in one place
+  source: Named in JXatcmRLaUY as something no topical of any kind will clear. The site covers it only
+    obliquely via rosacea-erythematotelangiectatic and facial-redness-relief; a hub would let the device
+    and laser evidence (PDL, IPL) be graded in one place
 - name: Dyshidrotic eczema (pompholyx)
   type: condition
   priority: 5
   status: pending
   discovered_from: chronic-hand-eczema
-  source: Doctorly's explainer (NhbB5p6WUKk, 2026-08-03) is now carded on chronic-hand-eczema
-    for want of a dedicated page, but dyshidrotic eczema is its own entity with distinct
-    presentation (deep-seated vesicles that do not pop, described as tapioca under
-    the skin) and triggers; the card's claims about cortisone being the only OTC option
-    with robust data should be graded against primary sources, not inherited from
-    the video
+  source: Doctorly's explainer (NhbB5p6WUKk, 2026-08-03) is now carded on chronic-hand-eczema for want
+    of a dedicated page, but dyshidrotic eczema is its own entity with distinct presentation (deep-seated
+    vesicles that do not pop, described as tapioca under the skin) and triggers; the card's claims about
+    cortisone being the only OTC option with robust data should be graded against primary sources, not
+    inherited from the video
 - name: Hyperhidrosis (excess sweating)
   type: condition
   priority: 5
   status: pending
   discovered_from: chronic-hand-eczema
-  source: Named in NhbB5p6WUKk as a contributor to palmar dyshidrotic eczema via barrier
-    breakdown; no page here, and it is also the target of a whole OTC and prescription
-    antiperspirant category the site does not cover
+  source: Named in NhbB5p6WUKk as a contributor to palmar dyshidrotic eczema via barrier breakdown; no
+    page here, and it is also the target of a whole OTC and prescription antiperspirant category the site
+    does not cover
 - name: Adult female acne
   type: condition
   priority: 5
   status: pending
   discovered_from: ghanem-2025-spironolactone-acne-meta-analysis
-  source: Both spironolactone studies here are specifically in adult women, and the
-    Chemist Confessions podcast on why treating adult acne differs was rejected from
-    the video queue for want of a page. The acne hub does not separate the adult-female
-    presentation that hormonal therapy targets
+  source: Both spironolactone studies here are specifically in adult women, and the Chemist Confessions
+    podcast on why treating adult acne differs was rejected from the video queue for want of a page. The
+    acne hub does not separate the adult-female presentation that hormonal therapy targets
 - name: Permanent hypopigmentation from topical treatments
   type: condition
   priority: 5
   status: pending
   discovered_from: imiquimod
-  source: The imiquimod label warns that 'Localized complete depigmentation has occurred
-    and persisted' and says to discontinue if it develops. No hub here covers treatment-induced
-    depigmentation, which is a different entity from vitiligo and from post-inflammatory
-    hypopigmentation; verify against the labels of the drugs that carry such warnings
+  source: The imiquimod label warns that 'Localized complete depigmentation has occurred and persisted'
+    and says to discontinue if it develops. No hub here covers treatment-induced depigmentation, which
+    is a different entity from vitiligo and from post-inflammatory hypopigmentation; verify against the
+    labels of the drugs that carry such warnings
 - name: Heel fissures (cracked heels)
   type: condition
   priority: 5
   status: pending
   discovered_from: urea
-  source: Dr Dray's explainer (GKwS9hUfQuw, 2026-10-13) describes cracked heels as
-    dryness plus thickened skin plus mechanical stress, with the deep painful cracks
-    called fissures and walking deepening them. The card is parked on urea for want
-    of a page; calluses-and-corns covers the thickening and dry-skin the dryness,
-    but neither covers the fissures themselves
+  source: Dr Dray's explainer (GKwS9hUfQuw, 2026-10-13) describes cracked heels as dryness plus thickened
+    skin plus mechanical stress, with the deep painful cracks called fissures and walking deepening them.
+    The card is parked on urea for want of a page; calluses-and-corns covers the thickening and dry-skin
+    the dryness, but neither covers the fissures themselves
 - name: Dermatosis papulosa nigra
   type: condition
   priority: 5
   status: pending
   discovered_from: seborrhoeic-keratosis
-  source: 'PMID 17373158 (J Drugs Dermatol 2007): histology not significantly different
-    from seborrhoeic keratosis, highly prevalent in African-American and Afro-Caribbean
-    skin, no page on this site'
+  source: 'PMID 17373158 (J Drugs Dermatol 2007): histology not significantly different from seborrhoeic
+    keratosis, highly prevalent in African-American and Afro-Caribbean skin, no page on this site'
 - name: Shingles (herpes zoster)
   type: condition
   priority: 5
   status: pending
   discovered_from: seborrhoeic-keratosis
-  source: No page here; surfaced as a repeatedly-queued video topic from two rostered
-    dermatologists (Laura Soong 1vnwa9di574 and eEVnit0lL64), both rejected only because
-    no hub exists to attach them to
+  source: No page here; surfaced as a repeatedly-queued video topic from two rostered dermatologists (Laura
+    Soong 1vnwa9di574 and eEVnit0lL64), both rejected only because no hub exists to attach them to
 - name: Allergic contact cheilitis
   type: condition
   priority: 5
   status: pending
   discovered_from: eos-super-balm
-  source: The delayed-hypersensitivity lip reaction this page's whole argument turns
-    on; the site has contact-dermatitis but no lip-specific hub, and two lip-balm
-    pages now reference the mechanism
+  source: The delayed-hypersensitivity lip reaction this page's whole argument turns on; the site has
+    contact-dermatitis but no lip-specific hub, and two lip-balm pages now reference the mechanism
 - name: Nipple pain and trauma in breastfeeding
   type: condition
   priority: 5
   status: pending
   discovered_from: lanolin
-  source: The one indication where lanolin has a pooled analysis behind it (PMID 39436586,
-    11 studies, 1,495 participants); the site has no hub for it
+  source: The one indication where lanolin has a pooled analysis behind it (PMID 39436586, 11 studies,
+    1,495 participants); the site has no hub for it
 - name: Diaper rash (irritant diaper dermatitis)
   type: condition
   priority: 5
   status: pending
   discovered_from: candidal-intertrigo
-  source: The same moisture-plus-friction-plus-occlusion mechanism Kalra 2014 describes
-    for intertrigo, with candidal superinfection common; the site has no hub despite
-    covering zinc oxide
+  source: The same moisture-plus-friction-plus-occlusion mechanism Kalra 2014 describes for intertrigo,
+    with candidal superinfection common; the site has no hub despite covering zinc oxide
 - name: Skin cancer risk in organ transplant recipients
   type: condition
   priority: 5
   status: pending
   discovered_from: morello-vicente-2025-cryotherapy-tirbanibulin-actinic-keratosis
-  source: The population of this trial, singled out because immunosuppression raises
-    actinic keratosis and squamous cell carcinoma burden; the site has actinic-keratosis
-    and melanoma but no hub for this group
+  source: The population of this trial, singled out because immunosuppression raises actinic keratosis
+    and squamous cell carcinoma burden; the site has actinic-keratosis and melanoma but no hub for this
+    group
 - name: Truncal acne (back and chest)
   type: condition
   priority: 5
   status: pending
   discovered_from: home-led-devices-for-body-acne
-  source: The condition this whole list is about; the site has acne plus best-body-acne-products
-    but no hub for truncal acne, whose treatment differs from facial acne in surface
-    area, vehicle choice and application difficulty
+  source: The condition this whole list is about; the site has acne plus best-body-acne-products but no
+    hub for truncal acne, whose treatment differs from facial acne in surface area, vehicle choice and
+    application difficulty
 - name: Alopecia areata
   type: condition
   priority: 5
   status: pending
   discovered_from: baricitinib
-  source: The sole dermatology indication of this drug and of ritlecitinib and topical
-    ruxolitinib; the site has hair-loss-thinning but no hub for the autoimmune form,
-    which is a different disease with different treatments. Queued twice over now
-    (also surfaced by Laura Soong's minoxidil clip)
+  source: The sole dermatology indication of this drug and of ritlecitinib and topical ruxolitinib; the
+    site has hair-loss-thinning but no hub for the autoimmune form, which is a different disease with
+    different treatments. Queued twice over now (also surfaced by Laura Soong's minoxidil clip)
 - name: Cracked heels (heel fissures)
   type: condition
   priority: 5
   status: pending
   discovered_from: kerasal-intensive-foot-repair
-  source: The problem this entire product category is bought for; the site has calluses-and-corns
-    and dry-skin but no hub for heel fissures, which differ in depth, pain and infection
-    risk
+  source: The problem this entire product category is bought for; the site has calluses-and-corns and
+    dry-skin but no hub for heel fissures, which differ in depth, pain and infection risk
 - name: Genital psoriasis
   type: condition
   priority: 5
   status: done
   discovered_from: inverse-psoriasis
-  source: Grouped with inverse psoriasis in the Reynolds 2020 review's own search
-    terms and included study population (anogenital regions), but it carries its own
-    quality-of-life and treatment-tolerability issues; no page here
-  resolved_reason: 'auto-reconciled: a condition page already exists for ''Genital
-    psoriasis'' (queue_reconcile)'
+  source: Grouped with inverse psoriasis in the Reynolds 2020 review's own search terms and included study
+    population (anogenital regions), but it carries its own quality-of-life and treatment-tolerability
+    issues; no page here
+  resolved_reason: 'auto-reconciled: a condition page already exists for ''Genital psoriasis'' (queue_reconcile)'
 - name: Ichthyosis vulgaris
   type: condition
   priority: 5
   status: pending
   discovered_from: lac-hydrin-ammonium-lactate-lotion-12
-  source: 'FDA-approved indication on the Lac-Hydrin label, DailyMed SPL 3d94a218
-    One of the two FDA-approved indications for 12% ammonium lactate, and the site
-    has no hub for it. Grounded in the Lac-Hydrin SPL (set id 3d94a218): ''indicated
-    for the treatment of dry, scaly skin (xerosis) and ichthyosis vulgaris''. Buxman
-    1986 (PMID 3539006, cited on [[ammonium-lactate]]) is the vehicle-controlled trial.
-    Keep the hub tight and host a tier_list over the keratolytics that already have
-    pages (ammonium-lactate, urea, lactic-acid, salicylic-acid) rather than writing
-    an essay; link to [[dry-skin]] rather than re-explaining xerosis.'
+  source: 'FDA-approved indication on the Lac-Hydrin label, DailyMed SPL 3d94a218 One of the two FDA-approved
+    indications for 12% ammonium lactate, and the site has no hub for it. Grounded in the Lac-Hydrin SPL
+    (set id 3d94a218): ''indicated for the treatment of dry, scaly skin (xerosis) and ichthyosis vulgaris''.
+    Buxman 1986 (PMID 3539006, cited on [[ammonium-lactate]]) is the vehicle-controlled trial. Keep the
+    hub tight and host a tier_list over the keratolytics that already have pages (ammonium-lactate, urea,
+    lactic-acid, salicylic-acid) rather than writing an essay; link to [[dry-skin]] rather than re-explaining
+    xerosis.'
 - name: Surgical and wound scars (care during healing)
   type: condition
   priority: 4
   status: done
   discovered_from: hyperpigmentation
-  source: 'GROUNDED IN A VIDEO I could not card for want of a page: dermatologist
-    Chris Tomassian, TikTok 7697007524175727885 (posted Oct 2026), gives four rules
-    for a healing scar - keep it moist with petrolatum, start laser treatment early
-    (he says from the day stitches come out), use silicone, which he calls probably
-    the most well studied thing for a scar while dismissing bio oils and vitamin E,
-    and minimise tension on the wound. The site covers ACNE scarring well ([[acne-scars]],
-    [[atrophic-acne-scar-subtypes]], [[chemical-peels-acne-scars]], [[dermal-fillers-for-acne-scars]])
-    but has no hub for surgical or traumatic scars, so this video has nowhere to live.
-    VERIFY EACH RULE INDEPENDENTLY before drafting, especially the silicone claim,
-    which is testable against Cochrane and the surgical literature and should not
+  source: 'GROUNDED IN A VIDEO I could not card for want of a page: dermatologist Chris Tomassian, TikTok
+    7697007524175727885 (posted Oct 2026), gives four rules for a healing scar - keep it moist with petrolatum,
+    start laser treatment early (he says from the day stitches come out), use silicone, which he calls
+    probably the most well studied thing for a scar while dismissing bio oils and vitamin E, and minimise
+    tension on the wound. The site covers ACNE scarring well ([[acne-scars]], [[atrophic-acne-scar-subtypes]],
+    [[chemical-peels-acne-scars]], [[dermal-fillers-for-acne-scars]]) but has no hub for surgical or traumatic
+    scars, so this video has nowhere to live. VERIFY EACH RULE INDEPENDENTLY before drafting, especially
+    the silicone claim, which is testable against Cochrane and the surgical literature and should not
     be taken from the video. Card the video on the hub once it exists.'
 - name: Chronic spontaneous urticaria (CSU)
   type: condition
   priority: 4
   status: done
   discovered_from: dupixent-dupilumab-injection
-  source: 'One of the four skin diseases on the DUPIXENT label (indication 1.7, ''adult
-    and pediatric patients aged 2 years and older with chronic spontaneous urticaria
-    (CSU) who remain symptomatic despite H1 antihistamine treatment'', openFDA label
-    effective 2026-04-22) with NO hub on this site. sk find returns no match for urticaria,
-    hives or CSU. It is a common, genuinely distressing skin condition with a clear
-    treatment ladder (H1 antihistamines first, then biologics), which is exactly the
-    shape of hub this site builds well. The label''s own Limitation of Use is worth
-    carrying over: ''Not indicated for other forms of urticaria.'' Build the condition
-    first; [[dupixent-dupilumab-injection]] and [[dupilumab]] are ready to link into
-    it.'
+  source: 'One of the four skin diseases on the DUPIXENT label (indication 1.7, ''adult and pediatric
+    patients aged 2 years and older with chronic spontaneous urticaria (CSU) who remain symptomatic despite
+    H1 antihistamine treatment'', openFDA label effective 2026-04-22) with NO hub on this site. sk find
+    returns no match for urticaria, hives or CSU. It is a common, genuinely distressing skin condition
+    with a clear treatment ladder (H1 antihistamines first, then biologics), which is exactly the shape
+    of hub this site builds well. The label''s own Limitation of Use is worth carrying over: ''Not indicated
+    for other forms of urticaria.'' Build the condition first; [[dupixent-dupilumab-injection]] and [[dupilumab]]
+    are ready to link into it.'
 - name: Rashes in pregnancy (PUPPP and the others)
   type: condition
   priority: 6
   status: pending
   discovered_from: warts
-  source: 'Surfaced from the same Laura Soong back catalogue slice: her clip hIm5KKRZl8k,
-    ''RASH in Pregnancy? Dermatologist Reveals Causes Symptoms and Solutions'', could
-    not be carded because no hub exists and sk find returns nothing for pregnancy
-    rash, PUPPP or skin in pregnancy. The gap is real: pregnancy-specific dermatoses
-    are a common reason people search, several are benign and one (pemphigoid gestationis,
-    which has its own 2026 French national protocol, PMID 42025012) is not. CAUTION
-    BEFORE BUILDING: this is a differential-diagnosis topic where the dangerous entry
-    is rare, so it needs the same treatment [[bullous-pemphigoid]] got, pointing at
-    a clinician rather than offering a symptom checklist. The site already has [[anti-aging-perimenopause]]
-    but nothing on pregnancy. The video is low-view (9,497) so it is a weak card even
-    once a hub exists.'
+  source: 'Surfaced from the same Laura Soong back catalogue slice: her clip hIm5KKRZl8k, ''RASH in Pregnancy?
+    Dermatologist Reveals Causes Symptoms and Solutions'', could not be carded because no hub exists and
+    sk find returns nothing for pregnancy rash, PUPPP or skin in pregnancy. The gap is real: pregnancy-specific
+    dermatoses are a common reason people search, several are benign and one (pemphigoid gestationis,
+    which has its own 2026 French national protocol, PMID 42025012) is not. CAUTION BEFORE BUILDING: this
+    is a differential-diagnosis topic where the dangerous entry is rare, so it needs the same treatment
+    [[bullous-pemphigoid]] got, pointing at a clinician rather than offering a symptom checklist. The
+    site already has [[anti-aging-perimenopause]] but nothing on pregnancy. The video is low-view (9,497)
+    so it is a weak card even once a hub exists.'
 - name: Topical steroid withdrawal
   type: condition
   priority: 4
   status: done
   discovered_from: clobetasol-propionate
-  source: 'The claim readers most often arrive with, and the site has no page for
-    it: sk find returns no match. [[clobetasol-propionate]] now anchors what the FDA
-    label does and does not say, which is the right foundation: the label names Cushing''s
-    syndrome from prolonged use and caps duration, quantity and occlusion, but it
-    does not describe a withdrawal syndrome. BUILD IT CAREFULLY OR CLOSE IT: this
-    is a contested topic where patient-reported experience and the dermatology literature
-    diverge, and a page that dismisses it would be as wrong as one that amplifies
-    it. Ground it in the published reviews and in what regulators have said (the UK
-    MHRA issued a statement on topical steroid withdrawal), state plainly where evidence
-    is thin, and do not let it become a reason for readers to stop a prescribed treatment.'
+  source: 'The claim readers most often arrive with, and the site has no page for it: sk find returns
+    no match. [[clobetasol-propionate]] now anchors what the FDA label does and does not say, which is
+    the right foundation: the label names Cushing''s syndrome from prolonged use and caps duration, quantity
+    and occlusion, but it does not describe a withdrawal syndrome. BUILD IT CAREFULLY OR CLOSE IT: this
+    is a contested topic where patient-reported experience and the dermatology literature diverge, and
+    a page that dismisses it would be as wrong as one that amplifies it. Ground it in the published reviews
+    and in what regulators have said (the UK MHRA issued a statement on topical steroid withdrawal), state
+    plainly where evidence is thin, and do not let it become a reason for readers to stop a prescribed
+    treatment.'
 - name: Keloid scars
   type: condition
   priority: 5
   status: pending
   discovered_from: surgical-and-wound-scars
-  source: 'sk find returns no match for keloid, and [[surgical-and-wound-scars]] deliberately
-    covers hypertrophic scarring only, quoting the 2026 review''s definition of it
-    as ''elevated, pigmented scarring confined within the wound boundaries''. Keloids
-    are the entity that is NOT confined within those boundaries and they behave differently,
-    recur after excision and disproportionately affect darker skin. A hub is warranted
-    but needs its own evidence: a 2025 systematic review of treatment in darker Fitzpatrick
-    types exists (PMID 40459590, Archives of Dermatological Research) and was found
-    but not read for the scar hub. DO NOT let the page imply keloids and hypertrophic
-    scars respond alike, which is the error the shared word ''scar'' invites.'
+  source: 'sk find returns no match for keloid, and [[surgical-and-wound-scars]] deliberately covers hypertrophic
+    scarring only, quoting the 2026 review''s definition of it as ''elevated, pigmented scarring confined
+    within the wound boundaries''. Keloids are the entity that is NOT confined within those boundaries
+    and they behave differently, recur after excision and disproportionately affect darker skin. A hub
+    is warranted but needs its own evidence: a 2025 systematic review of treatment in darker Fitzpatrick
+    types exists (PMID 40459590, Archives of Dermatological Research) and was found but not read for the
+    scar hub. DO NOT let the page imply keloids and hypertrophic scars respond alike, which is the error
+    the shared word ''scar'' invites.'
 - name: Skin laxity and crepey skin
   type: condition
   priority: 4
   status: done
   discovered_from: silicone-gel-and-sheeting-for-scars
-  source: 'Paired with the collagen gap found the same day. sk find returns nothing
-    for skin laxity or crepey skin; the nearest hit is an unrelated brand at 69. These
-    are among the most-searched ageing complaints and the site covers the interventions
-    ([[microneedling]], [[home-radiofrequency-skin-tightening]], [[retinoids]]) without
-    a hub that names the problem they address. KEEP IT TIGHT per the condition scope:
-    prefer a tier_list of the graded interventions over an essay. TWO SCOPE LINES
-    TO HOLD: procedures and devices for laxity are a deferred phase, so bracket them
-    as context and link rather than grading them here; and crepey skin on the body
-    after weight loss is partly a volume and elasticity problem that topicals do not
-    address, which is the honest framing rather than a list of creams. The evidence
-    question worth answering is whether anything topical measurably changes elasticity,
-    as distinct from changing how skin looks when hydrated.'
+  source: 'Paired with the collagen gap found the same day. sk find returns nothing for skin laxity or
+    crepey skin; the nearest hit is an unrelated brand at 69. These are among the most-searched ageing
+    complaints and the site covers the interventions ([[microneedling]], [[home-radiofrequency-skin-tightening]],
+    [[retinoids]]) without a hub that names the problem they address. KEEP IT TIGHT per the condition
+    scope: prefer a tier_list of the graded interventions over an essay. TWO SCOPE LINES TO HOLD: procedures
+    and devices for laxity are a deferred phase, so bracket them as context and link rather than grading
+    them here; and crepey skin on the body after weight loss is partly a volume and elasticity problem
+    that topicals do not address, which is the honest framing rather than a list of creams. The evidence
+    question worth answering is whether anything topical measurably changes elasticity, as distinct from
+    changing how skin looks when hydrated.'
 - name: Chronic inducible urticaria
   type: condition
   priority: 5
@@ -1033,145 +956,123 @@
   priority: 4
   status: done
   discovered_from: cellulite
-  source: 'NOT A NEW PAGE. One paragraph plus a footnote on the EXISTING [[cellulite]]
-    page, which is already 907 words with a tier_list and does not need expanding
-    otherwise. WHY THIS CAME UP: a goal-type row asked for ''Cellulite: what the evidence
-    actually supports'', which is what the condition page already is, so that row
-    was closed as a duplicate hub request on 2026-11-07. The one thing in its note
-    that the page does NOT contain is worth keeping. THE FINDING: Boisnic 2010, PMID
-    20395192, is the home-use body radiofrequency trial cited on [[home-body-devices-by-whether-body-evidence-exists]].
-    Its stated objective includes cellulite improvement, but the abstract reports
-    circumference and laxity outcomes and NO cellulite result. A trial that sets out
-    to improve cellulite and then reports everything except cellulite is exactly the
-    absence this site documents. VERIFY IT FIRST by reading the abstract yourself;
-    grep returns zero occurrences of Boisnic or 20395192 on the cellulite page today,
-    so this is genuinely missing rather than differently worded. Change nothing else.
-    ALSO NOTED 2026-11-07, same class of mistake found twice in one tick: I queued
-    a ''Skin laxity and crepey skin'' condition on 2026-11-07 that turned out to duplicate
-    the existing [[skin-firmness-elasticity]] goal page, which already covers laxity
-    AND carries a video card specifically about crepey skin. That row is now closed.
-    The lesson for whoever works this queue: sk find scores descriptive multi-word
-    names poorly, so a 66 or 69 against an existing page is NOT evidence that the
-    topic is uncovered. Check the neighbouring hub''s actual sections before queueing
-    a new one. 2026-11-14: cellulite-devices-by-what-their-fda-code-permits now exists
-    and ranks the device codes by permitted claim. The hub''s tier_list says the best-evidenced
-    options are in-office procedures with no pages here; Cellfina and Aveli are now
-    queued as products, which would fill exactly that gap.'
+  source: 'NOT A NEW PAGE. One paragraph plus a footnote on the EXISTING [[cellulite]] page, which is
+    already 907 words with a tier_list and does not need expanding otherwise. WHY THIS CAME UP: a goal-type
+    row asked for ''Cellulite: what the evidence actually supports'', which is what the condition page
+    already is, so that row was closed as a duplicate hub request on 2026-11-07. The one thing in its
+    note that the page does NOT contain is worth keeping. THE FINDING: Boisnic 2010, PMID 20395192, is
+    the home-use body radiofrequency trial cited on [[home-body-devices-by-whether-body-evidence-exists]].
+    Its stated objective includes cellulite improvement, but the abstract reports circumference and laxity
+    outcomes and NO cellulite result. A trial that sets out to improve cellulite and then reports everything
+    except cellulite is exactly the absence this site documents. VERIFY IT FIRST by reading the abstract
+    yourself; grep returns zero occurrences of Boisnic or 20395192 on the cellulite page today, so this
+    is genuinely missing rather than differently worded. Change nothing else. ALSO NOTED 2026-11-07, same
+    class of mistake found twice in one tick: I queued a ''Skin laxity and crepey skin'' condition on
+    2026-11-07 that turned out to duplicate the existing [[skin-firmness-elasticity]] goal page, which
+    already covers laxity AND carries a video card specifically about crepey skin. That row is now closed.
+    The lesson for whoever works this queue: sk find scores descriptive multi-word names poorly, so a
+    66 or 69 against an existing page is NOT evidence that the topic is uncovered. Check the neighbouring
+    hub''s actual sections before queueing a new one. 2026-11-14: cellulite-devices-by-what-their-fda-code-permits
+    now exists and ranks the device codes by permitted claim. The hub''s tier_list says the best-evidenced
+    options are in-office procedures with no pages here; Cellfina and Aveli are now queued as products,
+    which would fill exactly that gap.'
 - name: Post-inflammatory hyperpigmentation after energy-based facial procedures
   type: condition
   priority: 4
   status: done
   discovered_from: li-2026-rfmn-vs-fractional-co2-acne-scars-pmid-42312398
   source: 'GROUNDED IN A FINDING, NOT A GUESS: the split-face trial [[li-2026-rfmn-vs-fractional-co2-acne-scars-pmid-42312398]]
-    reports ''fewer post-inflammatory hyperpigmentation events'' with RF microneedling
-    than with fractional CO2, and that, not efficacy, is where the two modalities
-    actually differed. The site has [[post-inflammatory-hyperpigmentation]]? CHECK
-    FIRST: sk find scores descriptive names poorly and has wrongly suggested three
-    covered topics were gaps in the last two days, so confirm against [[hyperpigmentation]]
-    and [[post-inflammatory-erythema]] before creating anything, and close this row
-    if the ground is already held. If it IS a gap, the page''s job is narrow: which
-    procedures carry the risk, who carries it (skin of colour, and the Li trial does
-    NOT describe its population, which is the limitation to state), and what reduces
-    it. Route general pigment evidence out rather than restating it.'
+    reports ''fewer post-inflammatory hyperpigmentation events'' with RF microneedling than with fractional
+    CO2, and that, not efficacy, is where the two modalities actually differed. The site has [[post-inflammatory-hyperpigmentation]]?
+    CHECK FIRST: sk find scores descriptive names poorly and has wrongly suggested three covered topics
+    were gaps in the last two days, so confirm against [[hyperpigmentation]] and [[post-inflammatory-erythema]]
+    before creating anything, and close this row if the ground is already held. If it IS a gap, the page''s
+    job is narrow: which procedures carry the risk, who carries it (skin of colour, and the Li trial does
+    NOT describe its population, which is the limitation to state), and what reduces it. Route general
+    pigment evidence out rather than restating it.'
 - name: Patch testing for allergic contact dermatitis
   type: condition
   priority: 4
   status: done
   discovered_from: laura-soong
-  source: 'CHECK FIRST WHETHER THE GROUND IS ALREADY HELD, because sk find has wrongly
-    suggested four covered topics were gaps in the last three days: look at [[allergic-contact-dermatitis]]
-    and [[contact-dermatitis]] before creating anything and close this row if either
-    owns it. Grounded in [[laura-soong]], whose channel names patch testing as one
-    of her four stated specialisms, and the site cards her on eight medical-dermatology
-    pages. IF IT IS A GAP the page is genuinely useful and nothing like a product
-    review: patch testing is the only way to identify a contact allergen, it is distinct
-    from the scratch testing people confuse it with, and it is the answer to the commonest
-    unanswerable question in skincare, namely which ingredient is the one causing
-    the reaction. Keep it tight, prefer a structure over an essay, and route ingredient-specific
-    allergen evidence to the ingredient pages rather than restating it. The North
-    American or European standard series would be the thing to name, and must be verified
+  source: 'CHECK FIRST WHETHER THE GROUND IS ALREADY HELD, because sk find has wrongly suggested four
+    covered topics were gaps in the last three days: look at [[allergic-contact-dermatitis]] and [[contact-dermatitis]]
+    before creating anything and close this row if either owns it. Grounded in [[laura-soong]], whose
+    channel names patch testing as one of her four stated specialisms, and the site cards her on eight
+    medical-dermatology pages. IF IT IS A GAP the page is genuinely useful and nothing like a product
+    review: patch testing is the only way to identify a contact allergen, it is distinct from the scratch
+    testing people confuse it with, and it is the answer to the commonest unanswerable question in skincare,
+    namely which ingredient is the one causing the reaction. Keep it tight, prefer a structure over an
+    essay, and route ingredient-specific allergen evidence to the ingredient pages rather than restating
+    it. The North American or European standard series would be the thing to name, and must be verified
     rather than recalled.'
 - name: Axillary (underarm) hyperpigmentation
   type: condition
   priority: 4
   status: done
   discovered_from: sweet-orange-peel-extract
-  source: 'CHECK [[hyperpigmentation]] FIRST and close this row if it already owns
-    the site; sk find has wrongly implied five covered topics were gaps this week.
-    If it IS a gap it is a good one, because the complaint is common, the shopping
-    advice around it is bad, and there is now a 2025 systematic review to build on:
-    Vahabi 2025, PMID 40843925, free full text at PMC12371607, already read and quoted
-    on [[sweet-orange-peel-extract]]. TEN studies total across topicals, lasers and
-    comparisons. The review''s own verdict is that desonide and Cyperus rotundus oil
-    showed significant effectiveness, that Q-switched Nd:YAG was the most used laser
-    without severe adverse effects, and that one comparative study found IPL superior
-    to alpha hydroxy acid. PREFER A TIER_LIST of the graded interventions over an
-    essay, per the condition scope. The honest framing to hold is that most of the
-    ten studies are OBSERVATIONAL and single-arm, which is why a before-and-after
-    number is the usual output; say that once rather than per row. Do not re-tell
-    the sweet orange story, link it.'
+  source: 'CHECK [[hyperpigmentation]] FIRST and close this row if it already owns the site; sk find has
+    wrongly implied five covered topics were gaps this week. If it IS a gap it is a good one, because
+    the complaint is common, the shopping advice around it is bad, and there is now a 2025 systematic
+    review to build on: Vahabi 2025, PMID 40843925, free full text at PMC12371607, already read and quoted
+    on [[sweet-orange-peel-extract]]. TEN studies total across topicals, lasers and comparisons. The review''s
+    own verdict is that desonide and Cyperus rotundus oil showed significant effectiveness, that Q-switched
+    Nd:YAG was the most used laser without severe adverse effects, and that one comparative study found
+    IPL superior to alpha hydroxy acid. PREFER A TIER_LIST of the graded interventions over an essay,
+    per the condition scope. The honest framing to hold is that most of the ten studies are OBSERVATIONAL
+    and single-arm, which is why a before-and-after number is the usual output; say that once rather than
+    per row. Do not re-tell the sweet orange story, link it.'
 - name: Hirsutism (excess hair growth in women)
   type: condition
   priority: 5
   status: pending
   discovered_from: mohammed-2025-808nm-diode-laser-hair-reduction-fitzpatrick-iv-vi-pmid-40958009
-  source: 'https://pubmed.ncbi.nlm.nih.gov/40958009/ Grounded in the Mohammed 2025
-    study page, which treats chin and underarm hair in women and opens on unwanted
-    hair growth causing cosmetic and psychosocial distress, particularly in darker
-    skin types. The site has no hub for the condition itself while already carrying
-    pcos (its commonest cause), laser-hair-removal, light-based-hair-removal-deeper-skin-tones
-    and hair-removal-devices-by-evidence, so the hub has four inbound links waiting.
-    CHECKED AND USEFUL FOR WHOEVER WRITES IT: openFDA''s drug/label index returns
-    NO topical eflornithine label as of 2026-11-09 (the only eflornithine result is
-    oral IWILFIN for neuroblastoma, which is out of scope), so do not assume Vaniqa
-    is an available option without resolving its current status first.'
-- name: 'RESOLVE: 16 wikilink targets that name no page (eczema, photoaging, sebum
-    and others)'
+  source: 'https://pubmed.ncbi.nlm.nih.gov/40958009/ Grounded in the Mohammed 2025 study page, which treats
+    chin and underarm hair in women and opens on unwanted hair growth causing cosmetic and psychosocial
+    distress, particularly in darker skin types. The site has no hub for the condition itself while already
+    carrying pcos (its commonest cause), laser-hair-removal, light-based-hair-removal-deeper-skin-tones
+    and hair-removal-devices-by-evidence, so the hub has four inbound links waiting. CHECKED AND USEFUL
+    FOR WHOEVER WRITES IT: openFDA''s drug/label index returns NO topical eflornithine label as of 2026-11-09
+    (the only eflornithine result is oral IWILFIN for neuroblastoma, which is out of scope), so do not
+    assume Vaniqa is an available option without resolving its current status first.'
+- name: 'RESOLVE: 16 wikilink targets that name no page (eczema, photoaging, sebum and others)'
   type: condition
   priority: 3
   status: done
   discovered_from: polyglyceryl-10-diisostearate
-  source: 'https://github.com/ericries/skintiers Found 2026-11-09. An unresolved wikilink
-    renders as PLAIN TEXT, so the sentence promises a cross-reference and delivers
-    a bare word, and sk lint, style and verify all pass it. A sweep found 33 occurrences
-    across 26 targets; 10 were mechanical case or spacing typos on pages that do exist
-    and were repaired in place, and tests/test_wikilink_resolution.py now ratchets
-    both classes. THESE 16 REMAIN and each needs a decision rather than a typo fix.
-    Probably repoint to an existing page: eczema (3 pages) to atopic-dermatitis, sodium-hyaluronate
-    to hyaluronic-acid, moisturizer to moisturizing, photodamage and photoaging to
-    whichever of sun-damage-photoaging or anti-aging is meant, selenium-disulfide
-    to the selenium sulfide page if that is the same entity. Probably deserve their
-    own page: sebum and sebaceous-glands (both from isotretinoin-sebum-suppression),
-    striae-distensae, scarring. Probably ingredient pages: lidocaine, prilocaine,
-    miconazole, oxymetazoline, aloe, oat. Do NOT bulk-repoint without checking each,
-    since whether eczema means atopic dermatitis on a given page is a content question.
-    PROGRESS 2026-11-10: three of the sixteen resolved, leaving 13. Resolved by repointing
-    to pages that already cover them, with the original wording kept as the link label
-    so no prose changed: eczema (3 links) to atopic-dermatitis, photoaging (3 links)
-    to sun-damage-photoaging, and sodium-hyaluronate to hyaluronic-acid. Only photoaging
-    was unambiguous by the site''s own aliases; the other two were decided by reading
-    each context, and all three eczema links sat on pages about atopic disease (a
-    Lipikar AP body wash, topical steroid withdrawal reports, and a persistent-rash
-    contrast). THE REMAINING 13 ARE NOT REDIRECTS. photodamage, scarring, sebum, sebaceous-glands
-    and striae-distensae probably want their own pages; moisturizer may want moisturizing;
-    selenium-disulfide needs checking against the selenium sulfide page to see whether
-    they are the same entity; and lidocaine, prilocaine, miconazole, oxymetazoline,
-    aloe and oat are ingredient pages the site lacks. Test allowlist trimmed to match,
-    so the ratchet now holds at 13. REVISED PROGRESS 2026-11-10: SEVEN of the sixteen
-    resolved, leaving 9, and the test allowlist is trimmed to match so the ratchet
-    holds there. Repointed to pages that already cover the term, original wording
-    kept as the link label so no prose changed: eczema to atopic-dermatitis (3 links),
-    photoaging to sun-damage-photoaging (3), sodium-hyaluronate to hyaluronic-acid,
-    aloe to aloe-vera, oat to colloidal-oatmeal, oxymetazoline to oxymetazoline-topical,
-    and selenium-disulfide to selenium-sulfide. The last was checked rather than assumed:
-    the selenium-sulfide page discusses selenium disulfide in its own text, so the
-    site already treats them as one ingredient. CORRECTION TO MY EARLIER NOTE ON THIS
-    ROW, which claimed aloe, oat and oxymetazoline needed new ingredient pages: all
-    three already existed under fuller names, and sk find showed them at 80 rather
-    than as exact matches, which is why the first pass missed them. THE REMAINING
-    9 genuinely need decisions: lidocaine, prilocaine and miconazole are absent ingredient
-    pages; photodamage, scarring, sebum, sebaceous-glands and striae-distensae probably
-    want their own pages; and moisturizer may want moisturizing.'
+  source: 'https://github.com/ericries/skintiers Found 2026-11-09. An unresolved wikilink renders as PLAIN
+    TEXT, so the sentence promises a cross-reference and delivers a bare word, and sk lint, style and
+    verify all pass it. A sweep found 33 occurrences across 26 targets; 10 were mechanical case or spacing
+    typos on pages that do exist and were repaired in place, and tests/test_wikilink_resolution.py now
+    ratchets both classes. THESE 16 REMAIN and each needs a decision rather than a typo fix. Probably
+    repoint to an existing page: eczema (3 pages) to atopic-dermatitis, sodium-hyaluronate to hyaluronic-acid,
+    moisturizer to moisturizing, photodamage and photoaging to whichever of sun-damage-photoaging or anti-aging
+    is meant, selenium-disulfide to the selenium sulfide page if that is the same entity. Probably deserve
+    their own page: sebum and sebaceous-glands (both from isotretinoin-sebum-suppression), striae-distensae,
+    scarring. Probably ingredient pages: lidocaine, prilocaine, miconazole, oxymetazoline, aloe, oat.
+    Do NOT bulk-repoint without checking each, since whether eczema means atopic dermatitis on a given
+    page is a content question. PROGRESS 2026-11-10: three of the sixteen resolved, leaving 13. Resolved
+    by repointing to pages that already cover them, with the original wording kept as the link label so
+    no prose changed: eczema (3 links) to atopic-dermatitis, photoaging (3 links) to sun-damage-photoaging,
+    and sodium-hyaluronate to hyaluronic-acid. Only photoaging was unambiguous by the site''s own aliases;
+    the other two were decided by reading each context, and all three eczema links sat on pages about
+    atopic disease (a Lipikar AP body wash, topical steroid withdrawal reports, and a persistent-rash
+    contrast). THE REMAINING 13 ARE NOT REDIRECTS. photodamage, scarring, sebum, sebaceous-glands and
+    striae-distensae probably want their own pages; moisturizer may want moisturizing; selenium-disulfide
+    needs checking against the selenium sulfide page to see whether they are the same entity; and lidocaine,
+    prilocaine, miconazole, oxymetazoline, aloe and oat are ingredient pages the site lacks. Test allowlist
+    trimmed to match, so the ratchet now holds at 13. REVISED PROGRESS 2026-11-10: SEVEN of the sixteen
+    resolved, leaving 9, and the test allowlist is trimmed to match so the ratchet holds there. Repointed
+    to pages that already cover the term, original wording kept as the link label so no prose changed:
+    eczema to atopic-dermatitis (3 links), photoaging to sun-damage-photoaging (3), sodium-hyaluronate
+    to hyaluronic-acid, aloe to aloe-vera, oat to colloidal-oatmeal, oxymetazoline to oxymetazoline-topical,
+    and selenium-disulfide to selenium-sulfide. The last was checked rather than assumed: the selenium-sulfide
+    page discusses selenium disulfide in its own text, so the site already treats them as one ingredient.
+    CORRECTION TO MY EARLIER NOTE ON THIS ROW, which claimed aloe, oat and oxymetazoline needed new ingredient
+    pages: all three already existed under fuller names, and sk find showed them at 80 rather than as
+    exact matches, which is why the first pass missed them. THE REMAINING 9 genuinely need decisions:
+    lidocaine, prilocaine and miconazole are absent ingredient pages; photodamage, scarring, sebum, sebaceous-glands
+    and striae-distensae probably want their own pages; and moisturizer may want moisturizing.'
 - name: Skin tags (acrochordon)
   type: condition
   priority: 4
@@ -1189,162 +1090,159 @@
   priority: 4
   status: done
   discovered_from: seborrhoeic-keratosis
-  source: 'https://www.youtube.com/watch?v=4dW4gNdig9o One of the seven growths in
-    the Aleksandra Brown video now carded on seborrhoeic-keratosis, and absent from
-    the site. THE REASON IT MATTERS CLINICALLY, in her words: she will biopsy when
-    unsure because she would rather biopsy a benign sebaceous hyperplasia than cosmetically
-    destroy a basal cell carcinoma that somebody assumed was an oil gland. That look-alike
-    relationship with basal-cell-carcinoma is the page''s reason to exist and should
-    be its spine. Source the confusability and any treatment claims from the literature
-    rather than from the video, which is a card and not a citation.'
+  source: 'https://www.youtube.com/watch?v=4dW4gNdig9o One of the seven growths in the Aleksandra Brown
+    video now carded on seborrhoeic-keratosis, and absent from the site. THE REASON IT MATTERS CLINICALLY,
+    in her words: she will biopsy when unsure because she would rather biopsy a benign sebaceous hyperplasia
+    than cosmetically destroy a basal cell carcinoma that somebody assumed was an oil gland. That look-alike
+    relationship with basal-cell-carcinoma is the page''s reason to exist and should be its spine. Source
+    the confusability and any treatment claims from the literature rather than from the video, which is
+    a card and not a citation.'
 - name: 'keratinocyte-carcinoma: link both arms of the BCC surgery comparison'
   type: condition
   priority: 4
   status: pending
   discovered_from: surgical-excision-skin-cancer
-  source: 'NOW UNBLOCKED, 2026-11-11: the reason [[keratinocyte-carcinoma]] carries
-    no treatment comparison was that only one of the two arms of van Loo 2014 had
-    a page. [[surgical-excision-skin-cancer]] now exists alongside [[mohs-micrographic-surgery]],
-    so the hub can finally link both and state the comparison. DO NOT build a single
-    overall ranking of the two operations: the same trial separates them statistically
-    for RECURRENT facial BCC (p=0.023) and does not for high-risk PRIMARY facial BCC
-    (p=0.100), so any ranking must be per-population or it misrepresents the evidence.
-    The excision page records that reasoning under its own heading; follow it rather
-    than re-deciding. Keep the prose tight and link out; both pages already own the
-    trial detail.'
+  source: 'NOW UNBLOCKED, 2026-11-11: the reason [[keratinocyte-carcinoma]] carries no treatment comparison
+    was that only one of the two arms of van Loo 2014 had a page. [[surgical-excision-skin-cancer]] now
+    exists alongside [[mohs-micrographic-surgery]], so the hub can finally link both and state the comparison.
+    DO NOT build a single overall ranking of the two operations: the same trial separates them statistically
+    for RECURRENT facial BCC (p=0.023) and does not for high-risk PRIMARY facial BCC (p=0.100), so any
+    ranking must be per-population or it misrepresents the evidence. The excision page records that reasoning
+    under its own heading; follow it rather than re-deciding. Keep the prose tight and link out; both
+    pages already own the trial detail.'
 - name: 'psoriasis: link the apremilast pages the hub now has'
   type: condition
   priority: 5
   status: pending
   discovered_from: otezla-apremilast-tablets
-  source: 'GROUNDED 2026-11-12: [[psoriasis]] now has a systemic treatment page pointing
-    at it, [[otezla-apremilast-tablets]], plus two apremilast trial pages already
-    published (paller-2025 paediatric SPROUT, merola-2026 genital DISCREET). The hub
-    should link all three so a reader arriving at the condition can reach the best-evidenced
-    treatment this site covers for it. Check what else the hub already links before
-    adding; the point is connecting existing pages, not writing new prose about psoriasis.
-    Do NOT build a tier_list ranking systemic against topical from one drug''s trials.'
+  source: 'GROUNDED 2026-11-12: [[psoriasis]] now has a systemic treatment page pointing at it, [[otezla-apremilast-tablets]],
+    plus two apremilast trial pages already published (paller-2025 paediatric SPROUT, merola-2026 genital
+    DISCREET). The hub should link all three so a reader arriving at the condition can reach the best-evidenced
+    treatment this site covers for it. Check what else the hub already links before adding; the point
+    is connecting existing pages, not writing new prose about psoriasis. Do NOT build a tier_list ranking
+    systemic against topical from one drug''s trials.'
 - name: Skin tags (acrochordons)
   type: condition
   priority: 5
   status: done
   discovered_from: exfoliation
-  source: 'Demand evidence rather than a guess: DermTV''s ''How to Remove Skin Tags
-    at Home'' (D7eHQry26DU) has 603,241 views, the highest-viewed video in the 46-60
-    slice of that catalogue by an order of magnitude, and the site has no page to
-    card it on. A page would also let the site address at-home removal claims, which
-    is where the risk sits. CHECK FIRST that no existing page owns this'
+  source: 'Demand evidence rather than a guess: DermTV''s ''How to Remove Skin Tags at Home'' (D7eHQry26DU)
+    has 603,241 views, the highest-viewed video in the 46-60 slice of that catalogue by an order of magnitude,
+    and the site has no page to card it on. A page would also let the site address at-home removal claims,
+    which is where the risk sits. CHECK FIRST that no existing page owns this'
 - name: Sunburn (acute UV injury)
   type: condition
   priority: 6
   status: pending
   discovered_from: exfoliation
-  source: DermTV's 'How Do You Know When a Sunburn is Dangerous' (vxhAPjKkLxU, 53,688
-    views) has no page to attach to; the site covers sun-damage-photoaging, which
-    is the chronic side, but nothing on the acute injury or when it needs care
+  source: DermTV's 'How Do You Know When a Sunburn is Dangerous' (vxhAPjKkLxU, 53,688 views) has no page
+    to attach to; the site covers sun-damage-photoaging, which is the chronic side, but nothing on the
+    acute injury or when it needs care
 - name: Acanthosis nigricans
   type: condition
   priority: 4
   status: pending
   discovered_from: skin-tags
-  source: The other cutaneous marker in Bustan 2017 (PMID 28007053), with 8 supporting
-    articles to skin tags' 5, and the lesion most often confused with underarm darkening.
-    Already flagged as a rule-out on axillary-hyperpigmentation, which currently has
-    nowhere to link
+  source: The other cutaneous marker in Bustan 2017 (PMID 28007053), with 8 supporting articles to skin
+    tags' 5, and the lesion most often confused with underarm darkening. Already flagged as a rule-out
+    on axillary-hyperpigmentation, which currently has nowhere to link
 - name: Striae distensae (stretch marks)
   type: condition
   priority: 5
   status: pending
   discovered_from: almahzoum-2026-needling-vs-ablative-fractional-lasers-scars-pmid-42771826
-  source: One of four scar types in PMID 42771826 (4 studies, 87 patients). The site
-    covers acne scars and burns adjacent topics but appears to have no stretch-mark
-    hub, and the Banish 1.0mm head is marketed for body stretch marks. CHECK FIRST
-    whether an existing page owns this
+  source: One of four scar types in PMID 42771826 (4 studies, 87 patients). The site covers acne scars
+    and burns adjacent topics but appears to have no stretch-mark hub, and the Banish 1.0mm head is marketed
+    for body stretch marks. CHECK FIRST whether an existing page owns this
 - name: Fordyce spots
   type: condition
   priority: 5
   status: pending
   discovered_from: sebaceous-hyperplasia
-  source: Named in the isotretinoin case series title (PMID 41798153) as Fordyce-like
-    sebaceous hyperplasia, so the site cites the term without covering it. Fordyce
-    spots are ectopic sebaceous glands and a genuinely common cosmetic worry, particularly
-    on the lips, with no hub here. Source it independently; the isotretinoin paper
-    has no abstract
+  source: Named in the isotretinoin case series title (PMID 41798153) as Fordyce-like sebaceous hyperplasia,
+    so the site cites the term without covering it. Fordyce spots are ectopic sebaceous glands and a genuinely
+    common cosmetic worry, particularly on the lips, with no hub here. Source it independently; the isotretinoin
+    paper has no abstract
 - name: Periorbital wrinkles (crow's feet)
   type: condition
   priority: 3
   status: done
   discovered_from: perfectio-led-infrared-device
-  source: The exact cleared indication for the Perfectio and its predicate, and a
-    named anatomical indication under product code OHS, yet the site has no hub for
-    it. Several LED devices here are cleared for this specifically rather than for
-    the face generally, so the distinction has nowhere to live. Check whether eye-area
-    skin genuinely differs in thickness and treatment tolerance, from primary dermatology
-    sources
+  source: The exact cleared indication for the Perfectio and its predicate, and a named anatomical indication
+    under product code OHS, yet the site has no hub for it. Several LED devices here are cleared for this
+    specifically rather than for the face generally, so the distinction has nowhere to live. Check whether
+    eye-area skin genuinely differs in thickness and treatment tolerance, from primary dermatology sources
 - name: Hypertrophic scars
   type: condition
   priority: 4
   status: done
   discovered_from: wiseman-2020-silicone-gel-vs-pressure-garment-burn-scars-children-pmid-31565952
-  source: 'Named as the target of prevention in Wiseman 2020''s conclusion (abnormal
-    scarring after burn injury) and distinct from keloids, which the site also lacks.
-    Check whether the site already covers it under another name before drafting; if
-    not, it is the condition several silicone and pressure pages implicitly treat
-    without a hub RESOLVED 2026-11-21 as ALREADY COVERED, not written. sk find ''hypertrophic
-    scar'' returns surgical-and-wound-scars at score 92, exact alias. Writing a separate
-    hub would have duplicated it, which is the same trap as the periorbital-wrinkles
-    near-miss. The row''s own instruction to check for another name first is what
-    caught it. Instead the existing hub was linked to the four scar pages the site
-    has and it was missing: strataderm, stratamed, prequel-scar-solutions-stick and
-    the Wiseman 2020 trial. Keloids remain genuinely uncovered; sk find keloid returns
-    no match'
+  source: 'Named as the target of prevention in Wiseman 2020''s conclusion (abnormal scarring after burn
+    injury) and distinct from keloids, which the site also lacks. Check whether the site already covers
+    it under another name before drafting; if not, it is the condition several silicone and pressure pages
+    implicitly treat without a hub RESOLVED 2026-11-21 as ALREADY COVERED, not written. sk find ''hypertrophic
+    scar'' returns surgical-and-wound-scars at score 92, exact alias. Writing a separate hub would have
+    duplicated it, which is the same trap as the periorbital-wrinkles near-miss. The row''s own instruction
+    to check for another name first is what caught it. Instead the existing hub was linked to the four
+    scar pages the site has and it was missing: strataderm, stratamed, prequel-scar-solutions-stick and
+    the Wiseman 2020 trial. Keloids remain genuinely uncovered; sk find keloid returns no match'
 - name: 'Rebalance the acne hub''s video cards: 10 of 35 are from one licensed esthetician'
   type: condition
   priority: 3
   status: pending
   discovered_from: acne
-  source: 'Surfaced 2026-11-20 by sk add-video''s own concentration warning, which
-    is working as intended. data/conditions/acne.md carries 35 cards; 10 are Ella
-    (your-estie-ella), a MED-tier licensed esthetician, against 3 Sam Bunting, 3 Scott
-    Walter and 2 Dr Dray, all dermatologists. Several Ella cards also restate each
-    other: ''Base Routine + Azelaic Acid + Retinoid'', ''You don''t need ALL the things'',
-    ''Consistency really is that important'' and ''Perfect skincare routine does not
-    equal perfect skin'' are close variants of one message. TASK: read the 10, keep
-    the 2 or 3 that say distinct things, drop the rest. Removing published cards is
-    a judgment call, so propose the cut and leave it for the user rather than acting
-    CORRECTION: it is 9 of 35, not 10. The row was written counting a card I had already
-    removed in the same tick.
+  source: 'Surfaced 2026-11-20 by sk add-video''s own concentration warning, which is working as intended.
+    data/conditions/acne.md carries 35 cards; 10 are Ella (your-estie-ella), a MED-tier licensed esthetician,
+    against 3 Sam Bunting, 3 Scott Walter and 2 Dr Dray, all dermatologists. Several Ella cards also restate
+    each other: ''Base Routine + Azelaic Acid + Retinoid'', ''You don''t need ALL the things'', ''Consistency
+    really is that important'' and ''Perfect skincare routine does not equal perfect skin'' are close
+    variants of one message. TASK: read the 10, keep the 2 or 3 that say distinct things, drop the rest.
+    Removing published cards is a judgment call, so propose the cut and leave it for the user rather than
+    acting CORRECTION: it is 9 of 35, not 10. The row was written counting a card I had already removed
+    in the same tick.
 
 
     PROPOSAL (2026-11-20), read all nine. They collapse into four messages:
 
 
-    A. DO NOT OVERHAUL DURING A BREAKOUT: ''What to do (and what not to do) during
-    an active acne breakout'' (Aug 10), ''What to do when your skin is freaking out''
-    (Oct 29), ''Perfect skincare routine does not equal perfect skin'' (Oct 24). KEEP
-    the Aug 10 one, which is the only one carrying concrete don''ts (scrubs, dermaplaning,
-    at-home extraction tools). The Oct 24 one is the runner-up since it adds manageable-not-curable
+    A. DO NOT OVERHAUL DURING A BREAKOUT: ''What to do (and what not to do) during an active acne breakout''
+    (Aug 10), ''What to do when your skin is freaking out'' (Oct 29), ''Perfect skincare routine does
+    not equal perfect skin'' (Oct 24). KEEP the Aug 10 one, which is the only one carrying concrete don''ts
+    (scrubs, dermaplaning, at-home extraction tools). The Oct 24 one is the runner-up since it adds manageable-not-curable
     and do-not-pick. DROP Oct 29, which adds nothing the other two lack.
 
 
-    B. TREAT THE CYCLE: ''Consistency really is that important'' (Oct 2) and ''Treat
-    the cycle not the pimple'' (Oct 5), three days apart and near-identical. KEEP
-    Oct 5, which has the better mechanism (comedones take weeks, so an overnight breakout
-    was already forming). DROP Oct 2.
+    B. TREAT THE CYCLE: ''Consistency really is that important'' (Oct 2) and ''Treat the cycle not the
+    pimple'' (Oct 5), three days apart and near-identical. KEEP Oct 5, which has the better mechanism
+    (comedones take weeks, so an overnight breakout was already forming). DROP Oct 2.
 
 
-    C. THE STARTING ROUTINE, azelaic AM plus retinoid PM: ''Base Routine + Azelaic
-    Acid + Retinoid'' (Oct 18), ''This is the starting point for ALL acne treatments''
-    (Nov 5), ''You don''''t need ALL the things'' (Nov 10). KEEP Nov 10, the most
-    complete and the only one adding the exfoliant-by-concern taxonomy. DROP the other
-    two, and note both carry accuracy caveats already recorded in their own theses:
-    Oct 18 overstates azelaic plus retinoid against the comparative evidence, and
-    Nov 5 gives OTC availability dates that do not match the FDA record.
+    C. THE STARTING ROUTINE, azelaic AM plus retinoid PM: ''Base Routine + Azelaic Acid + Retinoid'' (Oct
+    18), ''This is the starting point for ALL acne treatments'' (Nov 5), ''You don''''t need ALL the things''
+    (Nov 10). KEEP Nov 10, the most complete and the only one adding the exfoliant-by-concern taxonomy.
+    DROP the other two, and note both carry accuracy caveats already recorded in their own theses: Oct
+    18 overstates azelaic plus retinoid against the comparative evidence, and Nov 5 gives OTC availability
+    dates that do not match the FDA record.
 
 
     D. POST-ACNE MARKS (Aug 19): unique, PIE versus PIH, calm rather than scrub. KEEP.
 
 
-    NET: keep 4 of 9 (Aug 10, Aug 19, Oct 5, Nov 10), drop 5. That takes Ella from
-    9 of 35 to 4 of 30, roughly in line with the dermatologists. Not executed: removing
-    published cards is the user''s call.'
+    NET: keep 4 of 9 (Aug 10, Aug 19, Oct 5, Nov 10), drop 5. That takes Ella from 9 of 35 to 4 of 30,
+    roughly in line with the dermatologists. Not executed: removing published cards is the user''s call.'
+- name: 'Zygoma (cheekbone) skin: three findings in one study converge on this site'
+  type: condition
+  priority: 4
+  status: pending
+  discovered_from: meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358
+  source: 'GROUNDED 2026-11-30 in ONE study, Meng 2022, and the row name was corrected the same minute
+    because the first version said "both thickness studies" when Ha 2005 says nothing about this. Ha 2005
+    measured a malar eminence site among its fifteen but reports only the eyelid-thinnest ranking and
+    two ratios, so it neither supports nor contradicts any of this. Meng 2022 (PMID 35710358) finds men
+    thicker than women at every site EXCEPT zygomatic epidermis and neck dermis, finds zygoma dermis thinner
+    in middle-aged and older women than young women, and finds zygoma dermis the ONLY site correlating
+    with age in men (r = -0.327). That is three separate findings converging on one anatomical site, which
+    is unusual enough to be worth a page if the fuller literature supports it. VERIFY FIRST whether this
+    is a real anatomical story or an artefact of one single-centre sample of 118: read the free full text
+    (PMCID PMC9205051) and look for independent replication before writing anything. If it does not replicate,
+    resolve this row saying so rather than building a page on one study'
