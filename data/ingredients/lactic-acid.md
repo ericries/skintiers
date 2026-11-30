@@ -40,6 +40,16 @@ videos:
   related: [glycolic-acid, ammonium-lactate, amlactin-daily-moisturizing-lotion-12-lactic-acid, hyperpigmentation, brightening]
   thesis: 'Asked whether 12% glycolic acid or 12% lactic acid is better for frictional pigmentation and uneven tone, board-certified dermatologist Andrea Suarez answers that the two percentages cannot be compared directly because performance depends on the whole formulation. Her analogy is teaspoons of sugar in two different recipes: the same number can taste very different depending on what else is in the bowl. She says either acid can gradually soften frictional darkening such as on elbows and knees, and either can help uneven tone when the pigment sits in the epidermis, but that no topical addresses pigment in the dermis, and that results stall if the rubbing is not removed or the area keeps getting unprotected sun. This is one answer within a multi-topic weekend Q and A rather than a single-subject video.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Different exfoliants treat different concerns
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7687306650457361678
+  posted: '2026-09-19'
+  related: [glycolic-acid, salicylic-acid, acne, oily-skin]
+  thesis: 'Licensed esthetician Ella argues that exfoliant choice should follow the concern rather than the label, because the common acids do different jobs: she puts salicylic acid with acne and oil, lactic acid with dry skin and texture, and glycolic acid with pigmentation, warning that glycolic is the most potent of the three and a poor fit for sensitive skin, rosacea or eczema. She places PHAs and LHAs as the gentler options for skin that cannot tolerate a full-strength acid, calls LHAs a milder relative of salicylic acid, and notes that both turn up in serums not sold as exfoliants, which is worth tracking so the total does not creep up. Her sharpest point concerns physical scrubs: acne is a problem of skin regulation rather than dirt, so scrubbing at it is more likely to inflame it, and she reserves scrubs for dullness instead.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

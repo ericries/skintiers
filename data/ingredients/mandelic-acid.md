@@ -30,6 +30,16 @@ videos:
   related: [niacinamide]
   thesis: Hyram, a skincare educator, reacts to singer Sienna Spiro's skincare routine and flags that her Sofie Pavitz Mandelic Clearing Serum (8% mandelic acid) is being used in what looks like a daytime routine, explaining that exfoliating acids perform best and are safest used at night rather than during the day so skin is not left more sun-sensitive. He also praises a niacinamide facial spray in her routine as a well-formulated, minimal-irritant product, and separately warns that a $79 squalane serum with no listed preservative may not be shelf-stable. He concludes the routine is formulated reasonably but very expensive relative to comparable options.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Different exfoliants treat different concerns
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7687306650457361678
+  posted: '2026-09-19'
+  related: [glycolic-acid, salicylic-acid, acne, oily-skin]
+  thesis: 'Licensed esthetician Ella argues that exfoliant choice should follow the concern rather than the label, because the common acids do different jobs: she puts salicylic acid with acne and oil, lactic acid with dry skin and texture, and glycolic acid with pigmentation, warning that glycolic is the most potent of the three and a poor fit for sensitive skin, rosacea or eczema. She places PHAs and LHAs as the gentler options for skin that cannot tolerate a full-strength acid, calls LHAs a milder relative of salicylic acid, and notes that both turn up in serums not sold as exfoliants, which is worth tracking so the total does not creep up. Her sharpest point concerns physical scrubs: acne is a problem of skin regulation rather than dirt, so scrubbing at it is more likely to inflame it, and she reserves scrubs for dullness instead.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

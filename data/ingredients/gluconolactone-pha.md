@@ -7,6 +7,18 @@ tier: weak
 status: published
 type: ingredient
 updated: '2026-08-08'
+videos:
+- title: Different exfoliants treat different concerns
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7687306650457361678
+  posted: '2026-09-19'
+  related: [glycolic-acid, salicylic-acid, acne, oily-skin]
+  thesis: 'Licensed esthetician Ella argues that exfoliant choice should follow the concern rather than the label, because the common acids do different jobs: she puts salicylic acid with acne and oil, lactic acid with dry skin and texture, and glycolic acid with pigmentation, warning that glycolic is the most potent of the three and a poor fit for sensitive skin, rosacea or eczema. She places PHAs and LHAs as the gentler options for skin that cannot tolerate a full-strength acid, calls LHAs a milder relative of salicylic acid, and notes that both turn up in serums not sold as exfoliants, which is worth tracking so the total does not creep up. Her sharpest point concerns physical scrubs: acne is a problem of skin regulation rather than dirt, so scrubbing at it is more likely to inflame it, and she reserves scrubs for dullness instead.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Gluconolactone is a polyhydroxy acid (PHA), a larger cousin of [[glycolic-acid]] and the other AHAs, marketed on the premise that its bigger molecule penetrates skin more slowly and so exfoliates with less irritation while also acting as a humectant.[^grimes] The best controlled evidence for the irritation claim is one small barrier study that pitted gluconolactone directly against glycolic acid; the hydration and UV-related claims rest on fewer or more recent studies, some from the same research group that has also studied gluconolactone chemical peels.

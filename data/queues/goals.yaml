@@ -1293,3 +1293,18 @@
     commonly cited 0.001% leave-on and 0.01% rinse-off figures must be read off the
     regulation. This is the missing half of the labelling story and it links four
     existing ingredient pages'
+- name: 'Over-exfoliation: the gap the exfoliation hub points at but has no page for'
+  type: goal
+  priority: 3
+  status: pending
+  discovered_from: exfoliation
+  source: 'GROUNDED 2026-11-30: sk add-video dropped ''over-exfoliation'' as an unresolved
+    related slug while carding Ella''s exfoliant explainer, and sk find returns no
+    page for it under that name or ''physical exfoliation scrub''. The clip makes
+    the case directly: PHAs and LHAs appear in serums not marketed as exfoliants,
+    so a reader can exceed their tolerance without choosing to, and she treats scrubbing
+    acne as actively harmful. The site grades every individual acid but has no hub
+    for the failure mode of using too many at once, which is the single most common
+    self-inflicted problem an esthetician describes. Check first whether the existing
+    [[exfoliation]] goal hub should own this as a section rather than a new page,
+    per the toner and fragrance-free precedents'

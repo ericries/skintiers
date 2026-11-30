@@ -7,6 +7,18 @@ status: published
 tier: weak
 type: ingredient
 updated: '2026-08-23'
+videos:
+- title: Different exfoliants treat different concerns
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7687306650457361678
+  posted: '2026-09-19'
+  related: [glycolic-acid, salicylic-acid, acne, oily-skin]
+  thesis: 'Licensed esthetician Ella argues that exfoliant choice should follow the concern rather than the label, because the common acids do different jobs: she puts salicylic acid with acne and oil, lactic acid with dry skin and texture, and glycolic acid with pigmentation, warning that glycolic is the most potent of the three and a poor fit for sensitive skin, rosacea or eczema. She places PHAs and LHAs as the gentler options for skin that cannot tolerate a full-strength acid, calls LHAs a milder relative of salicylic acid, and notes that both turn up in serums not sold as exfoliants, which is worth tracking so the total does not creep up. Her sharpest point concerns physical scrubs: acne is a problem of skin regulation rather than dirt, so scrubbing at it is more likely to inflame it, and she reserves scrubs for dullness instead.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Capryloyl salicylic acid, better known as beta-lipohydroxy acid (LHA) or C8-LHA, is a lipophilic derivative of [[salicylic-acid]] (chemically 2-hydroxy-5-octanoyl benzoic acid) used as an exfoliant in cleansers, toners, and serums.[^saintleger] It was developed by L'Oreal researchers in the 1980s and, per a 2016 clinical review, "is found only in L'Oreal brand skin care products," which is also why almost every study of it comes from L'Oreal-affiliated researchers or L'Oreal-brand products.[^zeichner]

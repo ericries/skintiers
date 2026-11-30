@@ -24,6 +24,16 @@ videos:
   related: [glycolic-acid, hyperpigmentation, post-inflammatory-hyperpigmentation, chemical-peels-acne-scars]
   thesis: 'Dermatologist Neal Schultz explains why exfoliation needs more care on darker skin: skin with more melanin has pigment-producing cells that are more easily stimulated, so any injury can leave uneven hyperpigmentation behind. He says superficial no-downtime peels, usually glycolic or microdermabrasion, are generally fine, while deeper TCA and Blue peels that cause crusting and peeling can all cause hyperpigmentation in darker skin. For at-home exfoliating products his advice is to test for a few days on a small area in front of the ear, always start with the lowest strength available, and wash the product off immediately if a burning sensation increases.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Different exfoliants treat different concerns
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7687306650457361678
+  posted: '2026-09-19'
+  related: [glycolic-acid, salicylic-acid, acne, oily-skin]
+  thesis: 'Licensed esthetician Ella argues that exfoliant choice should follow the concern rather than the label, because the common acids do different jobs: she puts salicylic acid with acne and oil, lactic acid with dry skin and texture, and glycolic acid with pigmentation, warning that glycolic is the most potent of the three and a poor fit for sensitive skin, rosacea or eczema. She places PHAs and LHAs as the gentler options for skin that cannot tolerate a full-strength acid, calls LHAs a milder relative of salicylic acid, and notes that both turn up in serums not sold as exfoliants, which is worth tracking so the total does not creep up. Her sharpest point concerns physical scrubs: acne is a problem of skin regulation rather than dirt, so scrubbing at it is more likely to inflame it, and she reserves scrubs for dullness instead.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
