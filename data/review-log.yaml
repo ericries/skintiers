@@ -4322,50 +4322,43 @@ doxycycline-oral-subantimicrobial:
   score: 9
   verdict: publish
 dpl-faceware:
+  last_reviewed: '2026-11-29'
   assurance: sonnet
-  notes: 'All 28 quoted strings re-checked verbatim against the re-fetched K183247
-    letter plus Summary, the openFDA applicant query, and the PMID 42545315 abstract;
-    0 genuine mismatches. The scan''s text layer is dirty (605nm extracts as 60Snm,
-    similar as ''sim ilar'', wrinkle as ''wrin kle''), so wavelengths, treatment areas,
-    the classification name and the mW/cm2 equivalence claim are REPORTED rather than
-    quoted, and the footnote says so. Absence claims string-checked: no numeric irradiance
-    or dose value anywhere (mW/cm2 occurs once, with no figure), sham 0 hits, randomized
-    0 hits. Declined one inference the chart invites: three predicates with three
-    different indications does NOT mean a broad claim was assembled from narrow ones,
-    because the dpl IIa Panel predicate already carried the identical dual indication;
-    the page says this explicitly rather than implying assembly. No price or photo:
-    ledtechnologies.com returned Cloudflare 403 on both 2026-10-20 and 2026-10-21
-    and no Apify call was made. Grades mirror the same firm''s later dual-indication
-    unit (acne modest, wrinkle minimal).'
-  reviewed: '2026-10-21'
-  reviewer: main-loop self-verification
-  verdict: publish
+  note: 'Main-loop self-verification, no subagent (standing instruction). Re-verified
+    the premise before acting, which mattered: the queue row''s claim that ledtechnologies.com
+    is readable was three weeks old. It returned HTTP 200 at ~231KB with its real
+    title on 2026-11-29, so the claim held. Then found that the real catalogue is
+    NOT on that domain: the skincare Shop All routes every product link to revive-light-therapy.com.
+    Fetched and cached BOTH of the brand''s current Shop All listings (skincare and
+    dpl pain-relief) and searched both case-insensitively: no occurrence of Nuve,
+    Spotlite or Faceware, while the dpl listing does carry Flex Pad, Oral Care and
+    the joint wraps. ABSENCE SCOPED DELIBERATELY: the footnote states this is what
+    the brand''s own two listings show on this date, and explicitly NOT that any device
+    was never sold, is discontinued, or is unavailable from a retailer. A homepage
+    was checked first and found zero Nuve mentions; that was NOT treated as absence
+    from the range, because a homepage is not a catalogue, and two collection URLs
+    returning identical byte counts was the clue that one page was being served rather
+    than two. Both cited catalogue URLs are cached and the site-wide missing-cache-ref
+    check returns 0.'
 dpl-nuve:
+  last_reviewed: '2026-11-29'
   assurance: sonnet
-  notes: '32 of 33 quoted strings verified verbatim against the re-read K101382 PDF;
-    the one exception is the openFDA device name ''DPL NUVE'', which could NOT be
-    re-fetched at publish time because api.fda.gov returned HTTP 500 on three attempts.
-    That string was verified earlier in this session from the successful 15-record
-    applicant query and is recorded here as verified-from-earlier-fetch rather than
-    verified-at-publish. TWO QUOTE ERRORS CAUGHT AND FIXED BEFORE PUBLISH: the equivalence
-    sentence spans a PAGE BREAK in the original, so quoting it whole failed the check
-    and it is now quoted as two fragments with the break disclosed; and the trade
-    name was quoted as ''dpl Nuve'' when the scan renders the l as an i, so the name
-    is now reported rather than quoted. TWO FINDINGS THAT BREAK THIS FAMILY''S PATTERN:
-    (1) the predicates are OTHER COMPANIES'' devices, the Omnilux New U and a Tanda
-    product, so the self-predication documented on dpl-faceware is something the firm
-    grew into rather than started with; (2) this is the only filing in the family
-    whose equivalence sentence says ''nonclinical and clinical'' tests, yet its own
-    Test Data section lists ONLY IEC/EN electrical standards and ISO 10993 biocompatibility,
-    with no study, population or result anywhere. The page says that asserting clinical
-    testing without describing it is WEAKER than a clean nonclinical statement, because
-    it cannot be checked. Absence claims string-checked: no mW/cm, irradiance, energy
-    level, wavelength heading or treatment area anywhere, which contrasts with the
-    2018 perioral filing that does print them. Scan damage disclosed in the footnote
-    (Nilve/Ntive/Nflve, dpi for dpl, wninkles).'
-  reviewed: '2026-10-22'
-  reviewer: main-loop self-verification
-  verdict: publish
+  note: 'Main-loop self-verification, no subagent (standing instruction). Re-verified
+    the premise before acting, which mattered: the queue row''s claim that ledtechnologies.com
+    is readable was three weeks old. It returned HTTP 200 at ~231KB with its real
+    title on 2026-11-29, so the claim held. Then found that the real catalogue is
+    NOT on that domain: the skincare Shop All routes every product link to revive-light-therapy.com.
+    Fetched and cached BOTH of the brand''s current Shop All listings (skincare and
+    dpl pain-relief) and searched both case-insensitively: no occurrence of Nuve,
+    Spotlite or Faceware, while the dpl listing does carry Flex Pad, Oral Care and
+    the joint wraps. ABSENCE SCOPED DELIBERATELY: the footnote states this is what
+    the brand''s own two listings show on this date, and explicitly NOT that any device
+    was never sold, is discontinued, or is unavailable from a retailer. A homepage
+    was checked first and found zero Nuve mentions; that was NOT treated as absence
+    from the range, because a homepage is not a catalogue, and two collection URLs
+    returning identical byte counts was the clue that one page was being served rather
+    than two. Both cited catalogue URLs are cached and the site-wide missing-cache-ref
+    check returns 0.'
 dpl-nuve-for-wrinkles:
   assurance: sonnet
   notes: 'Every quoted span machine-checked verbatim against the extracted K141181
@@ -4391,22 +4384,24 @@ dpl-nuve-for-wrinkles:
   reviewer: main-loop self-verification
   verdict: publish
 dpl-spotlite:
+  last_reviewed: '2026-11-29'
   assurance: sonnet
-  notes: 'All 36 quoted strings re-checked verbatim against the re-fetched K183118
-    letter plus 510(k) Summary, the openFDA device/510k records (K183118 and the 15-record
-    applicant query), and the PMID 42545315 abstract. Absence claims string-checked
-    in the full extracted PDF text: sham 0 hits, randomized 0 hits, and mW/cm2 occurs
-    exactly once, in the comparison claim quoted on the page, so the no-dose-figure
-    finding holds. No price and no photo: ledtechnologies.com returned a Cloudflare
-    403 on 2026-10-20 and NO Apify call was made, since a guessed product URL would
-    have burned the single permitted attempt on a 2019 clearance whose retail availability
-    is unknown. Honored the queue item''s explicit instruction not to assert that
-    this device is the Lux Spot under another name: the two are linked as separate
-    records and no identity is implied. Grades kept consistent with the sibling blue-red
-    acne devices (effect modest, evidence preliminary).'
-  reviewed: '2026-10-20'
-  reviewer: main-loop self-verification
-  verdict: publish
+  note: 'Main-loop self-verification, no subagent (standing instruction). Re-verified
+    the premise before acting, which mattered: the queue row''s claim that ledtechnologies.com
+    is readable was three weeks old. It returned HTTP 200 at ~231KB with its real
+    title on 2026-11-29, so the claim held. Then found that the real catalogue is
+    NOT on that domain: the skincare Shop All routes every product link to revive-light-therapy.com.
+    Fetched and cached BOTH of the brand''s current Shop All listings (skincare and
+    dpl pain-relief) and searched both case-insensitively: no occurrence of Nuve,
+    Spotlite or Faceware, while the dpl listing does carry Flex Pad, Oral Care and
+    the joint wraps. ABSENCE SCOPED DELIBERATELY: the footnote states this is what
+    the brand''s own two listings show on this date, and explicitly NOT that any device
+    was never sold, is discontinued, or is unavailable from a retailer. A homepage
+    was checked first and found zero Nuve mentions; that was NOT treated as absence
+    from the range, because a homepage is not a catalogue, and two collection URLs
+    returning identical byte counts was the clue that one page was being served rather
+    than two. Both cited catalogue URLs are cached and the site-wide missing-cache-ref
+    check returns 0.'
 dr-g:
   last_reviewed: '2026-08-08'
   note: 'Lean brand discovery-aid page (daily-drain, Sonnet-only, no Opus critic per
@@ -12662,51 +12657,43 @@ revive-light-therapy-lux-glo:
     the playbook at it. Verified: all four spot-checked quotes now match with a plain
     grep where they previously returned zero.'
 revive-light-therapy-lux-lip-care:
+  last_reviewed: '2026-11-29'
   assurance: sonnet
-  notes: 'All 49 quoted strings verified verbatim against the K172662 Summary (read
-    in full), the cached brand page, the openFDA applicant query and the PMID 42545315
-    abstract; 0 mismatches. BREAKTHROUGH FOR THIS DEVICE CLUSTER: K172662 prints an
-    Energy Level row the other filings omit, giving 67.7 mW/cm2 over 24 cm2 for the
-    perioral device against 62.07, 70.16 and 61.59 mW/cm2 for three dpl predicates.
-    So the firm DOES report irradiance to FDA, which retroactively sharpens the dose-silence
-    findings on dpl-spotlite, dpl-faceware, lux-clinical and lux-panel from ''not
-    disclosed here'' to ''disclosed elsewhere by the same firm''. Those earlier absence
-    claims were scoped to their own documents and therefore remain correct. The page''s
-    main finding is the unevidenced claim: ''Supports fuller-looking lips and enhanced
-    lip color'' has NO cleared indication behind it anywhere in the firm''s 15 records
-    (string-checked: zero lip or colour hits in the openFDA device names), while the
-    nearest clearance covers fine lines and an increase in circulation in the PERIORAL
-    region, meaning around the mouth, not the lips. Graded minimal/anecdotal on absence
-    of evidence and the page says so explicitly rather than implying disproof. DECLINED
-    an available bridge: ''increase in circulation'' IS cleared and could be argued
-    toward lip colour; the brand does not make that argument and the page refuses
-    to construct it. Also declined asserting that the retail unit IS K172662 despite
-    matching wavelengths, treatment time and accessory, since no clearance is named
-    Lux.'
-  reviewed: '2026-10-21'
-  reviewer: main-loop self-verification
-  verdict: publish
+  note: 'Main-loop self-verification, no subagent (standing instruction). Re-verified
+    the premise before acting, which mattered: the queue row''s claim that ledtechnologies.com
+    is readable was three weeks old. It returned HTTP 200 at ~231KB with its real
+    title on 2026-11-29, so the claim held. Then found that the real catalogue is
+    NOT on that domain: the skincare Shop All routes every product link to revive-light-therapy.com.
+    Fetched and cached BOTH of the brand''s current Shop All listings (skincare and
+    dpl pain-relief) and searched both case-insensitively: no occurrence of Nuve,
+    Spotlite or Faceware, while the dpl listing does carry Flex Pad, Oral Care and
+    the joint wraps. ABSENCE SCOPED DELIBERATELY: the footnote states this is what
+    the brand''s own two listings show on this date, and explicitly NOT that any device
+    was never sold, is discontinued, or is unavailable from a retailer. A homepage
+    was checked first and found zero Nuve mentions; that was NOT treated as absence
+    from the range, because a homepage is not a catalogue, and two collection URLs
+    returning identical byte counts was the clue that one page was being served rather
+    than two. Both cited catalogue URLs are cached and the site-wide missing-cache-ref
+    check returns 0.'
 revive-light-therapy-lux-panel:
+  last_reviewed: '2026-11-29'
   assurance: sonnet
-  notes: 'All 43 quoted strings verified verbatim against the LOCAL CACHE of the brand
-    product page (research-cache/web/baa6fd4709bf9f24.md) plus the PMID 42545315 abstract;
-    0 mismatches. Price 399.00 USD taken from the page''s schema.org Product block
-    and cross-checked against the displayed ''Regular price $399.00''. WRITTEN DELIBERATELY
-    SHORT: the claim set is word-for-word identical to revive-light-therapy-lux-clinical,
-    so this page covers ONLY the differences (unquantified larger area, a body indication,
-    goggles included) and links out rather than re-arguing the name-to-clearance gap,
-    the ''clinically tested'' modality wording and the FDA-Approved collection heading,
-    all three of which that page already sources. Absence claim string-checked: the
-    cached page contains NO treated-area measurement (zero hits for cm2, superscript
-    cm2, or ''square'') and no irradiance figure, which is the page''s main finding
-    since treated area is the only thing the extra $200 buys. Also noted that the
-    Level B grade comes from FACIAL acne and rejuvenation trials, so it does not cover
-    the back and chest this unit is sold for. The goggles contrast (included here,
-    absent from the handheld the brand advertises for under-eye use) is sourced to
-    the sibling page rather than re-cited.'
-  reviewed: '2026-10-21'
-  reviewer: main-loop self-verification
-  verdict: publish
+  note: 'Main-loop self-verification, no subagent (standing instruction). Re-verified
+    the premise before acting, which mattered: the queue row''s claim that ledtechnologies.com
+    is readable was three weeks old. It returned HTTP 200 at ~231KB with its real
+    title on 2026-11-29, so the claim held. Then found that the real catalogue is
+    NOT on that domain: the skincare Shop All routes every product link to revive-light-therapy.com.
+    Fetched and cached BOTH of the brand''s current Shop All listings (skincare and
+    dpl pain-relief) and searched both case-insensitively: no occurrence of Nuve,
+    Spotlite or Faceware, while the dpl listing does carry Flex Pad, Oral Care and
+    the joint wraps. ABSENCE SCOPED DELIBERATELY: the footnote states this is what
+    the brand''s own two listings show on this date, and explicitly NOT that any device
+    was never sold, is discontinued, or is unavailable from a retailer. A homepage
+    was checked first and found zero Nuve mentions; that was NOT treated as absence
+    from the range, because a homepage is not a catalogue, and two collection URLs
+    returning identical byte counts was the clue that one page was being served rather
+    than two. Both cited catalogue URLs are cached and the site-wide missing-cache-ref
+    check returns 0.'
 revive-light-therapy-lux-spot:
   last_reviewed: '2026-10-18'
   note: 'The queue item was named "reVive Light Therapy poof! Acne Treatment" and

@@ -22,15 +22,15 @@ grades:
     tests, and the only human study in it is a 16-person usability study about whether
     people can operate the device'
   use: Treatment of mild to moderate inflammatory acne (K183118 cleared indication)
-image_unresolvable: the brand's own domain is behind a Cloudflare bot block, so no
-  product photograph could be fetched and tied to this cleared unit, and no metered
-  lookup was spent to get around it. incidecoder is an INCI database and does not
-  cover devices.
+image_unresolvable: the brand's domain is readable again as of 2026-11-29, but neither
+  of its two current Shop All listings carries this device, so there is no current
+  brand photograph of it to fetch; no metered lookup was spent. incidecoder is an
+  INCI database and does not cover devices.
 name: dpl SpotLite (LED Technologies)
 slug: dpl-spotlite
 status: published
 type: product
-updated: '2026-10-20'
+updated: '2026-11-29'
 ---
 
 The dpl SpotLite is a small blue-and-red LED acne device from LED Technologies, the firm behind both the dpl and reVive lines. **Bottom line:** it delivers the one home acne modality with a decent evidence grade, and its own FDA file contains no evidence that it works. The modality case is on [[home-led-light-therapy]], and everything below is specific to this clearance.
@@ -39,7 +39,7 @@ The dpl SpotLite is a small blue-and-red LED acne device from LED Technologies, 
 
 ## Summary
 
-Cleared 2019-02-07 as K183118, product code OLP, class II.[^openfda] The indication is one sentence: "The dpl® SpotLite is an Over-the-Counter (OTC) device intended for use in treatment of mild to moderate inflammatory acne."[^k183118] Note **inflammatory** acne, which means the red and inflamed kind rather than the clogged pores covered at [[blackheads-clogged-pores]]. "The device uses two types of LEDs, 630nm red and 415nm blue", is applied directly to the skin, and runs three minutes per treatment, with "no user settings or adjustments required".[^k183118] No price is quoted on this page; the brand's own site is behind a Cloudflare bot block and no metered lookup was spent to get past it.
+Cleared 2019-02-07 as K183118, product code OLP, class II.[^openfda] The indication is one sentence: "The dpl® SpotLite is an Over-the-Counter (OTC) device intended for use in treatment of mild to moderate inflammatory acne."[^k183118] Note **inflammatory** acne, which means the red and inflamed kind rather than the clogged pores covered at [[blackheads-clogged-pores]]. "The device uses two types of LEDs, 630nm red and 415nm blue", is applied directly to the skin, and runs three minutes per treatment, with "no user settings or adjustments required".[^k183118] No price is quoted on this page. The brand's site is readable again as of 2026-11-29, and the reason there is no price is now a different one: neither of its two current Shop All listings carries this device.[^shops]
 
 ## The Rubric
 
@@ -65,11 +65,11 @@ Cleared 2019-02-07 as K183118, product code OLP, class II.[^openfda] The indicat
 
 ## Common Marketing Claims
 
-No brand copy is quoted on this page, because the brand's site could not be read. Every claim examined above is one LED Technologies made to the FDA in its own 510(k) Summary, which is a more constrained set than consumer advertising. For the pattern this site keeps finding in the gap between the two, see the uncontrolled consumer percentages on [[revive-light-therapy-lux-glo]] and the carefully worded modality claim on [[revive-light-therapy-lux-spot]].
+No brand copy is quoted on this page. The brand's site is readable again as of 2026-11-29, and neither of its two current Shop All listings carries this device, so there is no current brand copy for it to quote.[^shops] Every claim examined above is one LED Technologies made to the FDA in its own 510(k) Summary, which is a more constrained set than consumer advertising. For the pattern this site keeps finding in the gap between the two, see the uncontrolled consumer percentages on [[revive-light-therapy-lux-glo]] and the carefully worded modality claim on [[revive-light-therapy-lux-spot]].
 
 ## Where to Buy
 
-Not priced here. The brand's own domain returned a Cloudflare challenge rather than a page on 2026-10-20, so no price, size or current availability could be verified, and a 2019 clearance is old enough that the unit may no longer be sold under this name. LED Technologies has renamed products on this site's watch before.
+Not priced here. The brand's own domain is readable again as of 2026-11-29, and neither of its two current Shop All listings carries this device, which makes the earlier suspicion concrete: a 2019 clearance is old, and the brand is not currently listing the unit under this name.[^shops] Whether a retailer still stocks it was not checked. LED Technologies has renamed products on this site's watch before.
 
 ## See Also
 
@@ -82,3 +82,4 @@ Not priced here. The brand's own domain returned a Cloudflare challenge rather t
 [^openfda]: openFDA device/510k API, queried 2026-10-20. The record for K183118 gives applicant "Led Technologies, Inc.", device name "dpl SpotLite", decision date 2019-02-07, product code OLP, statement_or_summary "Summary", clearance type "Traditional", decision "Substantially Equivalent", advisory committee "General, Plastic Surgery". A second query by applicant "LED Technologies" returns 15 records, every one of them a Summary: K081570 DPL Therapy System (2008, code ILY), K101382 DPL Nuve (2010, OHS), K141181 Nuve for Wrinkles (2015, OHS), K171390 dpl II Panel (2017, OHS), K171386 dpl SpectraLite (2017, OHS), K172662 reVive Perioral (2018, OHS), K180320 dpl IIa Panel (2018, OHS), K180445 reVive Light Therapy LED Ultrasonic Wrinkle System (2018, OHS), K180447 reVive Light Therapy LED Cleansing System (2018, OLP), K183118 dpl SpotLite (2019, OLP), K183247 dpl Faceware (2019, OHS), K210965 reVive Light Therapy Essentials (2021, OHS), K210968 reVive Light Therapy Essentials (2021, OLP), K221430 reVive Light Therapy LED Cleansing System (2022, OHS) and K223482 reVive Light Therapy Wrinkle and Acne LED Device (2022, OHS). That is the basis for the counts on this page: 15 clearances, 15 Summaries, 3 under the acne code OLP. openFDA searches indexed fields, so a differently-indexed applicant spelling could in principle be missed. https://api.fda.gov/device/510k.json?search=applicant:%22LED+Technologies%22 (accessed 2026-10-20)
 
 [^grade]: Raef HS, Gaumond SI, Geisler AN, Eber AE. "Home-Based Dermatologic Devices for Acne and Rejuvenation: Evidence-Based Insights." Dermatologic Surgery. 2026 Aug 4, online ahead of print. doi: 10.1097/DSS.0000000000005252. PMID 42545315. Quotes used, verified verbatim against the abstract on 2026-10-20: "For acne, blue light-emitting diodes (LED) and combination blue-red LED devices demonstrated moderate quality evidence (Level B) with favorable safety profiles and Grade I recommendations."; and from the methods, "A scoping review of PubMed identified clinical studies evaluating home-use devices for acne vulgaris and facial rejuvenation". A scoping review grades bodies of evidence rather than pooling results; it reports no effect size and names no manufacturer, model or irradiance, which is why this device does not inherit the Level B grade. Only the PubMed abstract was accessed. Full treatment on [[home-led-light-therapy]]. https://pubmed.ncbi.nlm.nih.gov/42545315/ (accessed 2026-10-20)
+[^shops]: LED Technologies, Inc., the brand's two current Shop All listings, both fetched and read in full on 2026-11-29 and cached locally: the skincare range at https://ledtechnologies.com/collections/skin-care/ (titled "Shop All LED Light Therapy Devices", whose product links route to revive-light-therapy.com) and the dpl range at https://ledtechnologies.com/collections/dpl-pain-relief-recovery/ (titled "Shop All Red Light Therapy Devices | dpl Pain Relief & Wellness"). Both returned HTTP 200, so the Cloudflare challenge recorded on these pages for 2026-10-20 and 2026-10-21 has lifted. A case-insensitive search of BOTH fetched pages finds no occurrence of "Spotlite", "Faceware" or "Nuve"; the dpl listing does carry Flex Pad, Oral Care and the joint wraps. SCOPE: this is what the brand's own two listings show on this date. It is NOT a claim that the device was never sold, is discontinued, or is unavailable from a retailer, none of which was checked.

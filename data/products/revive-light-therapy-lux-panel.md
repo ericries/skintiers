@@ -43,7 +43,7 @@ price:
 slug: revive-light-therapy-lux-panel
 status: published
 type: product
-updated: '2026-10-21'
+updated: '2026-11-29'
 ---
 
 The Lux Panel is the $399 folding version of a device this site already covers at $199, and its claim list is word-for-word the same. **Bottom line:** everything graded on [[revive-light-therapy-lux-clinical]] applies here unchanged, so this page covers only what differs: a bigger but unquantified treatment area, a body indication the handheld does not claim, and eye protection in the box.
@@ -80,7 +80,7 @@ Quarantined from the graded assessment above, and identical to the handheld's se
 
 ## Where to Buy
 
-Sold directly by the brand at $399.00 on 2026-10-21, with a stated 1-year manufacturer warranty.[^brand] The brand's other domain, ledtechnologies.com, has returned a Cloudflare challenge on every attempt and was not used.
+Sold directly by the brand at $399.00 on 2026-10-21, with a stated 1-year manufacturer warranty.[^brand] The brand's other domain, ledtechnologies.com, was behind a Cloudflare challenge when this page was written; it is readable again as of 2026-11-29 and its Shop All listing routes to the same brand store used above, so nothing here depends on it.
 
 ## See Also
 

@@ -267,3 +267,18 @@ So before filing a defect or rejecting a match: open the page and read its `name
 wrong, check whether the target's own title contains the words you think are absent.
 The site demands primary sources for claims about the world; a claim about this repo is
 not exempt, and the repo is the easiest primary source there is.
+
+## Measure the machine before blaming the code (second instance)
+
+2026-11-29: a full test suite that normally finishes in about 5 minutes was still
+running at 14, and a full-roster video scan had been killed at the 30-minute
+background ceiling earlier the same day. I had already written up the scan
+failure as the roster having outgrown one sweep. Then `uptime` reported load
+averages of 94.75, 131.88 and 123.20, with a stray Python process at 74% CPU and
+Dropbox Helper at 51%.
+
+The first instance of this rule cost three mining scripts at load 44 to 69. This
+one is two to three times worse, and I had already committed a code-shaped
+explanation for a machine-shaped symptom. Run `uptime` BEFORE concluding that a
+script is too slow, a roster is too large, or a timeout is too short. A long
+elapsed time is evidence about the machine until you have ruled the machine out.

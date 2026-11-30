@@ -43,7 +43,7 @@ price:
 slug: revive-light-therapy-lux-lip-care
 status: published
 type: product
-updated: '2026-10-21'
+updated: '2026-11-29'
 ---
 
 The Lux Lip Care is a $99 red-light device for the mouth area, and it is the first product in this line whose function matches something the maker has actually had cleared. **Bottom line:** the lip-line claim sits in roughly defensible territory, the fuller-lips-and-better-colour claim has no cleared indication anywhere in the firm's record behind it, and the file that matches this device finally publishes the dose figure every other page in this family withholds. Modality evidence is on [[home-led-light-therapy]].
@@ -89,7 +89,7 @@ Quarantined from the graded assessment above. All are the brand's own wording, c
 
 ## Where to Buy
 
-Sold directly by the brand at $99.00 on 2026-10-21, the cheapest unit in the Lux Collection covered here.[^brand] ledtechnologies.com has returned a Cloudflare challenge on every attempt and was not used.
+Sold directly by the brand at $99.00 on 2026-10-21, the cheapest unit in the Lux Collection covered here.[^brand] The brand's other domain, ledtechnologies.com, was behind a Cloudflare challenge when this page was written; it is readable again as of 2026-11-29 and its Shop All listing routes to the same brand store used above, so nothing here depends on it.
 
 ## See Also
 

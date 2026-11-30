@@ -35,7 +35,7 @@ name: dpl Nuve (LED Technologies)
 slug: dpl-nuve
 status: published
 type: product
-updated: '2026-11-09'
+updated: '2026-11-29'
 ---
 
 The dpl Nuve is the oldest device in this family that is still worth reading, cleared in 2010, and it is the one that breaks two patterns the later filings established. **Bottom line:** its predicates are other companies' devices rather than the firm's own, and its summary claims clinical testing while its own test-data section lists none. Modality evidence is on [[home-led-light-therapy]]; the family tree is at [[dpl]].
@@ -72,11 +72,11 @@ Cleared 2010-11-09 as K101382 under two product codes at once, listed in the fil
 
 ## Common Marketing Claims
 
-No brand copy is quoted on this page. ledtechnologies.com returned a Cloudflare challenge on every attempt and dplskincare.com did not resolve, so nothing the brand says about this device could be read. Every claim examined above is one LED Technologies made to the FDA in 2010. For the gap this site keeps finding between regulatory filings and consumer advertising in this same line, see [[revive-light-therapy-lux-clinical]].
+No brand copy is quoted on this page, and the reason has changed. ledtechnologies.com is readable again: the Cloudflare challenge logged on 2026-10-20 and 2026-10-21 has lifted, and the site returned HTTP 200 on 2026-11-29.[^shop] What its own Shop All listing shows is that the reVive skincare range is the Lux Collection plus Glo, and nothing on that page is called Nuve.[^shop] So there is no current brand copy to quote for THIS device, which is a stronger statement than the earlier one that the site could not be read. Every claim examined above is one LED Technologies made to the FDA in 2010. For the gap this site keeps finding between regulatory filings and consumer advertising in this same line, see [[revive-light-therapy-lux-clinical]].
 
 ## Where to Buy
 
-Not priced here, and availability is doubtful. A 2010 clearance is old, the brand's current range carries no product under this name, and the brand's own domains could not be read on 2026-10-20 or 2026-10-21.
+Not priced here, and availability is doubtful. A 2010 clearance is old, and the brand's own current Shop All listing, read on 2026-11-29, carries no product under this name.[^shop]
 
 ## See Also
 
@@ -91,3 +91,4 @@ Not priced here, and availability is doubtful. A 2010 clearance is old, the bran
 [^k141181]: FDA 510(k) Summary K141181, trade name NUVE FOR WRINKLES, LED Technologies, LLC, decision 2015-03-31, product code OHS. Read in full on 2026-11-09 and treated in full on [[dpl-nuve-for-wrinkles]]. Cited here for two things it records about THIS device: its predicate chart gives the dpl Nuve an Energy Level of "55 mW /cm2" (the LED count, treatment area and regimen are reported rather than quoted, because those table cells span several lines and the extraction interleaves the four columns), and its predicate list names "LightStim for Wrinkles (LED Intellectual)" and "Trinity Wrinkle Remover (Carol Cole Company)" alongside "Dpl NUVE (LED Technologies, LLC)". https://www.accessdata.fda.gov/cdrh_docs/pdf14/K141181.pdf (accessed 2026-11-09)
 
 [^grade]: Raef HS, Gaumond SI, Geisler AN, Eber AE. "Home-Based Dermatologic Devices for Acne and Rejuvenation: Evidence-Based Insights." Dermatologic Surgery. 2026 Aug 4, online ahead of print. doi: 10.1097/DSS.0000000000005252. PMID 42545315. The review places blue and combination blue-red LED at Level B with a Grade I recommendation for acne, and LED at Level B for facial rejuvenation behind home fractional nonablative lasers at Level A. It is a scoping review, grading bodies of evidence rather than pooling results, and reports no effect size and names no manufacturer, model or irradiance, which is why this device inherits neither grade. Only the PubMed abstract was accessed. Full treatment on [[home-led-light-therapy]]. https://pubmed.ncbi.nlm.nih.gov/42545315/ (accessed 2026-10-20)
+[^shop]: LED Technologies, Inc., "Shop All LED Light Therapy Devices". https://ledtechnologies.com/collections/skin-care/ (fetched and read in full 2026-11-29, cached locally). The page returned HTTP 200 at about 434KB with that title, so the Cloudflare challenge recorded here on 2026-10-20 and 2026-10-21 has lifted. Its product links point at the brand's other domain and list the reVive skincare range as Lux Clinical, Lux Panel, Lux Glo, Lux Lip Care, Lux Spot, the Sonique and Sonique Mini cleansers with their brush-head replacements, and Glo Acne. A case-insensitive search of the fetched page finds NO occurrence of "Nuve". SCOPE: that is what this listing shows on this date, not a claim that the device was never sold or is unavailable everywhere.

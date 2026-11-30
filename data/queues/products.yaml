@@ -6116,7 +6116,7 @@
     but they are not'
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: dpl-nuve-for-wrinkles
   source: 'https://ledtechnologies.com ledtechnologies.com returned HTTP 200 at about
     230KB on 2026-11-09 with the title Medical Grade LED Light Skin Therapy, and is
@@ -6130,7 +6130,41 @@
     current range (dpl Flex Pad, dpl IIa, dpl Joint Wrap, dpl Oral Care, reVive Clinical
     Lux, Glo Lux, Lux Spot, Poof, Sonique) may contain products with no page here
     at all. The image cron could not change other pages, which is why this is queued
-    rather than done.'
+    rather than done. DONE 2026-11-29, and the correction turned out stronger than
+    the row expected.
+
+
+    Re-verified first rather than trusting the row: ledtechnologies.com returned HTTP
+    200 at ~231KB with the title ''Medical Grade LED Light Skin Therapy'', so the
+    Cloudflare challenge of 2026-10-20/21 has indeed lifted. Then found the real catalogue,
+    which is NOT on that domain: the Shop All page routes every product link to revive-light-therapy.com,
+    the same domain the two reVive pages already cite as their brand source.
+
+
+    dpl-nuve was the load-bearing case and now says something better than ''the site
+    could not be read''. Its Shop All listing lists the whole current reVive skincare
+    range (Lux Clinical, Lux Panel, Lux Glo, Lux Lip Care, Lux Spot, Sonique and Sonique
+    Mini with brush heads, and Glo Acne) and a case-insensitive search of the fetched
+    page finds NO occurrence of Nuve. The footnote scopes that explicitly: it is what
+    this listing shows on this date, not a claim the device was never sold. Its image_unresolvable
+    reason was rewritten too, since ''the domain is blocked'' was no longer why no
+    photo exists.
+
+
+    The two reVive pages carried the same sentence but it was never load-bearing:
+    both already had brand prices and claims from revive-light-therapy.com. Their
+    lines now say the other domain is readable again and that nothing on the page
+    depends on it.
+
+
+    A homepage is not a catalogue: the first check found zero Nuve mentions on the
+    landing page, which I did NOT treat as absence from the range. Only the Shop All
+    listing supports the claim, and two collection URLs returning identical byte counts
+    was the clue that I was being served one page rather than two.
+
+
+    CROSS-FED: Glo Acne is the one catalogue product with no page here, queued at
+    priority 4'
 - name: reVive Light Therapy Sonique Lux Collection
   type: product
   priority: 5
@@ -6965,3 +6999,17 @@
     name and compare the returned image against the committed file; if they match,
     that is the source. Where they do not match, either find the real origin or replace
     the file with one whose origin is known'
+- name: reVive Light Therapy Glo Acne (handheld blue-light acne device)
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: dpl-nuve
+  source: 'FOUND 2026-11-29 in the brand''s own Shop All listing (https://ledtechnologies.com/collections/skin-care/,
+    cached), which routes to https://revive-light-therapy.com/products/glo-acne. It
+    is the one item in the current reVive skincare range with no page here: Lux Clinical,
+    Lux Panel, Lux Glo, Lux Lip Care, Lux Spot and Lux Sonique all have pages, and
+    sk find confirms Glo Acne does not under that name or two variants. Distinct from
+    the existing revive-light-therapy-lux-glo page, which is the Lux Glo. Device pages
+    need an FDA 510(k) check: look the clearance up in the openFDA device endpoint
+    and state the cleared indication rather than the brand''s marketing one, as the
+    other LED pages here do'

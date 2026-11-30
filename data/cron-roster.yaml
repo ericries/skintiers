@@ -199,6 +199,6 @@ crons:
 
     --- LESSONS APPENDED 2026-11-29 ---
 
-    STEP 1b - TIME LIMIT (observed 2026-11-28): a full-roster `--scan` ran 30 minutes without producing ANY output or touching the queue and was killed at the harness ceiling, which is the maximum a background command gets. The roster has outgrown one sweep. So check `--list-pending 40` FIRST: if dozens of candidates are already queued, the ingest lanes are not starved, this sweep is not urgent, and reporting that and stopping beats burning 30 minutes. If a run is killed, do not retry it longer. Narrowing the sweep to a rotating slice of creators is the real fix and belongs in a tooling change.
+    STEP 1b - TIME LIMIT (observed 2026-11-28): a full-roster `--scan` ran 30 minutes without producing ANY output or touching the queue and was killed at the harness ceiling, which is the maximum a background command gets. Roster growth was my first explanation, but I had not checked the machine: load average was 95 to 132 on the same day, and an earlier lesson in docs/cron-playbook.md already says to measure the machine before blaming the code. So the cause is unsettled, which does not change what to do. Check `--list-pending 40` FIRST: if dozens of candidates are already queued, the ingest lanes are not starved, this sweep is not urgent, and reporting that and stopping beats burning 30 minutes. If a run is killed, do not retry it longer. Narrowing the sweep to a rotating slice of creators is the real fix and belongs in a tooling change.
 
     '

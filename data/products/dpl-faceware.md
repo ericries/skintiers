@@ -28,15 +28,15 @@ grades:
     same review, behind home fractional nonablative lasers at Level A, and nothing
     in this filing reports what those wavelengths achieved on anyone'
   use: Treatment of wrinkles (K183247 cleared indication)
-image_unresolvable: the brand's own domain returned a Cloudflare challenge rather
-  than a page on both 2026-10-20 and 2026-10-21, so no photograph could be fetched
-  and tied to this cleared unit, and no metered lookup was spent to get around it.
-  incidecoder is an INCI database and does not cover devices.
+image_unresolvable: the brand's domain is readable again as of 2026-11-29, but neither
+  of its two current Shop All listings carries this device, so there is no current
+  brand photograph of it to fetch; no metered lookup was spent. incidecoder is an
+  INCI database and does not cover devices.
 name: dpl Faceware (LED Technologies)
 slug: dpl-faceware
 status: published
 type: product
-updated: '2026-10-21'
+updated: '2026-11-29'
 ---
 
 The dpl Faceware is a five-wavelength LED face device from LED Technologies cleared for two different jobs at once. **Bottom line:** it is the clearest example this site has found of a device whose entire regulatory case is built out of its own maker's back catalogue. Three predicates are named, and all three belong to the same company. The modality evidence is on [[home-led-light-therapy]].
@@ -45,7 +45,7 @@ The dpl Faceware is a five-wavelength LED face device from LED Technologies clea
 
 ## Summary
 
-Cleared 2019-03-14 as K183247 under the dual product code OHS/OLP, regulation 878.4810, class II.[^openfda][^k183247] The indication covers both jobs in one sentence: "The dpl® Faceware is an Over-the-Counter (OTC) LED device intended for use in treating wrinkles and mild to moderate inflammatory acne."[^k183247] It carries five LED types, reported in the Summary as 605nm amber, 630nm red, 660nm red, 880nm infrared and 415nm blue, runs three minutes per treatment, and is applied directly to the skin with "no user settings or adjustments required".[^k183247] No price is quoted here; the brand's own site returned a Cloudflare challenge on two consecutive days and no metered lookup was spent on it.
+Cleared 2019-03-14 as K183247 under the dual product code OHS/OLP, regulation 878.4810, class II.[^openfda][^k183247] The indication covers both jobs in one sentence: "The dpl® Faceware is an Over-the-Counter (OTC) LED device intended for use in treating wrinkles and mild to moderate inflammatory acne."[^k183247] It carries five LED types, reported in the Summary as 605nm amber, 630nm red, 660nm red, 880nm infrared and 415nm blue, runs three minutes per treatment, and is applied directly to the skin with "no user settings or adjustments required".[^k183247] No price is quoted here. The brand's site is readable again as of 2026-11-29, and neither of its two current Shop All listings carries this device.[^shops]
 
 ## The Rubric
 
@@ -75,11 +75,11 @@ Cleared 2019-03-14 as K183247 under the dual product code OHS/OLP, regulation 87
 
 ## Common Marketing Claims
 
-No brand copy is quoted on this page, because the brand's site could not be read on either of two days. Every claim examined above is one LED Technologies made to the FDA in its own 510(k) Summary, which is a narrower and more constrained set than consumer advertising. For the gap this site keeps finding between the two, see the uncontrolled consumer percentages on [[revive-light-therapy-lux-glo]].
+No brand copy is quoted on this page. The brand's site is readable again as of 2026-11-29, and neither of its two current Shop All listings carries this device, so there is no current brand copy for it to quote.[^shops] Every claim examined above is one LED Technologies made to the FDA in its own 510(k) Summary, which is a narrower and more constrained set than consumer advertising. For the gap this site keeps finding between the two, see the uncontrolled consumer percentages on [[revive-light-therapy-lux-glo]].
 
 ## Where to Buy
 
-Not priced here. ledtechnologies.com returned a Cloudflare challenge on 2026-10-20 and again on 2026-10-21, so no price, size or current availability could be verified. A 2019 clearance is old enough that the unit may no longer be sold under this name, and this firm has renamed products before.
+Not priced here. ledtechnologies.com is readable again as of 2026-11-29, and neither of its two current Shop All listings carries this device, so no current price or size is quoted here.[^shops] A 2019 clearance is old enough that the unit may no longer be sold under this name, and this firm has renamed products before.
 
 ## See Also
 
@@ -92,3 +92,4 @@ Not priced here. ledtechnologies.com returned a Cloudflare challenge on 2026-10-
 [^openfda]: openFDA device/510k API, queried 2026-10-21 and 2026-10-20. The record for K183247 gives applicant "Led Technologies, Inc.", device name "dpl Faceware", decision date 2019-03-14, product code OHS, statement_or_summary "Summary". The dual code OHS/OLP appears on the Summary document itself; the openFDA record indexes the device under OHS alone, which is a difference between the two sources and is reported as such rather than resolved. A query by applicant "LED Technologies" returns 15 records, every one of them filed as a Summary, including the three predicates named above: K180320 dpl IIa Panel (2018-04-03, OHS), K180447 reVive Light Therapy LED Cleansing System (2018-06-04, OLP) and K171386 dpl SpectraLite (2017-08-07, OHS). The sibling K183118 dpl SpotLite was decided 2019-02-07, five weeks before this one, which is the basis for the comparison on this page. openFDA searches indexed fields, so a differently-indexed applicant spelling could in principle be missed. https://api.fda.gov/device/510k.json?search=applicant:%22LED+Technologies%22 (accessed 2026-10-21)
 
 [^grade]: Raef HS, Gaumond SI, Geisler AN, Eber AE. "Home-Based Dermatologic Devices for Acne and Rejuvenation: Evidence-Based Insights." Dermatologic Surgery. 2026 Aug 4, online ahead of print. doi: 10.1097/DSS.0000000000005252. PMID 42545315. Quote used, verified verbatim against the abstract on 2026-10-20: "For acne, blue light-emitting diodes (LED) and combination blue-red LED devices demonstrated moderate quality evidence (Level B) with favorable safety profiles and Grade I recommendations." The same review places LED at Level B for facial rejuvenation, behind home fractional nonablative lasers at Level A. It is a scoping review, so it grades bodies of evidence rather than pooling results, reports no effect size, and names no manufacturer, model or irradiance, which is why this device does not inherit either grade. Only the PubMed abstract was accessed. Full treatment on [[home-led-light-therapy]]. https://pubmed.ncbi.nlm.nih.gov/42545315/ (accessed 2026-10-20)
+[^shops]: LED Technologies, Inc., the brand's two current Shop All listings, both fetched and read in full on 2026-11-29 and cached locally: the skincare range at https://ledtechnologies.com/collections/skin-care/ (titled "Shop All LED Light Therapy Devices", whose product links route to revive-light-therapy.com) and the dpl range at https://ledtechnologies.com/collections/dpl-pain-relief-recovery/ (titled "Shop All Red Light Therapy Devices | dpl Pain Relief & Wellness"). Both returned HTTP 200, so the Cloudflare challenge recorded on these pages for 2026-10-20 and 2026-10-21 has lifted. A case-insensitive search of BOTH fetched pages finds no occurrence of "Spotlite", "Faceware" or "Nuve"; the dpl listing does carry Flex Pad, Oral Care and the joint wraps. SCOPE: this is what the brand's own two listings show on this date. It is NOT a claim that the device was never sold, is discontinued, or is unavailable from a retailer, none of which was checked.
