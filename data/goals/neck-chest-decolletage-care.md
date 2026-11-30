@@ -65,6 +65,16 @@ videos:
   related: [anti-aging, moisturizing]
   thesis: Dermatologist Fatima Fahs makes the case for treating the neck, chest and hands as part of a skincare routine rather than an afterthought, saying they are among the first places to show age and usually the last that people care for. She notes that patients come to her wanting these areas addressed once the skin already looks creped and leathery, at which point the options she describes are procedural, including laser resurfacing and biostimulatory fillers. Her practical advice is simply to drag whatever is already in the routine downward onto those areas, naming a cleanser, an exfoliant, a moisturizer, or an antioxidant-rich body oil, so the areas never fall that far behind.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 10 Most Shocking Places You Get Wrinkles
+  creator: Dr. Shereene Idriss
+  creator_slug: shereene-idriss
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=T-iKOqaML3o
+  posted: '2026-01-24'
+  related: [anti-aging, tretinoin, retinoids, sunscreen-uv-filters]
+  thesis: Board-certified dermatologist Dr Shereene Idriss argues that the places people actually develop wrinkles are often not the face, and points to the neck, chest, earlobes, elbows and knees as the areas patients ask her about. On the horizontal neck lines she calls tech neck, her view is that they come from repetitive movement rather than from loss of skin firmness, and that many people have had them since childhood; she says she tried to scrub hers off at twelve and gave herself a rash instead. Her honest limit is that good home care, meaning hydration, barrier repair and a retinoid for skin quality, can soften texture without removing lines of that kind, and that a retinoid used near the eye should go on as an eye cream because the skin there is easily irritated.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

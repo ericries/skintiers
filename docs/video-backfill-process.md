@@ -414,3 +414,38 @@ Do not pass `--ignore-cooldown` to find out; do not mark anything
 transcript-less; and prefer reporting the block plainly over burning the tick.
 The TikTok lane is unaffected and fetched fine without cookies on 2026-11-27, so
 it is the better bet while this lasts.
+
+## Carding from the transcript cache while captions are blocked (2026-11-30)
+
+With YouTube captions 429ing for a third straight day, this lane ran entirely
+from `research-cache/transcripts` and still produced a card. The method, and the
+two traps in it:
+
+**Parse the id out of `url`, not `id`.** No video card on this site stores an
+`id` field: the schema is `url`, `title`, `creator`, `credential`, `platform`,
+`posted`, `thesis`, `related`, `note`, `duration`. A first pass keyed on
+`v.get('id')` reported 763 of 763 cards as "no id" and, worse, reported an
+already-carded Idriss video as never carded, which would have duplicated it on
+`perioral-dermatitis`. Keyed correctly off the url, the site holds 568 distinct
+carded ids and the cache holds 201 YouTube transcripts at or above 90 seconds
+that have never been carded. That is a real reservoir, not a rounding error.
+
+**The cached JSON carries `duration` and `has_transcript`.** Use them before
+spending anything: among the first batch were a 37-second Short and eight Eco
+Well E-Summit conference recordings running eight to nine hours, all
+indistinguishable from a queue row that records `duration: None`.
+
+**Sponsorship density is creator-specific and worth batch-scanning.** Of 11
+cached Dr Shereene Idriss videos never carded, FIVE carry an explicit paid
+segment and were rejected: z5o_qoiuMQg ("thank you, iris restore, for sponsoring
+this portion" plus a discount code), OBaAH6vwPUU (sponsored by a Korean brand),
+xNpWme8Rbfk, NiFBoPV37CM and mGPa7RMAyk0. Scanning all eleven at once cost
+nothing, since the text was already local, and it beats discovering each
+rejection one tick at a time. Of the six clean ones, HRT and perimenopause is
+out of scope for now, glutathione has no page, and two were myth or
+reformulation roundups with no single topic.
+
+**Do not advance the cursor for a slice you never listed.** This tick carded from
+cache without walking playlist positions 61 to 75, so the cursor stays at 60.
+Advancing it would record a sweep that did not happen, exactly as advancing
+`last_pulled` would record a pull that did not happen.
