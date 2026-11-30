@@ -449,3 +449,32 @@ reformulation roundups with no single topic.
 cache without walking playlist positions 61 to 75, so the cursor stays at 60.
 Advancing it would record a sweep that did not happen, exactly as advancing
 `last_pulled` would record a pull that did not happen.
+
+## Why the TikTok cache yields less than its size suggests (2026-11-30)
+
+171 cached TikTok clips are 25 seconds or longer with a transcript, and 58 of
+those have never been carded and pass the marker scan. That sounds like a deep
+pool. Three filters cut it hard, and knowing which one bites saves a tick:
+
+1. **Picks from restricted creators.** 57 of the 171 read as favourites or
+   product picks. That is fine from a creator whose roster entry is tier HIGH or
+   `product_recs: ok`, and disqualifying otherwise. Dr Mamina's body-retinoid
+   clip is the worked example: a genuine, useful roundup naming four products,
+   from a MED creator marked restricted, so it cannot be carded.
+2. **Own-brand promos with no disclosure word.** Dr Aegean Chan's
+   "can you exfoliate in pregnancy" clip passes every marker, then spends its
+   28 seconds on "So I created the Look Alive exfoliator", her own postpartum
+   brand. The marker scan cannot see this; only reading can. Second instance of
+   the brand-segment gap recorded the same day.
+3. **Enthusiasm outrunning the site's own grade.** Dr Mamina calls hypochlorous
+   acid "your skincare MVP"; this site grades it `weak` and that page already
+   carries 5 cards. Carding it would import a verdict the evidence pages do not
+   support.
+
+What is left after those three is thinner than 58 and skews to long-form
+educational clips from `your.estie.ella`, who is MED but `product_recs: ok` and
+has 46 cached clips, 15 of them picks.
+
+A keyword match from transcript to page name finds incidental mentions, not
+topics. A barrier clip that says "cholesterol" once is not a cholesterol clip.
+Match on the SUBJECT, then confirm by reading.
