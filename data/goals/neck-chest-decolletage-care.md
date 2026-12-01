@@ -4,9 +4,6 @@ assurance: opus
 name: Neck and Chest (Décolletage) Care
 slug: neck-chest-decolletage-care
 status: published
-tier_list_reviewed:
-- necessaire-the-body-retinol
-- strivectin-tl-advanced-tightening-neck-cream
 tier_list:
   by: strength of the evidence for improving photoaged neck and chest skin, reusing
     the anti-aging ingredient rankings because the actives are the same ones used
@@ -41,41 +38,82 @@ tier_list:
     slug: lactic-acid
     tier: moderate
   title: Neck and chest care by evidence
+tier_list_reviewed:
+- necessaire-the-body-retinol
+- nuface-mini-microcurrent-device
+- revive-light-therapy-lux-panel
+- strivectin-tl-advanced-tightening-neck-cream
 type: goal
-updated: '2026-08-27'
+updated: '2026-11-30'
 videos:
-- title: Can You Use Retinoids on Your Neck?
-  creator: Andrea Suarez (Dr Dray)
+- creator: Andrea Suarez (Dr Dray)
   creator_slug: andrea-suarez-dr-dray
   credential: Board-certified dermatologist
-  platform: YouTube
-  url: https://www.youtube.com/watch?v=Z9W1W3X4BZA
   duration: 1065
-  posted: '2026-09-08'
-  related: [retinoids, tretinoin, adapalene, tazarotene, anti-aging]
-  thesis: Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains that skin is not uniform across the body, and the neck in particular has thin, delicate skin with fewer oil glands, which is why retinoids (prescription tretinoin, tazarotene, or trifarotene, over-the-counter adapalene, or cosmetic retinol and retinaldehyde) are more likely to cause a dry, itchy, flaky reaction there than on the face. She says you can use them on the neck but should introduce them far more conservatively than on the face, starting at a lower frequency and building up slowly. She adds that even after ten years of facial retinoid use, applying them to her own neck still tends to backfire.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: The skin on your neck, chest, and hands is thinner than the skin on your face
-  creator: Fatima Fahs
+  platform: YouTube
+  posted: '2026-09-08'
+  related:
+  - retinoids
+  - tretinoin
+  - adapalene
+  - tazarotene
+  - anti-aging
+  thesis: Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains that
+    skin is not uniform across the body, and the neck in particular has thin, delicate
+    skin with fewer oil glands, which is why retinoids (prescription tretinoin, tazarotene,
+    or trifarotene, over-the-counter adapalene, or cosmetic retinol and retinaldehyde)
+    are more likely to cause a dry, itchy, flaky reaction there than on the face.
+    She says you can use them on the neck but should introduce them far more conservatively
+    than on the face, starting at a lower frequency and building up slowly. She adds
+    that even after ten years of facial retinoid use, applying them to her own neck
+    still tends to backfire.
+  title: Can You Use Retinoids on Your Neck?
+  url: https://www.youtube.com/watch?v=Z9W1W3X4BZA
+- creator: Fatima Fahs
   creator_slug: fatima-fahs
   credential: Dermatologist (MD)
-  platform: TikTok
-  url: https://www.tiktok.com/@dermydoctor/video/7694625374474407181
-  posted: '2026-10-09'
-  related: [anti-aging, moisturizing]
-  thesis: Dermatologist Fatima Fahs makes the case for treating the neck, chest and hands as part of a skincare routine rather than an afterthought, saying they are among the first places to show age and usually the last that people care for. She notes that patients come to her wanting these areas addressed once the skin already looks creped and leathery, at which point the options she describes are procedural, including laser resurfacing and biostimulatory fillers. Her practical advice is simply to drag whatever is already in the routine downward onto those areas, naming a cleanser, an exfoliant, a moisturizer, or an antioxidant-rich body oil, so the areas never fall that far behind.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: 10 Most Shocking Places You Get Wrinkles
-  creator: Dr. Shereene Idriss
+  platform: TikTok
+  posted: '2026-10-09'
+  related:
+  - anti-aging
+  - moisturizing
+  thesis: Dermatologist Fatima Fahs makes the case for treating the neck, chest and
+    hands as part of a skincare routine rather than an afterthought, saying they are
+    among the first places to show age and usually the last that people care for.
+    She notes that patients come to her wanting these areas addressed once the skin
+    already looks creped and leathery, at which point the options she describes are
+    procedural, including laser resurfacing and biostimulatory fillers. Her practical
+    advice is simply to drag whatever is already in the routine downward onto those
+    areas, naming a cleanser, an exfoliant, a moisturizer, or an antioxidant-rich
+    body oil, so the areas never fall that far behind.
+  title: The skin on your neck, chest, and hands is thinner than the skin on your
+    face
+  url: https://www.tiktok.com/@dermydoctor/video/7694625374474407181
+- creator: Dr. Shereene Idriss
   creator_slug: shereene-idriss
   credential: Board-certified dermatologist
-  platform: YouTube
-  url: https://www.youtube.com/watch?v=T-iKOqaML3o
-  posted: '2026-01-24'
-  related: [anti-aging, tretinoin, retinoids, sunscreen-uv-filters]
-  thesis: Board-certified dermatologist Dr Shereene Idriss argues that the places people actually develop wrinkles are often not the face, and points to the neck, chest, earlobes, elbows and knees as the areas patients ask her about. On the horizontal neck lines she calls tech neck, her view is that they come from repetitive movement rather than from loss of skin firmness, and that many people have had them since childhood; she says she tried to scrub hers off at twelve and gave herself a rash instead. Her honest limit is that good home care, meaning hydration, barrier repair and a retinoid for skin quality, can soften texture without removing lines of that kind, and that a retinoid used near the eye should go on as an eye cream because the skin there is easily irritated.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-
+  platform: YouTube
+  posted: '2026-01-24'
+  related:
+  - anti-aging
+  - tretinoin
+  - retinoids
+  - sunscreen-uv-filters
+  thesis: Board-certified dermatologist Dr Shereene Idriss argues that the places
+    people actually develop wrinkles are often not the face, and points to the neck,
+    chest, earlobes, elbows and knees as the areas patients ask her about. On the
+    horizontal neck lines she calls tech neck, her view is that they come from repetitive
+    movement rather than from loss of skin firmness, and that many people have had
+    them since childhood; she says she tried to scrub hers off at twelve and gave
+    herself a rash instead. Her honest limit is that good home care, meaning hydration,
+    barrier repair and a retinoid for skin quality, can soften texture without removing
+    lines of that kind, and that a retinoid used near the eye should go on as an eye
+    cream because the skin there is easily irritated.
+  title: 10 Most Shocking Places You Get Wrinkles
+  url: https://www.youtube.com/watch?v=T-iKOqaML3o
 ---
 
 The neck and chest (décolletage) age the same way the face does: sun exposure over years causes wrinkles, crepey texture, and mottled pigment. They just tend to get skipped when people apply sunscreen and treatments to their face, and the skin there is thinner, so damage shows up faster and treatments need to be gentler. The bottom line: no new ingredients are needed here. The same actives that work on facial photoaging work on the neck and chest, just applied more carefully.

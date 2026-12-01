@@ -1203,13 +1203,39 @@
   priority: 3
   status: pending
   discovered_from: geraniol
-  source: GROUNDED IN A GAP I HIT WHILE WRITING. The geraniol page wanted to say that
-    it is named individually on labels because EU rules require declaring certain
+  source: 'GROUNDED IN A GAP I HIT WHILE WRITING. The geraniol page wanted to say
+    that it is named individually on labels because EU rules require declaring certain
     fragrance allergens, and I removed that claim because I could not verify it in
     session. The site now covers three of those allergens (geraniol, benzyl-alcohol,
     and hydroperoxides of limonene and linalool queued) without anywhere explaining
     the labelling rule that makes them visible. Source it from the EU Cosmetics Regulation
-    Annex III directly, not from blog summaries
+    Annex III directly, not from blog summaries BLOCKED 2026-11-30, not skipped. EUR-Lex
+    will not serve the text to this host: three URL forms for Regulation (EU) 2023/1545
+    all return HTTP 202 with a ZERO-byte body (legal-content/EN/TXT/?uri=CELEX:32023R1545,
+    legal-content/EN/TXT/HTML/ with the same CELEX, and the ELI form eli/reg/2023/1545/oj/eng).
+    A 202 with no body is an async or challenge response, not content; source_cache.py
+    would refuse it as empty, which is the correct behaviour.
+
+
+    I did NOT write the page from memory. This row''s own instruction is to read the
+    instrument rather than secondary summaries, and the thresholds are the whole point:
+    getting 0,001% leave-on versus 0,01% rinse-off wrong, or miscounting the substances
+    the 2023 amendment added to the original 26, would put a false regulatory figure
+    on four ingredient pages that would then cite it. Better unwritten than wrong.
+
+
+    WHAT TO TRY NEXT, in order: the OJ PDF via the publications office (op.europa.eu)
+    rather than eur-lex; a national competent authority''s reproduction of Annex III;
+    or the SCCS opinion the amendment rests on. Any of those is a primary or official
+    source. Do NOT substitute a cosmetics-industry blog summary of the list, which
+    is how the wrong threshold figures circulate.
+
+
+    CONTEXT that makes this worth finishing: data/goals/label-words-alcohol-free-fragrance-free-hypoallergenic.md
+    now establishes from the FDA that a US label may hide every fragrance component
+    inside the single word Fragrance. Readers nonetheless see linalool, limonene,
+    geraniol and citronellol itemised, and this EU rule is the reason. The site explains
+    the US half and not the half that actually produces the names on the bottle'
 - name: 'Eye creams: whether the category is justified'
   type: goal
   priority: 4
@@ -1342,3 +1368,31 @@
     precision. Build this from the measurement literature, not from brand copy, and
     check first whether an existing hub should own it as a section per the toner and
     fragrance-free precedents'
+- name: 'A See Also link is navigational, not a ranking claim: teach site_health the
+    difference'
+  type: goal
+  priority: 3
+  status: pending
+  discovered_from: neck-chest-decolletage-care
+  source: 'GROUNDED 2026-11-30 after a second tier_list candidate was rejected for
+    the same structural reason in one day. site_health offers candidates purely on
+    INBOUND LINK, and two kinds of link look identical to it: a page that links a
+    hub because it belongs in that hub''s ranking, and a page that links it from its
+    See Also list as navigation. Both device candidates for neck-chest-decolletage-care
+    link it only from See Also, alongside five other unrelated hubs. The silicone-gel
+    case this morning was worse, linking a hub to say explicitly that it treats a
+    different problem.
+
+
+    The ACTION text was amended today to tell the reader to check WHY, which helps
+    a careful tick but still spends one every time. A cheap code fix would help more:
+    when collecting candidates, EXCLUDE pages whose only mention of the hub slug falls
+    inside a See Also section, and prefer pages that mention it in body prose or in
+    a grades/use note. That is a few lines in check_hub_behind and would have suppressed
+    all three of today''s false candidates.
+
+
+    Worth checking before building: how many of the currently-offered candidates across
+    every hub would that filter remove? If it is most of them, this lane has been
+    spending its ticks on navigation links rather than real gaps, which would also
+    explain why so many hubs show a large count of linking-but-unranked pages'
