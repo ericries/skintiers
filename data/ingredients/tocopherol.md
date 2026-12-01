@@ -7,6 +7,18 @@ tier: weak
 status: published
 type: ingredient
 updated: '2026-07-27'
+videos:
+- title: 'Ultimate Vitamin C Guide Part 1: Ascorbic Acid'
+  creator: Michelle Wong (Lab Muffin)
+  creator_slug: michelle-wong
+  credential: Cosmetic chemist, PhD
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=U68MTXuOG9k
+  posted: '2021-10-13'
+  related: [ascorbic-acid-vitamin-c, ferulic-acid, skinceuticals-c-e-ferulic, sunscreen-uv-filters]
+  thesis: Cosmetic chemist Michelle Wong, who holds a PhD, sets out why vitamin E appears beside ascorbic acid rather than alone. Reporting one of the classic pig-skin experiments, she says skin treated with 15% L-ascorbic acid needed twice as much ultraviolet light before it reddened, that adding 1% vitamin E doubled that again, and that adding 0.5% ferulic acid doubled it once more, for roughly eight times the protection from the three combined. She notes separately that a comparable result was found on human skin for vitamin C used with ferulic acid and phloretin, which is a different mixture from the one carrying that eight-fold figure.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Tocopherol (INCI Tocopherol; vitamin E) is a fat-soluble antioxidant used in skincare formulations. In plain terms, it neutralizes free radicals, unstable molecules that damage skin cells, the way most antioxidants (such as [[ascorbic-acid-vitamin-c|vitamin C]]) work. Keen and Hassan describe vitamin E as "an important fat-soluble antioxidant" that functions as a "free-radical scavenger," with alpha-tocopherol being "the most abundant vitamin E derivative in human tissues and sera."[^1] The bottom line: the antioxidant mechanism is real, but the clinical evidence that it does anything measurable for skin, whether preventing skin cancer or healing scars, is weak to nonexistent.

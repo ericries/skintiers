@@ -3,10 +3,33 @@ analyzed: '2026-07-28'
 assurance: opus
 name: Ferulic acid
 slug: ferulic-acid
-tier: mid
 status: published
+tier: mid
 type: ingredient
 updated: '2026-07-28'
+videos:
+- creator: Michelle Wong (Lab Muffin)
+  creator_slug: michelle-wong
+  credential: Cosmetic chemist, PhD
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+  platform: YouTube
+  posted: '2021-10-13'
+  related:
+  - ascorbic-acid-vitamin-c
+  - skinceuticals-c-e-ferulic
+  - sunscreen-uv-filters
+  - tocopherol
+  thesis: Cosmetic chemist Michelle Wong, who holds a PhD, explains in her vitamin
+    C guide why ferulic acid turns up alongside ascorbic acid rather than on its own.
+    Reporting one of the classic pig-skin experiments, she says skin treated with
+    15% L-ascorbic acid needed twice as much ultraviolet light before it reddened,
+    that adding 1% vitamin E doubled that again, and that adding 0.5% ferulic acid
+    doubled it once more, for roughly eight times the protection from the three combined.
+    She notes separately that a comparable result was found on human skin for vitamin
+    C used with ferulic acid and phloretin, which is a different mixture from the
+    one carrying that eight-fold figure.
+  title: 'Ultimate Vitamin C Guide Part 1: Ascorbic Acid'
+  url: https://www.youtube.com/watch?v=U68MTXuOG9k
 ---
 
 Ferulic acid is a plant-derived phenolic (hydroxycinnamic) acid used topically as an antioxidant, most prominently to stabilize and increase the measured photoprotection of combined vitamin C and vitamin E serums.[^graf][^lin]
