@@ -40,8 +40,10 @@ tier_list:
     slug: niacinamide
     tier: minimal
   title: Topical options for fading PIE, by evidence
+tier_list_reviewed:
+- silicone-gel-and-sheeting-for-scars
 type: condition
-updated: '2026-08-30'
+updated: '2026-11-30'
 ---
 
 Post-inflammatory erythema (PIE) is the flat pink or red mark left behind after an acne lesion or other skin inflammation heals. DermNet describes it as "more common in lighter skin" and explains it is "thought to relate to microvascular changes and epidermal thinning of the skin during wound healing."[^dermnet] That is the key distinction from its counterpart, post-inflammatory hyperpigmentation (PIH): PIE is a vascular mark (dilated or damaged capillaries showing through thin skin), not a pigment mark, and creams built to block melanin are aimed at the wrong target.
