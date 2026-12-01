@@ -478,3 +478,25 @@ has 46 cached clips, 15 of them picks.
 A keyword match from transcript to page name finds incidental mentions, not
 topics. A barrier clip that says "cholesterol" once is not a cholesterol clip.
 Match on the SUBJECT, then confirm by reading.
+
+## Count the mentions: it separates a topic from a passing reference (2026-11-30)
+
+The cache diff keeps producing title matches that are incidental, so match on
+the TRANSCRIPT and weight by frequency.
+
+Worked example. Dr Shereene Idriss's "Don't Let These Skincare Myths Fool You"
+has a title that promises nothing specific, and a keyword pass against pages
+with no video found `ingredients/collagen-topical` mentioned 28 times. Reading
+it, one of the video's five myths is exactly that topical collagen builds
+collagen, and her verdict (a good humectant, never going to promote collagen in
+the skin, especially at that molecular size) matches the `weak` grade that page
+already carries. A zero-card page got a card that agrees with its own rubric.
+
+The contrast, from the same pass: three other candidates matched
+`collagen-topical` once or four times and were about reformulation, glutathione
+and winter layering. One mention is noise. Four is usually noise. Twenty-eight
+is the subject.
+
+So the rule: run the keyword match over transcript text rather than titles, sort
+by count, and read the top hit. A title tells you what a video is sold as; the
+mention count tells you what it spends its minutes on.

@@ -12,6 +12,18 @@ status: published
 tier: weak
 type: ingredient
 updated: '2026-11-12'
+videos:
+- title: Skincare Myths, Including Whether Collagen Creams Build Collagen
+  creator: Dr. Shereene Idriss
+  creator_slug: shereene-idriss
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=YYz70Or_7xI
+  posted: '2026-03-21'
+  related: [anti-aging, peptides, moisturizing]
+  thesis: 'Board-certified dermatologist Dr Shereene Idriss devotes one of five myths in this video to topical collagen, and her verdict is that the molecule is a good humectant and nothing more: collagen applied to skin hydrates it but, in her words, is never going to promote collagen in your skin, particularly in its pure form where the molecule is very large. She calls the way the claim is made a silent white lie from the beauty industry, on the grounds that printing the word collagen on a package lets buyers infer the benefit without the brand ever stating it. She frames this as what she sees in practice, saying she treats nearly 100 patients a week, which is her own estimate rather than a measured figure.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Collagen is the protein skin ageing is a story about, and putting it on skin does not put it back. **Bottom line:** the molecule is roughly 300 kDa, and the working limit for crossing the stratum corneum is 500 Da, so topical collagen is about six hundred times too large to get where it would need to go. What it can do is sit on the surface and hold water. The ingredients that do act on collagen production are at [[peptides]] and [[retinoids]].
