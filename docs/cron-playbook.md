@@ -282,3 +282,21 @@ one is two to three times worse, and I had already committed a code-shaped
 explanation for a machine-shaped symptom. Run `uptime` BEFORE concluding that a
 script is too slow, a roster is too large, or a timeout is too short. A long
 elapsed time is evidence about the machine until you have ruled the machine out.
+
+## When sweeping for a claim you already corrected, exclude the correction
+
+Twice now a grep for a fixed claim has flagged the fix itself. The correction
+footnote quotes the old wording in order to record what changed, which is
+exactly what a text search is looking for.
+
+2026-11-29: a sweep for "could not be read" reported dpl-nuve and
+dpl-nuve-for-wrinkles as still stale; both hits were the new sentences
+contrasting the old claim. 2026-11-30: a sweep for "strongest regulatory
+footing of any antifungal covered here" reported lotrimin-ultra-athletes-foot-cream
+as unfixed; the hit was inside the footnote that says CORRECTS.
+
+Both times the first reaction was that an earlier fix had been incomplete, which
+is a worse error to act on than to check: re-editing a corrected page can undo
+the correction. So filter the window for `CORRECTS` (or whatever marker the
+footnotes use) before concluding anything, and read the match in place rather
+than trusting the count.

@@ -7055,3 +7055,22 @@
     than one per labeler: name the strength, say that an ANDA references NDA021307,
     and link the evidence to [[butenafine]]. Do NOT list individual NDC numbers as
     products'
+- name: VERIFY newa's claim that every other home LED device here was cleared on nonclinical
+    testing alone
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: delgocitinib
+  source: FOUND 2026-11-30 by the approval-superlative sweep. data/products/newa-skin-therapy-system.md
+    carries a comparator field reading 'every home LED device on this site, all of
+    which were cleared on nonclinical testing alone; this one carries an FDA-reviewed
+    clinical study, which makes it the best-documented home device covered here'.
+    That is an ABSENCE claim about every other device page here, and the site has
+    roughly 37 of them, so it is checkable but not in one tick. If even one other
+    LED device's 510(k) cited clinical data, the claim is false. CHECK EACH by pulling
+    the 510(k) summary from openFDA's device endpoint and reading whether clinical
+    testing is cited; the device pages already carry their K numbers. If it holds,
+    add the count to the sentence so a reader knows its scope ('all 37 others'); if
+    it does not, name the exception. The surrounding clause, that this clearance bar
+    still does not include efficacy, is separately true and should survive either
+    way
