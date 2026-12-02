@@ -334,29 +334,39 @@ The general shape: a guardrail that lives only in a document reaches only the
 ticks that read that document. If it must run on every tick, it belongs in the
 roster that generates every prompt.
 
-## A push can create NO run at all, which looks identical to a green one
+## Run creation and the runs API both LAG, and a zero is not an absence
 
-2026-12-02, immediately after fixing the five-day outage above. Two pushes
-(b8c3753 and 42366da) landed on the remote, `git ls-remote` confirmed 42366da as
-origin/main, and GitHub created **zero** workflow runs for either:
-`gh api "repos/ericries/skintiers/actions/runs?head_sha=<full sha>" --jq .total_count`
-returned 0 for both. The workflow was `active`, the repo public, and
-`on: push: branches: [main]` carries no path filter, so nothing in the config
-explains it. `workflow_dispatch` then queued a run immediately, so Actions itself
-was working.
+2026-12-02, immediately after fixing the five-day outage above. This section
+replaces a wrong version of itself written an hour earlier, which claimed a push
+can create no run at all. It can, apparently, but that was not what happened.
 
-This matters because of how it reads. `ci_status.py` reports the LAST COMPLETED
-run, so when a push creates no run the tool keeps describing an older one. If
-that older run is green, the output says CI GREEN and the new commit has in fact
-never been tested or deployed. The failure is invisible in exactly the direction
-that lets it accumulate.
+What was observed: three pushes (b8c3753, 42366da, 3eb90e7) landed on the remote,
+`git ls-remote` confirmed the head, and no run appeared for any of them.
+`gh api "repos/ericries/skintiers/actions/runs?head_sha=<sha>" --jq .total_count`
+returned 0 for all three, and the boundary looked clean: every commit up to
+95f0107 had a run, nothing after it did. On that evidence I concluded the push
+trigger was broken and wrote it up.
 
-So when checking a push actually shipped, confirm a run EXISTS for your own
-commit, not merely that the last completed run was green:
+It was not broken. About 38 minutes after it was pushed, b8c3753's run appeared
+and started, event=push. And at the moment it was already `in_progress`, the
+head_sha query for that same commit still answered 0. So run creation lags, by
+tens of minutes under whatever condition this was, and **the runs API lags
+independently of it**: a 0 from that query is not evidence that no run exists.
+It is the same eventual consistency that makes `deploy-pages` read
+"Found 0 artifact(s)" from an artifact that is demonstrably there, which failed
+run 46945898474 the same afternoon.
 
-    gh api "repos/ericries/skintiers/actions/runs?head_sha=$(git rev-parse HEAD)" --jq '.total_count'
+The mistake is worth more than the finding. This site refuses an absence claim
+without evidence, and I put one in this playbook as advice, having tested it with
+exactly the tool that cannot establish it. A count of 0 from an eventually
+consistent API is the shell-glob error in a new costume.
 
-A 0 means re-trigger with `gh workflow run build.yml --ref main` (never
-`gh run rerun --failed`, for the single-job reason noted above). Cause unknown;
-recorded here as observed behaviour rather than explained, because guessing at
-GitHub's run-creation logic would be the same mistake as guessing at a source.
+**What to actually do.** When a push seems not to have built, wait and look
+again before concluding anything, and prefer `gh run list` (which showed the run
+while the head_sha query still denied it) over a per-SHA count. Do NOT dispatch a
+replacement run during the lag: `concurrency: group: pages` with
+`cancel-in-progress: true` means the late-arriving push run cancels your
+dispatched one, or the reverse, and run 46947624515 was cancelled exactly that
+way. A `cancelled` conclusion is not a failure. If the delayed run belongs to a
+commit older than your fix, expect it to fail on the old tree and let the later
+runs follow; the last one to land deploys the current tree.
