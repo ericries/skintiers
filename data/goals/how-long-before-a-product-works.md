@@ -39,6 +39,18 @@ tier_list:
     tier: mid
 type: goal
 updated: '2026-11-08'
+videos:
+- title: Give your retinoid time to work and wear daily broad spectrum sunscreen
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7710409608145292557
+  posted: '2026-11-21'
+  related: [retinoids]
+  thesis: On how long to give a retinoid before deciding it is not working, licensed esthetician Ella says the first two to three months are an adjustment period in which redness, dryness, irritation and flaking are normal, and she characterises that phase as some thinning of the skin barrier rather than damage. She says that over the longer term a retinoid thickens the skin and results keep improving, so there is no need to keep climbing in strength indefinitely. Her view is that skin does not get used to a product but simply ages, and she pairs the retinoid with daily broad spectrum sunscreen as the other preventative step.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 The honest answer is that it depends what you asked the product to do, and the gap between the fastest and slowest answers is enormous. **A hydrating serum shows you something today. A retinoid may need six months.** Judging the second by the first's clock is the commonest way people conclude that skincare does not work.

@@ -19100,7 +19100,8 @@
   posted: '2026-11-19'
   duration: 60
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: product picks; mamina is MED with product_recs restricted
 - id: '7710056919725051166'
   title: 🖇️ Comment ACNE for my acne-clearing products and tips. Let's just cl...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -19157,7 +19158,8 @@
   posted: '2026-11-19'
   duration: 315
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: makeup routine, caption tags nine cosmetics brands
 - id: '7709949396703661326'
   title: Just because you’re breaking out, that doesn’t mean you need a new sk...
   creator: Ella (@your.estie.ella)
@@ -19357,7 +19359,8 @@
   posted: '2026-11-20'
   duration: 87
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Black Friday must-haves; affiliate storefront creator
 - id: '7710314183077743902'
   title: Honestly, most of the foundational groundwork was laid down 1.5 hours...
   creator: Dr. Mamina Turegano
@@ -19371,7 +19374,8 @@
   posted: '2026-11-20'
   duration: 30
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 30s, no identifiable single topic
 - id: tHcEHsV5Oi4
   title: Is This The Best Anti-aging Peptide Serum? | The Budget Derm Reviews
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -19596,7 +19600,8 @@
   posted: '2026-11-21'
   duration: 148
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: product empties review; jennlexi is MED with product_recs restricted
 - id: Qn4cmZyRNb0
   title: 'dollar tree skincare routine #skincare stitch with fynechynna618'
   creator: Dr. Neera Nathan
