@@ -806,4 +806,36 @@
     SEPARATE AND LARGER: 41 of the 80 pages exceed the 150-word lean standard, some
     badly (zoe-diana-draelos 1059, perry-romanowski 801, ranella-hirsch 716, michelle-wong
     585). That is a different job from linking and should be its own row; trimming
-    a sourced biography needs care not to drop a cited claim'
+    a sourced biography needs care not to drop a cited claim PROGRESS 2026-12-02:
+    jenny-liu done (40 cards, was linking nothing). Added a What she covers section
+    linking anti-aging, dark-circles, enlarged-pores, azelaic-acid, glycolic-acid,
+    tretinoin plus three named products, and a Reading her product recommendations
+    paragraph recording her own affiliate disclosure, matching the andrea-suarez-dr-dray
+    pattern. Body is 128 words, under the 150 standard. Her pre-existing Healthgrades
+    quote was re-verified against the local source cache. REMAINING 9, by cards: daniel-sugai
+    34, dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe 14, muneeb-shah
+    9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2. NOTE FOR WHOEVER TAKES
+    THE NEXT ONE: do not copy brand names out of the roster conflict field without
+    re-verifying them. Jenny Liu''s field ends in ''SkinCeutic [TAIL LOST to a capped
+    write, not recovered]'', so her partnership brands could not be stated and the
+    footnote says plainly that this site''s record is incomplete rather than guessing.
+    The same truncation hit alexis-stephens (''SkinBetter Scie [TAIL LOST]''). Both
+    are queued for repair separately.'
+- name: REPAIR the two truncated roster conflict fields (jenny-liu and alexis-stephens)
+  type: person
+  priority: 4
+  status: pending
+  discovered_from: jenny-liu
+  source: 'FOUND 2026-12-02 while linking the jenny-liu person page. Two conflict
+    fields in data/video-sources.yaml were cut off mid-word by a capped write and
+    are marked ''[TAIL LOST to a capped write, not recovered]'': jenny-liu ends at
+    ''recurring disclosed paid brand partnerships (Shiseido, SkinCeutic'' and alexis-stephens
+    at ''La Roche-Posay branded partner content, SkinBetter Scie''. Both fields still
+    carry their verified detail AFTER the marker, so they remain usable for the sponsorship
+    gate; what is lost is the brand list. This matters because a person page cannot
+    state a named partnership from a damaged record, and the jenny-liu page now says
+    so explicitly instead of guessing. FIX: re-read each creator''s own video descriptions
+    (the original verification was 2026-11-09), rewrite the field with sk roster-set
+    rather than by hand, and keep it short enough not to be capped again. Do NOT infer
+    the missing brands from the visible prefix even where it looks obvious, and do
+    NOT infer a partnership from which products the creator has cards on'

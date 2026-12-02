@@ -7325,12 +7325,29 @@ jenna-queller:
   score: 8
   verdict: self-reviewed
 jenny-liu:
-  last_reviewed: '2026-09-05'
-  note: Lean person discovery card. Credential (board-certified dermatologist, assistant
+  last_reviewed: '2026-12-02'
+  note: 'Lean person discovery card. Credential (board-certified dermatologist, assistant
     professor of dermatology, University of Minnesota Medical School) quoted verbatim
     from Healthgrades physician-contributor bio, cached (Apify-fetched; curl bot-blocked).
     47 words, no unverified claims, links to her public channels. lint/verify/style
     clean.
+
+
+    UPDATED 2026-12-02 for the "person pages that link nothing" row. She carried 40
+    video cards across 34 pages while linking nothing, which is the one thing the
+    PERSON type is for. Added a What she covers section linking the six most-carded
+    topics plus three named products, and a Reading her product recommendations
+    paragraph recording her own affiliate disclosure, matching the
+    andrea-suarez-dr-dray pattern. Body is 128 words, inside the 150-word standard.
+    The pre-existing Healthgrades quote was re-verified against the local source cache
+    rather than taken on trust. NOT STATED AND WHY: the roster conflict field names
+    her paid brand partnerships but is cut off mid-word ("Shiseido, SkinCeutic [TAIL
+    LOST to a capped write, not recovered]"), so no partnership brand is named on the
+    page and the footnote says plainly that this site''s record of them is incomplete.
+    Naming Shiseido from the visible prefix, or inferring SkinCeuticals from the two
+    SkinCeuticals products she has cards on, would both be unverified claims about a
+    living person. Queued separately for repair. Already published and already
+    assurance sonnet, so no --force publish was needed. No critic for person type.'
   score: 8
   verdict: publish
 jeon-2023-salix-alba-bark-extract-dark-circles-pmid-37235713:
