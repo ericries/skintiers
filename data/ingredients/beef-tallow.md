@@ -23,6 +23,16 @@ videos:
   related: [ceramides]
   thesis: 'Cosmetic chemists Victoria Fu and Gloria Lu examine the most common claim made for beef tallow in skincare, that it resembles the skin''s own lipids, and say the composition does not support it: tallow is leftover fat trimmings from the meat industry and is not comparable to human sebum in the way the claim implies. They also note its melting point sits somewhere between about 35 and 50 degrees Celsius, varying batch to batch, and that at least one study they looked at did not test beef tallow at all but a chemically modified mutton-derived material. They are candid that there is little science on the ingredient to work from.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Are you falling for these skincare experts?
+  creator: Michelle Wong (Lab Muffin)
+  creator_slug: michelle-wong
+  credential: Cosmetic chemist, PhD
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=0bRpljNL7ro
+  posted: '2025-08-11'
+  related: [spotting-a-fabricated-clinical-claim]
+  thesis: Beef tallow for the face is one of the viral claims this video takes apart. Michelle Wong, a cosmetic chemist with a chemistry PhD, says the usual selling points, antioxidants, antimicrobial action and fewer wrinkles, rest on the reasoning that tallow contains a substance which does something rather than on testing tallow on skin, and that the highest vitamin figures she could find are thousands of times lower than the amounts in products formulated for those vitamins. She also notes the clip she is answering comes from a chiropractor rather than a medical doctor, which is her wider tip to check what kind of doctor an expert actually is.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

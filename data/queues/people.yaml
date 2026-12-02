@@ -767,7 +767,23 @@
     Options: (a) keep strict, gifted is gifted; (b) allow an incidental gifted mention
     when the gifted item is not the video''s subject and the creator''s treatment
     of it is not promotional, with the mention kept out of the thesis; (c) allow it
-    only when the creator is critical of the gifted item'
+    only when the creator is critical of the gifted item SECOND INSTANCE, A DIFFERENT
+    SHAPE, 2026-12-02. Chemist Confessions episode 163 (7fXYm1amKjI, 2373s, cached
+    transcript) is 40 minutes of arbutin science with one mid-roll HOUSE ad for their
+    own Double Play retinol treatment, ending ''please take 15% off your order with
+    code CC podcast 2026''. The promoted product is not the episode''s subject and
+    the science is not steered toward it. Two cron prompts give opposite answers:
+    the video-pull scan list says any promo code rejects, while the backfill prompt
+    says a creator with an own-brand line who plugs it ONCE inside a long educational
+    video should be carded with the plug kept out of the thesis. I applied the strict
+    reading and did not card it, so arbutin (1 card, tier weak) stayed uncovered.
+    THE DECISION NEEDED IS WIDER THAN GIFTING: does a house ad with a discount code,
+    for a product that is not the video''s subject, disqualify the educational content
+    around it? Whatever is decided, the two prompts should be made to agree, since
+    right now the answer depends on which cron fires. Also worth noting: my first
+    scan regex missed this entirely because it searched ''use my code'' and the transcript
+    said ''with code'', so the scan pattern wants ''code'' plus a percentage or an
+    order, not a fixed phrase.'
 - name: 'Person pages that link nothing: 10 more creators with cards but no wikilinks'
   type: person
   priority: 3
