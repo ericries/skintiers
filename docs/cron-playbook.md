@@ -333,3 +333,30 @@ push instruction in `data/cron-roster.yaml` for all 15 that touch git;
 The general shape: a guardrail that lives only in a document reaches only the
 ticks that read that document. If it must run on every tick, it belongs in the
 roster that generates every prompt.
+
+## A push can create NO run at all, which looks identical to a green one
+
+2026-12-02, immediately after fixing the five-day outage above. Two pushes
+(b8c3753 and 42366da) landed on the remote, `git ls-remote` confirmed 42366da as
+origin/main, and GitHub created **zero** workflow runs for either:
+`gh api "repos/ericries/skintiers/actions/runs?head_sha=<full sha>" --jq .total_count`
+returned 0 for both. The workflow was `active`, the repo public, and
+`on: push: branches: [main]` carries no path filter, so nothing in the config
+explains it. `workflow_dispatch` then queued a run immediately, so Actions itself
+was working.
+
+This matters because of how it reads. `ci_status.py` reports the LAST COMPLETED
+run, so when a push creates no run the tool keeps describing an older one. If
+that older run is green, the output says CI GREEN and the new commit has in fact
+never been tested or deployed. The failure is invisible in exactly the direction
+that lets it accumulate.
+
+So when checking a push actually shipped, confirm a run EXISTS for your own
+commit, not merely that the last completed run was green:
+
+    gh api "repos/ericries/skintiers/actions/runs?head_sha=$(git rev-parse HEAD)" --jq '.total_count'
+
+A 0 means re-trigger with `gh workflow run build.yml --ref main` (never
+`gh run rerun --failed`, for the single-job reason noted above). Cause unknown;
+recorded here as observed behaviour rather than explained, because guessing at
+GitHub's run-creation logic would be the same mistake as guessing at a source.
