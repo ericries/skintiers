@@ -370,3 +370,24 @@ dispatched one, or the reverse, and run 46947624515 was cancelled exactly that
 way. A `cancelled` conclusion is not a failure. If the delayed run belongs to a
 commit older than your fix, expect it to fail on the old tree and let the later
 runs follow; the last one to land deploys the current tree.
+
+## The artifact race and the run-creation lag arrive together (2026-12-02)
+
+The race section above recorded the metadata failure as intermittent, four of
+five runs green on the day it was found. On 2026-12-02 it hit TWICE IN A ROW,
+runs 46945898474 and 46949629136, both 0.4 to 0.6 seconds after
+`upload-pages-artifact` reported success, on an artifact the artifacts API then
+listed as present and unexpired.
+
+Both failures landed in the same hour as the run-creation lag documented above,
+where a push run took about 38 minutes to appear and the runs API denied its
+existence while it was running. One degraded metadata layer explains all three
+symptoms, so treat them as one condition rather than three bugs.
+
+**The operational consequence:** while the API is in that state, re-triggering
+does not help. Two `workflow_dispatch` runs were spent on it here and both died
+at the same step, after paying a full 4 to 6 minute suite each time. So after the
+SECOND consecutive metadata failure, stop re-triggering, say the site is stale
+and why, and let an ordinary later push deploy it. The content is already in the
+repo; nothing is lost by waiting, and the two-job split queued at priority 2 is
+the only thing that actually fixes it.
