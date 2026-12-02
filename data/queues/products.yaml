@@ -7085,3 +7085,24 @@
     26 of 43 with the remainder named as unrecorded. The separately-true clause about
     the clearance bar excluding efficacy survived, and the ''best-documented home
     device covered here'' superlative was dropped with it.'
+- name: RECORD the clearance basis on the 17 home LED device pages that state none
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: newa-skin-therapy-system
+  source: 'FOUND 2026-12-02 while correcting newa-skin-therapy-system''s ''every home
+    LED device on this site'' absolute. Of the 44 product pages that are category
+    Devices and mention LED, 27 state nonclinical or non-clinical and these 17 state
+    no clearance basis at all: currentbody-skin-rf, dermillume-red-hr1000, dpl-therapy-system,
+    neutrogena-light-therapy-acne-mask-plus, omnilux-new-u, nuface-trinity-plus-wrinkle-reducer,
+    omnilux-clear-u, pollogen-geneo-x-elite, revive-light-therapy-lux-lip-care, revive-light-therapy-wrinkle-and-acne-led-device,
+    pro-x-otc-5-la-lumiere-wrinkle-mask, revive-light-therapy-lux-glo, revive-light-therapy-lux-panel,
+    revive-light-therapy-lux-sonique, silkn-blue, theraface-led-light-ring, tria-fanp-age-defying-laser.
+    That silence is why no cross-device comparison on this site can be stated as an
+    absolute. WORK A FEW PER TICK, never all 17: each page already carries its K number,
+    so pull the 510(k) SUMMARY PDF from accessdata.fda.gov (the openFDA 510k record
+    does NOT carry a clinical-data field; that is the whole reason the earlier verification
+    row could not be closed) and record what the file actually describes. If a summary
+    is unavailable, say the file could not be read rather than implying nonclinical.
+    Several of these are De Novo or RF-classified rather than LED-only, so check the
+    pathway before assuming a 510(k) exists'
