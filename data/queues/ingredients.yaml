@@ -4940,3 +4940,27 @@
     rather than read across from hyaluronic acid, and what the Liao 2026 study (a
     GEL, so check the route and whether it was injected or topical before citing it
     as topical evidence) does and does not support.'
+- name: 'Octisalate aliases: the INCI name currently resolves to a DIFFERENT filter'
+  type: ingredient
+  priority: 2
+  status: pending
+  discovered_from: la-roche-posay-anthelios-melt-in-milk-spf-60
+  source: 'FOUND 2026-12-02 while verifying a product photo, and it is an ACTIVE MIS-RESOLUTION,
+    not just a gap. data/ingredients/octisalate.md has no aliases, and its own first
+    sentence reads: Octisalate (INCI ethylhexyl salicylate, also called octyl salicylate
+    or 2-ethylhexyl salicylate). So three well-sourced synonyms sit in the page prose
+    and none is an alias, with the result that sk find "ethylhexyl salicylate" currently
+    returns a weak 69 match to ETHYLHEXYL-TRIAZONE, a different UV filter. A queue
+    row or a video transcript naming the INCI form would be pointed at the wrong ingredient.
+
+    ADD, all three from the page own first sentence: Ethylhexyl salicylate, Octyl
+    salicylate, 2-ethylhexyl salicylate. The page also quotes the Cosmetic Ingredient
+    Review panel using the form Ethylhexyl Salicylate (formerly known as Octyl Salicylate),
+    which corroborates two of the three independently.
+
+    This belongs to the alias-backfill row (190 of 237 ingredient pages carry no aliases)
+    and is filed separately only because it was found in a PRODUCT tick. It is a stronger
+    case than most of that backlog, because the harm is a wrong answer rather than
+    no answer. While there, check the other OTC UV filters for the same shape: several
+    are commonly named by INCI rather than by USAN, and the sunscreen pages are heavily
+    cross-referenced.'

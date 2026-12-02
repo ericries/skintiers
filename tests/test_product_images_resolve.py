@@ -73,11 +73,7 @@ UNATTRIBUTED_LEGACY = {
     ("anua-nano-retinol-0-3-niacin-renewing-serum",
      "anua-nano-retinol-0-3-niacin-renewing-serum.jpg"),
     ("cos-de-baha-az20-azelaic-acid-20-serum", "cos-de-baha-az20-azelaic-acid-20-serum.jpg"),
-    ("la-roche-posay-anthelios-melt-in-milk-spf-60",
-     "la-roche-posay-anthelios-melt-in-milk-spf-60.png"),
     ("la-roche-posay-toleriane", "la-roche-posay-toleriane.jpg"),
-    ("the-ordinary-multi-peptide-copper-peptides-serum",
-     "the-ordinary-multi-peptide-copper-peptides-serum.png"),
 }
 
 

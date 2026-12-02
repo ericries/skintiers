@@ -7026,7 +7026,37 @@
 
 
     The test''s UNATTRIBUTED_LEGACY list is trimmed from seven to five, which its
-    own second test required'
+    own second test required PROGRESS 2026-12-02: 4 of 7 resolved, 3 remain. Replaced
+    two more by the method that works, fetching a verified incidecoder photo for the
+    exact SKU and writing a true source, rather than inferring provenance.
+
+    the-ordinary-multi-peptide-copper-peptides-serum: SKU confirmed by five distinctive
+    INCI entries present on both the page and the incidecoder record (lactococcus
+    ferment lysate, copper tripeptide-1, pentapeptide-18, acetylarginyltryptophyl
+    diphenylglycine, hydroxypropyl cyclodextrin), not a name match. New file 233,945
+    bytes, verified JPEG; old unattributed PNG deleted.
+
+    la-roche-posay-anthelios-melt-in-milk-spf-60: SKU confirmed by exact title match
+    plus three actives agreeing on strength, homosalate 10 percent, octocrylene 7
+    percent, and ethylhexyl salicylate 5 percent which is octisalate under its INCI
+    name. The incidecoder record omits avobenzone, so it is partial, but what it does
+    list matches exactly. New file 29,202 bytes, verified JPEG; old unattributed PNG
+    deleted.
+
+    METHOD FIX WORTH KEEPING: look the product up by its frontmatter name field, NOT
+    by its slug or a slug-derived phrase. My first query for the La Roche-Posay sunscreen
+    returned MISS because I searched a slug-shaped string; the page name field, La
+    Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60, resolved on the first try.
+    A MISS can be the query rather than the catalogue.
+
+    RE-TESTED THE TWO RECORDED MISSES with their real name fields in case they were
+    the same error: anua-nano-retinol-0-3-niacin-renewing-serum and cos-de-baha-az20-azelaic-acid-20-serum
+    both MISS again, so those are genuine and the earlier record was right.
+
+    STILL UNATTRIBUTED (3): those two, which have nothing verified to swap in, plus
+    la-roche-posay-toleriane, deliberately untouched because it is one of the duplicate-page
+    pairs awaiting the user decision. UNATTRIBUTED_LEGACY trimmed from five to three.
+    Both new photos confirmed rendering in the built pages.'
 - name: reVive Light Therapy Glo Acne (handheld blue-light acne device)
   type: product
   priority: 4

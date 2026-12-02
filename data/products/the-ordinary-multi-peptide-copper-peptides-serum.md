@@ -14,7 +14,9 @@ grades:
   note: vs a multi-peptide serum without copper
   use: The copper-peptide (GHK-Cu) benefit specifically
 images:
-- file: the-ordinary-multi-peptide-copper-peptides-serum.png
+- file: the-ordinary-multi-peptide-copper-peptides-serum-incidecoder.jpg
+  source: incidecoder
+  source_url: https://incidecoder.com/products/the-ordinary-multi-peptide-copper-peptides-1-serum
 key_actives:
 - peptides
 - copper-peptides

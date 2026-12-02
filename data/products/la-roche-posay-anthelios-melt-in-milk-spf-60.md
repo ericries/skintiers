@@ -15,7 +15,9 @@ grades:
     Mexoryl) sunscreens sold in the EU, Korea, and Australia
   use: UVA (photoaging) protection
 images:
-- file: la-roche-posay-anthelios-melt-in-milk-spf-60.png
+- file: la-roche-posay-anthelios-melt-in-milk-spf-60-incidecoder.jpg
+  source: incidecoder
+  source_url: https://incidecoder.com/products/la-roche-posay-anthelios-melt-in-milk-sunscreen-spf-60
 name: La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60
 recommended_in:
 - source: forbes.com
