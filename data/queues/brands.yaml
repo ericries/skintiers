@@ -902,7 +902,32 @@
     paulas-choice fixed, 5 of 11 linked to all 11. Count holds at 27 brand pages because
     two of its six ''unlinked'' products turned out to be DUPLICATE PAGES of products
     the page already linked, not missing links; that is filed separately at priority
-    2. Worst remaining: naturium 6, cerave 5, tower-28 4'
+    2. Worst remaining: naturium 6, cerave 5, tower-28 4 PROGRESS 2026-12-02: 23 brand
+    pages remain with unlinked products, down from 27. naturium fixed: it linked 3
+    of its 9 products and now links all 9. The page was rewritten as a genuine linked
+    list rather than three mini-reviews plus six bare links, because nine descriptive
+    clauses in the old style would have blown the 180-word lean standard; the body
+    is now 100 words with all nine links, grouped as actives, exfoliants, and peptides/toner/moisturizer.
+    The three existing product clauses were preserved, compressed; note they carried
+    no footnotes of their own on the brand page, so the sourced versions live on the
+    product pages that own them, which is what the no-re-explaining rule wants.
+
+    READ EVERY STRENGTH IN CONTEXT BEFORE WRITING IT. The mandelic product name says
+    12% while its page contains the string "Mandelic Acid 10%", which looked like
+    a contradiction and was not: the 10% is The Ordinary comparator, and the page
+    states the Naturium serum is at a labeled 12%. The other two added strengths were
+    verified the same way, 2% salicylic on the BHA exfoliant and 2% alpha-arbutin
+    on the arbutin serum. None of the three was taken from the product name alone.
+
+    WORST REMAINING: cerave 5 of 19, tower-28 4 of 5, skin1004 4 of 6, neutrogena
+    4 of 9, then youth-to-the-people, vanicream and the-inkey-list at 2 each.
+
+    THE EMPTY-BRAND-FIELD BUG IS MUCH BIGGER THAN THIS ROW RECORDED. The row noted
+    four The Ordinary pages with no brand field; the real count today is 46 product
+    pages, of which 34 have a slug beginning with an existing brand page slug, so
+    the brand is usually recoverable from the slug but must still be confirmed against
+    the page itself. Those 46 are invisible to the brand-to-product mapping, which
+    means the 23 figure above UNDERSTATES the gap. Filed as its own row.'
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3
@@ -929,3 +954,27 @@
 
     Pairs with the person-page row filed the same day: 41 of 80 person pages exceed
     their own 150-word standard. Same shape of problem, same caution'
+- name: 46 product pages have an empty brand field, so the brand-link detector cannot
+    see them
+  type: brand
+  priority: 3
+  status: pending
+  discovered_from: naturium
+  source: 'MEASURED 2026-12-02 while fixing the naturium brand page. 46 of the 476
+    product pages have an empty or missing brand: frontmatter field. This matters
+    because the brand-to-product detector maps the brand field to product slugs, so
+    every one of these 46 is invisible to it: the "23 brand pages have unlinked products"
+    figure on the sibling row is therefore a floor, not the real number. The sibling
+    row recorded this bug as affecting four The Ordinary pages; it is 46.
+
+    34 of the 46 have a slug that begins with an existing brand page slug (anua, beauty-of-joseon,
+    cerave, cetaphil and others), so the brand is usually recoverable, BUT CONFIRM
+    IT FROM THE PAGE rather than from the slug. A slug prefix is a filename convention,
+    not a sourced fact, and two brands on this site already share a product-name collision.
+    Read the page name field and its own footnotes, and where the brand is genuinely
+    ambiguous leave the field empty and say so rather than guessing.
+
+    Do a few per tick. The remaining 12 have no matching brand page at all, which
+    is a different question: either the brand needs a page or the product belongs
+    to a house or generic label, and that should be recorded per product rather than
+    forced.'
