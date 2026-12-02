@@ -100,6 +100,16 @@ videos:
   related: [home-use-skincare-devices-by-evidence, led-dose-j-per-cm2-and-wavelength, anti-aging, skin-firmness-elasticity]
   thesis: 'Asked for her opinion on the LYMA handheld light wand, board-certified dermatologist Andrea Suarez answers in two words, another gimmick, and then explains the reasoning rather than leaving it there. She accepts the mechanism, describing a device that emits near infrared radiation which can reach the dermis to stimulate fibroblasts to make collagen and improve the appearance of wrinkles. Her objection is practical: a handheld wand covers a relatively small area and has to be moved across the face, where the red and near infrared masks she typically recommends treat a wider area at once, give more even exposure and are easier to use consistently. She adds that most masks combine red with near infrared, so they also bring red light''s separate effects on inflammation.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Esthetician Reacts: Do Full Body Red LED Panels Work? Get Nerdy With Me (LED Medical Studies)'
+  creator: Cassandra Bankson
+  creator_slug: cassandra-bankson
+  credential: Licensed medical esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=WVRBOxXT4cA
+  posted: '2024-09-18'
+  related: [led-dose-j-per-cm2-and-wavelength]
+  thesis: Full body red LED panels are the subject here, and licensed medical esthetician Cassandra Bankson reacts to another creator's year long self experiment with one while beginning her own. She says the two things that matter for LED on skin are the wavelength, naming 660 nm and near infrared 850 nm with some research around 630 and 633 nm, and whether the light is powerful enough to reach the skin, and she states that LED has been medically proven to work at the right wavelength and power, which is her own characterisation rather than a figure she attributes to a study. On the whole body claims she is more cautious, noting that the sleep research she cites was done in mice and rats, saying she does not know the efficacy for mood or depression, and planning to track her own results over 30 days and a year instead.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

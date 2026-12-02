@@ -17789,7 +17789,8 @@
   posted: ''
   duration: 1494
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: best-of serums picks; hyram is MED without product_recs ok
 - id: s6MeySeDiQ8
   title: SKIMS Advent Calendar Is Getting ROASTED, Patrick Ta Is Suing CVS & More! Mini Beauty Drama's
   creator: James Welsh
@@ -17878,7 +17879,8 @@
   posted: ''
   duration: 1216
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: product picks; own-brand Prequel conflict
 - id: '7707691746481671437'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -18069,7 +18071,8 @@
   posted: ''
   duration: 428
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: routes product mentions to own brand; roster says relay no statistic unchecked
 - id: '7708050388984876301'
   title: Replying to @Noa Cohen we need to start with the basics before adding...
   creator: Ella (@your.estie.ella)
