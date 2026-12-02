@@ -4860,3 +4860,19 @@
     PRIORITISE the superlatives. Grep for ''the only'', ''the strongest'', ''the first'',
     ''unlike every other'' near an approval word; those are where the false claims
     actually live, since a bare NDA number is usually copied correctly from the label'
+- name: Growth factors (topical, in cosmetic serums)
+  type: ingredient
+  priority: 3
+  status: pending
+  discovered_from: beef-tallow
+  source: 'FOUND 2026-12-02 by the video-backfill tick. sk find ''growth factors''
+    returns no page, and the gap is blocking a 102,535-view Dr. Shereene Idriss video
+    (''What $295 Gets You in Growth Factor Serums vs. $46'', ByT3xtqkNkA, 2025-05-10)
+    that has nowhere to attach. Several product pages reference growth factor serums,
+    so the term is already in use on the site without an ingredient page to carry
+    the evidence. Write the standard ingredient page with a tier: field. Be careful
+    with the evidence: topical growth factors are large proteins and penetration is
+    the central question, so do not accept an in vitro or injected result as topical
+    evidence, and separate human-derived, plant-derived and synthetic-peptide ''growth
+    factor'' marketing from each other. The Idriss video can be carded once the page
+    exists; it is recorded in the deferred list in docs/video-backfill-process.md'

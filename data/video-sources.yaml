@@ -76,7 +76,7 @@
   last_pulled: '2026-11-30'
 - name: Dr. Shereene Idriss
   creator_slug: shereene-idriss
-  backfill_cursor: 60
+  backfill_cursor: 75
   credential: Board-certified dermatologist
   tier: HIGH
   channel: https://www.youtube.com/@ShereeneIdriss/videos

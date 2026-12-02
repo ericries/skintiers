@@ -134,6 +134,27 @@ PASS the 30k view floor.
 | 96,848 | `_eFzYS_V3qw` | What is the Best Type of Sunscreen [DermTV.com Epi #554] | `sunscreen-uv-filters` |
 | 33,064 | `H2q3aa9qWgM` | Can You Exfoliate Skin Around Your Eyes [DermTV.com Epi #555] | an eye-area or exfoliation page; confirm the best target at carding time |
 
+**Dr. Shereene Idriss**, `shereene-idriss`, slice 61 to 75, screened 2026-12-02
+during the sixth day of the caption block. Own-brand conflict is PillowtalkDerm,
+so skip anything that mainly promotes it; `OiAIaMgdEYQ` ("Why I Made One",
+a sunscreen) is exactly that and is NOT on this list. All four PASS the 30k view
+floor and none has a cached transcript, so each needs one caption fetch.
+
+Ranked by views, but note the highest-viewed two are the worst targets: the rule
+to prefer a page with few cards inverts this ordering, so work the list bottom-up.
+
+| views | id | title | attach to |
+|---|---|---|---|
+| 200,535 | `y3-MCB0XzFw` | Why Your Azelaic Acid Isn't Working (and How to Fix It) | `azelaic-acid`, which already holds 28 cards. Card only if it genuinely covers a page with none |
+| 102,535 | `ByT3xtqkNkA` | What $295 Gets You in Growth Factor Serums vs. $46 | NO PAGE EXISTS. `sk find "growth factors"` returns nothing, so growth factors are queued as an ingredient candidate instead. Do not card this until that page exists |
+| 96,291 | `MvMgyIX2mYI` | Not All Peptides Are Equal | `peptides`, which holds 14 cards. Same caveat as azelaic acid |
+| 32,892 | `29rBSor9IXY` | Skin Cancer: How to Protect Yourself, ABCDEs & Sun Protection Hacks | BEST TARGET despite the lowest views: `skin-cancer-screening` holds 2 cards and `keratinocyte-carcinoma` holds 1. Confirm from the transcript which the ABCDE material actually serves, since ABCDE is melanoma criteria and `melanoma` holds 3 |
+
+The cursor was advanced to 75 anyway, per the protocol above: the slice was
+listed, title-screened and popularity-ranked, and only the transcript is missing,
+so holding the cursor would re-select Idriss every tick for work that cannot
+proceed.
+
 ## Cadence
 The `video-backfill` cron runs a sweep on the least-explored flagships a couple times a day,
 in parallel (workflow bypasses the session agent cap). Over weeks the cursors walk each
