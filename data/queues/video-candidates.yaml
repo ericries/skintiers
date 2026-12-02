@@ -10444,7 +10444,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-10-06'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 15s, under the 25s floor
 - id: sNsQy5mjQZo
   title: The BEST Ingredient Combos for Your Skin Concern | Wrinkles, Acne, Dark Spots & More
   creator: Doctorly
@@ -10610,7 +10611,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-10-06'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: retail commentary with brand tags, no site topic
 - id: '7693559605015727374'
   title: Help me pick a pink for my office!
   creator: Ella (@your.estie.ella)
@@ -18589,7 +18591,8 @@
   posted: '2026-11-17'
   duration: 120
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: vitamin C wishlist picks; jennlexi is MED with product_recs restricted
 - id: '7708911367994035470'
   title: How to avoid irritated dry skin during the winter and/or using tretin...
   creator: Jenn Lexi (@jennlexi_)
@@ -18632,7 +18635,8 @@
   posted: '2026-11-17'
   duration: 72
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: caption endorses PURCELL by name plus brand @-tag; affiliate-storefront creator
 - id: '7708870307188198686'
   title: '🥇Top Serum of 2026: @Dear Klairs EGF Serum ✅ High efficacy 10ppm EGF ...'
   creator: Kristin Leite (kristingl)
@@ -19017,7 +19021,8 @@
   posted: '2026-11-19'
   duration: 71
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: CeraVe @-tag plus brand hydration claim; promo
 - id: -7zxKVMcWm4
   title: 'LED Face Masks: What''s Changed & What''s Actually Worth It in 2026!'
   creator: Gothamista
@@ -19420,7 +19425,8 @@
   posted: '2026-11-20'
   duration: 40
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: engagement bait for a TV episode, brand @-tag, not education
 - id: go-JUrurRkY
   title: I Gave Myself a $1,000 Holiday Beauty Budget. Here’s What Made the Cut | Dr. Idriss
   creator: Dr. Shereene Idriss

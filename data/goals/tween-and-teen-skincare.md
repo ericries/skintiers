@@ -54,6 +54,18 @@ tier_list:
   title: First cleansers for a tween or young teen, by fit
 type: goal
 updated: '2026-09-18'
+videos:
+- title: Start teen acne with azelaic acid before an exfoliant or a retinoid
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7690553065732148493
+  posted: '2026-09-28'
+  related: [azelaic-acid, acne]
+  thesis: Teen acne is the subject, and licensed esthetician Ella argues for starting with azelaic acid rather than with an exfoliant or a retinoid. She says to get cleansing and moisturising right first, and that washing the face for 20 seconds does nothing where a solid minute to a minute and a half makes a real difference. Her case for trying azelaic acid first is that it is gentle, that it addresses the acne and the post-acne marks together, and that it calms inflammation and redness, and she recommends two months of daily use before adding anything else.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 When a child hits puberty, rising oil production starts to clog pores, and the first thing most tweens and young teens notice is blackheads across the nose, forehead, and chin. This page is about the sensible first move: one gentle cleanser and a simple routine, not a bathroom shelf of actives.
