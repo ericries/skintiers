@@ -391,3 +391,28 @@ SECOND consecutive metadata failure, stop re-triggering, say the site is stale
 and why, and let an ordinary later push deploy it. The content is already in the
 repo; nothing is lost by waiting, and the two-job split queued at priority 2 is
 the only thing that actually fixes it.
+
+## Queue notes: never backticks, and never repair one by round-tripping the YAML
+
+`sk queue-note` takes its prose as a shell argument, and prose is what shells
+mangle. Four instances now:
+
+1. and 2. A colon in appended prose silently broke `data/queues/products.yaml`
+   twice. That is why the STEP 2 text already says never to hand-edit a queue YAML.
+3. 2026-12-02: zsh command-substituted the backticks inside a `--text` argument.
+   It printed only a `no matches found` line, which looks like harmless noise, and
+   dropped two whole conditions out of the middle of the note. What landed read
+   "selects pages where , i.e. it tests the VALUE", which would have told the next
+   reader nothing and looked like sloppy writing rather than data loss.
+4. The same afternoon, repairing that by loading the queue in Python and writing it
+   back with `yaml.safe_dump` reformatted all 153 rows: 929 insertions, 1123
+   deletions, because safe_dump does not preserve the file's wrapping. Row count and
+   statuses survived, but the diff was unreadable and every future diff on that file
+   would have been too.
+
+So: build the note body with a quoted heredoc (`NOTE=$(cat <<'EOT' ... EOT)`) and
+pass `--text "$NOTE"`. No backticks, ever. And to repair a note that landed wrong,
+`git checkout` the queue and re-run the CLI, or edit the raw text in place; do not
+round-trip the YAML. The append itself is fine, a clean 21-line diff once the text
+arrives intact, so the whole bug is in getting the text there. A stdin or
+`--text-file` option is queued.

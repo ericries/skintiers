@@ -1880,7 +1880,7 @@
 - name: 'Image cron STEP 1 treats ''images: []'' as having images'
   type: list
   priority: 3
-  status: pending
+  status: done
   discovered_from: null
   source: 'FOUND 2026-11-22. The cron''s own listing command is: for f in data/products/*.md;
     do grep -qE ''^(images|image_unresolvable):'' "$f" || basename "$f" .md; done.
@@ -1894,7 +1894,26 @@
     the cron''s STEP 1 should print, so the roster prompt needs the edit, not just
     the .txt artifact. Related to the glob lesson added to the playbook the same day:
     both are absence claims made by a shell idiom that cannot express the question
-    being asked'
+    being asked FIXED 2026-12-02 at the roster, not the artifact. STEP 1 shell loop
+    is replaced with a Python one-liner that selects pages where frontmatter.load(f).get("images")
+    is falsy AND frontmatter.load(f).get("image_unresolvable") is falsy, i.e. it tests
+    the VALUE rather than the key. Regenerated with cron_watchdog.py and confirmed
+    the new text reached research-cache/cron-prompts/product-images.txt. Demonstrated
+    on a synthetic tree with three pages (empty images list, real photo, unresolvable
+    marker): the old idiom printed NOTHING and so hid the empty-list page, while the
+    new command printed exactly that page and correctly ignored the other two. Current
+    state measured properly in Python: 476 product pages, 0 genuinely lacking both
+    a photo and a marker, and 0 sitting in the hidden empty-key state, so there was
+    no content gap to repair, only the fragile command. Pinned with tests/test_image_lane_tests_value_not_key.py
+    (3 tests): the old grep idiom must not return, the command must test a falsy value,
+    and no product page may sit in the hidden state. Those tests read data/cron-roster.yaml
+    and data/products, both tracked, deliberately NOT the generated .txt, which is
+    gitignored and would have repeated the CI outage of 2026-11-27. PROCESS NOTE:
+    writing this note the first time, zsh command-substituted the backticks in the
+    --text argument and silently dropped the two conditions from the sentence above,
+    printing only "no matches found". That is the third variant of the queue-note
+    escaping bug. Never put backticks in a queue note; build the text with a quoted
+    heredoc.'
 - name: 'Fragrance allergens in skincare: what the 26 EU-labelled names mean'
   type: list
   priority: 5
@@ -1934,3 +1953,25 @@
     thing between the repo and the site. Two workflow_dispatch re-triggers were spent
     on it and both died at the same step, each after paying a full suite, which is
     why re-triggering is not the answer and the job split is.'
+- name: Let sk queue-note read its body from stdin or a file, not a shell argument
+  type: list
+  priority: 3
+  status: pending
+  discovered_from: jenny-liu
+  source: 'FOUND 2026-12-02, the fourth instance this pattern has cost real work.
+    sk queue-note takes its prose as a shell argument, and prose is exactly what shells
+    mangle. Instances on record: (1) and (2) a colon in appended prose silently broke
+    data/queues/products.yaml twice, which is why the playbook already says never
+    to hand-edit a queue YAML; (3) 2026-12-02, zsh command-substituted the backticks
+    in a --text argument, printed only "no matters found" style noise, and dropped
+    two whole conditions out of the middle of a note, leaving a sentence that read
+    "selects pages where , i.e." and would have misled the next reader; (4) the same
+    day, repairing it by loading and re-dumping the YAML in Python reformatted all
+    153 rows, a 929-insertion 1123-deletion diff, because yaml.safe_dump does not
+    preserve the file''s wrapping. WHAT TO BUILD: let sk queue-note read the note
+    body from stdin or from a file (--text-file, or --text - for stdin), so prose
+    never passes through shell word-splitting, command substitution or glob expansion.
+    Keep the existing --text for short notes. The append itself is already correct:
+    the CLI produced a clean 21-line diff once the text reached it intact, so the
+    bug is entirely in getting the text there. Also worth a line in the playbook:
+    to repair an existing note, edit the raw text, never round-trip the YAML.'
