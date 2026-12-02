@@ -783,7 +783,26 @@
     right now the answer depends on which cron fires. Also worth noting: my first
     scan regex missed this entirely because it searched ''use my code'' and the transcript
     said ''with code'', so the scan pattern wants ''code'' plus a percentage or an
-    order, not a fixed phrase.'
+    order, not a fixed phrase. THIRD INSTANCE, 2026-12-02, and this one is the review-versus-education
+    boundary rather than gifting. Dr Dray X7bVX5KzUjU, "Do Retinol Eye Creams Actually
+    Work? Dermatologist Reviews", 992s, cached transcript, ZERO sponsorship hits.
+    Its content is sceptical education: she asks whether a separate eye cream is needed
+    at all, says that in some cases it is "really just an excuse to sell you another
+    product", and gives a genuinely useful caffeine passage, that caffeine is a vasoconstrictor
+    and antioxidant, that some people get a temporary reduction in under-eye puffiness,
+    and "do not overestimate what caffeine does in a topical eye product". I did not
+    card it, because her roster entry says her REVIEWS are picks monetised through
+    a storefront and must be skipped, and this one evaluates named products. COST:
+    the caffeine ingredient page has ZERO video cards and this is the only cached
+    transcript that covers caffeine substantively. So the strict reading is now blocking
+    content that is sceptical about products rather than promotional, which is the
+    opposite of what the rule is for. THE DISTINCTION THAT MIGHT RESOLVE IT: a video
+    that ranks or recommends products is a pick list; a video that asks whether a
+    product category is worth buying at all, and concludes often not, is education
+    even when it names formulas. If that distinction is accepted it would also have
+    admitted the Chemist Confessions arbutin episode noted above. Captions garbled
+    the one eye-cream brand name, so any thesis would have to omit it rather than
+    guess.'
 - name: 'Person pages that link nothing: 10 more creators with cards but no wikilinks'
   type: person
   priority: 3

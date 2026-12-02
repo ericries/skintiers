@@ -52,6 +52,16 @@ videos:
   related: []
   thesis: Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains emerging research on GLP-1 medications like semaglutide and tirzepatide as potential treatments for inflammatory skin diseases, particularly psoriasis. She cites the TOGETHER PSO phase 3b trial, where adding tirzepatide to guselkumab produced complete psoriasis clearance in 27.1% of patients versus 5.8% on guselkumab alone, with some patients clearing even without hitting weight-loss targets, suggesting a weight-independent anti-inflammatory effect. She also covers weaker retrospective evidence for hidradenitis suppurativa and psoriatic arthritis, and stresses these drugs are not a replacement for standard psoriasis treatment, carry real side effects (GI issues, nutritional deficiencies, a thyroid tumor black-box warning), and are best considered when a patient already has a metabolic indication like obesity.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 12 Nail Changes You Shouldn't Ignore
+  creator: Dr. Daniel Sugai
+  creator_slug: daniel-sugai
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=VWgPj3cAZe0
+  posted: '2026-08-08'
+  related: [melanoma]
+  thesis: 'Nail changes are the subject, and board-certified dermatologist Dr. Daniel Sugai explains which ones point to psoriasis. He says psoriasis inflames the nail matrix behind the cuticle as well as the skin and the joints, which can lift the nail, a change he calls onycholysis, or leave pits in the nail plate. He separates the patterns too: irregular, haphazard pitting is what he sees with psoriasis, while organised grid-like pitting points instead to alopecia areata, an autoimmune condition directed at hair follicles.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
