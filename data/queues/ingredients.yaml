@@ -4876,3 +4876,17 @@
     evidence, and separate human-derived, plant-derived and synthetic-peptide ''growth
     factor'' marketing from each other. The Idriss video can be carded once the page
     exists; it is recorded in the deferred list in docs/video-backfill-process.md'
+- name: Tripeptide-10 citrulline
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: raikou-2017-acetyl-hexapeptide-3-antiwrinkle-rct
+  source: 'FOUND 2026-12-02. One of the two peptides randomised in Raikou 2017 (PMID
+    28150423), and the arm whose combination with acetyl hexapeptide-3 is the only
+    one still differing from the no-peptide control at the 60-day endpoint. sk find
+    returns no ingredient page; the only hit is the study itself. peptides.md names
+    it in passing but no page carries its evidence. Write the standard ingredient
+    page with a tier: field, and note that its vs-control signal in Raikou is cR3
+    at 20 days (P=.028) only, with no direction or magnitude reported, so the honest
+    grade is likely weak on that trial alone; look for independent evidence before
+    grading higher'

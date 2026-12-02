@@ -2556,16 +2556,34 @@
 - name: 'Check raikou-2017: a combination trial cited as single-peptide evidence?'
   type: study
   priority: 3
-  status: pending
+  status: done
   discovered_from: null
-  source: FOUND 2026-11-27 during the PMID verification sweep. The page is named 'Raikou
-    2017 acetyl hexapeptide-3 antiwrinkle RCT' but PMID 28150423 is titled 'The efficacy
-    study of the combination of tripeptide-10-citrulline and acetyl hexapeptide-3'.
-    The PMID is correct for the page. The question is whether the page, and anything
-    citing it, treats a two-peptide combination as evidence for acetyl hexapeptide-3
-    alone, which is the same error class the site flags on product pages. Read the
-    page and the abstract, and if the conflation is there, fix the name and the claim
-    rather than the PMID
+  source: 'FOUND 2026-11-27 during the PMID verification sweep. The page is named
+    ''Raikou 2017 acetyl hexapeptide-3 antiwrinkle RCT'' but PMID 28150423 is titled
+    ''The efficacy study of the combination of tripeptide-10-citrulline and acetyl
+    hexapeptide-3''. The PMID is correct for the page. The question is whether the
+    page, and anything citing it, treats a two-peptide combination as evidence for
+    acetyl hexapeptide-3 alone, which is the same error class the site flags on product
+    pages. Read the page and the abstract, and if the conflation is there, fix the
+    name and the claim rather than the PMID RESOLVED 2026-12-02. The suspected conflation
+    was NOT in the page: the trial has four arms including acetyl hexapeptide-3 ALONE
+    (G3), the page already described all four, and the footnote already carried the
+    real combination title. peptides.md likewise quoted the authors and said ''four
+    groups''. But reading the abstract''s actual comparisons found the error one level
+    up. Every p-value is a between-group comparison, so the single-peptide case rests
+    only on comparisons against G4, the no-peptide control: G3 beats G4 for cR2 at
+    20 days (P=.022) and for TEWL at 20 days (P=.025) and 40 days (P=.01), and at
+    60 days, the trial''s own endpoint, NO G3 versus G4 comparison is significant.
+    The only vs-control comparison significant at 60 days is G1, the combination,
+    for cR2 (P=.025). So the authors'' conclusion names acetyl hexapeptide-3 while
+    the endpoint result that survives against control belongs to the combination,
+    and no direction or magnitude is reported for any comparison, so a significant
+    G1-vs-G3 difference cannot be read as either arm doing better. Abstract re-fetched
+    from NCBI eutils and the page''s verbatim RESULTS quote confirmed exact. Both
+    load-bearing citations in peptides.md now carry the qualification, and the study
+    page has a section stating which arm each p-value belongs to. The page was NOT
+    renamed, since changing a published slug is the user''s call; five aliases were
+    added instead so the trial resolves under its real combination title.'
 - name: 'Oxidised linalool (patch-test allergen) study page: Schubert 2023 IVDK 2018-2020'
   type: study
   priority: 5
@@ -2575,3 +2593,48 @@
     independent German/Austrian multicentre counterpart to Sukakul 2022, n=5511, and
     the source that argues the hydroperoxide test preparations are irritant and over-call.
     Cited by data/ingredients/linalool.md
+- name: Zdrada-Nowak 2025 acetyl hexapeptide-8 skin permeability and efficacy review
+    (PMID 40565185)
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: peptides
+  source: FOUND 2026-12-02. Cited three times on data/ingredients/peptides.md as the
+    counterweight to the Argireline efficacy claims, quoted for 'limited permeability
+    through the lipophilic stratum corneum', delivery to neuromuscular junctions that
+    'remains uncertain', and a conditional 'may reduce wrinkle depth'. No study page
+    exists and it is not queued. Int J Mol Sci 2025;26(12):5722. https://pubmed.ncbi.nlm.nih.gov/40565185/
+    It is load-bearing for the peptides rubric, so it should have its own compact
+    page. NOTE it is a REVIEW, not a trial, so record what it reviewed and whether
+    the permeability statements rest on in vitro work
+- name: Blanes-Mira 2002 Argireline synthetic hexapeptide antiwrinkle study (PMID
+    18498523)
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: peptides
+  source: FOUND 2026-12-02. The founding Argireline study, cited on data/ingredients/peptides.md
+    for '10% hexapeptide emulsion reduced wrinkle depth up to 30% upon 30 days treatment'
+    and for lab-demonstrated inhibition of neurotransmitter release. No study page
+    exists and it is not queued. Int J Cosmet Sci 2002;24(5):303-310. https://pubmed.ncbi.nlm.nih.gov/18498523/
+    peptides.md already records that the authors were affiliated with the peptide's
+    development, which the page must carry. The 'up to 30%' figure is the most-quoted
+    number in peptide marketing, so pin down the n, the design and whether there was
+    a control arm
+- name: AUDIT the study pages whose only statistics are between-group p-values with
+    no direction
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: raikou-2017-acetyl-hexapeptide-3-antiwrinkle-rct
+  source: 'FOUND 2026-12-02 by the raikou-2017 check. That trial reports nothing but
+    pairwise between-group p-values: no means, no magnitudes, no direction. A conclusion
+    naming one arm therefore cannot be checked from the figures, and in that case
+    the arm the authors named was NOT the arm whose vs-control difference survived
+    to the endpoint. The general failure is relaying a study''s CONCLUSION sentence
+    when the reported statistics cannot support attributing the effect to a named
+    arm. SCOPE IT FIRST, then work a few per tick: grep data/studies for pages whose
+    Primary result quotes p-values but no mean, percentage or confidence interval,
+    and for each one check whether a citing page attributes the effect to a single
+    arm or ingredient. Do not assume a page is wrong because it quotes p-values; multi-arm
+    trials are where this bites'
