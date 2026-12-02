@@ -7059,18 +7059,29 @@
     testing alone
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: delgocitinib
-  source: FOUND 2026-11-30 by the approval-superlative sweep. data/products/newa-skin-therapy-system.md
-    carries a comparator field reading 'every home LED device on this site, all of
+  source: 'FOUND 2026-11-30 by the approval-superlative sweep. data/products/newa-skin-therapy-system.md
+    carries a comparator field reading ''every home LED device on this site, all of
     which were cleared on nonclinical testing alone; this one carries an FDA-reviewed
-    clinical study, which makes it the best-documented home device covered here'.
+    clinical study, which makes it the best-documented home device covered here''.
     That is an ABSENCE claim about every other device page here, and the site has
     roughly 37 of them, so it is checkable but not in one tick. If even one other
-    LED device's 510(k) cited clinical data, the claim is false. CHECK EACH by pulling
-    the 510(k) summary from openFDA's device endpoint and reading whether clinical
+    LED device''s 510(k) cited clinical data, the claim is false. CHECK EACH by pulling
+    the 510(k) summary from openFDA''s device endpoint and reading whether clinical
     testing is cited; the device pages already carry their K numbers. If it holds,
-    add the count to the sentence so a reader knows its scope ('all 37 others'); if
-    it does not, name the exception. The surrounding clause, that this clearance bar
-    still does not include efficacy, is separately true and should survive either
-    way
+    add the count to the sentence so a reader knows its scope (''all 37 others'');
+    if it does not, name the exception. The surrounding clause, that this clearance
+    bar still does not include efficacy, is separately true and should survive either
+    way RESOLVED BY REWRITE 2026-12-02 instead of by verification. Measured the site
+    locally: 44 product pages are category Devices and mention LED; 27 of them state
+    nonclinical or non-clinical, so 26 of the 43 OTHER LED device pages record a clearance
+    file describing nonclinical testing only, and 17 state no basis either way. Silence
+    is not evidence, so ''every'' was unsupportable regardless of what openFDA shows.
+    The per-device 510(k) check could not have settled it anyway: whether clinical
+    data was used lives in the PDF summary, not in any field of the openFDA 510(k)
+    record. Both absolutes are now gone from the page: the comparator reads ''most
+    of whose clearance files record nonclinical testing only'' and the body gives
+    26 of 43 with the remainder named as unrecorded. The separately-true clause about
+    the clearance bar excluding efficacy survived, and the ''best-documented home
+    device covered here'' superlative was dropped with it.'
