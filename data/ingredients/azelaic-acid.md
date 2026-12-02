@@ -1,4 +1,6 @@
 ---
+aliases:
+- C9 dicarboxylic acid
 analyzed: '2026-07-27'
 assurance: sonnet
 name: Azelaic acid

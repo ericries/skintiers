@@ -1,4 +1,8 @@
 ---
+aliases:
+- BHA
+- Beta-hydroxy acid
+- Beta hydroxy acid
 analyzed: '2026-07-28'
 assurance: opus
 name: Salicylic acid

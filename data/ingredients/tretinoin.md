@@ -1,4 +1,7 @@
 ---
+aliases:
+- All-trans retinoic acid
+- Retinoic acid
 analyzed: '2026-07-27'
 assurance: opus
 name: Tretinoin

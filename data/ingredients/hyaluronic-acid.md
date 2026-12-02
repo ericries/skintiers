@@ -1,4 +1,6 @@
 ---
+aliases:
+- Hyaluronan
 tier: good
 analyzed: '2026-07-28'
 assurance: opus

@@ -4741,7 +4741,36 @@
     then resolve queue rows to the wrong page. Each page''s aliases must come from
     its own cited sources, the INCI name, or the USAN/INN name, so this is a per-page
     pass, not a script. Start with the ingredients most often named in video transcripts
-    and queue rows, since those are where the resolution failures actually bite'
+    and queue rows, since those are where the resolution failures actually bite PROGRESS
+    2026-12-02: 5 of 190 done, 185 remain. Measured the ranking the row asked for
+    rather than guessing: counted each alias-less page name across the 941 cached
+    transcripts and all queue rows. Top alias-less pages by transcript mentions: retinol
+    1318, tretinoin 934, peptides 920, retinoids 856, azelaic-acid 586, hyaluronic-acid
+    421, salicylic-acid 415, glycolic-acid 410, niacinamide 399, benzoyl-peroxide
+    398, ceramides 293, hydroquinone 289, glycerin 240, copper-peptides 209. Work
+    down that list; it is where resolution failures actually bite.
+
+    ADDED, each taken verbatim from the page own sourced prose: tretinoin gets All-trans
+    retinoic acid and Retinoic acid (the page states it is all-trans retinoic acid);
+    salicylic-acid gets BHA, Beta-hydroxy acid, Beta hydroxy acid (the page states
+    it is a lipophilic beta-hydroxy acid, or BHA); niacinamide gets Nicotinamide (the
+    cited Tosti meta-analysis calls it that); hyaluronic-acid gets Hyaluronan (its
+    Evidence section describes a trial applying 0.1 percent hyaluronan); azelaic-acid
+    gets C9 dicarboxylic acid (the page states it is a naturally occurring C9 dicarboxylic
+    acid). All seven new aliases resolve at 92, above the 80 floor, and retinoids,
+    retinaldehyde and retinol still resolve to themselves at 100, so nothing was mis-pointed.
+
+    DELIBERATELY SKIPPED, and this is the useful part: RETINOL gets nothing. Vitamin
+    A is the obvious-looking alias and it would be wrong, because the page itself
+    distinguishes retinol from the vitamin A family and retinyl esters have their
+    own page, so Vitamin A would mis-resolve rows meant for retinoids or retinyl-esters.
+    AZELAIC ACID gets no brand names: Finacea and Azelex appear only in DailyMed footnotes
+    and one is already a product page slug, so aliasing them onto the ingredient would
+    collide. Nonanedioic acid, the IUPAC name, is not on the page, so it was not invented.
+    HYALURONIC ACID does not get Sodium hyaluronate: it appears only inside a video
+    card thesis, not in the page sourced prose, and it is the salt form rather than
+    a synonym. It is queued as its own ingredient instead, since 129 product pages
+    declare it.'
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -4890,3 +4919,24 @@
     at 20 days (P=.028) only, with no direction or magnitude reported, so the honest
     grade is likely weak on that trial alone; look for independent evidence before
     grading higher'
+- name: Sodium hyaluronate
+  type: ingredient
+  priority: 3
+  status: pending
+  discovered_from: hyaluronic-acid
+  source: 'FOUND 2026-12-02 during the ingredient alias backfill. Sodium hyaluronate
+    is declared in 129 of the 476 product pages, making it one of the most common
+    INCI entries on the site, and it has its own study page (liao-2026-efficacy-and-safety-of-sodium-hyaluronate-gel-for-facial-skin-rejuvenation,
+    PMID 41650338), but there is no ingredient page and it was not queued. sk find
+    resolves the name only to that study.
+
+    IT IS NOT A SYNONYM FOR HYALURONIC ACID, which is why it was not added as an alias
+    there: it is the sodium salt, the form actually used in most formulations, and
+    the molecular-weight question that hyaluronic-acid already covers applies to it
+    differently. Write the standard ingredient page with a tier: field. Link out to
+    hyaluronic-acid for the shared humectant evidence rather than restating it, and
+    make the page earn its existence on what is specific to the salt form: why formulators
+    use it over the acid, whether any cited evidence is actually on sodium hyaluronate
+    rather than read across from hyaluronic acid, and what the Liao 2026 study (a
+    GEL, so check the route and whether it was injected or topical before citing it
+    as topical evidence) does and does not support.'
