@@ -300,3 +300,36 @@ is a worse error to act on than to check: re-editing a corrected page can undo
 the correction. So filter the window for `CORRECTS` (or whatever marker the
 footnotes use) before concluding anything, and read the match in place rather
 than trusting the count.
+
+## A test that reads gitignored state is a deploy outage waiting to happen
+
+2026-12-02. `ci_status.py` reported 11 consecutive failed runs and nothing
+deployed since 2026-11-27, five days. The cause was a test added here on
+2026-11-27 in commit 261e539: `test_the_whole_site_cites_no_missing_cache_entry`
+walks every page and asserts each cited `research-cache/web/<hash>.md` exists.
+`research-cache/` is gitignored and 0 of its files are tracked, so on a fresh CI
+checkout the directory is absent and EVERY cache citation reads as missing. It
+passed locally on every run, because locally the cache is there.
+
+This is the second instance of the exact failure the section above already warns
+about, and the warning did not prevent it, so the lesson needs the stronger form:
+**a whole-tree test must not depend on any path that `git check-ignore` matches.**
+Before pushing one, run `git check-ignore -v <path>` on every directory it reads.
+If the path is ignored, the test cannot distinguish a real defect from a fresh
+checkout, and the only honest outcome when the directory is absent is a skip, not
+a failure. That is how it is now guarded, with the reasoning in the skipif reason
+string so nobody "fixes" the skip later. Verified both ways: 5 passed with the
+cache present, 4 passed and 1 skipped with `research-cache` moved aside.
+
+**The reason nobody noticed for five days is structural, and it is now fixed.**
+`ci_status.py` was documented in the Finish section above, but NO cron prompt
+carried it: 15 of the 18 generated prompts never mentioned it and only
+`fill-brand`, `fill-person` and `video-scan` pointed at this playbook at all. So
+15 crons had no route to "a push is not a ship", and every one of them pushed,
+saw a clean `git push`, and reported success. The check is now inserted after the
+push instruction in `data/cron-roster.yaml` for all 15 that touch git;
+`cron-watchdog` is excluded because it never commits.
+
+The general shape: a guardrail that lives only in a document reaches only the
+ticks that read that document. If it must run on every tick, it belongs in the
+roster that generates every prompt.

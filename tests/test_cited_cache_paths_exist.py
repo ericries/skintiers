@@ -15,6 +15,8 @@ a human reading the page would never think to check it.
 import pathlib
 import sys
 
+import pytest
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -57,6 +59,20 @@ def test_verify_reports_it(tmp_path, monkeypatch):
     assert any("deadbeefdeadbeef" in w for w in warnings), warnings
 
 
+CACHE_DIR = ROOT / "research-cache" / "web"
+
+
+@pytest.mark.skipif(
+    not CACHE_DIR.is_dir(),
+    reason=(
+        "research-cache/ is gitignored, so a fresh checkout has no cache and EVERY "
+        "citation would look missing. This guard broke the deploy for 11 consecutive "
+        "runs that way: it passed locally, where the cache exists, and failed on CI, "
+        "where it never can. Absence of the directory means 'cannot tell', not "
+        "'defect', so the only honest result is a skip. It still runs wherever the "
+        "cache lives, which is where a bad citation is introduced and can be caught."
+    ),
+)
 def test_the_whole_site_cites_no_missing_cache_entry():
     """Regression guard: the two real cases must stay fixed."""
     import frontmatter

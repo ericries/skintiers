@@ -1903,3 +1903,23 @@
   source: Grounded in the four oxidised-terpene pages now on the site (linalool, limonene,
     geraniol, citronellol), all tier weak, all with EU allergen-disclosure labelling
     as the reason a reader meets the name at all
+- name: SPLIT build and deploy into two jobs in .github/workflows/build.yml
+  type: list
+  priority: 2
+  status: pending
+  discovered_from: jenny-liu
+  source: 'RAISED 2026-12-02, and it is flagged rather than done because it is the
+    deploy pipeline and the user''s call (already recorded that way in docs/cron-playbook.md
+    under the Pages artifact metadata race). Two separate incidents now trace to the
+    single-job layout. (1) The artifact metadata race: deploy-pages fires 0.4s after
+    upload-pages-artifact and reads ''Found 0 artifact(s)'' from an eventually-consistent
+    API, failing a run whose suite and build both succeeded. (2) Recovery is crippled:
+    ''gh run rerun --failed'' re-uploads the artifact and the deploy then aborts with
+    ''Multiple artifacts named github-pages were unexpectedly found'', so the only
+    re-trigger is workflow_dispatch. GitHub''s canonical two-job layout closes the
+    race, because job scheduling latency gives the API time to propagate, AND restores
+    ordinary rerun. WHY IT IS RISKY: it cannot be tested locally and a mistake stops
+    the site deploying entirely, which is why it needs the user''s go-ahead rather
+    than a tick''s. Separately noted: the concurrency group cancels in-flight runs
+    on every push, so a burst of commits keeps pushing the real deploy back; that
+    is harmless but makes a stale site look like a broken one'
