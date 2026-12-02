@@ -9,10 +9,11 @@ analyzed: '2026-10-19'
 assurance: sonnet
 brand: EndyMed
 category: Devices
-comparator: the home LED devices covered here, most of whose clearance files record
-  nonclinical testing only; this one carries an FDA-reviewed clinical study, a higher
-  documentation bar than those files show, and it also shows what that bar still does
-  not include
+comparator: the home light and radiofrequency devices cleared through 510(k), a
+  pathway that argues equivalence to an existing device and does not require clinical
+  efficacy data; this one went through De Novo, whose special controls required a
+  clinical performance study, and it also shows what that higher bar still does not
+  include
 grades:
 - effect: modest
   evidence: preliminary
@@ -50,7 +51,7 @@ Granted December 2015 as DEN150005. The indication is narrower than most readers
 - **Evidence quality: preliminary, despite being the best on this site.** The study was "prospective, single center", 69 enrolled and 62 completing, all female, ages 37 to 72.[^denovo] The decision summary contains no mention of a sham arm, randomization, or split-face design. Without a control, a one-grade photographic improvement cannot be separated from regression to the mean, lighting, or expectation, and a 100% success rate is what uncontrolled before-and-after scoring reliably produces.
 
 **Compared with the LED devices on this site**
-- **Effect size: not applicable; an evidence comparison.** Radiofrequency is graded Level B for facial rejuvenation in the 2026 GRADE review, the same tier as LED and behind home fractional nonablative lasers at Level A.[^home] The difference is the paperwork: 26 of the 43 other home LED device pages here report a clearance file describing nonclinical testing only, while this one has an FDA-reviewed clinical study attached. The remaining pages record no basis either way, so the comparison is with the files that state one, not with every device on the market.
+- **Effect size: not applicable; an evidence comparison.** Radiofrequency is graded Level B for facial rejuvenation in the 2026 GRADE review, the same tier as LED and behind home fractional nonablative lasers at Level A.[^home] The difference is the paperwork, and it is a difference of pathway rather than of any count of devices: a 510(k) argues equivalence to something already on the market and does not require clinical efficacy data, while the De Novo special controls written for this category required a clinical performance study. That is why this file has one attached and the ordinary home-device file does not.
 - **Evidence quality: not applicable.** Read it as a genuine step up in documentation that still falls short of controlled evidence.
 
 **Safety, which is where the label is most specific**

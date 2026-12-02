@@ -7088,7 +7088,7 @@
 - name: RECORD the clearance basis on the 17 home LED device pages that state none
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: newa-skin-therapy-system
   source: 'FOUND 2026-12-02 while correcting newa-skin-therapy-system''s ''every home
     LED device on this site'' absolute. Of the 44 product pages that are category
@@ -7105,4 +7105,33 @@
     row could not be closed) and record what the file actually describes. If a summary
     is unavailable, say the file could not be read rather than implying nonclinical.
     Several of these are De Novo or RF-classified rather than LED-only, so check the
-    pathway before assuming a 510(k) exists'
+    pathway before assuming a 510(k) exists WRONG PREMISE, WITHDRAWN 2026-12-02, the
+    same day it was added. The ''17 pages state no clearance basis'' count came from
+    grepping for the literal strings nonclinical and non-clinical. Re-measured against
+    the words pages actually use (bench, irradiance, clinical study, clinical data,
+    randomised, placebo, sham, substantially equivalent): 16 of the 17 DO record their
+    clearance basis, they just do not use the word nonclinical. dermillume-red-hr1000
+    is the clearest case, quoting the submitter''s own bench sentence about irradiance
+    being comparable with the predicate lamps and documenting that mW/cm, J/cm, randomi,
+    placebo and sham appear nowhere in the file. Counting a word is not measuring
+    a claim, which is the same error class as the absence claim this row was created
+    to fix. The one real gap is carried forward as its own row.'
+- name: IDENTIFY whether reVive Light Therapy Lux Glo has an FDA clearance at all
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: newa-skin-therapy-system
+  source: 'FOUND 2026-12-02 by re-measuring the withdrawn ''17 silent LED pages''
+    row. data/products/revive-light-therapy-lux-glo.md is the ONE home light device
+    page on this site that carries no K number and no clearance discussion of any
+    kind, while its 16 companions all record a basis in some wording. The page is
+    published, priced at $79 and grades two brand-stated uses (an acne setting and
+    an anti-aging setting), so it makes device claims with no identified regulatory
+    file behind them. RESOLVE WHICH IT IS: query openFDA device/510k and device/registrationlisting
+    by applicant (the brand runs two live domains, and the retail names in this line
+    have changed more than once, which the page''s own image_unresolvable note records),
+    and check the sibling pages revive-light-therapy-lux-spot and revive-light-therapy-lux-panel
+    for the family''s K numbers. Three outcomes are all acceptable: name the clearance,
+    or state that the device is marketed without one, or say plainly that the file
+    could not be identified. Do NOT infer a clearance from a sibling device''s K number,
+    and do NOT read the absence of a K number as evidence that no clearance exists'
