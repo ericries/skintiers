@@ -12277,13 +12277,40 @@ rachel-neale:
   score: 8
   verdict: self-reviewed
 raikou-2017-acetyl-hexapeptide-3-antiwrinkle-rct:
-  last_reviewed: '2026-08-08'
-  note: 'Opus re-fetched PubMed 28150423 and verified every quoted phrase verbatim
-    (including the full pairwise p-value results block with its source typos "CR2"
-    and "cR3= P=.044") and every number (n=24, 4 arms, 60 days, measurements at 20/40/60
-    days, all cR2/cR3/TEWL p-values) as present in the abstract; group assignments,
-    design, comparator, and abstract-only disclosure match, with no fabricated effect
-    size. Verdict: publish.
+  last_reviewed: '2026-12-02'
+  note: 'Opus re-fetched PubMed 28150423 on 2026-08-08 and verified every quoted phrase
+    verbatim (including the full pairwise p-value results block with its source typos
+    "CR2" and "cR3= P=.044") and every number (n=24, 4 arms, 60 days, measurements
+    at 20/40/60 days, all cR2/cR3/TEWL p-values) as present in the abstract; group
+    assignments, design, comparator, and abstract-only disclosure match, with no
+    fabricated effect size. Verdict: publish.
+
+
+    RE-REVIEWED 2026-12-02, main-loop self-verification, no subagent (standing
+    instruction). A queue row asked whether this combination trial was being cited
+    as single-peptide evidence. Abstract re-fetched from NCBI eutils and the verbatim
+    RESULTS quote confirmed exact again. The suspected conflation was NOT present:
+    the trial has four arms including acetyl hexapeptide-3 alone (G3), and both this
+    page and peptides.md already described all four. The 2026-08-08 review verified
+    that every p-value is present in the abstract, which was true, but did not ask
+    which ARM each one belongs to, and that is where the gap was. Every reported
+    p-value is a between-group comparison, so the single-peptide case rests only on
+    comparisons against G4, the no-peptide control: G3 versus G4 is significant for
+    cR2 at 20 days (P=.022) and TEWL at 20 days (P=.025) and 40 days (P=.01), and at
+    60 days, the trial''s own endpoint, NO G3 versus G4 comparison is significant.
+    The only vs-control comparison significant at 60 days is G1, the combination,
+    for cR2 (P=.025). So the authors'' conclusion names acetyl hexapeptide-3 while
+    the endpoint result surviving against control belongs to the combination.
+    ABSENCE CHECKED AND STATED: the abstract reports no direction, no means, no
+    magnitudes and no confidence intervals, so a significant G1-versus-G3 difference
+    cannot be read as either arm performing better, and the page now says so rather
+    than leaving a reader to assume G3 won. Added a section naming which arm each
+    p-value belongs to, and the qualification to both load-bearing citations on
+    peptides.md. The page was NOT renamed despite its name being narrower than the
+    trial, because changing a published slug is the user''s call; five aliases were
+    added instead so the trial resolves under its real combination title.
+    pubmed.ncbi.nlm.nih.gov and eutils.ncbi.nlm.nih.gov are primary, so no cache
+    entry is required.
 
     '
   score: 10
@@ -21273,27 +21300,3 @@ meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358:
     Shanghai sample stated as the generalisation limit. Only the abstract was accessed;
     the PMCID is recorded so anyone extending the page knows a free full text exists.
     pubmed.ncbi.nlm.nih.gov is primary, so no cache entry is required.'
-raikou-2017-acetyl-hexapeptide-3-antiwrinkle-rct:
-  last_reviewed: '2026-12-02'
-  note: 'Main-loop self-verification, no subagent (standing instruction). Queue row
-    asked whether a combination trial was being cited as single-peptide evidence.
-    Abstract re-fetched from NCBI eutils for PMID 28150423 and the page''s verbatim
-    RESULTS quote confirmed exact, character for character including the source''s
-    own typos "CR2" and "cR3= P=.044". The suspected conflation was NOT present:
-    the trial has four arms including acetyl hexapeptide-3 alone (G3), and both the
-    study page and peptides.md already described all four. The real gap was arm
-    attribution. Every reported p-value is a between-group comparison, so the
-    single-peptide case rests only on comparisons against G4, the no-peptide control:
-    G3 versus G4 is significant for cR2 at 20 days (P=.022) and TEWL at 20 days
-    (P=.025) and 40 days (P=.01), and at 60 days, the trial''s endpoint, NO G3 versus
-    G4 comparison is significant. The only vs-control comparison significant at 60
-    days is G1, the combination, for cR2 (P=.025). ABSENCE CHECKED AND STATED: the
-    abstract reports no direction, no means, no magnitudes and no confidence
-    intervals, so a significant G1-versus-G3 difference cannot be read as either arm
-    performing better, and the page now says so rather than leaving the reader to
-    assume G3 won. Added a section naming which arm each p-value belongs to, and the
-    qualification to both load-bearing citations on peptides.md. The page was NOT
-    renamed despite its name being narrower than the trial, because changing a
-    published slug is the user''s call; five aliases were added instead so the trial
-    resolves under its real combination title. pubmed.ncbi.nlm.nih.gov and
-    eutils.ncbi.nlm.nih.gov are primary, so no cache entry is required.'
