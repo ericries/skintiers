@@ -1922,4 +1922,15 @@
     the site deploying entirely, which is why it needs the user''s go-ahead rather
     than a tick''s. Separately noted: the concurrency group cancels in-flight runs
     on every push, so a burst of commits keeps pushing the real deploy back; that
-    is harmless but makes a stale site look like a broken one'
+    is harmless but makes a stale site look like a broken one URGENCY UPDATE 2026-12-02:
+    the race failed TWO CONSECUTIVE runs today (46945898474 and 46949629136), not
+    the one-in-five it was recorded as. Both had a green suite (456 passed, 2 skipped)
+    and a successful build (1286 profiles) and a successfully uploaded artifact that
+    the artifacts API then listed as present and unexpired; both died 0.4 to 0.6 seconds
+    later at deploy-pages reading zero artifacts. NO SUCCESSFUL DEPLOYMENT in the
+    last 12 attempts. The live site returns HTTP 200 but is stale: today''s beef-tallow
+    video card is absent from it. The separate five-day blocker (a test reading gitignored
+    research-cache) IS fixed and verified green on CI, so this race is now the ONLY
+    thing between the repo and the site. Two workflow_dispatch re-triggers were spent
+    on it and both died at the same step, each after paying a full suite, which is
+    why re-triggering is not the answer and the job split is.'
