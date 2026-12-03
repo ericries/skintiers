@@ -44,6 +44,18 @@ tier_list_reviewed:
 - silicone-gel-and-sheeting-for-scars
 type: condition
 updated: '2026-11-30'
+videos:
+- title: 'Fade Acne Marks: How To Treat Post-Inflammatory Hyperpigmentation'
+  creator: Dr. Sam Bunting
+  creator_slug: sam-bunting
+  credential: Board-certified dermatologist (UK)
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=iMI-wGxABPs
+  posted: '2022-01-13'
+  related: [azelaic-acid, hydroquinone, acne]
+  thesis: Post-inflammatory hyperpigmentation after acne is the subject, and Dr. Sam Bunting, a board-certified dermatologist in the UK, argues the name misleads. She says that when these flat brown or red marks are examined they still show markers of ongoing inflammation, so they are not quiet and treatment should continue well past the point where the spots themselves have settled. She describes the same process as showing brown in darker skin tones and as redness, post-inflammatory erythema, in lighter ones, and estimates that up to two thirds of people with acne develop the marks. Her stated order is to control the inflammation first, keep sunscreen in from the start because the marks darken under UV, and only then work on the pigment, usually with azelaic acid, or hydroquinone where it is more serious, while noting that hydroquinone gives up the acne benefits azelaic acid also brings.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Post-inflammatory erythema (PIE) is the flat pink or red mark left behind after an acne lesion or other skin inflammation heals. DermNet describes it as "more common in lighter skin" and explains it is "thought to relate to microvascular changes and epidermal thinning of the skin during wound healing."[^dermnet] That is the key distinction from its counterpart, post-inflammatory hyperpigmentation (PIH): PIE is a vascular mark (dilated or damaged capillaries showing through thin skin), not a pigment mark, and creams built to block melanin are aimed at the wrong target.

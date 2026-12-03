@@ -521,3 +521,27 @@ is the subject.
 So the rule: run the keyword match over transcript text rather than titles, sort
 by count, and read the top hit. A title tells you what a video is sold as; the
 mention count tells you what it spends its minutes on.
+
+## The caption block lifted on 2026-12-02, after six days
+
+First successful network caption fetch since 2026-11-26: `iMI-wGxABPs`
+(Dr Sam Bunting, 876s) returned a full auto transcript. Three attempts earlier
+the SAME DAY all returned 429, at roughly 11:13, 14:16 and 19:16 local, each on
+Portela's `YUBf8HsvfzI`. So the recovery was not gradual and gave no warning: the
+endpoint went from refusing every request to serving a full transcript within
+hours, with no change on this side.
+
+Two practical consequences.
+
+**Retry once per tick even when the block looks total.** The cost is one request
+and the upside is the lane reopening the moment it does. What is NOT justified is
+retrying within the same tick, which bought nothing three times over today.
+
+**The deferred list above is now actionable.** The four Idriss candidates
+(slice 61-75) and the three Neal Schultz ones were parked only for want of a
+transcript. Work them bottom-up as their tables say, since in both cases the
+best target is not the highest-viewed video.
+
+The 201-video cached reservoir remains the fallback and is worth keeping: it
+produced every card between 2026-11-30 and 2026-12-02 and its obvious matches are
+now worked out, so a future block will bite harder than this one did.

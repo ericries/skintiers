@@ -22,6 +22,16 @@ videos:
   related: [post-inflammatory-erythema, hyperpigmentation, even-skin-tone, acne]
   thesis: Esthetician Jenn Lexi argues that no single serum fixes hyperpigmentation, and offers five questions to ask instead. She separates grey and brown marks, which she calls post inflammatory hyperpigmentation, from pink and red marks, which she calls post inflammatory erythema and says need calming ingredients rather than pigment treatment. Her other points are that going without sun protection undoes the previous night's work because sunlight tells the skin to make more pigment, that scrubs and acids cause the inflammation that drives pigment in the first place, that picking retriggers it, and that two weeks is not long enough to judge whether a product is working.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Fade Acne Marks: How To Treat Post-Inflammatory Hyperpigmentation'
+  creator: Dr. Sam Bunting
+  creator_slug: sam-bunting
+  credential: Board-certified dermatologist (UK)
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=iMI-wGxABPs
+  posted: '2022-01-13'
+  related: [azelaic-acid, hydroquinone, acne]
+  thesis: Post-inflammatory hyperpigmentation after acne is the subject, and Dr. Sam Bunting, a board-certified dermatologist in the UK, argues the name misleads. She says that when these flat brown or red marks are examined they still show markers of ongoing inflammation, so they are not quiet and treatment should continue well past the point where the spots themselves have settled. She describes the same process as showing brown in darker skin tones and as redness, post-inflammatory erythema, in lighter ones, and estimates that up to two thirds of people with acne develop the marks. Her stated order is to control the inflammation first, keep sunscreen in from the start because the marks darken under UV, and only then work on the pigment, usually with azelaic acid, or hydroquinone where it is more serious, while noting that hydroquinone gives up the acne benefits azelaic acid also brings.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
