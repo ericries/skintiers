@@ -6921,7 +6921,7 @@
 - name: 'DECIDE: three products have TWO published pages each, under different slugs'
   type: product
   priority: 2
-  status: pending
+  status: blocked
   discovered_from: null
   source: 'FOUND 2026-11-23 while linking the paulas-choice brand page. Three products
     each have two live pages carrying the IDENTICAL name:, so both render at different
@@ -6967,7 +6967,30 @@
     la-roche-posay-toleriane-double-repair-face-moisturizer attributes its INCI to
     incidecoder and its price and marketing claims to an Ulta listing in PROSE, naming
     neither with a url. Nothing on it can be re-fetched or re-verified. It passed
-    sk verify at exit 0 before today because verify only classified footnote urls'
+    sk verify at exit 0 before today because verify only classified footnote urls
+    STATUS SET TO BLOCKED 2026-12-02, not resolved and nothing merged or deleted.
+    Premise re-verified first: all six pages are still live (la-roche-posay-toleriane
+    and its double-repair duplicate, both paulas-choice BHA pages, both paulas-choice
+    AHA pages) and tests/test_no_duplicate_page_names.py passes with the three pairs
+    grandfathered.
+
+    WHY BLOCKED: this row has taken the HEAD of every PRODUCT tick today and been
+    correctly left alone each time, because merging or deleting a published page changes
+    a live URL and the row says in its own text that this is the user call. queue_next
+    filters on status == pending, so blocking removes it from the rotation while leaving
+    it fully visible; the acne rebalance row was blocked the same way earlier today
+    for the same reason. It also unblocks the rows behind it, which is the point.
+
+    THE ANALYSIS IS COMPLETE AND NEEDS NO REDOING: in all three pairs the newer page
+    adds nothing (identical section sets, equal or fewer footnotes, equal or fewer
+    grades, both have photos) and the original is longer with far more inbound links.
+    The recommended resolution is unchanged: keep the original, fold in anything the
+    newer page adds, alias the newer name, and retire the newer slug. Set this back
+    to pending once the user rules, or execute that directly if they approve it.
+
+    ONE KNOCK-ON WORTH KNOWING: the unattributed-photo row cannot finish while this
+    is open, because la-roche-posay-toleriane is one of the pair and the surviving
+    page may not be the one carrying the photo.'
 - name: Mentax (butenafine hydrochloride 1% cream, prescription)
   type: product
   priority: 3
@@ -7056,7 +7079,32 @@
     STILL UNATTRIBUTED (3): those two, which have nothing verified to swap in, plus
     la-roche-posay-toleriane, deliberately untouched because it is one of the duplicate-page
     pairs awaiting the user decision. UNATTRIBUTED_LEGACY trimmed from five to three.
-    Both new photos confirmed rendering in the built pages.'
+    Both new photos confirmed rendering in the built pages. ATTEMPT 2026-12-02, no
+    progress, recorded so the next tick does not repeat it. The row stands at 3 of
+    7 unresolved and all three are blocked for different reasons.
+
+    NEW METHOD TRIED on the two that MISS on incidecoder, namely the brand-or-retailer
+    fallback from the image cron STEP 2b, which had not been tried for them: anua.com
+    returned HTTP 429 with an 18-BYTE body, which is the exact rate-limit shape the
+    docs warn reads like a success, and stylevana.com returned HTTP 403 with a 24,482-byte
+    body, a bot-block interstitial with no og:image. Neither is data and neither establishes
+    that no photo exists. Both are worth retrying later, since the YouTube caption
+    429 lifted today after six days.
+
+    APIFY DELIBERATELY NOT CALLED, although the gate returned ALLOW for both URLs
+    (call 1 of 40 this cycle). The value does not justify metered spend: both pages
+    ALREADY carry photos that render, the only missing field is source, and tests/test_product_images_resolve.py
+    grandfathers them so nothing is broken. Apify is the only paid service this project
+    uses and the account has hit 50 percent mid-cycle once with no record of what
+    the spend bought. Shipping without the field is an acceptable outcome by the cron
+    own rule, and spending a metered call to recover an attribution string on a legacy
+    image is the wrong trade. If a future tick disagrees, it should say why rather
+    than just calling it.
+
+    THE THIRD, la-roche-posay-toleriane, is still waiting on the duplicate-pages decision,
+    which is now status blocked rather than pending so it stops taking the queue head.
+    Do not attribute that photo until the pair is resolved, because the surviving
+    page may not be the one carrying it.'
 - name: reVive Light Therapy Glo Acne (handheld blue-light acne device)
   type: product
   priority: 4

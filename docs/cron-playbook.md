@@ -416,3 +416,42 @@ pass `--text "$NOTE"`. No backticks, ever. And to repair a note that landed wron
 round-trip the YAML. The append itself is fine, a clean 21-line diff once the text
 arrives intact, so the whole bug is in getting the text there. A stdin or
 `--text-file` option is queued.
+
+## A user decision at the head of a queue blocks every row behind it
+
+`sk queue-next` returns the highest-priority PENDING row, so a row that a tick
+must not act on sits at the head and is re-read on every firing. Two did exactly
+that, and the cost compounds because the rows behind them never get reached:
+
+- The acne card-rebalance row (conditions, priority 3) was read SEVEN times and
+  correctly left alone each time; its own text says removing published cards is
+  the user's call.
+- The duplicate-pages row (products, priority 2) took the head of every PRODUCT
+  tick on 2026-12-02 for the same reason: merging or deleting a published page
+  changes a live URL.
+
+**The convention, now in use:** set such a row to `status: blocked`. `queue_next`
+filters on `pending` (sklib.py), so a blocked row leaves the rotation while
+staying completely visible to anyone listing the queue, and nothing is deleted or
+resolved. `products.yaml` already carried one blocked row before this, so it is an
+existing status rather than a new one.
+
+**The rules that make it safe:**
+
+1. Re-verify the premise BEFORE blocking, and record the result. A row blocked on
+   a premise that has since gone stale is worse than one re-read, because nothing
+   will look at it again.
+2. Write what would unblock it, in the row. Both rows above carry a complete,
+   named proposal, so whoever rules on them needs no re-derivation.
+3. Block only a row whose own text says the decision is the user's, or that is
+   waiting on something outside this repo. Never block a row merely because it
+   is hard, or because a tick could not finish it. That is what a progress note
+   is for.
+4. Audit them. `yaml.safe_load` each queue and list `status == "blocked"`: three
+   rows as of 2026-12-02. If that number grows without the user ruling on any of
+   them, the queue is quietly accumulating decisions nobody has been asked to
+   make, and they should be surfaced together rather than left to be found.
+
+Blocking also has a knock-on worth recording on the dependent row: the
+unattributed-photo row cannot finish while the duplicate-pages row is open,
+because one of the three photos belongs to a page that may not survive the merge.
