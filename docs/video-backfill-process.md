@@ -522,26 +522,34 @@ So the rule: run the keyword match over transcript text rather than titles, sort
 by count, and read the top hit. A title tells you what a video is sold as; the
 mention count tells you what it spends its minutes on.
 
-## The caption block lifted on 2026-12-02, after six days
+## The caption block is INTERMITTENT, not lifted (2026-12-02)
 
-First successful network caption fetch since 2026-11-26: `iMI-wGxABPs`
-(Dr Sam Bunting, 876s) returned a full auto transcript. Three attempts earlier
-the SAME DAY all returned 429, at roughly 11:13, 14:16 and 19:16 local, each on
-Portela's `YUBf8HsvfzI`. So the recovery was not gradual and gave no warning: the
-endpoint went from refusing every request to serving a full transcript within
-hours, with no change on this side.
+This section replaces a wrong version of itself written the same evening, which
+said the block had lifted after six days. It had not.
 
-Two practical consequences.
+What actually happened, in order, all on 2026-12-02: three 429s on Portela's
+`YUBf8HsvfzI` at roughly 11:13, 14:16 and 19:16 local; then a FULL SUCCESS on
+`iMI-wGxABPs` (Dr Sam Bunting, 876s, complete auto transcript); then another 429
+on `YUBf8HsvfzI` about an hour later. So a success does not mean the endpoint is
+open, and a 429 does not mean it is shut. It is per-request and it flips both ways
+within the hour.
 
-**Retry once per tick even when the block looks total.** The cost is one request
-and the upside is the lane reopening the moment it does. What is NOT justified is
-retrying within the same tick, which bought nothing three times over today.
+I wrote "lifted" off a single success and attached operational advice to it. One
+success is one data point, and calling it a state change is the same unsupported
+inference as reading a zero from an eventually consistent API as an absence.
 
-**The deferred list above is now actionable.** The four Idriss candidates
-(slice 61-75) and the three Neal Schultz ones were parked only for want of a
-transcript. Work them bottom-up as their tables say, since in both cases the
-best target is not the highest-viewed video.
+**What the evidence does support:**
 
-The 201-video cached reservoir remains the fallback and is worth keeping: it
-produced every card between 2026-11-30 and 2026-12-02 and its obvious matches are
-now worked out, so a future block will bite harder than this one did.
+- **Retry once per tick, always, whatever happened last tick.** The cost is one
+  request. A success may be waiting even after three refusals the same day, and a
+  refusal does not retire the lane.
+- **Never retry twice within a tick.** That bought nothing three times over on
+  2026-12-02 and twice more on 2026-12-03.
+- **Do not plan around the endpoint being open.** The deferred lists above stay
+  deferred: they are workable WHEN a fetch happens to succeed, not because the
+  block has ended. Pick the candidate whose page needs it most before spending the
+  request, since you may only get one.
+
+The 201-video cached reservoir remains the only predictable source. It produced
+every card from 2026-11-30 to 2026-12-02 and its obvious matches are now worked
+out, so a longer block will bite harder than this one has.

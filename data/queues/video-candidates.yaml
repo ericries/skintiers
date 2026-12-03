@@ -18174,7 +18174,8 @@
   posted: ''
   duration: 1501
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: celebrity routine; hyram is MED without product_recs ok
 - id: yRaQwWPCU8Y
   title: My 'REAL' Skincare Routine. The products saving my skin right now!
   creator: James Welsh
@@ -18188,7 +18189,8 @@
   posted: ''
   duration: 1029
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: own routine product picks; james-welsh is MED without product_recs ok
 - id: '7707045301827243278'
   title: 'What’s the difference between azelaic acid and tretinoin??? #azelaica...'
   creator: Jenn Lexi (@jennlexi_)
@@ -18247,7 +18249,8 @@
   posted: ''
   duration: 949
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Black Friday shopping picks; routes mentions to own brand
 - id: bvwZghQ2QZA
   title: T Zincable spf50 on www.skincarebydrv.com (FREE shipping minimum spend)
   creator: Dr. Vanita Rattan (Doctor V)
