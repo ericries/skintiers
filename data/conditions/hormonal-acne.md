@@ -71,7 +71,7 @@ videos:
   platform: YouTube
   url: https://www.youtube.com/watch?v=Cqa33QddQ0Y
   posted: '2025-08-01'
-  related: [acne, retinoids, adapalene, tretinoin]
+  related: [acne, retinoids, adapalene, tretinoin, anti-aging-perimenopause]
   thesis: 'Dermatologist Dr. Sam Ellis explains why adult-onset acne tends to appear as women approach menopause, usually in the late thirties or early forties: estrogen falls, so the relative level of testosterone rises, and testosterone drives the acne process, while the drop in estrogen also weakens the skin barrier. She notes that the term hormonal acne is loose, since in her framing most acne is hormonal, and that this kind most often shows up on the lower face and jawline, either cyclically or chronically. Her first-line suggestion is a topical retinoid, and she estimates that around 25 percent of women in their forties and 15 percent in their fifties and beyond are affected, a figure she gives as an estimate rather than a cited statistic.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 

@@ -1296,14 +1296,42 @@
 - name: Menopause and skin
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: hormonal-acne
   source: 'Dropped as an unresolved related-slug when carding Dr Sam Ellis on hormonal
     acne (Cqa33QddQ0Y), which is substantially about the perimenopausal drop in estrogen
     raising relative testosterone and weakening the barrier. No hub exists. NOTE SCOPE:
     the site brackets HRT and other non-topical anti-ageing as a later phase, so this
     hub should cover the SKIN changes and topical responses, and link out rather than
-    assess systemic hormone therapy'
+    assess systemic hormone therapy STALE PREMISE, RESOLVED 2026-12-02 WITHOUT WRITING
+    A HUB. The row says "No hub exists". A hub does exist and is published: data/goals/anti-aging-perimenopause.md,
+    named "Anti-aging during perimenopause and menopause", carrying 4 video cards.
+    Building the requested page would have split the topic across two hubs, which
+    is the fragrance-free-versus-unscented mistake the GOAL prompt now warns about.
+
+    WHY THE ROW SURVIVED, and it is worth knowing because it is not the usual reason:
+    the page had NO aliases, so sk find "Menopause and skin" returned NOTHING AT ALL,
+    not even a weak match. The row was literally unresolvable by the tool that is
+    supposed to catch exactly this. Bare "menopause" scored only 80, under the exact-match
+    bar. So this row is a second, independent cost of the 190-alias-less-pages backlog:
+    the first cost is a row that cannot be closed, this one is a row that gets re-researched
+    as a missing page.
+
+    DID THE REAL WORK THE ROW POINTED AT, instead. (1) Five aliases added to the hub
+    from its own name, so "Menopause and skin" now resolves at 92; controls checked,
+    anti-aging still resolves to itself at 100 and nothing was mis-pointed. (2) The
+    dropped related-slug restored: the row records that anti-aging-perimenopause was
+    dropped as unresolved when the Dr Sam Ellis hormonal-acne card (Cqa33QddQ0Y) was
+    written, and the card is on data/conditions/hormonal-acne.md with related [acne,
+    retinoids, adapalene, tretinoin]. anti-aging-perimenopause is now in that list
+    and renders on the feed and the video page, which is where a card''s related list
+    is emitted; it does not render on the embedding page, by design, so do not read
+    its absence there as a failure.
+
+    (3) CONTENT CHECKED, NOT ASSUMED: the hub already covers the estrogen decline,
+    collagen loss, barrier function and even topical estradiol, which is the material
+    the row described as missing. No prose was added, because there was no gap to
+    fill.'
 - name: 'EU fragrance allergen disclosure: why a label ever names linalool at all'
   type: goal
   priority: 3

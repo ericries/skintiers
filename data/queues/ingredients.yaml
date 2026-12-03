@@ -4770,7 +4770,28 @@
     HYALURONIC ACID does not get Sodium hyaluronate: it appears only inside a video
     card thesis, not in the page sourced prose, and it is the salt form rather than
     a synonym. It is queued as its own ingredient instead, since 129 product pages
-    declare it.'
+    declare it. SCOPE IS SITE-WIDE, NOT JUST INGREDIENTS, measured 2026-12-02: products
+    371 of 476 published pages carry no aliases, ingredients 185 of 237, brands 71
+    of 98, people 71 of 80, lists 65 of 90, conditions 41 of 69, goals 23 of 64, studies
+    21 of 172. Studies are the healthiest because their PMID alias was backfilled
+    mechanically.
+
+    A SECOND, DISTINCT COST surfaced today and it is worse than the first. The known
+    cost is a queue row that cannot be closed because sk find scores it under 80 (the
+    PDRN case). The new one is a row that gets RE-RESEARCHED AS A MISSING PAGE: the
+    goal queue carried "Menopause and skin" asserting "No hub exists", while data/goals/anti-aging-perimenopause.md
+    was published with four video cards. sk find "Menopause and skin" returned NOTHING,
+    not even a weak match, because that page had no aliases; bare "menopause" scored
+    only 80. Had a tick taken that row at face value it would have written a duplicate
+    hub and split the topic, which is exactly the failure the GOAL prompt warns about.
+    Five aliases fixed it and the phrase now resolves at 92.
+
+    So the backlog does not merely slow the queue down, it can cause duplicate pages.
+    That argues for doing the highest-traffic pages of EVERY type rather than finishing
+    ingredients first. The same per-page discipline still applies: aliases must come
+    from the page own name or its sourced content, never invented, and controls should
+    be re-checked after each batch (anti-aging still resolves to itself at 100 after
+    today''s additions).'
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

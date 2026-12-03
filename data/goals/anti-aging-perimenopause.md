@@ -1,4 +1,10 @@
 ---
+aliases:
+- Menopause and skin
+- Perimenopause and skin
+- Menopausal skin
+- Skin changes in menopause
+- Perimenopause
 analyzed: '2026-07-29'
 assurance: opus
 name: Anti-aging during perimenopause and menopause
