@@ -20050,7 +20050,9 @@ acne-combinations-by-whether-they-beat-their-own-ingredients:
     that the combination beats tretinoin alone. LEFT TWO PRODUCTS OFF rather than
     guessing: Epiduo''s openFDA record has an empty clinical_studies field and BenzaClin
     has no label record, and the page says that describes one database on one day.
-    Style lint caught two defensive phrasings.'
+    Style lint caught two defensive phrasings.
+
+    UPDATED 2026-12-03: the two products this list had to OMIT are now in it. openFDA could not answer by brand name, so it was queried by GENERIC name with _exists_:clinical_studies; the ANDAs reference the originator application and reproduce its Clinical Studies text. Epiduo and BenzaClin BOTH report monotherapy arms, so both are graded good and the headline moves from one of four to THREE OF SIX. Figures read from the label, not recalled: Epiduo two-grade IGA 21.5/12.2/12.1 (Study 1, n=517) and 30.1/19.8/22.2 (Study 2, n=1668); BenzaClin inflammatory reduction 46/32/16 and 63/53/45 across 758 patients. NUANCE RECORDED RATHER THAN SMOOTHED: in BenzaClin Study 1 the combination TIED benzoyl peroxide alone on non-inflammatory lesions at 22 percent, the only endpoint in this list where the second ingredient carried it alone. STRENGTH VERIFIED BEFORE ATTRIBUTION and this nearly went wrong: the first clindamycin/benzoyl-peroxide label returned (ANDA206575) is 1.2%/2.5%, the ACANYA strength and a different product, and its table was read in full before the DESCRIPTION section was checked; only ANDA065443 is the 1%/5% BenzaClin strength. ALSO ESTABLISHED: the brand search failed because Differin Epiduo is now an OTC Drug Facts label with no Clinical Studies section, confirmed by fetching its DailyMed SPL. api.fda.gov and dailymed.nlm.nih.gov are primary, so no cache entry is required.'
 sweet-orange-peel-extract:
   last_reviewed: '2026-11-08'
   score: 9

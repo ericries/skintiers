@@ -22,6 +22,23 @@ tier_list:
       the monotherapies. Set out on [[acanya-clindamycin-benzoyl-peroxide-gel]].
     slug: acanya-clindamycin-benzoyl-peroxide-gel
     tier: good
+  - note: 'Monotherapy arms in both pivotal trials. Study 1 randomised 517 subjects
+      and Study 2 randomised 1,668, each to the combination, adapalene 0.1% alone,
+      benzoyl peroxide 2.5% alone and vehicle. The combination led on the two-grade
+      IGA measure in both: 21.5% against 12.2% and 12.1% in Study 1, and 30.1% against
+      19.8% and 22.2% in Study 2. A third trial, in 9 to 11 year olds, used vehicle
+      only. Set out on [[epiduo-adapalene-benzoyl-peroxide-gel]].'
+    slug: epiduo-adapalene-benzoyl-peroxide-gel
+    tier: good
+  - note: Monotherapy arms in both trials, and the one case here where a margin disappears.
+      Two controlled studies of 758 patients gave 214 the combination, 210 benzoyl
+      peroxide alone, 168 clindamycin alone and 166 vehicle. The combination led on
+      inflammatory lesion reduction in both, 46% against 32% and 16% in Study 1 and
+      63% against 53% and 45% in Study 2. But on NON-inflammatory lesions in Study
+      1 it tied benzoyl peroxide alone exactly, 22% against 22%, so the second ingredient
+      carried that endpoint on its own. Set out on [[benzaclin-clindamycin-benzoyl-peroxide-gel]].
+    slug: benzaclin-clindamycin-benzoyl-peroxide-gel
+    tier: good
   - note: 'Vehicle only. The label states the design in one sentence: the trial "evaluated
       ONEXTON Gel compared to vehicle gel". Striking because Onexton shares application
       number NDA050819 with Acanya and the same company, so one product under that
@@ -41,12 +58,12 @@ tier_list:
     slug: cabtreo-clindamycin-adapalene-benzoyl-peroxide-gel
     tier: weak
 type: list
-updated: '2026-11-08'
+updated: '2026-12-03'
 ---
 
 A combination costs more than one ingredient and is prescribed on the premise that the pair beats either half. This ranks the prescription acne combinations covered here by whether anyone actually tested that premise, which is a question about trial design rather than about the drugs.
 
-> **Of the four whose labels could be read, one was tested against its own ingredients.** Acanya's trials included a clindamycin arm and a benzoyl peroxide arm, and it beat both.[^acanya] Onexton, Twyneo and Cabtreo were each compared only against vehicle.[^onexton][^twyneo][^cabtreo] A vehicle-controlled win answers whether the product beats a blank cream. It cannot answer whether the second ingredient is doing anything.
+> **Of the six whose labels could be read, three were tested against their own ingredients.** Acanya, Epiduo and BenzaClin each ran trials with a clindamycin or adapalene arm and a benzoyl peroxide arm alongside vehicle.[^acanya][^epiduo][^benzaclin] Onexton, Twyneo and Cabtreo were each compared only against vehicle.[^onexton][^twyneo][^cabtreo] A vehicle-controlled win answers whether the product beats a blank cream. It cannot answer whether the second ingredient is doing anything.
 
 ## What a low grade here means
 
@@ -79,3 +96,7 @@ Epiduo and BenzaClin both have pages here, and neither could be graded. openFDA'
 [^ndc]: openFDA drug/ndc API, queried 2026-11-08. Acanya returns product 13548-132, application number NDA050819. Onexton returns product 0187-3050, marketing category NDA, application number NDA050819, labeler Bausch Health US, LLC. The shared application number is the basis for the comparison above and was checked in the NDC directory rather than inferred from the labels. https://api.fda.gov/drug/ndc.json?search=brand_name:%22Onexton%22 (accessed 2026-11-08)
 
 [^gaps]: openFDA drug/label API, queried 2026-11-08. A brand-name search for BenzaClin returns NOT_FOUND. A brand-name search for Epiduo returns a single record, brand name "Differin Epiduo", application number NDA220736, effective 2026-05-20, whose clinical_studies field is empty. Neither absence is evidence about the products; both are limits of this database on this date, and both products are covered on their own pages here. https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Epiduo%22 (accessed 2026-11-08)
+
+[^epiduo]: Adapalene and Benzoyl Peroxide Gel 0.1%/2.5% FDA label, openFDA drug/label API, application number ANDA206164, read 2026-12-03. Its Clinical Studies section states that in Study 1 "517 subjects were randomized to adapalene and benzoyl peroxide gel 0.1% / 2.5%, adapalene 0.1% in vehicle gel, benzoyl peroxide 2.5% in vehicle gel, or vehicle gel", and gives Study 2 the same four arms in 1,668 subjects. Table 3 reports the two-grade IGA figures quoted above. A GENERIC LABEL IS CITED DELIBERATELY: Epiduo itself is now sold over the counter as Differin Epiduo, whose current SPL (setid ae3f8cd9-9046-4b69-b80f-3e9d4468ba7f) is a Drug Facts label carrying no Clinical Studies section at all, which is why an earlier brand-name search of openFDA could not answer this. The ANDAs reference the originator's application and reproduce its Clinical Studies text. https://api.fda.gov/drug/label.json (accessed 2026-12-03)
+
+[^benzaclin]: Clindamycin Phosphate and Benzoyl Peroxide Gel, 1%/5% FDA label, openFDA drug/label API, application number ANDA065443, read 2026-12-03. Clinical Studies states: "In two adequate and well controlled clinical studies of 758 patients, 214 used Clindamycin Phosphate and Benzoyl Peroxide Gel, 1%/5%, 210 used benzoyl peroxide, 168 used clindamycin, and 166 used vehicle." The per-study percent reductions quoted above are from its own two tables. STRENGTH WAS CHECKED BEFORE ATTRIBUTING THE TRIALS: a clindamycin and benzoyl peroxide label returned by the same query, ANDA206575, is the 1.2%/2.5% formulation, which is the Acanya strength and a different product with different trials, so only the 1%/5% record is cited here for BenzaClin. https://api.fda.gov/drug/label.json (accessed 2026-12-03)

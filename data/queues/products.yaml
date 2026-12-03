@@ -6018,7 +6018,7 @@
 - name: 'Epiduo and BenzaClin: resolve what their trials compared against'
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: acne-combinations-by-whether-they-beat-their-own-ingredients
   source: 'NOT NEW PAGES. Both already exist. A bounded gap-closing task on [[acne-combinations-by-whether-they-beat-their-own-ingredients]],
     which grades four combination acne products by whether their own trials included
@@ -6032,7 +6032,48 @@
     the most-prescribed combination of the set, and its pivotal trials are widely
     described as having included both monotherapy arms, which if true would make it
     the SECOND entry graded good and would change the list''s headline. DO NOT add
-    it on that recollection; verify it. Then add the rows and close this.'
+    it on that recollection; verify it. Then add the rows and close this. RESOLVED
+    2026-12-03. Both answered, and the row suspicion about Epiduo was right but is
+    now VERIFIED rather than recalled.
+
+    THE METHOD THAT WORKED, and it is different from what the row tried: openFDA was
+    queried by GENERIC NAME with _exists_:clinical_studies rather than by brand name.
+    17 adapalene-and-benzoyl-peroxide labels and 20 clindamycin-and-benzoyl-peroxide
+    labels carry the section. The ANDAs reference the originator application and reproduce
+    its Clinical Studies text, so the trial design is available there even when the
+    brand record is empty.
+
+    WHY THE BRAND SEARCH FAILED, which is worth knowing: Epiduo is now sold over the
+    counter as Differin Epiduo, and its current SPL (setid ae3f8cd9-9046-4b69-b80f-3e9d4468ba7f)
+    is a DRUG FACTS label with no Clinical Studies section at all. Confirmed by fetching
+    the DailyMed page and finding zero occurrences of clinical studies, indications,
+    or randomized. So the empty openFDA field was not a gap in openFDA; the Rx trial
+    text simply is not in that record any more.
+
+    EPIDUO: monotherapy arms in BOTH pivotal trials. Study 1 randomised 517 to combination,
+    adapalene 0.1% alone, benzoyl peroxide 2.5% alone, vehicle; Study 2 the same four
+    arms in 1,668. Two-grade IGA: 21.5 against 12.2 and 12.1 percent in Study 1, 30.1
+    against 19.8 and 22.2 in Study 2. A third trial in 9 to 11 year olds was vehicle
+    only. Graded good.
+
+    BENZACLIN: monotherapy arms in both trials too. 758 patients, 214 combination,
+    210 benzoyl peroxide, 168 clindamycin, 166 vehicle. Inflammatory lesion reduction
+    46 against 32 and 16 percent in Study 1, 63 against 53 and 45 in Study 2. BUT
+    on NON-inflammatory lesions in Study 1 the combination TIED benzoyl peroxide alone
+    exactly at 22 percent, which the entry records, because that is the one endpoint
+    here where the second ingredient carried it alone. Graded good.
+
+    A TRAP THAT NEARLY CAUGHT ME, recorded so it does not catch the next reader: the
+    first clindamycin-and-benzoyl-peroxide label the query returned, ANDA206575, is
+    the 1.2%/2.5% formulation, which is the ACANYA strength and a different product
+    with different trials (four arms, about 399 per arm). Its table was fully read
+    before the strength was checked. Only ANDA065443 is 1%/5%, the BenzaClin strength.
+    Three clindamycin and benzoyl peroxide strengths are on the market and the generic
+    labels do not name the brand, so STRENGTH MUST BE CONFIRMED FROM THE DESCRIPTION
+    SECTION before any trial is attributed.
+
+    HEADLINE CHANGED as the row predicted it might: from one of four tested against
+    its own ingredients to THREE of six. Acanya, Epiduo and BenzaClin.'
 - name: Geneo X Elite K242227 (2025 clearance, read the Summary when FDA publishes
     it)
   type: product
