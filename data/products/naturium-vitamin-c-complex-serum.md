@@ -40,6 +40,18 @@ slug: naturium-vitamin-c-complex-serum
 status: published
 type: product
 updated: '2026-08-07'
+videos:
+- title: Pure ascorbic acid should not be in a dropper bottle
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7690211750259543310
+  posted: '2026-09-27'
+  related: [vitamin-c]
+  thesis: Vitamin C packaging is the subject, and licensed esthetician Ella argues that pure ascorbic acid should not be sold in a dropper bottle, because exposure to air and light oxidises it, which she says is the opposite of what an antioxidant is bought for. She says the more stable derivatives are fine in a dropper and that the ingredient list is what to check, and she names the Naturium Vitamin C Complex as a pure vitamin C that does come in an airless pump, specifying the orange bottle rather than the black one that also contains retinol. She calls 3-O-ethyl L-ascorbic acid her favourite form of vitamin C and recommends a derivative serum using it for sensitive skin, a preference she states without citing evidence for it.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Naturium Vitamin C Complex Serum is a leave-on serum built around a two-form vitamin C blend, L-ascorbic acid paired with the more stable derivative sodium ascorbyl phosphate, alongside glutathione and a blend of fruit extracts the brand calls a "bioactive fruit blend."[^naturium]

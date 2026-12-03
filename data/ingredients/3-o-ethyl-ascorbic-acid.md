@@ -19,6 +19,16 @@ videos:
   related: [ascorbic-acid-vitamin-c, vitamin-c]
   thesis: Cosmetic chemists Victoria Fu and Gloria Lu of Chemist Confessions tackle vitamin C derivatives one at a time, starting with 3-O-ethyl ascorbic acid, a common non-ascorbic-acid form of vitamin C. Answering listener questions, they weigh whether it is a worthwhile stand-in for pure ascorbic acid and set realistic expectations for what these derivatives can and cannot deliver.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Pure ascorbic acid should not be in a dropper bottle
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7690211750259543310
+  posted: '2026-09-27'
+  related: [vitamin-c]
+  thesis: Vitamin C packaging is the subject, and licensed esthetician Ella argues that pure ascorbic acid should not be sold in a dropper bottle, because exposure to air and light oxidises it, which she says is the opposite of what an antioxidant is bought for. She says the more stable derivatives are fine in a dropper and that the ingredient list is what to check, and she names the Naturium Vitamin C Complex as a pure vitamin C that does come in an airless pump, specifying the orange bottle rather than the black one that also contains retinol. She calls 3-O-ethyl L-ascorbic acid her favourite form of vitamin C and recommends a derivative serum using it for sensitive skin, a preference she states without citing evidence for it.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
