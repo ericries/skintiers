@@ -1200,7 +1200,7 @@
 - name: 'keratinocyte-carcinoma: link both arms of the BCC surgery comparison'
   type: condition
   priority: 4
-  status: pending
+  status: done
   discovered_from: surgical-excision-skin-cancer
   source: 'NOW UNBLOCKED, 2026-11-11: the reason [[keratinocyte-carcinoma]] carries
     no treatment comparison was that only one of the two arms of van Loo 2014 had
@@ -1211,7 +1211,35 @@
     (p=0.100), so any ranking must be per-population or it misrepresents the evidence.
     The excision page records that reasoning under its own heading; follow it rather
     than re-deciding. Keep the prose tight and link out; both pages already own the
-    trial detail.'
+    trial detail. DONE 2026-12-02. Premise re-checked first and it held: all three
+    pages exist (keratinocyte-carcinoma, and the goal pages mohs-micrographic-surgery
+    and surgical-excision-skin-cancer) and the hub linked NEITHER operation.
+
+    Added one paragraph to the Treatment section. It links both operations, states
+    that the trial separated them for recurrent facial BCC and did not separate them
+    for high-risk primary facial BCC from the same trial on the same day, and says
+    the honest comparison is per-population. NO new footnote and NO figures restated:
+    the recurrence numbers, the narrow high-risk enrolment definition and the no-single-ordering
+    reasoning all live on surgical-excision-skin-cancer, and the paragraph attributes
+    them to it rather than duplicating them. That follows the row instruction to link
+    out because both pages already own the trial detail.
+
+    The adjacent "No tier list on this page" paragraph said none of the options has
+    a graded page here. Checked rather than assumed: neither operation page carries
+    grades or a tier, so the reasoning still holds and was NOT removed, only made
+    accurate, since two of them now have pages. Body went from 917 to 1025 words.
+
+    SECOND GAP FIXED IN THE SAME SENTENCE, found while reading it: the hub named "topical
+    fluorouracil and imiquimod" as precisely why the page exists, and linked neither,
+    although fluorouracil-topical and imiquimod both have ingredient pages. Both are
+    now linked. That is the same discovery failure the brand pages have, a hub naming
+    entities it does not link, and it is worth a sweep across the condition hubs rather
+    than waiting to stumble on each one.
+
+    NOT QUEUED, deliberately: photodynamic therapy and cryosurgery have no pages and
+    are named in the same NCI list, but they are procedures, which prior user decision
+    puts in a later phase, and this hub says ranking cancer treatments is not something
+    the site can do. Creating hubs for them would be inventing out-of-scope work.'
 - name: 'psoriasis: link the apremilast pages the hub now has'
   type: condition
   priority: 5
@@ -1301,7 +1329,7 @@
 - name: 'Rebalance the acne hub''s video cards: 10 of 35 are from one licensed esthetician'
   type: condition
   priority: 3
-  status: pending
+  status: blocked
   discovered_from: acne
   source: 'Surfaced 2026-11-20 by sk add-video''s own concentration warning, which
     is working as intended. data/conditions/acne.md carries 35 cards; 10 are Ella
@@ -1367,7 +1395,26 @@
     carry NO video while the top 20 hold half of all cards. Acne at 35 cards is part
     of that concentration, so pruning it is no longer only about one creator''s share;
     it is the same problem the SPREAD THE COVERAGE rule now addresses at insertion
-    time'
+    time STATUS SET TO BLOCKED 2026-12-02, not resolved and not executed. Nothing
+    is deleted and the proposal above is unchanged; the row simply stops being handed
+    to ticks. queue_next in sklib.py filters on status == pending (line 1415), so
+    a blocked row is skipped while remaining fully visible to anyone listing the queue,
+    and products.yaml already uses the blocked status for one row, so this follows
+    an existing convention rather than inventing one.
+
+    WHY: this row has now been READ SEVEN TIMES by CONDITION ticks and correctly not
+    acted on each time, because its own text says removing published cards is the
+    user call. Seven ticks spent re-reading a decision that is not a tick decision
+    is the actual cost here, and it was growing. Re-verified the premise once more
+    before blocking: data/conditions/acne.md still carries 35 cards with Ella at 9,
+    against Sam Bunting 3, Scott Walter 3, Dr Dray 2, Alexis Stephens 2 and John Barbieri
+    2, so the substance is unchanged and the 10 in the row title is still the stale
+    figure.
+
+    TO UNBLOCK: set status back to pending once the user has ruled on the cut, or
+    just execute the recorded proposal (keep Aug 10, Aug 19, Oct 5, Nov 10; drop the
+    other five) if they approve it. The proposal names every card and the reason for
+    each decision, so it needs no re-derivation.'
 - name: 'Zygoma (cheekbone) skin: three findings in one study converge on this site'
   type: condition
   priority: 4
@@ -1387,3 +1434,33 @@
     full text (PMCID PMC9205051) and look for independent replication before writing
     anything. If it does not replicate, resolve this row saying so rather than building
     a page on one study'
+- name: 33 condition and goal hubs name pages they do not link
+  type: condition
+  priority: 3
+  status: pending
+  discovered_from: keratinocyte-carcinoma
+  source: 'MEASURED 2026-12-02, grounded in a real instance fixed the same tick. keratinocyte-carcinoma
+    named "topical fluorouracil and imiquimod" as precisely why the page exists and
+    linked NEITHER, although fluorouracil-topical and imiquimod both have ingredient
+    pages. A hub that names an entity it does not link is the condition/goal equivalent
+    of the brand pages that do not link their own products, and condition/goal hubs
+    exist to drive discovery, so this is the type failing at its stated job.
+
+    SCOPE: a detector that looks for each page name appearing in a hub body with no
+    corresponding wikilink finds 33 condition and goal hubs naming three or more such
+    pages. Worst: rosacea-papulopustular 8, oily-skin 8, anti-aging 8, skin-barrier-repair
+    6, reading-a-sunscreen-label 6, tween-and-teen-skincare 5, seborrhoeic-keratosis
+    5, rosacea-erythematotelangiectatic 5.
+
+    THE DETECTOR OVER-REPORTS AND MUST NOT BE APPLIED BLIND. Three false-positive
+    classes seen in the sample: (1) STUDY slugs, which anti-aging and skin-barrier-repair
+    both hit, where the name appears inside a footnote as an author-year citation
+    and a wikilink there would be wrong; (2) a passing mention, where naming another
+    condition in one clause does not mean the hub is about it; (3) brand names like
+    galderma or scientis appearing as the attribution of a claim, which may or may
+    not deserve a link depending on the sentence. So read each match in its sentence
+    before linking, exactly as the mandatory-scan rule requires for sponsorship hits,
+    and link only where a reader following the hub would actually want to go there.
+
+    Work a few hubs per tick. Add nothing gratuitous: the win is a reader reaching
+    the page that owns the topic, not maximising wikilink count.'

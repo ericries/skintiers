@@ -15,7 +15,7 @@ name: Keratinocyte Carcinoma (BCC and SCC)
 slug: keratinocyte-carcinoma
 status: published
 type: condition
-updated: '2026-10-16'
+updated: '2026-12-02'
 videos:
 - title: How UV Causes Cancer
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -56,9 +56,11 @@ The precursor lesion is easier to picture. NCI describes actinic keratoses as "t
 
 ## Treatment Is Not a Skincare Decision
 
-NCI lists the treatment options for localized BCC as surgical excision with margin evaluation, Mohs micrographic surgery, radiation therapy, curettage and electrodesiccation, cryosurgery, photodynamic therapy, topical fluorouracil, imiquimod topical therapy, and carbon dioxide laser, with hedgehog pathway inhibitors for metastatic or locally advanced disease.[^pdq] Two of those are topical creams, which is precisely why this page exists: topical fluorouracil and imiquimod are prescription treatments for a cancer, chosen and monitored by a clinician, and they are not interchangeable with anything sold as skincare.
+NCI lists the treatment options for localized BCC as surgical excision with margin evaluation, Mohs micrographic surgery, radiation therapy, curettage and electrodesiccation, cryosurgery, photodynamic therapy, topical fluorouracil, imiquimod topical therapy, and carbon dioxide laser, with hedgehog pathway inhibitors for metastatic or locally advanced disease.[^pdq] Two of those are topical creams, which is precisely why this page exists: [[fluorouracil-topical|topical fluorouracil]] and [[imiquimod]] are prescription treatments for a cancer, chosen and monitored by a clinician, and they are not interchangeable with anything sold as skincare.
 
-**No tier list on this page.** Every option above is a clinical procedure or a prescription drug, none has a graded page on this site, and ranking cancer treatments is not something this site is in a position to do. The precursor lesion that does sit closer to skincare is on [[actinic-keratosis]], which NCI covers in the same summary as "the related noninvasive lesion".[^pdq]
+**The one head-to-head comparison, and why it still yields no ranking.** Two of those options now have pages here, [[mohs-micrographic-surgery]] and [[surgical-excision-skin-cancer]], and a single randomised trial compared them on the face. As recorded on [[surgical-excision-skin-cancer]], it separated the two statistically for *recurrent* facial BCC and did not separate them for high-risk *primary* facial BCC, from the same trial on the same day. That page carries the recurrence figures, the narrow high-risk population the trial actually enrolled, and the reason a single overall ordering cannot be built from one trial that splits this way. The comparison that can be made honestly is per-population.
+
+**No tier list on this page.** Every option above is a clinical procedure or a prescription drug, none carries an evidence grade here including the two that now have pages, and ranking cancer treatments is not something this site is in a position to do. The precursor lesion that does sit closer to skincare is on [[actinic-keratosis]], which NCI covers in the same summary as "the related noninvasive lesion".[^pdq]
 
 ## What Skincare Actually Contributes
 
