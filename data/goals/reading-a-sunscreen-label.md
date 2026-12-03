@@ -12,6 +12,18 @@ slug: reading-a-sunscreen-label
 status: published
 type: goal
 updated: '2026-11-01'
+videos:
+- title: Does a Higher SPF Really Mean Better Protection?
+  creator: Dr. Whitney Bowe
+  creator_slug: whitney-bowe
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=k32j-h4z5JA
+  posted: '2019-05-15'
+  related: [sunscreen-uv-filters, sun-damage-photoaging]
+  thesis: Whether a higher SPF number buys more protection is the question here, and board-certified dermatologist Dr. Whitney Bowe answers it by separating the laboratory answer from the real-world one. She says that above SPF 30 the added protection shown on the curve is small, so in a laboratory setting the number matters little, but that most people apply too little and reapply too rarely, so an SPF 30 may behave more like an SPF 15 in use and a higher number buys room for that error. She reports a study in which one side of the face was given SPF 100 and the other SPF 50, with the SPF 50 side 11 times as likely to burn, and her own position is that SPF 50 plus is justified for significant time outdoors, alongside a hat, sun protective clothing and shade at midday.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 In the United States a sunscreen is a drug, not a cosmetic, so it carries a Drug Facts panel with fixed headings: Active ingredients with their percentages, Purpose, Uses, Warnings, Directions and Inactive ingredients.[^mineral][^chemical] Almost everything a shopper argues about lives in the first and last of those, and the words brands argue about are in neither.
