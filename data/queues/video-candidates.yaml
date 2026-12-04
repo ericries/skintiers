@@ -6765,7 +6765,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-22'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: brand-tagged promo, product try-on from a restricted creator, or no site topic
 - id: '7688503736905321758'
   title: Being a black woman in medicine has shaped the way I view my career, ...
   creator: Dr. Ife Rodney (@driferodney)
@@ -6902,7 +6903,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-22'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: brand-tagged promo, product try-on from a restricted creator, or no site topic
 - id: '7688407539116952846'
   title: Sometimes words just don’t want to word 🫠 Anyway, check out the new @...
   creator: Ella (@your.estie.ella)
@@ -7074,8 +7076,9 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-23'
   feed_rank: 1
-  status: pending
+  status: skipped
   duration: 75
+  skip_reason: brand-tagged promo, product try-on from a restricted creator, or no site topic
 - id: '7688735393931480334'
   title: If you’re obsessed with skincare or even lost or overwhelmed, save th...
   creator: Jenn Lexi (@jennlexi_)
@@ -7196,7 +7199,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-23'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: brand-tagged promo, product try-on from a restricted creator, or no site topic
 - id: 1Iwxj_9DypU
   title: '10/10 habits for healthy skin #dermatologist #skincare'
   creator: Dr Aamna Adel
@@ -7864,7 +7868,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-25'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: brand-tagged promo, product try-on from a restricted creator, or no site topic
 - id: fz5whRrhXo8
   title: 8 Signs of Hair Damage You Probably Think Are Normal - Dermatologist Explains | Dr Adel
   creator: Dr Aamna Adel

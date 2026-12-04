@@ -23,6 +23,16 @@ videos:
   related: [minimalist-routine, oily-skin, dry-skin]
   thesis: Licensed esthetician Ella draws a distinction between skin type and skin conditions, and uses it to decide which products do what. She describes skin type as genetic and changing only with major hormonal shifts such as pregnancy, menopause and puberty, while skin conditions are what the skin is dealing with now and shift with hormones, diet, products, stress and sleep. Her practical rule is that the base routine of cleanser, moisturizer and sunscreen should target skin type, with everything else in the routine aimed at the conditions, and she cautions against defaulting to a salicylic acid cleanser simply because skin leans oily.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Most skincare is not just hydrating or just moisturizing
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@kristingl/video/7689896557428231437
+  posted: '2026-09-26'
+  related: [moisturizing, dry-skin]
+  thesis: Matching a product's texture to your own skin is the subject, and Kristin Leite, a beauty product developer and skincare educator, argues the hydrating versus moisturising split is not a clean one. She says most products carry elements of both in varying ratios, so a cream that looks purely thick can still deliver water once rubbed in, and the practical move is to compare textures within a single category, since two serums can differ enough that the lightweight one suits some skin and the gel-like thicker one suits drier skin. She also suggests looking for bi-phase products, which hold a water layer and an oil layer separately, as a way to get a little oil alongside a lot of water.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
