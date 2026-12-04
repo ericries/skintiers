@@ -927,7 +927,28 @@
     pages, of which 34 have a slug beginning with an existing brand page slug, so
     the brand is usually recoverable from the slug but must still be confirmed against
     the page itself. Those 46 are invisible to the brand-to-product mapping, which
-    means the 23 figure above UNDERSTATES the gap. Filed as its own row.'
+    means the 23 figure above UNDERSTATES the gap. Filed as its own row. PROGRESS
+    2026-12-04: 22 brand pages remain with unlinked products, down from 23. tower-28
+    fixed: it linked 1 of its 5 and now links all 5, grouped as the two hypochlorous-acid
+    products and the three other SOS items. Body is 105 words, inside the 180-word
+    lean standard, and the existing founder line and seal claim were left exactly
+    as they were since both are already attributed to the brand.
+
+    TAGS TAKEN FROM THE SITE''S OWN STRUCTURED DATA, not from my reading of the names:
+    each product''s key_actives field gave the active (hypochlorous-acid for the spray
+    and the serum, zinc-oxide for the sunscreen) and category gave the format for
+    the two with empty key_actives (Cleansers for the gel cleanser and the body wash).
+    That is why the cleanser and body wash get a format word rather than an invented
+    benefit claim.
+
+    Checked for the paulas-choice duplicate-page trap first: all five Tower 28 products
+    are distinct, no pair shares a name.
+
+    WORST REMAINING: cerave 5 of 19, skin1004 4 of 6, neutrogena 4 of 9, then youth-to-the-people,
+    vanicream and the-inkey-list at 2 each. NOTE on neutrogena: three of its four
+    unlinked products are T/Gel and T/Sal therapeutic shampoos and one is an LED mask,
+    so that page needs a grouping that is not just skincare, and the brand standard''s
+    180-word limit will bite harder there than here.'
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3
