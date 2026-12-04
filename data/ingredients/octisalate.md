@@ -1,4 +1,8 @@
 ---
+aliases:
+- Ethylhexyl salicylate
+- Octyl salicylate
+- 2-ethylhexyl salicylate
 analyzed: '2026-07-28'
 assurance: opus
 name: Octisalate

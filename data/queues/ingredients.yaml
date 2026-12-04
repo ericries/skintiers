@@ -4791,7 +4791,43 @@
     ingredients first. The same per-page discipline still applies: aliases must come
     from the page own name or its sourced content, never invented, and controls should
     be re-checked after each batch (anti-aging still resolves to itself at 100 after
-    today''s additions).'
+    today''s additions). PROGRESS 2026-12-04: 10 of 190 done, 180 remain, and this
+    batch found that the gap causes WRONG answers more often than the row assumed.
+    Four of the five pages touched were actively mis-resolving before the fix, not
+    merely unreachable.
+
+    FIXED MIS-RESOLUTIONS, each verified before and after: "ethylhexyl salicylate"
+    returned ETHYLHEXYL-TRIAZONE, a different UV filter, and now returns octisalate;
+    "glycerol" returned POLYGLYCERYL-10-DIISOSTEARATE, a different ingredient that
+    merely shares a stem, and now returns glycerin; "BPO" returned the la-roche-posay-effaclar-bpo
+    PRODUCT rather than the ingredient, and now returns benzoyl-peroxide; "GHK-Cu"
+    and "copper tripeptide-1" returned NOTHING AT ALL, so copper-peptides was unreachable
+    by its own chemical designation. All six new aliases now score 92.
+
+    ADDED, each from the page''s own prose: octisalate gets Ethylhexyl salicylate,
+    Octyl salicylate and 2-ethylhexyl salicylate (its first sentence names all three,
+    and the cited CIR panel corroborates two); glycolic-acid gets Hydroxyacetic acid
+    (the page calls it a two-carbon acid, hydroxyacetic acid); benzoyl-peroxide gets
+    BPO (used 36 times on its own page); glycerin gets Glycerol (used 33 times) plus
+    Glycerine, which is a spelling variant rather than page-sourced and is flagged
+    as such here; copper-peptides gets GHK-Cu and Copper tripeptide-1.
+
+    REFUSED, and this is the recurring trap: AHA and alpha-hydroxy acid were NOT added
+    to glycolic-acid. AHA is the CLASS, and it currently resolves to lactic-acid at
+    80; aliasing a class name onto one member would mis-point every row about the
+    class. Same shape as refusing Vitamin A for retinol on 2026-12-02. HYDROQUINONE
+    got nothing: its page names no synonym, so there was nothing to take.
+
+    CONTROLS RE-CHECKED AFTER THE BATCH: glycerin 100, lactic-acid 90, polyglyceryl-10-diisostearate
+    100, ethylhexyl-triazone 95, palmitoyl-tripeptide-1 95, all still resolving to
+    themselves. One residual ambiguity recorded rather than hidden: bare "tripeptide-1"
+    resolves to copper-peptides at 80, which is a soft match and could legitimately
+    mean palmitoyl-tripeptide-1; not introduced by this batch, but worth knowing.
+
+    NEXT BY TRANSCRIPT MENTIONS: retinol 1318 (REFUSED, see above), peptides 920,
+    retinoids 856, ceramides 293, hydroquinone 289 (nothing to add). peptides, retinoids
+    and ceramides are category names and may legitimately have no synonym; check the
+    page before assuming one exists.'
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -4964,7 +5000,7 @@
 - name: 'Octisalate aliases: the INCI name currently resolves to a DIFFERENT filter'
   type: ingredient
   priority: 2
-  status: pending
+  status: done
   discovered_from: la-roche-posay-anthelios-melt-in-milk-spf-60
   source: 'FOUND 2026-12-02 while verifying a product photo, and it is an ACTIVE MIS-RESOLUTION,
     not just a gap. data/ingredients/octisalate.md has no aliases, and its own first
@@ -4985,3 +5021,34 @@
     no answer. While there, check the other OTC UV filters for the same shape: several
     are commonly named by INCI rather than by USAN, and the sunscreen pages are heavily
     cross-referenced.'
+- name: Sweep for pages whose own name resolves to a DIFFERENT page
+  type: ingredient
+  priority: 2
+  status: pending
+  discovered_from: octisalate
+  source: 'FOUND 2026-12-04 while adding octisalate''s aliases. The alias backfill
+    was filed as pages being UNREACHABLE, but four of the five pages fixed in that
+    batch were returning the WRONG page, which is a worse failure and argues for reprioritising
+    the whole backlog. The four: ethylhexyl salicylate returned ethylhexyl-triazone,
+    a different UV filter; glycerol returned polyglyceryl-10-diisostearate, which
+    merely shares a stem; BPO returned a La Roche-Posay product rather than the ingredient;
+    GHK-Cu returned nothing.
+
+    THE PATTERN WORTH SWEEPING FOR: a page whose common name, abbreviation or INCI
+    name is a SUBSTRING of some other page''s name or slug will lose to that other
+    page, because find_entities scores on term overlap. Stem collisions (glycer-,
+    retin-, ascorb-, salicyl-, peptide-) and abbreviations that appear inside product
+    slugs (BPO, AHA, BHA, HA, SPF) are the two generators.
+
+    METHOD: for each published page, take its name plus any abbreviation its own prose
+    uses, run sk find on each, and flag every case where the top hit is NOT that page.
+    That is a self-contained local sweep with no network. Expect false positives where
+    the top hit is legitimately a different thing, so read each one; and expect some
+    to be unfixable by aliases alone, where the honest answer is that the query is
+    genuinely ambiguous (bare "tripeptide-1" can mean copper or palmitoyl, and that
+    should stay ambiguous rather than be forced).
+
+    DO NOT fix one by adding a CLASS name as an alias for a member. AHA was refused
+    for glycolic-acid on exactly these grounds: it is the class, it resolves to lactic-acid,
+    and aliasing it to one member would mis-point every query about the class. Vitamin
+    A was refused for retinol for the same reason.'

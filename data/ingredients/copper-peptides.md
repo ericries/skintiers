@@ -1,4 +1,7 @@
 ---
+aliases:
+- GHK-Cu
+- Copper tripeptide-1
 analyzed: '2026-07-28'
 assurance: opus
 name: Copper peptides
