@@ -540,7 +540,7 @@
     picks videos'
   type: person
   priority: 3
-  status: pending
+  status: blocked
   discovered_from: aleksandra-brown
   source: 'https://www.youtube.com/watch?v=FYg2v6cKGks Verifying her storefront on
     2026-11-09 changed her roster from product_recs ok to restricted, which means
@@ -584,7 +584,7 @@
     are recorded'
   type: person
   priority: 4
-  status: pending
+  status: blocked
   discovered_from: andrea-suarez-dr-dray
   source: 'https://www.youtube.com/watch?v=s7E7aU9GIXk Her roster entry said conflict
     None. Corrected 2026-11-09 after her own milky-toner description disclosed that
@@ -667,7 +667,7 @@
 - name: 'DECIDE: rename the Kristin Leite person page to match her creator_slug'
   type: person
   priority: 3
-  status: pending
+  status: blocked
   discovered_from: kristin-leite-kristingl-beauty-product-developer-skincare-educator
   source: 'A RENAME CHANGES A PUBLISHED URL, so it is the user''s call, but the evidence
     is unambiguous. Her person page slug is kristin-leite-kristingl-beauty-product-developer-skincare-educator,
@@ -747,7 +747,7 @@
     clean educational video?'
   type: person
   priority: 2
-  status: pending
+  status: blocked
   discovered_from: null
   source: 'RAISED 2026-11-27 by a real rejection, and it needs your call because the
     rule as written and the rule''s purpose point different ways. Dr Dustin Portela''s
@@ -802,7 +802,32 @@
     even when it names formulas. If that distinction is accepted it would also have
     admitted the Chemist Confessions arbutin episode noted above. Captions garbled
     the one eye-cream brand name, so any thesis would have to omit it rather than
-    guess.'
+    guess. STATUS SET TO BLOCKED 2026-12-04, nothing resolved, nothing decided. Four
+    PERSON rows were pure user decisions and together they occupied the queue head
+    and the whole priority-3 band, so the one actionable row behind them (person pages
+    that link nothing) could not be reached by queue-next. Same convention and reasoning
+    as the acne-rebalance and duplicate-pages rows; see the blocking section in docs/cron-playbook.md.
+
+    PREMISES RE-VERIFIED FIRST, as that convention requires. Card counts recounted
+    across the whole tree today: Dr Dray 66, which matches this row''s premise exactly;
+    Aleksandra Brown 36 site-wide, so the row''s figure of 17 is a subset belonging
+    to two named videos and was NOT independently re-verified here, only the site-wide
+    total. The Kristin Leite mismatch is real: her page slug is kristin-leite-kristingl-beauty-product-developer-skincare-educator
+    while the roster creator_slug is kristin-leite, so the rename premise stands.
+
+    THE GIFTED-PRODUCT POLICY ROW HAS NOW ACCUMULATED THREE DISTINCT INSTANCES, each
+    costing real coverage: the original 500k-view video rejected for "They sent this
+    to me"; the Chemist Confessions arbutin episode rejected for a house ad with a
+    discount code, leaving arbutin on one card at tier weak; and Dr Dray''s retinol
+    eye cream video rejected as a "review", which was the only cached transcript covering
+    caffeine substantively and left that page on zero cards. The row carries the distinction
+    that might resolve all three: a video that RANKS or RECOMMENDS products is a pick
+    list, while one asking whether a category is worth buying at all is education
+    even when it names formulas.
+
+    TO UNBLOCK ANY OF THE FOUR: set status back to pending after ruling, or execute
+    the recorded proposal directly. None needs re-derivation; each row already names
+    the specific cards or pages involved.'
 - name: 'Person pages that link nothing: 10 more creators with cards but no wikilinks'
   type: person
   priority: 3
