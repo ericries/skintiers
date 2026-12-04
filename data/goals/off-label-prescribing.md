@@ -9,7 +9,7 @@ name: 'Off-label prescribing: what it means, and what it does not'
 slug: off-label-prescribing
 status: published
 type: goal
-updated: '2026-11-21'
+updated: '2026-12-04'
 ---
 
 When a dermatologist prescribes a drug for something its label does not list, that is off-label use, and it is both ordinary and legal.[^fda] **Bottom line:** off-label is not a synonym for unproven, and it is not a synonym for vetted either. It is a statement about the paperwork, not about the evidence.
@@ -30,7 +30,7 @@ All three are off-label. A reader who hears the phrase and pictures only the fir
 
 ## The confusion worth clearing up
 
-**Off-label is not the same as a drug that was never approved at all.** An off-label prescription uses an FDA-approved drug outside its listed indications. That is different from the products whose DailyMed marketing category is an unapproved drug, where the drug itself never went through approval. Some older topical prescriptions sit in that second group, and calling them FDA-approved is simply wrong, whereas calling an off-label use of an approved drug unapproved is right only in the narrow sense that this particular use was not reviewed. [[fda-approved-vs-cleared-skincare]] covers the neighbouring approved-versus-cleared trap for devices.
+**Off-label is not the same as a drug that was never approved at all.** An off-label prescription uses an FDA-approved drug outside its listed indications. That is different from the products whose DailyMed marketing category is an unapproved drug, where the drug itself never went through approval. Some older topical prescriptions sit in that second group, and calling them FDA-approved is simply wrong; which ones they are is recorded product by product on [[prescription-acne-rosacea-topicals-by-regulatory-status]], whereas calling an off-label use of an approved drug unapproved is right only in the narrow sense that this particular use was not reviewed. [[fda-approved-vs-cleared-skincare]] covers the neighbouring approved-versus-cleared trap for devices.
 
 **Off-label does not mean evidence-free, and it does not mean evidenced.** Both exist. Sometimes a use is off-label because trials exist but no company has paid to add the indication, which is expensive and only worth doing if a patent makes it pay. Sometimes a use is off-label because nobody has tested it properly. The label cannot tell you which, so the question to carry is not whether a use is off-label but what was actually studied.
 

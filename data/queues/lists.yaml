@@ -1730,7 +1730,7 @@
 - name: Store the declared INCI as a structured frontmatter field on product pages
   type: list
   priority: 3
-  status: pending
+  status: blocked
   discovered_from: selsun-blue-itchy-dry-scalp-pyrithione-zinc
   source: 'TOOLING, NOT A PAGE. file under whichever type fits. The site reasons from
     ingredient POSITION across many product pages, but stores no machine-readable
@@ -1787,7 +1787,7 @@
 - name: Products whose DailyMed marketing category is an unapproved drug
   type: list
   priority: 3
-  status: pending
+  status: done
   discovered_from: off-label-prescribing
   source: 'GROUNDED IN A RECURRING ERROR this site has already made and corrected:
     older topical prescriptions, notably sulfacetamide and sulfur combinations, carry
@@ -1795,7 +1795,36 @@
     (C73594), so calling them FDA-approved is wrong. The off-label page now draws
     the distinction in prose; a list would make it checkable product by product. METHOD:
     query openFDA drug/label.json or the SPL approval code per product and record
-    the code, never infer from the product looking prescription-like'
+    the code, never infer from the product looking prescription-like STALE PREMISE,
+    RESOLVED 2026-12-04 WITHOUT BUILDING THE LIST. The row asks for a list making
+    marketing category checkable product by product. That list already exists and
+    has since 2026-10-23: data/lists/prescription-acne-rosacea-topicals-by-regulatory-status.md,
+    which sorts every prescription acne and rosacea topical on the site by what FDA
+    actually did, gives the application number for each NDA, and even documents the
+    method (query the openFDA NDC directory by brand name and read marketing_category
+    and application_number).
+
+    RE-VERIFIED IT INDEPENDENTLY TODAY rather than trusting a six-week-old page: AVAR
+    returns 5 records all UNAPPROVED DRUG OTHER, Plexion returns 8 all UNAPPROVED
+    DRUG OTHER, Klaron returns NDA. The list says exactly that. Also checked the three
+    product pages for the error this row exists to catch, and all three are correct:
+    avar and plexion both record the unapproved category with code C73627, klaron
+    claims FDA approval and holds NDA019931. The one FDA-approved string on the avar
+    page reads "has not been FDA-approved", so it is negated, not an error.
+
+    A METHOD CORRECTION FOR WHOEVER EXTENDS THAT LIST: marketing_category is present
+    in NDC records but is NOT a searchable or countable field. A bulk filter query
+    (search=marketing_category:"unapproved drug other") returns NOT_FOUND, and count=marketing_category.exact
+    returns "Nothing to count". So there is no way to pull the universe of unapproved
+    topicals in one call; it is strictly a per-brand walk, which is what the existing
+    list did. Do not plan a bulk sweep around that field.
+
+    THE REAL GAP, AND IT IS FIXED: the list had ZERO inbound links from any content
+    page. Only the queues, the review log and itself referenced it, so a complete
+    and verified list was undiscoverable. It is now linked from off-label-prescribing,
+    this row''s own discovered_from, at the sentence distinguishing off-label use
+    from a never-approved drug, and from fda-approved-vs-cleared-skincare at its unapproved-drug
+    tier explainer. Same failure class as the 33 hubs naming pages they do not link.'
 - name: 'queue matchers disagree: sk find resolves names that page_exists_for and
     queue_reconcile both miss'
   type: list
@@ -1925,7 +1954,7 @@
 - name: SPLIT build and deploy into two jobs in .github/workflows/build.yml
   type: list
   priority: 2
-  status: pending
+  status: blocked
   discovered_from: jenny-liu
   source: 'RAISED 2026-12-02, and it is flagged rather than done because it is the
     deploy pipeline and the user''s call (already recorded that way in docs/cron-playbook.md
@@ -1975,3 +2004,28 @@
     the CLI produced a clean 21-line diff once the text reached it intact, so the
     bug is entirely in getting the text there. Also worth a line in the playbook:
     to repair an existing note, edit the raw text, never round-trip the YAML.'
+- name: 'Find the orphan pages: published pages with zero inbound links'
+  type: list
+  priority: 3
+  status: pending
+  discovered_from: prescription-acne-rosacea-topicals-by-regulatory-status
+  source: 'FOUND 2026-12-04. prescription-acne-rosacea-topicals-by-regulatory-status
+    had ZERO inbound links from any content page until this tick, despite being complete,
+    verified and six weeks old. It was found only because a queue row asked for a
+    list that already existed. That is the orphan-page shape, and it is the inverse
+    of the hub-does-not-link-what-it-names row filed for conditions and goals: there,
+    a page names an entity and fails to link it; here, a finished page is named by
+    nobody at all.
+
+    SCOPE IT: for every published page, count inbound wikilinks from other published
+    pages. A page with zero inbound links is unreachable except through the index,
+    so whatever work went into it is largely wasted. LISTS are the likeliest victims
+    because nothing automatically points at them, unlike products which brands link
+    and ingredients which products link.
+
+    Then fix a few per tick by linking each orphan from the page whose prose already
+    raises its topic, exactly as this tick did: off-label-prescribing at the sentence
+    distinguishing off-label use from a never-approved drug, and fda-approved-vs-cleared-skincare
+    at its unapproved-drug tier. DO NOT bulk-insert See Also entries to drive the
+    number down; the win is a reader arriving from a sentence that made them want
+    the page, which is also why this cannot be done by script.'

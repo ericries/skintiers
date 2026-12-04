@@ -57,7 +57,7 @@ tier_list:
     mid: '510(k) clearance: equivalent to an existing device, no efficacy required'
     weak: 'Unapproved drug: never FDA-reviewed for safety or efficacy'
 type: list
-updated: '2026-10-17'
+updated: '2026-12-04'
 ---
 
 Four different things get called FDA something on a skincare label, and they require wildly different amounts of evidence. This page ranks them by the only question that matters to a buyer: **how much proof did the FDA actually demand before this could be sold?** Every rung below is illustrated by a product or ingredient already profiled here, with its primary document cited on that page.
@@ -72,7 +72,7 @@ Four different things get called FDA something on a skincare label, and they req
 
 **3. 510(k) clearance. Equivalent to something already sold; no efficacy required.** The device route, and the most misunderstood. A manufacturer shows the device is substantially equivalent to a predicate already on the market. The five device pages on this site document what that looks like in practice, and none of their clearance files contains a clinical efficacy study. [[revive-light-therapy-essentials]] is the clearest case: its summaries state the conclusions come from "nonclinical tests", and its predicates are the same company's earlier devices, three generations deep.
 
-**4. Unapproved drug. Never reviewed at all.** Some marketed drugs predate modern requirements and carry the DailyMed marketing category "unapproved drug other". [[avar-sodium-sulfacetamide-10-sulfur-5]] is one. It is sold legally, it may well work, and the FDA has never assessed it for safety or efficacy.
+**4. Unapproved drug. Never reviewed at all.** Some marketed drugs predate modern requirements and carry the DailyMed marketing category "unapproved drug other". Which prescription acne and rosacea topicals here fall in which tier is set out on [[prescription-acne-rosacea-topicals-by-regulatory-status]]. [[avar-sodium-sulfacetamide-10-sulfur-5]] is one. It is sold legally, it may well work, and the FDA has never assessed it for safety or efficacy.
 
 ## What This Ranking Is Not
 
