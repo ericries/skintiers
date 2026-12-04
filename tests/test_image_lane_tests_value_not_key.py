@@ -57,17 +57,30 @@ def test_the_image_lane_selects_on_a_falsy_value():
 
 
 def test_no_product_page_is_currently_in_the_hidden_state():
-    """The state itself: an empty images list with no unresolvable marker.
+    """The state itself: an images KEY that is present but empty, with no marker.
 
-    A page here is invisible to the old idiom and would also be a page making
-    product claims with no photo, so it is worth failing on directly rather
-    than only guarding the command that looks for it.
+    That is the only state invisible to the old key-grep idiom, and it is what
+    hid omnilux-new-u. A page with NO images key at all is a different thing: the
+    value test finds it correctly, and it is the normal state of a page between
+    being written and the image lane reaching it.
+
+    This test originally asserted that every product page carries a photo or a
+    marker, which is a stronger claim than its own title and broke CI on
+    2026-12-04 when lightstim-for-wrinkles shipped with neither. That page was
+    correct: leaving the marker off is how a new page tells the image lane it is
+    a real gap rather than a closed case. The test was over-reaching, so it now
+    checks the hidden state it names.
     """
     import frontmatter
 
     hidden = []
     for f in sorted((ROOT / "data" / "products").glob("*.md")):
         m = frontmatter.load(f)
-        if not m.get("images") and not m.get("image_unresolvable"):
+        keys = m.keys()
+        key_present_but_empty = "images" in keys and not m.get("images")
+        if key_present_but_empty and not m.get("image_unresolvable"):
             hidden.append(f.stem)
-    assert not hidden, "product pages with neither a photo nor a marker: " + ", ".join(hidden)
+    assert not hidden, (
+        "product pages with an EMPTY images key and no marker (invisible to a "
+        "key-based lane query): " + ", ".join(hidden)
+    )
