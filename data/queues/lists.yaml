@@ -2029,3 +2029,27 @@
     at its unapproved-drug tier. DO NOT bulk-insert See Also entries to drive the
     number down; the win is a reader arriving from a sentence that made them want
     the page, which is also why this cannot be done by script.'
+- name: Place LightStim for Wrinkles on the LED disclosure list
+  type: list
+  priority: 4
+  status: pending
+  discovered_from: lightstim-for-wrinkles
+  source: 'FOUND 2026-12-04 on shipping data/products/lightstim-for-wrinkles.md. That
+    list ranks LED clearances by what their file publishes and does not yet include
+    LightStim, which now has a page. THE FACTS, all from the K120775 Summary read
+    today: it gives a power output of 65mW/cm2 and an LED array of 605, 630, 660 and
+    855nm, and it reports an 8-week clinical study in 40 participants with Fitzpatrick
+    scores 5.73 at baseline and 4.54 at week 8.
+
+    THE RUNG IS A JUDGMENT CALL, WHICH IS WHY THIS IS QUEUED RATHER THAN DONE: the
+    list''s Rung 1 is "publishes an actual dose" and Rung 2 is "publishes the basis,
+    but no dose". K120775 publishes an IRRADIANCE (mW/cm2) but no ENERGY dose; the
+    words J/cm, irradiance and dose appear nowhere in the file, which the product
+    page states and footnotes. So whether a power output counts as "an actual dose"
+    for this list''s purpose is the list''s own definition to apply, and it should
+    be applied consistently with however the existing Rung 1 and Rung 2 members were
+    placed. Read those first.
+
+    ALSO WORTH CARRYING INTO THE LIST: the clearance is a RENAME. The Summary says
+    the device "is a new name for the predicate device" K101190, so this is one device
+    under two K numbers, not two filings, and the list should not count it twice.'

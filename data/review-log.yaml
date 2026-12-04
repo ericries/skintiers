@@ -21319,3 +21319,40 @@ meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358:
     Shanghai sample stated as the generalisation limit. Only the abstract was accessed;
     the PMCID is recorded so anyone extending the page knows a free full text exists.
     pubmed.ncbi.nlm.nih.gov is primary, so no cache entry is required.'
+lightstim-for-wrinkles:
+  last_reviewed: '2026-12-04'
+  note: 'Main-loop self-verification, no subagent (standing instruction), published
+    with --force at assurance sonnet. Built from the K120775 510(k) Summary PDF and
+    the openFDA 510k record, both read today; no secondary source used. The row
+    warned that K120775 was as-read from a predicate list and unverified, so it was
+    confirmed against openFDA FIRST: device name LIGHT FOR WRINKLES, applicant Led
+    Intellectual Properties LLC, decision 2012-06-04, product code OHS, Summary.
+    THE FINDING THE ROW ASKED FOR: yes, this filing publishes a dose figure and a
+    spectrum (65mW/cm2; 605, 630, 660, 855nm) and reports an 8-week clinical study,
+    so the data-rich habit in its descendant K140471 is inherited rather than a
+    one-off. But the study is SINGLE-ARM: randomi, placebo and sham appear nowhere
+    in the file, so the 1.19-point Fitzpatrick move (5.73 to 4.54, n=40) is graded
+    effect unknown rather than modest. This does NOT contradict
+    pro-x-otc-5-la-lumiere-wrinkle-mask calling itself the only LED filing here with
+    a placebo-controlled trial; that claim was checked and still holds, because this
+    one has no control.
+    TWO THINGS SURFACED THAT THE ROW DID NOT ANTICIPATE. First, the Summary states
+    the device "is a new name for the predicate device", so K120775 is a rename of
+    K101190 rather than a new device, which is also why openFDA indexes it under the
+    older name. Second, the indication was widened from the predicate''s periorbital
+    testing to full-face on an explicit equivalence premise, with no full-face
+    control data.
+    17 quoted spans verified verbatim by normalised match against the extracted PDF
+    text, 0 misses. One earlier miss was my own section label "Proven efficacy." in
+    quote marks, a paraphrase rather than a quote, and it was rewritten rather than
+    left looking sourced; that is the recurring false-positive class already on
+    record. EXTRACTION QUALITY DISCLOSED on the page: the PDF OCR garbles the brand
+    as "Lighitimn"/"LightStimn" and K numbers as "K1 20775"/"K101l190", so quotes are
+    limited to cleanly extracted spans and the predicate number is cited from
+    openFDA instead. ABSENCES CHECKED AND LOAD-BEARING: no J/cm, irradiance, dose,
+    randomi, placebo or sham anywhere in the file. No price claimed, no photo added
+    and no image_unresolvable marker set, deliberately: a brand page may yet yield
+    one, so the image lane should see this page as a genuine gap rather than a closed
+    case. api.fda.gov and accessdata.fda.gov are primary, so no cache entry required.'
+  score: 8
+  verdict: publish

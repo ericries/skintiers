@@ -5987,7 +5987,7 @@
 - name: Lightstim for Wrinkles (K120775, LED Intellectual Properties)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: pro-x-otc-5-la-lumiere-wrinkle-mask
   source: 'The OTHER predicate of K140471, named in that Summary verbatim as ''Lightstim
     for Wrinkles (K120775) manufactured by LED Intellectual Properties, LLC'', and
@@ -5999,7 +5999,41 @@
     publishes a dose and a trial the way its descendant K140471 does, or nothing the
     way most of the category does, because that decides whether the data-rich filing
     was an inherited habit or a one-off. Apply the standard disclosure check from
-    [[home-led-devices-by-what-the-file-publishes]].'
+    [[home-led-devices-by-what-the-file-publishes]]. DONE 2026-12-04, page published
+    at data/products/lightstim-for-wrinkles.md.
+
+    K120775 VERIFIED FIRST, as the row demanded: openFDA returns device name LIGHT
+    FOR WRINKLES, applicant Led Intellectual Properties LLC, decision 2012-06-04,
+    product code OHS, filed with a Summary. The row was right to flag the number as
+    unverified, and right that the brand name and the index name differ.
+
+    THE ROW''S SPECIFIC QUESTION, ANSWERED: yes, this filing publishes both a dose
+    figure and a spectrum, 65mW/cm2 and an array of 605, 630, 660 and 855nm, and it
+    reports an 8-week clinical study in 40 participants. So the data-rich filing in
+    its descendant K140471 is an INHERITED habit, not a one-off. That is the answer
+    the row wanted.
+
+    BUT THE STUDY IS SINGLE-ARM. The words randomi, placebo and sham appear nowhere
+    in the file, so the Fitzpatrick move from 5.73 to 4.54 is graded effect unknown
+    rather than modest. Checked that this does not contradict pro-x-otc-5-la-lumiere-wrinkle-mask
+    calling itself the only LED filing here with a placebo-controlled trial: that
+    claim still holds exactly because this one has no control.
+
+    TWO FINDINGS THE ROW DID NOT ANTICIPATE. (1) The Summary says the device "is a
+    new name for the predicate device", so K120775 is a RENAME of K101190 rather than
+    a new clearance, which also explains the index name. That makes the separate queued
+    row naming K101190 and K120775 together a description of one device under two
+    names. (2) The indication was widened from the predicate''s periorbital testing
+    to full-face on an explicit equivalence premise, with no full-face control data.
+    (3) Worth a reader''s attention: the file reports wrinkles improving FURTHER,
+    to 4.2, at a 3-month follow-up after treatment stopped, which reads as measurement
+    drift rather than effect.
+
+    17 quoted spans verified verbatim against the extracted PDF; the OCR garbles the
+    brand and the K numbers, so quotes are limited to clean spans and the predicate
+    number comes from openFDA. No photo and NO image_unresolvable marker: a brand
+    page may yet yield one, so the image lane should see a genuine gap rather than
+    a closed case.'
 - name: Onexton / generic clindamycin 1.2% and benzoyl peroxide 3.75% gel
   type: product
   priority: 4
@@ -6134,12 +6168,47 @@
 - name: LightStim for Wrinkles (K120775, LED Intellectual)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: dpl-nuve-for-wrinkles
-  source: https://www.accessdata.fda.gov/cdrh_docs/pdf14/K141181.pdf Named as a predicate
+  source: 'https://www.accessdata.fda.gov/cdrh_docs/pdf14/K141181.pdf Named as a predicate
     in the K141181 summary. Home LED full-face wrinkle device under product code OHS.
     LightStim is absent from the site entirely, so this also opens a brand with no
-    coverage.
+    coverage. DONE 2026-12-04, page published at data/products/lightstim-for-wrinkles.md.
+
+    K120775 VERIFIED FIRST, as the row demanded: openFDA returns device name LIGHT
+    FOR WRINKLES, applicant Led Intellectual Properties LLC, decision 2012-06-04,
+    product code OHS, filed with a Summary. The row was right to flag the number as
+    unverified, and right that the brand name and the index name differ.
+
+    THE ROW''S SPECIFIC QUESTION, ANSWERED: yes, this filing publishes both a dose
+    figure and a spectrum, 65mW/cm2 and an array of 605, 630, 660 and 855nm, and it
+    reports an 8-week clinical study in 40 participants. So the data-rich filing in
+    its descendant K140471 is an INHERITED habit, not a one-off. That is the answer
+    the row wanted.
+
+    BUT THE STUDY IS SINGLE-ARM. The words randomi, placebo and sham appear nowhere
+    in the file, so the Fitzpatrick move from 5.73 to 4.54 is graded effect unknown
+    rather than modest. Checked that this does not contradict pro-x-otc-5-la-lumiere-wrinkle-mask
+    calling itself the only LED filing here with a placebo-controlled trial: that
+    claim still holds exactly because this one has no control.
+
+    TWO FINDINGS THE ROW DID NOT ANTICIPATE. (1) The Summary says the device "is a
+    new name for the predicate device", so K120775 is a RENAME of K101190 rather than
+    a new clearance, which also explains the index name. That makes the separate queued
+    row naming K101190 and K120775 together a description of one device under two
+    names. (2) The indication was widened from the predicate''s periorbital testing
+    to full-face on an explicit equivalence premise, with no full-face control data.
+    (3) Worth a reader''s attention: the file reports wrinkles improving FURTHER,
+    to 4.2, at a 3-month follow-up after treatment stopped, which reads as measurement
+    drift rather than effect.
+
+    17 quoted spans verified verbatim against the extracted PDF; the OCR garbles the
+    brand and the K numbers, so quotes are limited to clean spans and the predicate
+    number comes from openFDA. No photo and NO image_unresolvable marker: a brand
+    page may yet yield one, so the image lane should see a genuine gap rather than
+    a closed case.'
+  resolved_reason: 'auto-reconciled: a product page already exists for ''LightStim
+    for Wrinkles (K120775, LED Intellectual)'' (queue_reconcile)'
 - name: Trinity Wrinkle Remover (K120560, Carol Cole Company)
   type: product
   priority: 5
@@ -6431,7 +6500,7 @@
 - name: LightStim Light for Wrinkles (K101190, K120775)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: nuface-trinity-wrinkle-remover
   source: 'Named as the two predicates of K120560 (Trinity Wrinkle Remover), read
     2026-11-11: K101190 and K120775, both ''Light for Wrinkles'' from LED Intellectual
@@ -6442,6 +6511,9 @@
     so it is the common ancestor of two separate LED families this site covers and
     has no page. Read both summaries from accessdata before drafting and report whether
     the proprietary name really is Light for Wrinkles or LightStim for Wrinkles.'
+  resolved_reason: 'auto-reconciled: the product page ''lightstim-for-wrinkles'' is
+    the single best match for ''LightStim Light for Wrinkles (K101190, K120775)''
+    at find_entities score >= 80 (queue_reconcile)'
 - name: A currently-sold product whose INCI lists 4-t-butylcyclohexanol
   type: product
   priority: 5
@@ -7046,7 +7118,7 @@
     rather than an NDA'
 - name: Recover the real source for 7 unattributed product photos
   type: product
-  priority: 3
+  priority: 6
   status: pending
   discovered_from: null
   source: 'FOUND 2026-11-27 by the new tests/test_product_images_resolve.py. Seven

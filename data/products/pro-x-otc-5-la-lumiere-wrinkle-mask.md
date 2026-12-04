@@ -32,10 +32,10 @@ name: Pro X OTC 5 (K140471, the La Lumiere wrinkle mask that published its dose 
 slug: pro-x-otc-5-la-lumiere-wrinkle-mask
 status: published
 type: product
-updated: '2026-11-08'
+updated: '2026-12-04'
 ---
 
-The exception to almost everything this site has found about LED device filings. **Bottom line:** it publishes a full dose table and a placebo-controlled clinical trial with numbers, which no other LED clearance read here does; the published irradiance is also roughly a thousand times lower than its competitors'.
+The exception to almost everything this site has found about LED device filings. **Bottom line:** it publishes a full dose table and a placebo-controlled clinical trial with numbers, which no other LED clearance read here does. [[lightstim-for-wrinkles]] does report a trial with numbers, so the distinction here is the CONTROL arm rather than the existence of a trial; the published irradiance is also roughly a thousand times lower than its competitors'.
 
 > **Two things at once, and they sit awkwardly together.** The file reports red light at 0.016 mW/cm2 and infrared at 0.0029 mW/cm2.[^k140471] For scale, the TheraFace clearance covered on [[home-led-devices-by-what-the-file-publishes]] lists red at 73 plus or minus 5 mW/cm2. The same file then reports a trial in which the treated group improved and a placebo group did not, at p<0.001.[^k140471] This page records both figures and does not try to reconcile them.
 
