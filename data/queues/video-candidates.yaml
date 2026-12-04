@@ -18570,7 +18570,8 @@
   posted: ''
   duration: 5036
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 84-minute history-of-cosmetics-science talk; no single-topic page match
 - id: '7709691649722535181'
   title: 'I think this is a sign 30 is gonna be a good year😭 #northernlights #i...'
   creator: Jenn Lexi (@jennlexi_)

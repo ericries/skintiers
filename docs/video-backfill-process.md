@@ -553,3 +553,28 @@ inference as reading a zero from an eventually consistent API as an absence.
 The 201-video cached reservoir remains the only predictable source. It produced
 every card from 2026-11-30 to 2026-12-02 and its obvious matches are now worked
 out, so a longer block will bite harder than this one has.
+
+## `--list-subs` distinguishes rate-limited from caption-less, and it works during a 429
+
+The rule above says a 429 never means a video lacks captions, and that only a
+CACHED negative establishes that. There is a better test, and it costs one
+metadata call.
+
+`yt-dlp --list-subs --skip-download <url>` returns the caption LANGUAGE LIST
+without downloading any caption track, and it answers while the download endpoint
+is still refusing. Run it on Portela's `YUBf8HsvfzI` on 2026-12-04, after that
+video had returned 429 on five attempts across three days: it listed 160
+automatic-caption languages including `en English` and `en-orig English`. So the
+captions exist, the video is fine, and every one of those failures was the
+download limit.
+
+**Why this matters more than it sounds.** Five identical failures on one video,
+while another video's fetch succeeded in between, is exactly the pattern that
+invites the wrong conclusion that this particular video has no English track.
+Acting on that would mean resolving the queue row and losing a 
+good candidate permanently. One metadata call settles it.
+
+So: when a video 429s repeatedly, run `--list-subs` before forming any view about
+the video itself. If `en` is listed, the candidate is sound and only the endpoint
+is in the way, so leave the row pending. If `en` is genuinely absent, THEN the
+video can be resolved as caption-less with evidence rather than inference.
