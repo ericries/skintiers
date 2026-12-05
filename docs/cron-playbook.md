@@ -208,6 +208,14 @@ deploy back until the last one lands, and the site stays stale for the whole bur
 A `cancelled` conclusion is therefore NOT a failure and needs no investigation: check
 whether a newer run exists before reading any log. Confirmed green on 44786290235.
 
+**Third instance, 2026-12-05, run 47536171662.** Same shape to the millisecond:
+`462 passed, 2 skipped`, `built 1287 profiles`, artifact finalized at
+15:33:51.849 with ID 15939583976, and `deploy-pages` printed `Found 0
+artifact(s)` at 15:33:52.228 — a **379 ms** gap. Nothing new to diagnose; the
+0.4-second figure above is not an anecdote, it is the window. Superseded by
+pushing the next commit rather than re-triggering, per the paragraph above.
+The two skips are the expected gitignored-cache skip on a fresh checkout.
+
 ## Never infer absence from a shell glob
 
 On 2026-11-21 I reported 57 broken creator links across 81 pages, filed it at
@@ -446,6 +454,41 @@ keys) before it could fail: a three-entry sample with short notes round-trips
 through safe_dump unchanged, so the first version of the test passed against
 the unfixed code and proved nothing. A regression test written against a
 sample simpler than production can be green for the wrong reason.
+
+## A wait loop that does not wait (2026-12-05)
+
+Foreground `sleep` is blocked in this harness, so the substitute I had been
+using to pace a polling loop was:
+
+    while <still running>; do read -t 20 _ </dev/null; done
+
+`read` with stdin redirected from `/dev/null` hits EOF instantly. The timeout
+never applies, so the loop spins as fast as the shell can fork. Caught while
+polling a CI run: 28 iterations of a "25-second" wait completed in under one
+second, and the clock check that followed said 0.7 minutes had passed where
+the poll output implied twelve.
+
+The output of such a loop is indistinguishable from a real wait, which is the
+dangerous part: it printed 28 plausible status lines in order. Had I reported
+"waited twelve minutes, still in progress", that would have been false, and
+false in the direction of describing a system as slow or stuck when nothing
+had been given time to happen. The same loop had been used earlier to block on
+the test suite; it returned the right answer there only because it busy-waited
+until the suite finished.
+
+What to use instead, cheapest first:
+
+1. A command that blocks on the condition itself. For CI, `gh run watch <id>
+   --exit-status`. No polling logic to get wrong.
+2. Start the long job with `run_in_background` and stop. The harness
+   re-invokes on completion, which costs nothing while waiting.
+3. The `Monitor` tool with an until-loop, for a condition no single command
+   blocks on.
+
+And the general rule: **a wait whose duration you never measured is not a
+wait.** If a loop is meant to pace itself, print a timestamp on each pass, or
+check the elapsed time once at the end. One clock reading would have caught
+this immediately.
 
 ## A user decision at the head of a queue blocks every row behind it
 
