@@ -1201,7 +1201,7 @@
     it means'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: geraniol
   source: 'GROUNDED IN A GAP I HIT WHILE WRITING. The geraniol page wanted to say
     that it is named individually on labels because EU rules require declaring certain
@@ -1235,7 +1235,39 @@
     now establishes from the FDA that a US label may hide every fragrance component
     inside the single word Fragrance. Readers nonetheless see linalool, limonene,
     geraniol and citronellol itemised, and this EU rule is the reason. The site explains
-    the US half and not the half that actually produces the names on the bottle'
+    the US half and not the half that actually produces the names on the bottle RESOLVED
+    2026-12-04 BY EXTENDING THE PAGE THAT OWNS THE TOPIC, not by building the requested
+    hub. The row''s own CONTEXT paragraph identified the right home: data/goals/label-words-alcohol-free-fragrance-free-hypoallergenic.md
+    already establishes the US half, that a label may hide every fragrance component
+    inside the single word Fragrance, and its key sentence said linalool, limonene,
+    geraniol and citronellol "need not appear by name at all", which left a reader
+    unable to explain why they routinely DO see those names. A separate hub would
+    have split the topic, which is the fragrance-free-versus-unscented mistake the
+    GOAL prompt warns about.
+
+    THE BLOCKER IS SOLVED AND THE FIX IS ONE URL FORM. The row recorded three EUR-Lex
+    forms returning HTTP 202 with a zero-byte body. A fourth form, which the row had
+    not tried, works: legal-content/EN/TXT/PDF/?uri=CELEX:32023R1545 returned HTTP
+    200 and a 680,958-byte PDF. Text-extracted in full, cached at research-cache/web/940eeb41b800efeb.md
+    because eur-lex is not on the primary allowlist and the quotes are load-bearing.
+
+    THE THRESHOLDS THE ROW WAS RIGHT TO INSIST ON, now verified verbatim rather than
+    recalled: an allergen must be named individually "when its concentration exceeds:
+    0,001 % in leave-on products, 0,01 % in rinse-off products". The Annex also sets
+    0,003 % for oral products on at least one entry, which the page does not rely
+    on. Instrument identity: Commission Regulation (EU) 2023/1545 of 26 July 2023
+    amending Regulation (EC) No 1223/2009, OJ L 188/1, 27 July 2023.
+
+    DELIBERATELY NOT STATED, and queued instead: how many substances the amendment
+    ADDS. Its Annex replaces 17 named entries and deletes 10, both explicit numbered
+    lists I verified, but the added entries sit in a multi-column table that does
+    not extract reliably. The row itself warned that miscounting the additions to
+    the original 26 would put a false figure on four ingredient pages, so no number
+    was estimated.
+
+    THE DUPLICATE ROW: "EU fragrance allergen disclosure: why a label ever names linalool
+    at all" covers the same ground and is now satisfied by the same section. It should
+    be resolved rather than worked.'
 - name: 'Eye creams: whether the category is justified'
   type: goal
   priority: 4
@@ -1335,7 +1367,7 @@
 - name: 'EU fragrance allergen disclosure: why a label ever names linalool at all'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: label-words-alcohol-free-fragrance-free-hypoallergenic
   source: 'GROUNDED 2026-11-27 in the gap I explicitly declined to fill on label-words-alcohol-free-fragrance-free-hypoallergenic.
     That page now establishes, from the FDA, that a US label may hide every fragrance
@@ -1424,3 +1456,37 @@
     every hub would that filter remove? If it is most of them, this lane has been
     spending its ticks on navigation links rather than real gaps, which would also
     explain why so many hubs show a large count of linking-but-unranked pages'
+- name: Count the substances EU 2023/1545 adds to the declarable fragrance-allergen
+    list
+  type: goal
+  priority: 4
+  status: pending
+  discovered_from: label-words-alcohol-free-fragrance-free-hypoallergenic
+  source: 'FOUND 2026-12-04. The EU fragrance-allergen labelling rule is now explained
+    on label-words-alcohol-free-fragrance-free-hypoallergenic with the thresholds
+    verified verbatim, but ONE figure was deliberately left out: how many substances
+    Commission Regulation (EU) 2023/1545 ADDS to the declarable list. The page says
+    so in its footnote rather than implying the number does not exist.
+
+    WHY IT WAS LEFT OUT: the Annex''s third clause reads "the following entries are
+    added" and then runs a multi-column table (chemical name, INCI name, CAS, EC number,
+    restrictions) which pdf text extraction interleaves, so counting rows from the
+    extracted text is unreliable. By contrast the first two clauses give explicit
+    numbered lists, which I did verify: 17 entries replaced (45, 46, 70, 73, 86, 88,
+    109, 114, 122, 124, 131, 133, 154, 157, 175, 196, 324) and 10 deleted (125, 126,
+    158, 160 to 163, 165, 167, 168).
+
+    WHY IT MATTERS: the commonly repeated figure is that the 2023 amendment takes
+    the list from 26 substances to about 80, and that number circulates through cosmetics-industry
+    blogs. The original row for this work warned specifically that miscounting the
+    additions would put a false figure on four ingredient pages that would then cite
+    it, so the number must come from the instrument.
+
+    HOW TO GET IT: the cached extraction is at research-cache/web/940eeb41b800efeb.md,
+    and the live PDF is at legal-content/EN/TXT/PDF/?uri=CELEX:32023R1545 (the other
+    three EUR-Lex URL forms return HTTP 202 with an empty body to this host). Count
+    the added entries by their INCI "Name of Common Ingredients Glossary" column rather
+    than by CAS, since one entry can carry several CAS numbers, as the replaced Citral
+    entry does with geranial and neral. Do NOT take the count from a blog, and if
+    the table cannot be read cleanly, say so and leave the figure out again rather
+    than rounding to 80.'
