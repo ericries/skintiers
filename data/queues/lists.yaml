@@ -2086,3 +2086,18 @@
     ALSO WORTH CARRYING INTO THE LIST: the clearance is a RENAME. The Summary says
     the device "is a new name for the predicate device" K101190, so this is one device
     under two K numbers, not two filings, and the list should not count it twice.'
+- name: Give sk a command to change a queue row's priority
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: lotrimin-af-miconazole-2-powder-spray
+  source: 'FOUND 2026-12-05. sk queue-add takes --priority only at creation, and nothing
+    can change it afterwards, so a row whose urgency rises cannot be promoted. Hand-editing
+    a queue YAML is forbidden (escaping and reformatting failures, docs/cron-playbook.md),
+    which leaves no safe route at all. Concrete case that triggered this: the miconazole
+    ingredient row sits at priority 5 while the bare query ''miconazole'' now mis-resolves
+    to a product page, the same shape the BPO fix corrected, so it is more urgent
+    than its number. WHAT TO BUILD: sk queue-priority <name> --type <type> --priority
+    N, splicing the one field in place rather than re-dumping the YAML, exactly as
+    sk add-review was fixed to do on 2026-12-05. Low risk, and it closes the last
+    reason anyone would reach for a hand edit.'

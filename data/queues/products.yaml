@@ -6394,7 +6394,7 @@
 - name: Lotrimin AF Powder Spray (miconazole nitrate 2%)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: otc-antifungal-creams-by-labelled-scope
   source: 'https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22Lotrimin+AF%22+AND+openfda.generic_name:%22MICONAZOLE+NITRATE%22
     REPLACES a mis-specified row that asked for a Lotrimin AF CREAM with miconazole

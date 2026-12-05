@@ -44,9 +44,11 @@ Four antifungal creams from the same aisle, compared on two things the box does 
 
 **It reads labels, not formulations.** Two products with the same active can carry different Uses text, and the clotrimazole entry above is explicitly the label this site examined rather than every clotrimazole package sold. Where a condition is diagnosed wrongly in the first place, none of this applies; [[athletes-foot]] covers that, including that clinical diagnosis alone is unreliable.
 
+**It covers creams only, and that exclusion now hides something.** The same labelling split this list is built on also runs through non-cream forms, and the clearest case is the miconazole line at [[lotrimin-af-miconazole-2-powder-spray]]: four Lotrimin AF labels at one strength, two claiming athlete's foot, jock itch and ringworm while the two Jock Itch boxes claim jock itch alone, and the stronger "Cures most" wording appearing only on the one SKU that is a shaker powder rather than an aerosol. That belongs in the same argument as the entries above. Widening this list from creams to all topical forms, or splitting it, is a scope decision rather than an edit, so the page is linked here and the entries are left alone.
+
 ## See Also
 
-[[otc-antifungals-by-evidence]], [[athletes-foot]], [[lotrimin-ultra-athletes-foot-cream]], [[lamisil-at-cream-terbinafine-1]], [[tinactin-antifungal-cream]], [[lotrimin-af-antifungal-cream]], [[butenafine]], [[terbinafine]], [[tolnaftate]], [[fda-approved-vs-cleared-skincare]].
+[[otc-antifungals-by-evidence]], [[athletes-foot]], [[lotrimin-ultra-athletes-foot-cream]], [[lamisil-at-cream-terbinafine-1]], [[tinactin-antifungal-cream]], [[lotrimin-af-antifungal-cream]], [[lotrimin-af-miconazole-2-powder-spray]], [[butenafine]], [[terbinafine]], [[tolnaftate]], [[fda-approved-vs-cleared-skincare]].
 
 ## Sources
 

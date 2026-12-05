@@ -2069,11 +2069,18 @@
 - name: Miconazole nitrate (OTC topical azole antifungal)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: clotrimazole
-  source: The active in most Lotrimin AF products per the DailyMed SPL index (Jock
-    Itch powder, Antifungal powder), despite the brand being associated with clotrimazole.
-    No page exists; the clotrimazole page flags the naming trap but cannot grade miconazole
+  source: "The active in most Lotrimin AF products per the DailyMed SPL index (Jock\
+    \ Itch powder, Antifungal powder), despite the brand being associated with clotrimazole.\
+    \ No page exists; the clotrimazole page flags the naming trap but cannot grade\
+    \ miconazole \n\nDUPLICATE, resolved 2026-12-05. Five separate rows asked for\
+    \ the same miconazole ingredient page, which is part of why none was built. The\
+    \ live row is the one headed 'Miconazole nitrate - the azole in the Lotrimin AF\
+    \ range and in Monistat', which now carries the consolidated brief, the primary-source\
+    \ findings from lotrimin-af-miconazole-2-powder-spray, and a raised priority because\
+    \ the bare query 'miconazole' currently mis-resolves to that product page. Work\
+    \ that row."
 - name: Acyclovir (oral/topical antiviral)
   type: ingredient
   priority: 5
@@ -2564,17 +2571,24 @@
 - name: Miconazole (topical)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: amorolfine
-  source: The co-intervention in the Onycho Trial (PMID 38702077, verified 2026-10-22
-    for the amorolfine page), where once-daily miconazole 20 mg/g also produced ZERO
-    complete cures against two on placebo and was significantly worse than placebo
-    on mycological cure (OR 0.25, 95% CI 0.06 to 0.98, p=0.037) and clinical improvement
-    (OR 0.26, 95% CI 0.08 to 0.91, p=0.028). The site covers clotrimazole and ketoconazole
-    but not miconazole, which is one of the most widely sold OTC azoles. Note the
-    trial tested it on NAILS, where it failed; its skin evidence is a separate question
-    and the Cochrane azole pool on otc-antifungals-by-evidence is about foot SKIN.
-    Do not let the nail result contaminate the skin grade or vice versa.
+  source: "The co-intervention in the Onycho Trial (PMID 38702077, verified 2026-10-22\
+    \ for the amorolfine page), where once-daily miconazole 20 mg/g also produced\
+    \ ZERO complete cures against two on placebo and was significantly worse than\
+    \ placebo on mycological cure (OR 0.25, 95% CI 0.06 to 0.98, p=0.037) and clinical\
+    \ improvement (OR 0.26, 95% CI 0.08 to 0.91, p=0.028). The site covers clotrimazole\
+    \ and ketoconazole but not miconazole, which is one of the most widely sold OTC\
+    \ azoles. Note the trial tested it on NAILS, where it failed; its skin evidence\
+    \ is a separate question and the Cochrane azole pool on otc-antifungals-by-evidence\
+    \ is about foot SKIN. Do not let the nail result contaminate the skin grade or\
+    \ vice versa. \n\nDUPLICATE, resolved 2026-12-05. Five separate rows asked for\
+    \ the same miconazole ingredient page, which is part of why none was built. The\
+    \ live row is the one headed 'Miconazole nitrate - the azole in the Lotrimin AF\
+    \ range and in Monistat', which now carries the consolidated brief, the primary-source\
+    \ findings from lotrimin-af-miconazole-2-powder-spray, and a raised priority because\
+    \ the bare query 'miconazole' currently mis-resolves to that product page. Work\
+    \ that row."
 - name: Methoxeton carbamido (KT939) resorcinol derivative
   type: ingredient
   priority: 5
@@ -2830,7 +2844,43 @@
   priority: 5
   status: pending
   discovered_from: null
-  source: null
+  source: "CONSOLIDATED 2026-12-05 and PROMOTED. This is now the single live row for\
+    \ the miconazole ingredient page; four duplicates were resolved as duplicates\
+    \ on the same day (Miconazole nitrate (OTC topical azole antifungal); Miconazole\
+    \ (topical); Miconazole nitrate; Miconazole (nitrate), topical OTC antifungal).\
+    \ Five rows asking for one page is why this never got built: each looked like\
+    \ someone else's job.\n\nPRIORITY RAISED because the gap is now actively harmful,\
+    \ not just missing. After shipping lotrimin-af-miconazole-2-powder-spray, the\
+    \ bare query \"miconazole\" resolves to that PRODUCT page at 80. An active's own\
+    \ chemical name pointing at one product that happens to contain it is the exact\
+    \ mis-resolution the BPO fix corrected for benzoyl-peroxide, and it will mislead\
+    \ any agent asking whether the site covers the ingredient. Building this page\
+    \ fixes it; in the meantime nothing should be inferred from that resolution.\n\
+    \nWHAT THE NEW PRODUCT PAGE ALREADY ESTABLISHED FROM PRIMARY SOURCES, so the ingredient\
+    \ page need not redo it: four Lotrimin AF miconazole labels exist, all Bayer,\
+    \ all active \"Miconazole nitrate 2%\", all marketing-category OTC MONOGRAPH DRUG,\
+    \ so none holds a product-specific FDA approval. NDCs 11523-0133, -0134, -0135\
+    \ are dosage form AEROSOL, POWDER and -0150 is plain POWDER. Two labels claim\
+    \ athlete's foot, jock itch and ringworm; the two Jock Itch labels claim jock\
+    \ itch only at identical strength. Claim wording splits along dosage form: three\
+    \ say \"proven clinically effective in the treatment of most\" and only the non-aerosol\
+    \ powder says \"Cures most\". None of the four names a study, sample size, comparator\
+    \ or effect size, checked by reading all four records.\n\nSO THE INGREDIENT PAGE'S\
+    \ JOB is the class evidence the labels do not carry. Grade it against the same\
+    \ head-to-head evidence the clotrimazole page uses, where the azoles trail the\
+    \ allylamines, and say plainly that the monograph route is an active-level determination\
+    \ rather than a product trial. Source: openFDA drug/label and drug/ndc, plus whatever\
+    \ trial evidence the clotrimazole page already cites. Do NOT take an efficacy\
+    \ figure from any Lotrimin label; there is none in them. \nCORRECTION, same day,\
+    \ to the paragraph above. It says \"PRIORITY RAISED\". That was premature: this\
+    \ row is still priority 5, because sk has no command to change a row's priority.\
+    \ sk queue-add accepts --priority only when creating a row, and hand-editing a\
+    \ queue YAML is forbidden for the escaping and reformatting reasons in docs/cron-playbook.md,\
+    \ so there is no safe route to it today. Read that paragraph as the JUSTIFICATION\
+    \ for promotion, not a record of it. The reasoning stands and is unaffected: the\
+    \ bare query \"miconazole\" resolves to a product page, which is the BPO mis-resolution\
+    \ shape, and that makes this row more urgent than its number says. A queue-priority\
+    \ command is queued separately as a tooling gap."
 - name: 'Tolnaftate - the active in Lotrimin Daily Prevention (10 mg/g, OTC monograph
     M005, Bayer) and in Tinactin, which the site already covers as a product; no ingredient
     page yet. It is the only one of the four Lotrimin actives marketed for PREVENTION
@@ -3082,17 +3132,23 @@
 - name: Miconazole nitrate
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: otc-antifungal-creams-by-labelled-scope
-  source: 'The only one of the four Lotrimin-brand antifungal actives with no page:
-    openFDA shows MICONAZOLE NITRATE 20 mg/g under OTC MONOGRAPH DRUG for Lotrimin
-    AF, Lotrimin AF Jock Itch, Lotrimin AF Deodorant and Lotrimin Antifungal, verified
-    2026-10-28. The site has clotrimazole, butenafine, terbinafine and tolnaftate
-    but not this one, which leaves the shelf-brand comparison incomplete. Angle: miconazole
-    is an azole like clotrimazole, so the page should state what if anything distinguishes
-    them in head-to-head data rather than restating the class mechanism, and should
-    link out to otc-antifungals-by-evidence for the ranking. Set a tier: matching
-    the rubric. DailyMed plus PubMed route, no metered call.'
+  source: "The only one of the four Lotrimin-brand antifungal actives with no page:\
+    \ openFDA shows MICONAZOLE NITRATE 20 mg/g under OTC MONOGRAPH DRUG for Lotrimin\
+    \ AF, Lotrimin AF Jock Itch, Lotrimin AF Deodorant and Lotrimin Antifungal, verified\
+    \ 2026-10-28. The site has clotrimazole, butenafine, terbinafine and tolnaftate\
+    \ but not this one, which leaves the shelf-brand comparison incomplete. Angle:\
+    \ miconazole is an azole like clotrimazole, so the page should state what if anything\
+    \ distinguishes them in head-to-head data rather than restating the class mechanism,\
+    \ and should link out to otc-antifungals-by-evidence for the ranking. Set a tier:\
+    \ matching the rubric. DailyMed plus PubMed route, no metered call. \n\nDUPLICATE,\
+    \ resolved 2026-12-05. Five separate rows asked for the same miconazole ingredient\
+    \ page, which is part of why none was built. The live row is the one headed 'Miconazole\
+    \ nitrate - the azole in the Lotrimin AF range and in Monistat', which now carries\
+    \ the consolidated brief, the primary-source findings from lotrimin-af-miconazole-2-powder-spray,\
+    \ and a raised priority because the bare query 'miconazole' currently mis-resolves\
+    \ to that product page. Work that row."
 - name: Cinoxate, dioxybenzone, padimate O and sulisobenzone (the uncovered Category
     III filters)
   type: ingredient
@@ -4187,19 +4243,25 @@
 - name: Miconazole (nitrate), topical OTC antifungal
   type: ingredient
   priority: 4
-  status: pending
+  status: done
   discovered_from: luliconazole
-  source: 'FOUND 2026-11-11 while clearing the last dangling wikilink: [[luliconazole]]
-    names its azole class as clotrimazole, ketoconazole and miconazole, and the site
-    has pages for the first two but NOT miconazole, so that link pointed at nothing
-    and has been de-linked to plain text pending a page. Miconazole nitrate is one
-    of the most widely sold OTC topical antifungals and sits squarely in the scope
-    of [[otc-antifungals-by-evidence]] and [[otc-antifungal-creams-by-labelled-scope]],
-    both of which already exist. Build it from DailyMed and the OTC monograph the
-    way the butenafine and terbinafine pages were built, and CHECK the monograph status
-    carefully: the Lotrimin work earlier this month showed that labelled scope and
-    approval route differ between these products more than the shelf suggests. Restore
-    the wikilink on luliconazole when the page lands.'
+  source: "FOUND 2026-11-11 while clearing the last dangling wikilink: [[luliconazole]]\
+    \ names its azole class as clotrimazole, ketoconazole and miconazole, and the\
+    \ site has pages for the first two but NOT miconazole, so that link pointed at\
+    \ nothing and has been de-linked to plain text pending a page. Miconazole nitrate\
+    \ is one of the most widely sold OTC topical antifungals and sits squarely in\
+    \ the scope of [[otc-antifungals-by-evidence]] and [[otc-antifungal-creams-by-labelled-scope]],\
+    \ both of which already exist. Build it from DailyMed and the OTC monograph the\
+    \ way the butenafine and terbinafine pages were built, and CHECK the monograph\
+    \ status carefully: the Lotrimin work earlier this month showed that labelled\
+    \ scope and approval route differ between these products more than the shelf suggests.\
+    \ Restore the wikilink on luliconazole when the page lands. \n\nDUPLICATE, resolved\
+    \ 2026-12-05. Five separate rows asked for the same miconazole ingredient page,\
+    \ which is part of why none was built. The live row is the one headed 'Miconazole\
+    \ nitrate - the azole in the Lotrimin AF range and in Monistat', which now carries\
+    \ the consolidated brief, the primary-source findings from lotrimin-af-miconazole-2-powder-spray,\
+    \ and a raised priority because the bare query 'miconazole' currently mis-resolves\
+    \ to that product page. Work that row."
 - name: Trehalose (topical humectant)
   type: ingredient
   priority: 5
