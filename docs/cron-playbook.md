@@ -455,3 +455,33 @@ existing status rather than a new one.
 Blocking also has a knock-on worth recording on the dependent row: the
 unattributed-photo row cannot finish while the duplicate-pages row is open,
 because one of the three photos belongs to a page that may not survive the merge.
+
+## A second Pages failure mode: "Deployment failed, try again later"
+
+The race section above covers `deploy-pages` reading `Found 0 artifact(s)`. On
+2026-12-05, run 47503246883 failed differently, and the distinction matters when
+diagnosing:
+
+```
+actions/deploy-pages@v4   error_count: 10
+##[error]Deployment failed, try again later.
+```
+
+Everything before it succeeded: `459 passed, 2 skipped`, `built 1287 profiles`,
+and `Artifact github-pages has been successfully uploaded! Final size is
+30836993 bytes`. So this is not the metadata race, where the artifact cannot be
+FOUND; here the artifact was found and the deployment itself was rejected ten
+times before giving up. Both are GitHub-side and neither is a content or test
+problem, so the response is the same: read the log before touching anything, and
+check for a newer run.
+
+**What resolved it:** nothing. A later commit's run (47508355239) deployed the
+same tree and succeeded, exactly as the supersession rule predicts. No re-trigger
+was issued and no pipeline change was made.
+
+**The diagnostic order that works for any red run here**, cheapest first: look for
+`passed` in the log to clear the suite, then `built N profiles` to clear the
+build, then `successfully uploaded` to clear the artifact. If all three are
+present the failure is in `deploy-pages` and belongs to GitHub. Only then does the
+distinction between the two modes matter, and in neither case is editing the
+workflow the right first move while the two-job split remains the user's call.
