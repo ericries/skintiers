@@ -833,38 +833,56 @@
   priority: 3
   status: pending
   discovered_from: andrea-suarez-dr-dray
-  source: 'MEASURED 2026-11-30 across all 80 published person pages. The PERSON type''s
-    stated job is ''who they are, an honest credential, and the products/videos they
-    point to (linked)'', and 11 pages carried cards on this site while linking NOTHING.
-    Dr Dray was the worst at 66 cards and zero links; her page is fixed as the worked
-    example, which also added her own commissionable-links disclosure so a reader
-    knows how to read her picks. REMAINING 10, by cards: jenny-liu 40, daniel-sugai
-    34, dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe 14, muneeb-shah
-    9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2. The fix per page is mechanical
-    and cheap: count where that creator_slug''s cards sit, link the top handful of
-    topics plus any named product page, and add the roster''s verified conflict if
-    it has one. Keep prose under 150 words, and cite a conflict only from the creator''s
-    own published disclosure.
-
-
-    SEPARATE AND LARGER: 41 of the 80 pages exceed the 150-word lean standard, some
-    badly (zoe-diana-draelos 1059, perry-romanowski 801, ranella-hirsch 716, michelle-wong
-    585). That is a different job from linking and should be its own row; trimming
-    a sourced biography needs care not to drop a cited claim PROGRESS 2026-12-02:
-    jenny-liu done (40 cards, was linking nothing). Added a What she covers section
-    linking anti-aging, dark-circles, enlarged-pores, azelaic-acid, glycolic-acid,
-    tretinoin plus three named products, and a Reading her product recommendations
-    paragraph recording her own affiliate disclosure, matching the andrea-suarez-dr-dray
-    pattern. Body is 128 words, under the 150 standard. Her pre-existing Healthgrades
-    quote was re-verified against the local source cache. REMAINING 9, by cards: daniel-sugai
-    34, dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe 14, muneeb-shah
-    9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2. NOTE FOR WHOEVER TAKES
-    THE NEXT ONE: do not copy brand names out of the roster conflict field without
-    re-verifying them. Jenny Liu''s field ends in ''SkinCeutic [TAIL LOST to a capped
-    write, not recovered]'', so her partnership brands could not be stated and the
-    footnote says plainly that this site''s record is incomplete rather than guessing.
-    The same truncation hit alexis-stephens (''SkinBetter Scie [TAIL LOST]''). Both
-    are queued for repair separately.'
+  source: "MEASURED 2026-11-30 across all 80 published person pages. The PERSON type's\
+    \ stated job is 'who they are, an honest credential, and the products/videos they\
+    \ point to (linked)', and 11 pages carried cards on this site while linking NOTHING.\
+    \ Dr Dray was the worst at 66 cards and zero links; her page is fixed as the worked\
+    \ example, which also added her own commissionable-links disclosure so a reader\
+    \ knows how to read her picks. REMAINING 10, by cards: jenny-liu 40, daniel-sugai\
+    \ 34, dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe 14, muneeb-shah\
+    \ 9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2. The fix per page is\
+    \ mechanical and cheap: count where that creator_slug's cards sit, link the top\
+    \ handful of topics plus any named product page, and add the roster's verified\
+    \ conflict if it has one. Keep prose under 150 words, and cite a conflict only\
+    \ from the creator's own published disclosure.\n\nSEPARATE AND LARGER: 41 of the\
+    \ 80 pages exceed the 150-word lean standard, some badly (zoe-diana-draelos 1059,\
+    \ perry-romanowski 801, ranella-hirsch 716, michelle-wong 585). That is a different\
+    \ job from linking and should be its own row; trimming a sourced biography needs\
+    \ care not to drop a cited claim PROGRESS 2026-12-02: jenny-liu done (40 cards,\
+    \ was linking nothing). Added a What she covers section linking anti-aging, dark-circles,\
+    \ enlarged-pores, azelaic-acid, glycolic-acid, tretinoin plus three named products,\
+    \ and a Reading her product recommendations paragraph recording her own affiliate\
+    \ disclosure, matching the andrea-suarez-dr-dray pattern. Body is 128 words, under\
+    \ the 150 standard. Her pre-existing Healthgrades quote was re-verified against\
+    \ the local source cache. REMAINING 9, by cards: daniel-sugai 34, dustin-portela\
+    \ 30, shereene-idriss 23, joyce-park 17, whitney-bowe 14, muneeb-shah 9, javon-ford\
+    \ 7, cassandra-bankson 3, ranella-hirsch 2. NOTE FOR WHOEVER TAKES THE NEXT ONE:\
+    \ do not copy brand names out of the roster conflict field without re-verifying\
+    \ them. Jenny Liu's field ends in 'SkinCeutic [TAIL LOST to a capped write, not\
+    \ recovered]', so her partnership brands could not be stated and the footnote\
+    \ says plainly that this site's record is incomplete rather than guessing. The\
+    \ same truncation hit alexis-stephens ('SkinBetter Scie [TAIL LOST]'). Both are\
+    \ queued for repair separately. \n\nPROGRESS 2026-12-05: daniel-sugai done (37\
+    \ cards across 30 pages, was linking nothing and its prose still said \"No product,\
+    \ ingredient, or video on this site currently cites him\", which was true in August\
+    \ and wrong by 37 cards now). Added a What he covers section linking retinoids,\
+    \ tretinoin, sunscreen-uv-filters, benzoyl-peroxide, salicylic-acid, hyperpigmentation,\
+    \ melasma, hydroquinone, seborrheic-dermatitis, pityriasis-versicolor plus three\
+    \ named products; all 13 wikilinks verified to resolve. Body 133 words.\n\nNOTE\
+    \ ON THE CONFLICT, which refines this row's own instruction. Sugai's roster field\
+    \ is COMPLETE, unlike Jenny Liu's truncated one, and it names specific brand roles.\
+    \ It was still not used, because the row says to cite a conflict only from the\
+    \ creator's own published disclosure and a commercial role is a factual claim\
+    \ about a living person. One primary check was attempted and failed: the relevant\
+    \ brand site returned HTTP 200 with a 114-byte placeholder naming nobody, which\
+    \ is a failed verification and not evidence either way. So the page states that\
+    \ his product mentions are treated as restricted and explicitly declines to name\
+    \ any role or brand. GUIDANCE FOR THE REMAINING EIGHT: an UNTRUNCATED roster conflict\
+    \ field is still not a citable source. Expect to either verify from the creator's\
+    \ own disclosure or publish the restriction without the specifics, and do not\
+    \ let a tidy-looking roster string become a published claim about a person.\n\n\
+    REMAINING 8, by cards: dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe\
+    \ 14, muneeb-shah 9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2."
 - name: REPAIR the two truncated roster conflict fields (jenny-liu and alexis-stephens)
   type: person
   priority: 4

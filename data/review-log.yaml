@@ -3966,15 +3966,11 @@ danessa-myricks-barrier-boost-plumping-serum:
   score: 8
   verdict: revise-then-fixed
 daniel-sugai:
-  last_reviewed: '2026-08-08'
-  note: 'Lean person discovery-aid (Sonnet-only). Honest credential + linked on-site
-    studies/products.
-
-    assurance=sonnet. lint/style clean.
-
-    '
-  score: 8
-  verdict: self-reviewed
+  last_reviewed: '2026-12-05'
+  score: 9
+  verdict: publish
+  note: 'PERSON tick, main-loop, no critic (type standard), published with --force at assurance sonnet. Second page in the "person pages that link nothing" row, after jenny-liu. CORRECTED A FALSE ABSENCE CLAIM ON THE PAGE ITSELF: it read "No product, ingredient, or video on this site currently cites him", which was true when written on 2026-08-09 and is now wrong by 37 cards across 30 pages. Counted in Python by creator_slug rather than grepped. Added a What he covers section linking the clusters where his cards actually sit: retinoids and tretinoin, sunscreen-uv-filters, benzoyl-peroxide and salicylic-acid for acne, hyperpigmentation, melasma and hydroquinone for pigment, seborrheic-dermatitis and pityriasis-versicolor for scalp, plus three named products. All 13 wikilinks checked to resolve against the file tree. Body is 133 words, under the 150 lean standard. CONFLICT HANDLED BY NOT STATING IT, which is the point worth carrying: the roster field for him is complete, not truncated, and
+    names specific brand roles, but the row''s own instruction is to cite a conflict only from the creator''s own published disclosure, and a commercial role is a factual claim about a living person. One primary check was attempted, a fetch of the relevant brand site, which returned HTTP 200 with a 114-byte placeholder naming nobody. That is a failed verification, not evidence either way, so the page records that his product mentions are treated as restricted and explicitly declines to name a role or brand. A first draft carried this as a footnote, which sk verify correctly rejected for having no URL: it was a process note, not a sourced claim, so it belongs in this log rather than in Sources. No cross-feed candidates queued: every topic and product his cards touch already has a page, which is why they were linkable, so there was nothing genuinely new to add and nothing was invented to fill the step.'
 dapsone-topical:
   last_reviewed: '2026-08-30'
   note: 'INGREDIENT wave5. Topical sulfone (Aczone 5%/7.5%) for acne. tier:good honest
