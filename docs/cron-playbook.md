@@ -216,6 +216,28 @@ artifact(s)` at 15:33:52.228 — a **379 ms** gap. Nothing new to diagnose; the
 pushing the next commit rather than re-triggering, per the paragraph above.
 The two skips are the expected gitignored-cache skip on a fresh checkout.
 
+**Fourth instance, same day, run 47572270082, and it exposes who the race
+actually strands.** `474 passed, 2 skipped`, artifact uploaded 21:45:30.912
+with ID 15954986771, `Found 0 artifact(s)` at 21:45:31.121: a **209 ms** gap,
+tighter than the 379 ms earlier that day. Twice in one day.
+
+The new part is not the timing. The standing remedy, "do nothing, a later
+commit supersedes it", silently assumes a later commit is coming. That holds
+for content ticks, which push every few hours. It fails for a commit with
+nothing behind it: a tooling fix, a docs change, the last push of a session.
+Run 47572270082 was the `ci_status` fix itself, with no follow-on, so it would
+have sat undeployed indefinitely. That is the exact condition behind the
+2026-11-27 to 2026-12-05 outage, reached by a different route.
+
+So the rule needs a branch. After a push that is NOT content and will not be
+followed by another tick, do not rely on supersession: check the run and, if
+it died on the artifact race, re-trigger with `gh workflow run build.yml`.
+That worked here, run 47573048339, green, both spot-checked URLs serving 200.
+
+This is also the strongest argument yet for the two-job split, which remains
+the user's call: the workaround now has a failure mode of its own, and it is
+the one that caused the outage this check exists to prevent.
+
 ## Never infer absence from a shell glob
 
 On 2026-11-21 I reported 57 broken creator links across 81 pages, filed it at
