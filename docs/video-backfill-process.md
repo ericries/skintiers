@@ -630,9 +630,19 @@ Portela's `YUBf8HsvfzI` has now returned 429 on six occasions. Because the
 cooldown would have skipped any attempt inside a window, each of those six was a
 genuine request that the platform refused, spread across six windows.
 
-**One question this leaves open, and the cooldown blocks the cheap test.** It is
-still unknown whether the refusals are endpoint-wide or specific to that video.
-The test is to fetch a DIFFERENT video immediately, but the cooldown skips it, so
-the test only runs as the first fetch of a window. Next time the lane opens, spend
-the first fetch on a different candidate and compare. Do not keep spending every
-window on the same video, which is what the last six ticks effectively did.
+**ANSWERED 2026-12-05: the block is endpoint-wide, not video-specific.** The test
+above was run as the first fetch of a fresh window, on a different video by a
+different creator (Dr Dray's `Qd17ufUyjks`, 1064s). It returned 429 too. So the
+hypothesis that Portela's `YUBf8HsvfzI` was being singled out is retired, and the
+choice of candidate makes no difference while a window is refusing.
+
+Two things follow. Do NOT vary the candidate hoping to find one that works; that
+spends windows and learns nothing, which is what several ticks effectively did.
+And do not read a run of refusals as evidence about any particular video: on
+2026-12-04 `--list-subs` confirmed 160 caption languages including English for the
+video that had refused six times.
+
+The block is intermittent at the ENDPOINT level. One fetch succeeded on 2026-12-03
+(Bunting's `iMI-wGxABPs`, a full transcript) between refusals on either side, so
+windows do open. The only workable posture is one fetch per window on the
+highest-value candidate, and the cached-transcript reservoir for everything else.
