@@ -1999,25 +1999,44 @@
 - name: Let sk queue-note read its body from stdin or a file, not a shell argument
   type: list
   priority: 3
-  status: pending
+  status: done
   discovered_from: jenny-liu
-  source: 'FOUND 2026-12-02, the fourth instance this pattern has cost real work.
-    sk queue-note takes its prose as a shell argument, and prose is exactly what shells
-    mangle. Instances on record: (1) and (2) a colon in appended prose silently broke
-    data/queues/products.yaml twice, which is why the playbook already says never
-    to hand-edit a queue YAML; (3) 2026-12-02, zsh command-substituted the backticks
-    in a --text argument, printed only "no matters found" style noise, and dropped
-    two whole conditions out of the middle of a note, leaving a sentence that read
-    "selects pages where , i.e." and would have misled the next reader; (4) the same
-    day, repairing it by loading and re-dumping the YAML in Python reformatted all
-    153 rows, a 929-insertion 1123-deletion diff, because yaml.safe_dump does not
-    preserve the file''s wrapping. WHAT TO BUILD: let sk queue-note read the note
-    body from stdin or from a file (--text-file, or --text - for stdin), so prose
-    never passes through shell word-splitting, command substitution or glob expansion.
-    Keep the existing --text for short notes. The append itself is already correct:
-    the CLI produced a clean 21-line diff once the text reached it intact, so the
-    bug is entirely in getting the text there. Also worth a line in the playbook:
-    to repair an existing note, edit the raw text, never round-trip the YAML.'
+  source: "FOUND 2026-12-02, the fourth instance this pattern has cost real work.\
+    \ sk queue-note takes its prose as a shell argument, and prose is exactly what\
+    \ shells mangle. Instances on record: (1) and (2) a colon in appended prose silently\
+    \ broke data/queues/products.yaml twice, which is why the playbook already says\
+    \ never to hand-edit a queue YAML; (3) 2026-12-02, zsh command-substituted the\
+    \ backticks in a --text argument, printed only \"no matters found\" style noise,\
+    \ and dropped two whole conditions out of the middle of a note, leaving a sentence\
+    \ that read \"selects pages where , i.e.\" and would have misled the next reader;\
+    \ (4) the same day, repairing it by loading and re-dumping the YAML in Python\
+    \ reformatted all 153 rows, a 929-insertion 1123-deletion diff, because yaml.safe_dump\
+    \ does not preserve the file's wrapping. WHAT TO BUILD: let sk queue-note read\
+    \ the note body from stdin or from a file (--text-file, or --text - for stdin),\
+    \ so prose never passes through shell word-splitting, command substitution or\
+    \ glob expansion. Keep the existing --text for short notes. The append itself\
+    \ is already correct: the CLI produced a clean 21-line diff once the text reached\
+    \ it intact, so the bug is entirely in getting the text there. Also worth a line\
+    \ in the playbook: to repair an existing note, edit the raw text, never round-trip\
+    \ the YAML. \n\nBUILT 2026-12-05, and this note was written through the new route\
+    \ to prove it. sk queue-note now accepts --text-file <path> and --text - (stdin)\
+    \ in addition to --text. Both bypass the shell completely, so prose never meets\
+    \ word-splitting, command substitution or glob expansion.\n\nDeliberate proof\
+    \ that the escaping class is closed: this sentence contains `backticks`, $(command\
+    \ substitution), a glob *.md, a colon: mid-sentence, \"double\" and 'single' quotes\
+    \ and a #hash. Under the old --text path through zsh, the backticks alone silently\
+    \ deleted two conditions out of the middle of a sentence. If you are reading all\
+    \ of those characters intact, the fix holds.\n\nDESIGN NOTES. --text and --text-file\
+    \ together is an ERROR, not a precedence rule, because silently preferring one\
+    \ of two supplied bodies is how a note gets written that nobody intended. A missing\
+    \ --text-file is an error that writes nothing. --text alone still works for short\
+    \ notes, so every existing caller is unaffected. Pinned by tests/test_queue_note_body_from_file_or_stdin.py,\
+    \ six tests, whose fixture body is built from the characters above.\n\nNOT CHANGED,\
+    \ because it was never broken: the append itself. The playbook already recorded\
+    \ that the CLI produced a clean 21-line diff once the text arrived intact, so\
+    \ the bug was entirely in transport. The repair guidance also stands unchanged:\
+    \ to fix a note that landed wrong, edit the raw text or git checkout and re-run,\
+    \ never round-trip the YAML."
 - name: 'Find the orphan pages: published pages with zero inbound links'
   type: list
   priority: 3

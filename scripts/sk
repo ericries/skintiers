@@ -639,9 +639,37 @@ def cmd_queue_resolve(args):
     return 0
 
 
+def _queue_note_body(args):
+    """Resolve the note body from exactly one shell-safe source.
+
+    Returns (text, None) or (None, error-message). Ambiguity is an error
+    rather than a precedence rule: silently preferring one of two given
+    bodies is how a note gets written that nobody intended.
+    """
+    import sys
+    text_file = getattr(args, "text_file", None)
+    if args.text is not None and text_file:
+        return None, ("give --text or --text-file, not both; refusing rather "
+                      "than guessing which body you meant")
+    if text_file:
+        path = pathlib.Path(text_file)
+        if not path.is_file():
+            return None, f"no such --text-file: {text_file}"
+        return path.read_text(), None
+    if args.text == "-":
+        return sys.stdin.read(), None
+    if args.text is None:
+        return None, "give a note body with --text, --text-file, or --text -"
+    return args.text, None
+
+
 def cmd_queue_note(args):
     sklib.migrate_queue(sklib.DATA_DIR)
-    names = sklib.queue_note(sklib.DATA_DIR, args.name, args.text, args.type,
+    text, err = _queue_note_body(args)
+    if err:
+        print(f"ERROR: {err}")
+        return 1
+    names = sklib.queue_note(sklib.DATA_DIR, args.name, text, args.type,
                              args.substring)
     if not names:
         print(f"not found: {args.name}")
@@ -808,7 +836,14 @@ def main(argv=None):
     p_qr.set_defaults(func=cmd_queue_resolve)
     p_qnote = sub.add_parser("queue-note")
     p_qnote.add_argument("name")
-    p_qnote.add_argument("--text", required=True)
+    # The body is prose, and prose is what shells mangle: backticks, $(...),
+    # globs and colons have each corrupted a note that went through --text
+    # (five instances in docs/cron-playbook.md). --text-file and `--text -`
+    # bypass the shell entirely and are the preferred routes for anything
+    # longer than a sentence. --text stays for short notes.
+    p_qnote.add_argument("--text", help="note body, or - to read stdin")
+    p_qnote.add_argument("--text-file", dest="text_file",
+                         help="read the note body from this file (shell-safe)")
     p_qnote.add_argument("--type", default=None, choices=_TYPES)
     p_qnote.add_argument("--substring", action="store_true",
                          help="match any queue name CONTAINING name")

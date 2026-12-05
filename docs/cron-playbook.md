@@ -402,8 +402,10 @@ the only thing that actually fixes it.
 
 ## Queue notes: never backticks, and never repair one by round-tripping the YAML
 
-`sk queue-note` takes its prose as a shell argument, and prose is what shells
-mangle. Four instances now:
+`sk queue-note` USED to take its prose only as a shell argument, and prose is
+what shells mangle. The transport is fixed as of 2026-12-05 (see below), but
+the four instances it cost are kept here because the shape recurs in other
+tools, and because `--text` is still available and still goes through a shell:
 
 1. and 2. A colon in appended prose silently broke `data/queues/products.yaml`
    twice. That is why the STEP 2 text already says never to hand-edit a queue YAML.
@@ -418,12 +420,31 @@ mangle. Four instances now:
    statuses survived, but the diff was unreadable and every future diff on that file
    would have been too.
 
-So: build the note body with a quoted heredoc (`NOTE=$(cat <<'EOT' ... EOT)`) and
-pass `--text "$NOTE"`. No backticks, ever. And to repair a note that landed wrong,
+**FIXED 2026-12-05: the transport no longer goes through a shell.** `sk
+queue-note` now takes `--text-file <path>` or `--text -` (stdin), and either
+one bypasses word-splitting, command substitution and glob expansion
+entirely. Prefer them for anything longer than a sentence:
+
+    cat > /tmp/note.txt <<'EOF'
+    ...prose, with backticks and $(...) and colons, safely...
+    EOF
+    sk queue-note "<row name>" --type <type> --text-file /tmp/note.txt
+
+Supplying both `--text` and `--text-file` is an ERROR rather than a
+precedence rule, since silently preferring one of two bodies is how a note
+gets written that nobody intended, and a missing `--text-file` writes
+nothing. `--text` still works for short notes, so existing callers are
+unaffected. Pinned by `tests/test_queue_note_body_from_file_or_stdin.py`,
+whose fixture body is made of the exact characters that broke the old path.
+The fix was proven by using it to write the note resolving its own queue row,
+then reading every adversarial character back out of the YAML intact.
+
+The old advice, still correct if you must use `--text`: build the body with
+a quoted heredoc (`NOTE=$(cat <<'EOT' ... EOT)`) and pass `--text "$NOTE"`.
+No backticks, ever. And to repair a note that landed wrong,
 `git checkout` the queue and re-run the CLI, or edit the raw text in place; do not
 round-trip the YAML. The append itself is fine, a clean 21-line diff once the text
-arrives intact, so the whole bug is in getting the text there. A stdin or
-`--text-file` option is queued.
+arrives intact, so the whole bug is in getting the text there.
 
 ### Fifth instance, same shape, in a tool I had already fixed (2026-12-05)
 
