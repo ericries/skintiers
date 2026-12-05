@@ -39,7 +39,7 @@ name: Renova (tretinoin 0.02% emollient cream)
 slug: renova-tretinoin-0-02-cream
 status: published
 type: product
-updated: '2026-08-08'
+updated: '2026-12-04'
 ---
 
 Renova is [[bausch-health|Bausch Health]]'s brand of tretinoin 0.02% emollient cream, a prescription-only topical retinoid FDA-approved "as an adjunctive agent for use in the mitigation (palliation) of fine facial wrinkles in patients who use comprehensive skin care and sunlight avoidance programs."[^dailymed]
@@ -60,7 +60,11 @@ Whether tretinoin improves photoaged skin generally, at the higher 0.025% and 0.
 
 The FDA-cited approval program combined five trials (four multicenter, adequate and well-controlled, plus one single-center randomized controlled trial), enrolling 324 subjects treated with Renova and 332 treated with a matching vehicle cream, all using a comprehensive skin-care and sun-avoidance program, over 24 weeks.[^dailymed] In lightly pigmented subjects, the graded outcome for fine facial wrinkling was: worsened, 1% (Renova) vs 3% (vehicle); no change, 40% vs 58%; minimal improvement, 35% vs 27%; mild improvement, 15% vs 9%; moderate improvement, 10% vs 3%.[^dailymed] Summed, 60% of Renova subjects showed at least minimal improvement versus 39% of vehicle subjects, an edge weighted toward the minimal-improvement category rather than moderate change. The label states that "no two of the five trials adequately demonstrated efficacy for mitigation of coarse wrinkling, mottled hyperpigmentation, tactile skin roughness, and laxity," meaning the approved claim is narrowly for fine wrinkling.[^dailymed] A separate trial in darkly pigmented subjects (N=107) found the label "demonstrated minimal or mild improvement in fine facial wrinkling in 43% of patients using Vehicle + CSP compared to 29% of subjects using RENOVA (tretinoin cream) 0.02% + CSP," an outcome running the opposite direction from the lightly pigmented result.[^dailymed]
 
-> Bottom line: against an inert vehicle cream, Renova's own approval trials found a modest, mostly-minimal improvement in fine facial wrinkles (60% of users improved at least minimally versus 39% on vehicle), no adequately demonstrated benefit for coarse wrinkles, blotchy pigmentation, roughness, or sagging, and in one darkly pigmented cohort, fewer subjects improved on Renova than on vehicle.
+> Bottom line: against an inert vehicle cream, Renova's own approval trials found a modest, mostly-minimal improvement in fine facial wrinkles (60% of users improved at least minimally versus 39% on vehicle), no adequately demonstrated benefit for coarse wrinkles, blotchy pigmentation, roughness, or sagging, and in one darkly pigmented cohort, fewer subjects improved on Renova than on vehicle.[^dailymed]
+
+**The label concedes the vehicle point itself.** Immediately after stating the indication it says that "In double-blind, vehicle-controlled clinical studies, many patients in the vehicle group achieved desired palliative effects on fine wrinkling".[^dailymed] A prescribing information that volunteers how well the inert cream performed is unusual, and it is the same observation the 60-against-39 split makes numerically.
+
+**How long it takes, and what happens when you stop.** The label sets the timeline plainly: "Up to 6 months of therapy may be required before the effects are seen", with mitigation of fine wrinkling occurring "gradually over the course of therapy".[^dailymed] It then adds that "With discontinuation of RENOVA (tretinoin cream) 0.02% therapy, some patients may lose the mitigating effects". So the effect is slow to arrive and not stated to persist, which is the shape [[how-long-before-a-product-works]] describes for this category. Renova holds NDA021108, and the label read here is effective 2026-02-24.[^openfda]
 
 ## What's In It
 
@@ -80,3 +84,4 @@ Renova is dispensed only by prescription; the FDA label lists it "Rx only," with
 ## Sources
 
 [^dailymed]: RENOVA (tretinoin) Cream, 0.02% — FDA prescribing information (DailyMed), Bausch Health US, LLC (distributor) / Bausch Health Companies Inc. (manufacturer, Rx-only status, indication, the five-trial 656-subject clinical study data, the 107-subject darkly-pigmented-skin trial, inactive ingredients, directions for use, warnings, pregnancy statement, and how-supplied data quoted and summarized from this label). https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f0a0e8d-1051-48a4-80c5-1bd260dd9c36 (accessed 2026-08-07)
+[^openfda]: openFDA drug/label API, queried by brand_name "RENOVA" on 2026-12-04. The record gives application_number "NDA021108", brand_name "Renova", substance_name "TRETINOIN" and effective_time "20260224". The application number is verified here rather than copied from the queue row that named it. https://api.fda.gov/drug/label.json (accessed 2026-12-04)

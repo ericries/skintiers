@@ -6129,7 +6129,7 @@
 - name: Renova (tretinoin 0.02% cream, the photoaging label)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: how-long-before-a-product-works
   source: 'A DISTINCT PRODUCT FROM [[tretinoin-0-025-cream]], and the distinction
     is the reason to build it: Renova is NDA021108 at 0.02 percent, labelled for PHOTOAGING
@@ -6144,7 +6144,38 @@
     IN THAT TABLE: a 10-point swing in no-change rate between drug and vehicle, which
     is real and much smaller than the category''s marketing implies. The label is
     also unusually blunt in capitals about what the product does not do, already quoted
-    on [[tretinoin-0-025-cream]]; link rather than repeat.'
+    on [[tretinoin-0-025-cream]]; link rather than repeat. STALE PREMISE 2026-12-04:
+    the row asks to build Renova and the page has existed since 2026-08-08, published,
+    879 words, already carrying the full results distribution the row quotes. So the
+    build was not needed. But three real gaps were there and are now closed, which
+    is why this is resolved as done rather than merely stale.
+
+    VERIFIED, NOT COPIED: the row names NDA021108 and that number was checked against
+    openFDA rather than trusted, exactly as the LightStim row''s caution requires.
+    openFDA returns application_number NDA021108, brand_name Renova, substance TRETINOIN,
+    effective_time 20260224, matching the row. The page carried no application number
+    at all before this.
+
+    ADDED, all four quotes verified verbatim against the openFDA label record: (1)
+    the label''s own concession that "In double-blind, vehicle-controlled clinical
+    studies, many patients in the vehicle group achieved desired palliative effects
+    on fine wrinkling", which is unusual for a prescribing information and is the
+    same point the 60-against-39 split makes numerically; (2) the timeline, "Up to
+    6 months of therapy may be required before the effects are seen", with mitigation
+    occurring "gradually over the course of therapy"; (3) the loss on stopping, "With
+    discontinuation ... some patients may lose the mitigating effects", so the effect
+    is slow to arrive and not stated to persist. That is the shape how-long-before-a-product-works
+    describes, and it is now linked from here, closing the loop back to this row''s
+    discovered_from.
+
+    TWO PRE-EXISTING VERIFY WARNINGS LEFT ALONE DELIBERATELY, and confirmed pre-existing
+    by running verify against the stashed version: "no quarantined marketing-claims
+    section" needs brand marketing copy this tick did not fetch, and the uncited-statistic
+    warning on the paragraph about the 0.025% and 0.1% strengths cannot honestly be
+    cited to the Renova DailyMed label, because that label is not the source for other
+    strengths'' trials; the paragraph links to tretinoin, which owns them. A third
+    warning WAS fixed: the Bottom line blockquote restated figures cited earlier in
+    the same section and simply lacked the marker. Filed separately rather than bodged.'
 - name: Tria FRX / SmoothBeauty at-home 1440nm fractional laser
   type: product
   priority: 4
@@ -7398,3 +7429,36 @@
     so no figure or INCI name should be taken from the transcript. Ella is product_recs
     ok and credibility-vetted, and this clip carries no sponsorship or affiliate marker
     in either the transcript or the full caption'
+- name: Two verify warnings on renova-tretinoin-0-02-cream that a footnote cannot
+    fix
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: renova-tretinoin-0-02-cream
+  source: 'FOUND 2026-12-04 while closing the Renova row. data/products/renova-tretinoin-0-02-cream.md
+    emits two verify WARNings that pre-date this tick (confirmed by running verify
+    against the stashed version) and neither can be fixed by adding a footnote marker,
+    which is why they are filed rather than bodged.
+
+    (1) "no quarantined marketing-claims section". The product-page standard expects
+    a Manufacturer Claims section holding the brand''s own assertions, quarantined
+    and discounted. This page has none. Writing one needs the brand''s marketing copy,
+    which this tick did not fetch. NOTE A WRINKLE specific to Renova: its most quotable
+    label text is the all-caps "RENOVA (tretinoin cream) 0.02% DOES NOT ELIMINATE
+    WRINKLES, REPAIR SUN-DAMAGED SKIN, REVERSE PHOTOAGING, or RESTORE MORE YOUTHFUL
+    or YOUNGER SKIN", which is the label being candid, NOT a marketing claim, so it
+    does not belong in a quarantined section. It is already quoted on tretinoin-0-025-cream;
+    link rather than repeat.
+
+    (2) "uncited statistic in paragraph" on the sentence about tretinoin at the higher
+    0.025% and 0.1% strengths in independently replicated trials. The page''s only
+    source is the Renova DailyMed label, which is NOT evidence about other strengths,
+    so citing it there would be a false attribution. The paragraph already links to
+    tretinoin, which owns those trials. The honest fixes are either to carry tretinoin''s
+    own citation here or to rephrase so the claim is plainly attributed to that page;
+    decide which, do not point the existing footnote at it.
+
+    WORTH CHECKING WHILE THERE whether this shape is common: a page whose See Also
+    or link-out sentence states a figure owned by another page and trips the uncited-statistic
+    rule. If several pages do it, the rule and the link-out convention are in tension
+    and that is worth resolving once rather than per page.'
