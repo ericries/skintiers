@@ -5778,7 +5778,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-09-18'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 'explicit #tidepartner brand partnership'
 - id: 2YxSdb1IIVI
   title: 'Viral Skincare: Keep It or Cut It?'
   creator: Dr. Daniel Sugai
@@ -5942,7 +5943,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-21'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: lip liner swatching, makeup not skincare
 - id: '7687760971556850964'
   title: Replying to @Hannah Collingwood English  I couldn’t find the comment ...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -6064,7 +6066,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-19'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 'caption tail: @anua_global brand tag plus purchase directive and link in bio'
 - id: '7686902508786060558'
   title: Every single product was sold out when I visited Olive Young…but is H...
   creator: Kristin Leite (kristingl)
@@ -6161,7 +6164,8 @@
   conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
   posted: '2026-09-18'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Comment PRODUCTS engagement funnel to a product list
 - id: n6lYR-dvddM
   title: How To Prep 40+ Skin for Makeup So It Stops Settling Into Fine Lines | Dr. Idriss
   creator: Dr. Shereene Idriss
@@ -6215,7 +6219,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-20'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: five brand @-tags in caption
 - id: '7687601012835929358'
   title: The products only got more exciting as we went!! ✨ @BORGHESE @MIXIK S...
   creator: Ella (@your.estie.ella)
@@ -6561,7 +6566,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-21'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: moving-house vlog, no skincare topic
 - id: '7687967336615120142'
   title: 'Well that was….interesting 🤨 #oilcleanser #doublecleansing #cloggedpo...'
   creator: Ella (@your.estie.ella)
