@@ -1,4 +1,7 @@
 ---
+aliases:
+- Octyl triazone
+- Uvinul T 150
 analyzed: '2026-07-28'
 assurance: opus
 name: Ethylhexyl triazone

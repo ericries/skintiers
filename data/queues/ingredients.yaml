@@ -4740,105 +4740,138 @@
   priority: 2
   status: pending
   discovered_from: pdrn
-  source: 'FOUND 2026-11-27. A page with no aliases is invisible to its own queue
-    rows: the PDRN row survived reconcile for months because sk find scored ''PDRN
-    (polydeoxyribonucleotide) topical'' at 72 against a page named ''PDRN (polydeoxyribonucleotide)''
-    with aliases: None, under the 80 floor. Adding five aliases lifted it to 80 and
-    reconcile closed it immediately. 190 of 237 ingredient pages are in that state.
-    IMPORTANT, this is NOT the PMID backfill: that one was mechanical because the
-    identifier was already in the slug or the footnote and could be verified against
-    PubMed. Chemical and common-name synonyms cannot be generated safely. An invented
-    synonym is a false factual claim about what a substance is called, and it would
-    then resolve queue rows to the wrong page. Each page''s aliases must come from
-    its own cited sources, the INCI name, or the USAN/INN name, so this is a per-page
-    pass, not a script. Start with the ingredients most often named in video transcripts
-    and queue rows, since those are where the resolution failures actually bite PROGRESS
-    2026-12-02: 5 of 190 done, 185 remain. Measured the ranking the row asked for
-    rather than guessing: counted each alias-less page name across the 941 cached
-    transcripts and all queue rows. Top alias-less pages by transcript mentions: retinol
-    1318, tretinoin 934, peptides 920, retinoids 856, azelaic-acid 586, hyaluronic-acid
-    421, salicylic-acid 415, glycolic-acid 410, niacinamide 399, benzoyl-peroxide
-    398, ceramides 293, hydroquinone 289, glycerin 240, copper-peptides 209. Work
-    down that list; it is where resolution failures actually bite.
-
-    ADDED, each taken verbatim from the page own sourced prose: tretinoin gets All-trans
-    retinoic acid and Retinoic acid (the page states it is all-trans retinoic acid);
-    salicylic-acid gets BHA, Beta-hydroxy acid, Beta hydroxy acid (the page states
-    it is a lipophilic beta-hydroxy acid, or BHA); niacinamide gets Nicotinamide (the
-    cited Tosti meta-analysis calls it that); hyaluronic-acid gets Hyaluronan (its
-    Evidence section describes a trial applying 0.1 percent hyaluronan); azelaic-acid
-    gets C9 dicarboxylic acid (the page states it is a naturally occurring C9 dicarboxylic
-    acid). All seven new aliases resolve at 92, above the 80 floor, and retinoids,
-    retinaldehyde and retinol still resolve to themselves at 100, so nothing was mis-pointed.
-
-    DELIBERATELY SKIPPED, and this is the useful part: RETINOL gets nothing. Vitamin
-    A is the obvious-looking alias and it would be wrong, because the page itself
-    distinguishes retinol from the vitamin A family and retinyl esters have their
-    own page, so Vitamin A would mis-resolve rows meant for retinoids or retinyl-esters.
-    AZELAIC ACID gets no brand names: Finacea and Azelex appear only in DailyMed footnotes
-    and one is already a product page slug, so aliasing them onto the ingredient would
-    collide. Nonanedioic acid, the IUPAC name, is not on the page, so it was not invented.
-    HYALURONIC ACID does not get Sodium hyaluronate: it appears only inside a video
-    card thesis, not in the page sourced prose, and it is the salt form rather than
-    a synonym. It is queued as its own ingredient instead, since 129 product pages
-    declare it. SCOPE IS SITE-WIDE, NOT JUST INGREDIENTS, measured 2026-12-02: products
-    371 of 476 published pages carry no aliases, ingredients 185 of 237, brands 71
-    of 98, people 71 of 80, lists 65 of 90, conditions 41 of 69, goals 23 of 64, studies
-    21 of 172. Studies are the healthiest because their PMID alias was backfilled
-    mechanically.
-
-    A SECOND, DISTINCT COST surfaced today and it is worse than the first. The known
-    cost is a queue row that cannot be closed because sk find scores it under 80 (the
-    PDRN case). The new one is a row that gets RE-RESEARCHED AS A MISSING PAGE: the
-    goal queue carried "Menopause and skin" asserting "No hub exists", while data/goals/anti-aging-perimenopause.md
-    was published with four video cards. sk find "Menopause and skin" returned NOTHING,
-    not even a weak match, because that page had no aliases; bare "menopause" scored
-    only 80. Had a tick taken that row at face value it would have written a duplicate
-    hub and split the topic, which is exactly the failure the GOAL prompt warns about.
-    Five aliases fixed it and the phrase now resolves at 92.
-
-    So the backlog does not merely slow the queue down, it can cause duplicate pages.
-    That argues for doing the highest-traffic pages of EVERY type rather than finishing
-    ingredients first. The same per-page discipline still applies: aliases must come
-    from the page own name or its sourced content, never invented, and controls should
-    be re-checked after each batch (anti-aging still resolves to itself at 100 after
-    today''s additions). PROGRESS 2026-12-04: 10 of 190 done, 180 remain, and this
-    batch found that the gap causes WRONG answers more often than the row assumed.
-    Four of the five pages touched were actively mis-resolving before the fix, not
-    merely unreachable.
-
-    FIXED MIS-RESOLUTIONS, each verified before and after: "ethylhexyl salicylate"
-    returned ETHYLHEXYL-TRIAZONE, a different UV filter, and now returns octisalate;
-    "glycerol" returned POLYGLYCERYL-10-DIISOSTEARATE, a different ingredient that
-    merely shares a stem, and now returns glycerin; "BPO" returned the la-roche-posay-effaclar-bpo
-    PRODUCT rather than the ingredient, and now returns benzoyl-peroxide; "GHK-Cu"
-    and "copper tripeptide-1" returned NOTHING AT ALL, so copper-peptides was unreachable
-    by its own chemical designation. All six new aliases now score 92.
-
-    ADDED, each from the page''s own prose: octisalate gets Ethylhexyl salicylate,
-    Octyl salicylate and 2-ethylhexyl salicylate (its first sentence names all three,
-    and the cited CIR panel corroborates two); glycolic-acid gets Hydroxyacetic acid
-    (the page calls it a two-carbon acid, hydroxyacetic acid); benzoyl-peroxide gets
-    BPO (used 36 times on its own page); glycerin gets Glycerol (used 33 times) plus
-    Glycerine, which is a spelling variant rather than page-sourced and is flagged
-    as such here; copper-peptides gets GHK-Cu and Copper tripeptide-1.
-
-    REFUSED, and this is the recurring trap: AHA and alpha-hydroxy acid were NOT added
-    to glycolic-acid. AHA is the CLASS, and it currently resolves to lactic-acid at
-    80; aliasing a class name onto one member would mis-point every row about the
-    class. Same shape as refusing Vitamin A for retinol on 2026-12-02. HYDROQUINONE
-    got nothing: its page names no synonym, so there was nothing to take.
-
-    CONTROLS RE-CHECKED AFTER THE BATCH: glycerin 100, lactic-acid 90, polyglyceryl-10-diisostearate
-    100, ethylhexyl-triazone 95, palmitoyl-tripeptide-1 95, all still resolving to
-    themselves. One residual ambiguity recorded rather than hidden: bare "tripeptide-1"
-    resolves to copper-peptides at 80, which is a soft match and could legitimately
-    mean palmitoyl-tripeptide-1; not introduced by this batch, but worth knowing.
-
-    NEXT BY TRANSCRIPT MENTIONS: retinol 1318 (REFUSED, see above), peptides 920,
-    retinoids 856, ceramides 293, hydroquinone 289 (nothing to add). peptides, retinoids
-    and ceramides are category names and may legitimately have no synonym; check the
-    page before assuming one exists.'
+  source: "FOUND 2026-11-27. A page with no aliases is invisible to its own queue\
+    \ rows: the PDRN row survived reconcile for months because sk find scored 'PDRN\
+    \ (polydeoxyribonucleotide) topical' at 72 against a page named 'PDRN (polydeoxyribonucleotide)'\
+    \ with aliases: None, under the 80 floor. Adding five aliases lifted it to 80\
+    \ and reconcile closed it immediately. 190 of 237 ingredient pages are in that\
+    \ state. IMPORTANT, this is NOT the PMID backfill: that one was mechanical because\
+    \ the identifier was already in the slug or the footnote and could be verified\
+    \ against PubMed. Chemical and common-name synonyms cannot be generated safely.\
+    \ An invented synonym is a false factual claim about what a substance is called,\
+    \ and it would then resolve queue rows to the wrong page. Each page's aliases\
+    \ must come from its own cited sources, the INCI name, or the USAN/INN name, so\
+    \ this is a per-page pass, not a script. Start with the ingredients most often\
+    \ named in video transcripts and queue rows, since those are where the resolution\
+    \ failures actually bite PROGRESS 2026-12-02: 5 of 190 done, 185 remain. Measured\
+    \ the ranking the row asked for rather than guessing: counted each alias-less\
+    \ page name across the 941 cached transcripts and all queue rows. Top alias-less\
+    \ pages by transcript mentions: retinol 1318, tretinoin 934, peptides 920, retinoids\
+    \ 856, azelaic-acid 586, hyaluronic-acid 421, salicylic-acid 415, glycolic-acid\
+    \ 410, niacinamide 399, benzoyl-peroxide 398, ceramides 293, hydroquinone 289,\
+    \ glycerin 240, copper-peptides 209. Work down that list; it is where resolution\
+    \ failures actually bite.\nADDED, each taken verbatim from the page own sourced\
+    \ prose: tretinoin gets All-trans retinoic acid and Retinoic acid (the page states\
+    \ it is all-trans retinoic acid); salicylic-acid gets BHA, Beta-hydroxy acid,\
+    \ Beta hydroxy acid (the page states it is a lipophilic beta-hydroxy acid, or\
+    \ BHA); niacinamide gets Nicotinamide (the cited Tosti meta-analysis calls it\
+    \ that); hyaluronic-acid gets Hyaluronan (its Evidence section describes a trial\
+    \ applying 0.1 percent hyaluronan); azelaic-acid gets C9 dicarboxylic acid (the\
+    \ page states it is a naturally occurring C9 dicarboxylic acid). All seven new\
+    \ aliases resolve at 92, above the 80 floor, and retinoids, retinaldehyde and\
+    \ retinol still resolve to themselves at 100, so nothing was mis-pointed.\nDELIBERATELY\
+    \ SKIPPED, and this is the useful part: RETINOL gets nothing. Vitamin A is the\
+    \ obvious-looking alias and it would be wrong, because the page itself distinguishes\
+    \ retinol from the vitamin A family and retinyl esters have their own page, so\
+    \ Vitamin A would mis-resolve rows meant for retinoids or retinyl-esters. AZELAIC\
+    \ ACID gets no brand names: Finacea and Azelex appear only in DailyMed footnotes\
+    \ and one is already a product page slug, so aliasing them onto the ingredient\
+    \ would collide. Nonanedioic acid, the IUPAC name, is not on the page, so it was\
+    \ not invented. HYALURONIC ACID does not get Sodium hyaluronate: it appears only\
+    \ inside a video card thesis, not in the page sourced prose, and it is the salt\
+    \ form rather than a synonym. It is queued as its own ingredient instead, since\
+    \ 129 product pages declare it. SCOPE IS SITE-WIDE, NOT JUST INGREDIENTS, measured\
+    \ 2026-12-02: products 371 of 476 published pages carry no aliases, ingredients\
+    \ 185 of 237, brands 71 of 98, people 71 of 80, lists 65 of 90, conditions 41\
+    \ of 69, goals 23 of 64, studies 21 of 172. Studies are the healthiest because\
+    \ their PMID alias was backfilled mechanically.\nA SECOND, DISTINCT COST surfaced\
+    \ today and it is worse than the first. The known cost is a queue row that cannot\
+    \ be closed because sk find scores it under 80 (the PDRN case). The new one is\
+    \ a row that gets RE-RESEARCHED AS A MISSING PAGE: the goal queue carried \"Menopause\
+    \ and skin\" asserting \"No hub exists\", while data/goals/anti-aging-perimenopause.md\
+    \ was published with four video cards. sk find \"Menopause and skin\" returned\
+    \ NOTHING, not even a weak match, because that page had no aliases; bare \"menopause\"\
+    \ scored only 80. Had a tick taken that row at face value it would have written\
+    \ a duplicate hub and split the topic, which is exactly the failure the GOAL prompt\
+    \ warns about. Five aliases fixed it and the phrase now resolves at 92.\nSo the\
+    \ backlog does not merely slow the queue down, it can cause duplicate pages. That\
+    \ argues for doing the highest-traffic pages of EVERY type rather than finishing\
+    \ ingredients first. The same per-page discipline still applies: aliases must\
+    \ come from the page own name or its sourced content, never invented, and controls\
+    \ should be re-checked after each batch (anti-aging still resolves to itself at\
+    \ 100 after today's additions). PROGRESS 2026-12-04: 10 of 190 done, 180 remain,\
+    \ and this batch found that the gap causes WRONG answers more often than the row\
+    \ assumed. Four of the five pages touched were actively mis-resolving before the\
+    \ fix, not merely unreachable.\nFIXED MIS-RESOLUTIONS, each verified before and\
+    \ after: \"ethylhexyl salicylate\" returned ETHYLHEXYL-TRIAZONE, a different UV\
+    \ filter, and now returns octisalate; \"glycerol\" returned POLYGLYCERYL-10-DIISOSTEARATE,\
+    \ a different ingredient that merely shares a stem, and now returns glycerin;\
+    \ \"BPO\" returned the la-roche-posay-effaclar-bpo PRODUCT rather than the ingredient,\
+    \ and now returns benzoyl-peroxide; \"GHK-Cu\" and \"copper tripeptide-1\" returned\
+    \ NOTHING AT ALL, so copper-peptides was unreachable by its own chemical designation.\
+    \ All six new aliases now score 92.\nADDED, each from the page's own prose: octisalate\
+    \ gets Ethylhexyl salicylate, Octyl salicylate and 2-ethylhexyl salicylate (its\
+    \ first sentence names all three, and the cited CIR panel corroborates two); glycolic-acid\
+    \ gets Hydroxyacetic acid (the page calls it a two-carbon acid, hydroxyacetic\
+    \ acid); benzoyl-peroxide gets BPO (used 36 times on its own page); glycerin gets\
+    \ Glycerol (used 33 times) plus Glycerine, which is a spelling variant rather\
+    \ than page-sourced and is flagged as such here; copper-peptides gets GHK-Cu and\
+    \ Copper tripeptide-1.\nREFUSED, and this is the recurring trap: AHA and alpha-hydroxy\
+    \ acid were NOT added to glycolic-acid. AHA is the CLASS, and it currently resolves\
+    \ to lactic-acid at 80; aliasing a class name onto one member would mis-point\
+    \ every row about the class. Same shape as refusing Vitamin A for retinol on 2026-12-02.\
+    \ HYDROQUINONE got nothing: its page names no synonym, so there was nothing to\
+    \ take.\nCONTROLS RE-CHECKED AFTER THE BATCH: glycerin 100, lactic-acid 90, polyglyceryl-10-diisostearate\
+    \ 100, ethylhexyl-triazone 95, palmitoyl-tripeptide-1 95, all still resolving\
+    \ to themselves. One residual ambiguity recorded rather than hidden: bare \"tripeptide-1\"\
+    \ resolves to copper-peptides at 80, which is a soft match and could legitimately\
+    \ mean palmitoyl-tripeptide-1; not introduced by this batch, but worth knowing.\n\
+    NEXT BY TRANSCRIPT MENTIONS: retinol 1318 (REFUSED, see above), peptides 920,\
+    \ retinoids 856, ceramides 293, hydroquinone 289 (nothing to add). peptides, retinoids\
+    \ and ceramides are category names and may legitimately have no synonym; check\
+    \ the page before assuming one exists. \n\nBATCH 2026-12-05: 13 aliases across\
+    \ 9 pages, each taken from the page's own first sentence, every one verified to\
+    \ resolve at 92 afterwards and every control re-checked.\n\nADDED: 4-butylresorcinol\
+    \ gets Rucinol and 4-n-Butylresorcinol (\"also called rucinol or 4-n-butylresorcinol\"\
+    ); argan-oil gets Argania Spinosa Kernel Oil (its INCI, \"(INCI: Argania Spinosa\
+    \ Kernel Oil)\"); centella-asiatica gets Gotu kola (\"also called gotu kola\"\
+    ); coenzyme-q10 gets Ubiquinone (\"INCI name Ubiquinone\") plus CoQ10, the abbreviation\
+    \ its own prose uses throughout; ectoin gets Ectoine (\"INCI name ectoine, also\
+    \ spelled ectoin\"); ethylhexyl-triazone gets Octyl triazone and Uvinul T 150\
+    \ (\"also called octyl triazone, and sold by BASF as Uvinul T 150\"); houttuynia-cordata\
+    \ gets Fish mint and Chameleon plant (\"also called fish mint or chameleon plant\"\
+    ); hydroxypinacolone-retinoate gets HPR (\"also called HPR\"); dapsone-topical\
+    \ gets Dapsone.\n\nBEFORE: four resolved to NOTHING AT ALL (gotu kola, CoQ10,\
+    \ Ectoine, HPR), so those pages were unreachable by the name most people use.\
+    \ Six more returned \"weak match only\", i.e. guesses, which is the mis-resolution\
+    \ risk this row exists to close (4-n-butylresorcinol, Argania Spinosa Kernel Oil,\
+    \ octyl triazone, Uvinul T 150, fish mint, chameleon plant). Rucinol and Dapsone\
+    \ were soft 80s and are now exact.\n\nCONTROLS, all still correct after the batch:\
+    \ Aczone and \"aczone dapsone gel\" still resolve to the aczone-dapsone-7-5-gel\
+    \ PRODUCT, so giving the bare chemical name Dapsone to the ingredient did NOT\
+    \ shadow the product; that is the same ownership split as the earlier BPO fix,\
+    \ where the ingredient should own the chemical name. Also re-checked: coenzyme\
+    \ q10 90, ethylhexyl salicylate 92 to octisalate, octisalate 100, ethylhexyl triazone\
+    \ 95, retinol 100, tretinoin 100, ectoin 100.\n\nTWO REFUSALS WORTH THE SPACE,\
+    \ both found by reading the sentence instead of trusting the pattern match. coco-glucoside:\
+    \ a scan for INCI phrases offered n-dodecyl-beta-D-glucopyranoside, but the page\
+    \ states twice that this is PubChem's representative single congener of what is\
+    \ in practice a C8-C16 mixture. A representative structure is not a synonym, and\
+    \ aliasing it would assert a chemical identity the page explicitly denies. doxycycline-oral-subantimicrobial:\
+    \ the scan offered \"stratum corneum tryptic enzyme\", which is a synonym for\
+    \ kallikrein 5, an enzyme in rosacea pathogenesis discussed on the page, and not\
+    \ for doxycycline at all. That is the worst false-positive shape here: the phrase\
+    \ \"also called\" was real, it just governed a different noun. Also refused genistein,\
+    \ whose only \"INCI name\" phrase is its own page name, so there was nothing to\
+    \ take.\n\nMETHOD FOR THE NEXT BATCH. Scanning published ingredient pages that\
+    \ lack aliases for the phrases \"also known as\", \"also called\", \"INCI name\"\
+    , \"(INCI:\" and \"or simply\" returned 25 candidates; 12 were examined and 9\
+    \ used. So roughly 13 scanned candidates remain, plus the long tail of pages whose\
+    \ synonym is not announced by one of those phrases. Read the governing sentence\
+    \ every time: two of twelve candidates were synonyms of a different noun or an\
+    \ explicitly-disclaimed representative structure.\n\nTIER CHECK: all 9 pages already\
+    \ carried a tier field (good, mid, weak as appropriate), so none needed one added.\n\
+    \nREMAINING: 181 of 237 ingredient pages still carry no aliases."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

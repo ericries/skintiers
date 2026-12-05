@@ -1,4 +1,7 @@
 ---
+aliases:
+- Fish mint
+- Chameleon plant
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Houttuynia Cordata

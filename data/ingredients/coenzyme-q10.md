@@ -1,4 +1,7 @@
 ---
+aliases:
+- Ubiquinone
+- CoQ10
 analyzed: '2026-08-30'
 assurance: opus
 name: Coenzyme Q10 (Ubiquinone)

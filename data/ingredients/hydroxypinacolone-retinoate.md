@@ -1,4 +1,6 @@
 ---
+aliases:
+- HPR
 analyzed: '2026-07-27'
 assurance: opus
 name: Hydroxypinacolone Retinoate

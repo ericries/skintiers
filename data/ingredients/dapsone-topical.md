@@ -1,4 +1,6 @@
 ---
+aliases:
+- Dapsone
 analyzed: '2026-08-30'
 assurance: opus
 name: Dapsone (topical)
