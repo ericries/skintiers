@@ -749,85 +749,112 @@
   priority: 2
   status: blocked
   discovered_from: null
-  source: 'RAISED 2026-11-27 by a real rejection, and it needs your call because the
-    rule as written and the rule''s purpose point different ways. Dr Dustin Portela''s
-    Vaseline and slugging video (ohpyEN1IQhU, 500,283 views, his highest-viewed in
-    the slice, roster conflict None) is 16 minutes of genuine education. Mid-way he
-    holds up Aquaphor and says ''They sent this to me and I love this thing''. That
-    is a brand-supplied product discussed on camera, so the mandatory scan''s ''gifted''
-    criterion fires and I rejected it. But the video''s subject is petrolatum and
-    slugging generally, Aquaphor is one of four alternatives he names, he is CRITICAL
-    of it (flags the lanolin allergy risk and a patient it affected), and his stated
-    favourite is a different product entirely. By the standard the backfill prompt
-    already applies to own-brand conflicts, a creator who plugs something ONCE inside
-    a long educational video is not mainly promoting it, this would pass. I applied
-    the strict reading rather than loosening an integrity gate on my own judgment,
-    and the cost is the single best-performing evergreen video in this creator''s
-    back catalogue. This WILL recur: PR samples are routine for dermatologist channels.
-    Options: (a) keep strict, gifted is gifted; (b) allow an incidental gifted mention
-    when the gifted item is not the video''s subject and the creator''s treatment
-    of it is not promotional, with the mention kept out of the thesis; (c) allow it
-    only when the creator is critical of the gifted item SECOND INSTANCE, A DIFFERENT
-    SHAPE, 2026-12-02. Chemist Confessions episode 163 (7fXYm1amKjI, 2373s, cached
-    transcript) is 40 minutes of arbutin science with one mid-roll HOUSE ad for their
-    own Double Play retinol treatment, ending ''please take 15% off your order with
-    code CC podcast 2026''. The promoted product is not the episode''s subject and
-    the science is not steered toward it. Two cron prompts give opposite answers:
-    the video-pull scan list says any promo code rejects, while the backfill prompt
-    says a creator with an own-brand line who plugs it ONCE inside a long educational
-    video should be carded with the plug kept out of the thesis. I applied the strict
-    reading and did not card it, so arbutin (1 card, tier weak) stayed uncovered.
-    THE DECISION NEEDED IS WIDER THAN GIFTING: does a house ad with a discount code,
-    for a product that is not the video''s subject, disqualify the educational content
-    around it? Whatever is decided, the two prompts should be made to agree, since
-    right now the answer depends on which cron fires. Also worth noting: my first
-    scan regex missed this entirely because it searched ''use my code'' and the transcript
-    said ''with code'', so the scan pattern wants ''code'' plus a percentage or an
-    order, not a fixed phrase. THIRD INSTANCE, 2026-12-02, and this one is the review-versus-education
-    boundary rather than gifting. Dr Dray X7bVX5KzUjU, "Do Retinol Eye Creams Actually
-    Work? Dermatologist Reviews", 992s, cached transcript, ZERO sponsorship hits.
-    Its content is sceptical education: she asks whether a separate eye cream is needed
-    at all, says that in some cases it is "really just an excuse to sell you another
-    product", and gives a genuinely useful caffeine passage, that caffeine is a vasoconstrictor
-    and antioxidant, that some people get a temporary reduction in under-eye puffiness,
-    and "do not overestimate what caffeine does in a topical eye product". I did not
-    card it, because her roster entry says her REVIEWS are picks monetised through
-    a storefront and must be skipped, and this one evaluates named products. COST:
-    the caffeine ingredient page has ZERO video cards and this is the only cached
-    transcript that covers caffeine substantively. So the strict reading is now blocking
-    content that is sceptical about products rather than promotional, which is the
-    opposite of what the rule is for. THE DISTINCTION THAT MIGHT RESOLVE IT: a video
-    that ranks or recommends products is a pick list; a video that asks whether a
-    product category is worth buying at all, and concludes often not, is education
-    even when it names formulas. If that distinction is accepted it would also have
-    admitted the Chemist Confessions arbutin episode noted above. Captions garbled
-    the one eye-cream brand name, so any thesis would have to omit it rather than
-    guess. STATUS SET TO BLOCKED 2026-12-04, nothing resolved, nothing decided. Four
-    PERSON rows were pure user decisions and together they occupied the queue head
-    and the whole priority-3 band, so the one actionable row behind them (person pages
-    that link nothing) could not be reached by queue-next. Same convention and reasoning
-    as the acne-rebalance and duplicate-pages rows; see the blocking section in docs/cron-playbook.md.
-
-    PREMISES RE-VERIFIED FIRST, as that convention requires. Card counts recounted
-    across the whole tree today: Dr Dray 66, which matches this row''s premise exactly;
-    Aleksandra Brown 36 site-wide, so the row''s figure of 17 is a subset belonging
-    to two named videos and was NOT independently re-verified here, only the site-wide
-    total. The Kristin Leite mismatch is real: her page slug is kristin-leite-kristingl-beauty-product-developer-skincare-educator
-    while the roster creator_slug is kristin-leite, so the rename premise stands.
-
-    THE GIFTED-PRODUCT POLICY ROW HAS NOW ACCUMULATED THREE DISTINCT INSTANCES, each
-    costing real coverage: the original 500k-view video rejected for "They sent this
-    to me"; the Chemist Confessions arbutin episode rejected for a house ad with a
-    discount code, leaving arbutin on one card at tier weak; and Dr Dray''s retinol
-    eye cream video rejected as a "review", which was the only cached transcript covering
-    caffeine substantively and left that page on zero cards. The row carries the distinction
-    that might resolve all three: a video that RANKS or RECOMMENDS products is a pick
-    list, while one asking whether a category is worth buying at all is education
-    even when it names formulas.
-
-    TO UNBLOCK ANY OF THE FOUR: set status back to pending after ruling, or execute
-    the recorded proposal directly. None needs re-derivation; each row already names
-    the specific cards or pages involved.'
+  source: "RAISED 2026-11-27 by a real rejection, and it needs your call because the\
+    \ rule as written and the rule's purpose point different ways. Dr Dustin Portela's\
+    \ Vaseline and slugging video (ohpyEN1IQhU, 500,283 views, his highest-viewed\
+    \ in the slice, roster conflict None) is 16 minutes of genuine education. Mid-way\
+    \ he holds up Aquaphor and says 'They sent this to me and I love this thing'.\
+    \ That is a brand-supplied product discussed on camera, so the mandatory scan's\
+    \ 'gifted' criterion fires and I rejected it. But the video's subject is petrolatum\
+    \ and slugging generally, Aquaphor is one of four alternatives he names, he is\
+    \ CRITICAL of it (flags the lanolin allergy risk and a patient it affected), and\
+    \ his stated favourite is a different product entirely. By the standard the backfill\
+    \ prompt already applies to own-brand conflicts, a creator who plugs something\
+    \ ONCE inside a long educational video is not mainly promoting it, this would\
+    \ pass. I applied the strict reading rather than loosening an integrity gate on\
+    \ my own judgment, and the cost is the single best-performing evergreen video\
+    \ in this creator's back catalogue. This WILL recur: PR samples are routine for\
+    \ dermatologist channels. Options: (a) keep strict, gifted is gifted; (b) allow\
+    \ an incidental gifted mention when the gifted item is not the video's subject\
+    \ and the creator's treatment of it is not promotional, with the mention kept\
+    \ out of the thesis; (c) allow it only when the creator is critical of the gifted\
+    \ item SECOND INSTANCE, A DIFFERENT SHAPE, 2026-12-02. Chemist Confessions episode\
+    \ 163 (7fXYm1amKjI, 2373s, cached transcript) is 40 minutes of arbutin science\
+    \ with one mid-roll HOUSE ad for their own Double Play retinol treatment, ending\
+    \ 'please take 15% off your order with code CC podcast 2026'. The promoted product\
+    \ is not the episode's subject and the science is not steered toward it. Two cron\
+    \ prompts give opposite answers: the video-pull scan list says any promo code\
+    \ rejects, while the backfill prompt says a creator with an own-brand line who\
+    \ plugs it ONCE inside a long educational video should be carded with the plug\
+    \ kept out of the thesis. I applied the strict reading and did not card it, so\
+    \ arbutin (1 card, tier weak) stayed uncovered. THE DECISION NEEDED IS WIDER THAN\
+    \ GIFTING: does a house ad with a discount code, for a product that is not the\
+    \ video's subject, disqualify the educational content around it? Whatever is decided,\
+    \ the two prompts should be made to agree, since right now the answer depends\
+    \ on which cron fires. Also worth noting: my first scan regex missed this entirely\
+    \ because it searched 'use my code' and the transcript said 'with code', so the\
+    \ scan pattern wants 'code' plus a percentage or an order, not a fixed phrase.\
+    \ THIRD INSTANCE, 2026-12-02, and this one is the review-versus-education boundary\
+    \ rather than gifting. Dr Dray X7bVX5KzUjU, \"Do Retinol Eye Creams Actually Work?\
+    \ Dermatologist Reviews\", 992s, cached transcript, ZERO sponsorship hits. Its\
+    \ content is sceptical education: she asks whether a separate eye cream is needed\
+    \ at all, says that in some cases it is \"really just an excuse to sell you another\
+    \ product\", and gives a genuinely useful caffeine passage, that caffeine is a\
+    \ vasoconstrictor and antioxidant, that some people get a temporary reduction\
+    \ in under-eye puffiness, and \"do not overestimate what caffeine does in a topical\
+    \ eye product\". I did not card it, because her roster entry says her REVIEWS\
+    \ are picks monetised through a storefront and must be skipped, and this one evaluates\
+    \ named products. COST: the caffeine ingredient page has ZERO video cards and\
+    \ this is the only cached transcript that covers caffeine substantively. So the\
+    \ strict reading is now blocking content that is sceptical about products rather\
+    \ than promotional, which is the opposite of what the rule is for. THE DISTINCTION\
+    \ THAT MIGHT RESOLVE IT: a video that ranks or recommends products is a pick list;\
+    \ a video that asks whether a product category is worth buying at all, and concludes\
+    \ often not, is education even when it names formulas. If that distinction is\
+    \ accepted it would also have admitted the Chemist Confessions arbutin episode\
+    \ noted above. Captions garbled the one eye-cream brand name, so any thesis would\
+    \ have to omit it rather than guess. STATUS SET TO BLOCKED 2026-12-04, nothing\
+    \ resolved, nothing decided. Four PERSON rows were pure user decisions and together\
+    \ they occupied the queue head and the whole priority-3 band, so the one actionable\
+    \ row behind them (person pages that link nothing) could not be reached by queue-next.\
+    \ Same convention and reasoning as the acne-rebalance and duplicate-pages rows;\
+    \ see the blocking section in docs/cron-playbook.md.\nPREMISES RE-VERIFIED FIRST,\
+    \ as that convention requires. Card counts recounted across the whole tree today:\
+    \ Dr Dray 66, which matches this row's premise exactly; Aleksandra Brown 36 site-wide,\
+    \ so the row's figure of 17 is a subset belonging to two named videos and was\
+    \ NOT independently re-verified here, only the site-wide total. The Kristin Leite\
+    \ mismatch is real: her page slug is kristin-leite-kristingl-beauty-product-developer-skincare-educator\
+    \ while the roster creator_slug is kristin-leite, so the rename premise stands.\n\
+    THE GIFTED-PRODUCT POLICY ROW HAS NOW ACCUMULATED THREE DISTINCT INSTANCES, each\
+    \ costing real coverage: the original 500k-view video rejected for \"They sent\
+    \ this to me\"; the Chemist Confessions arbutin episode rejected for a house ad\
+    \ with a discount code, leaving arbutin on one card at tier weak; and Dr Dray's\
+    \ retinol eye cream video rejected as a \"review\", which was the only cached\
+    \ transcript covering caffeine substantively and left that page on zero cards.\
+    \ The row carries the distinction that might resolve all three: a video that RANKS\
+    \ or RECOMMENDS products is a pick list, while one asking whether a category is\
+    \ worth buying at all is education even when it names formulas.\nTO UNBLOCK ANY\
+    \ OF THE FOUR: set status back to pending after ruling, or execute the recorded\
+    \ proposal directly. None needs re-derivation; each row already names the specific\
+    \ cards or pages involved. \n\nANOTHER INSTANCE 2026-12-05, and it is a NEW SUB-CASE,\
+    \ which is why it is worth adding rather than just counting. TikTok clip 7685587363455667470,\
+    \ Ella (licensed esthetician, MED, product_recs ok), 71s, caption \"Acne is a\
+    \ cycle that needs to be constantly disrupted\" with hashtags including #muradskincare.\
+    \ Transcript read in full. It is genuinely useful education: use a sulfur mask\
+    \ as a spot treatment one to three times a week during the two weeks before a\
+    \ period, more often if oily and less if dry, applied where you habitually break\
+    \ out, with the stated principle being to disrupt a lesion before it surfaces\
+    \ rather than waiting to see it. Nothing about it reads as an advertisement. There\
+    \ is no #ad, no code, no link in bio, no affiliate storefront and no \"they sent\
+    \ me this\".\n\nWHAT MAKES IT NEW. The instances already recorded each had a concrete\
+    \ marker: an explicit \"they sent this to me\", a house ad plus a discount code,\
+    \ an affiliate storefront, a disclosed paid partnership. This one has only a BRAND\
+    \ HASHTAG on a clip whose whole content is praise for that brand's single product.\
+    \ A brand hashtag is what both organic enthusiasm and a paid placement look like,\
+    \ so it cannot be told apart from the outside. Rejected under \"when in doubt,\
+    \ LEAVE IT OUT\", but note what that costs: the regimen advice is specific, actionable\
+    \ and not obviously wrong, and rejecting it means the site carries nothing on\
+    \ sulfur as a pre-menstrual spot treatment from this creator.\n\nTHE QUESTION\
+    \ THIS SHARPENS FOR THE USER. The proposed distinction was ranking/recommending\
+    \ equals paid, versus asking whether a category is worth buying equals education.\
+    \ This clip is neither cleanly: it is a METHOD explained through one branded product.\
+    \ If the rule keys on the presence of a brand hashtag, a large amount of legitimate\
+    \ single-product technique content is excluded. If it keys on an explicit disclosure\
+    \ or monetization marker, this clip is includable and the site accepts brand-hashtagged\
+    \ praise it cannot verify. A third option is to card the METHOD while refusing\
+    \ to name the product, which keeps the technique and drops the endorsement, though\
+    \ it makes the card's subject a generic sulfur mask rather than what she actually\
+    \ used."
 - name: 'Person pages that link nothing: 10 more creators with cards but no wikilinks'
   type: person
   priority: 3

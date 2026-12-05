@@ -4540,8 +4540,9 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-15'
   feed_rank: 1
-  status: pending
+  status: skipped
   duration: 71
+  skip_reason: 'entire substance is praise for one named brand product (Murad sulfur mask) and the caption carries that brand''s own hashtag #muradskincare with no disclosure either way; indistinguishable from a placement, and it sits in the parked gifted/review policy'
 - id: '7685446784394579213'
   title: As someone who strongly dislikes online shopping, to be able to find ...
   creator: Ella (@your.estie.ella)
@@ -4731,7 +4732,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-16'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: makeup tool comparison (mecca max angled diffuser); no skincare page to attach to
 - id: '7685884668557757717'
   title: 'mecca haul!  product list: 🎀 bumble and bumble bond building flash ri...'
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -5311,7 +5313,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-17'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: '17s, under the 25s floor (scanned duration was None so it slipped the filter); caption also carries #garnier plus @Chemist Warehouse Official, the brand-tag-plus-retailer promo shape'
 - id: '7686645016764124429'
   title: Less “answers”. More long term, real life RESULTS.  You do not need t...
   creator: Dr. Ife Rodney (@driferodney)
@@ -5465,7 +5468,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-17'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: promotes the creator's own paid Retinoid Guide with a link emoji; own-product promo, not education
 - id: '7686469701773315341'
   title: These need more love….but don’t sell them out so I can still get them...
   creator: Ella (@your.estie.ella)
