@@ -1463,4 +1463,66 @@
     and link only where a reader following the hub would actually want to go there.
 
     Work a few hubs per tick. Add nothing gratuitous: the win is a reader reaching
-    the page that owns the topic, not maximising wikilink count.'
+    the page that owns the topic, not maximising wikilink count. FIRST HUB DONE 2026-12-04,
+    and the headline count needs heavy discounting. rosacea-papulopustular was the
+    worst case at 8 flagged matches. Reading each one in its sentence, as this row
+    requires, only THREE were real links: benzoyl-peroxide ("Skip exfoliants, benzoyl
+    peroxide, high-strength acids, which commonly aggravate rosacea"), isotretinoin
+    ("oral isotretinoin, which carries its own risks and monitoring") and zinc-oxide
+    ("it is a hybrid, zinc oxide plus a chemical filter"). Those three are now linked.
+    FIVE of eight were false positives, which is a 62 percent rate on the worst page,
+    so the 33-hub figure in this row''s title is a ceiling and the real number of
+    hubs needing work is much lower.
+
+    THE FIVE FALSE-POSITIVE CLASSES, three of which this row did not anticipate:
+
+    1. CITATION. "Galderma" appears only inside a footnote reading "FDA prescribing
+    information (DailyMed), Galderma Laboratories". A brand named as the source of
+    a citation is not a link the prose wants. (This row anticipated something like
+    it.)
+
+    2. NAME INSIDE ANOTHER PAGE''S WIKILINK SLUG. "Glycerin" matched only inside [[prequel-gleanser-glycerin-cleanser|Prequel
+    Gleanser]]. The page already links out at that point, to a different page. NEW.
+
+    3. NAME INSIDE A VERBATIM QUOTE. "Melasma" appears only within a quoted systematic-review
+    finding, "more effective than vehicle for rosacea, acne and melasma". Inserting
+    a wikilink there would edit a quotation. NEW, and it means a naive fixer would
+    corrupt sourced text.
+
+    4. SAME WORD, DIFFERENT REFERENT, and this is the dangerous one. "Peptides" matched
+    "rosacea-type cathelicidin peptides", which are antimicrobial peptides in the
+    skin''s immune response, NOT the cosmetic signal peptides the ingredients/peptides
+    page is about. Linking it would send a reader to a page about anti-aging serums
+    from a sentence about inflammation in mice. NEW.
+
+    5. SUBSTRING COLLISION. "Tretinoin" matched only as a substring of "isotretinoin".
+    NEW, and the same generator as the alias mis-resolutions found today in ingredients.
+
+    METHOD CORRECTION for the remaining hubs: before linking, check that the match
+    is not inside a footnote, inside an existing wikilink, inside a quoted span, or
+    a substring of a longer word, and that the matched word means the same thing the
+    target page is about. A script can exclude the first four mechanically; only the
+    fifth needs a human read, and it is the one that would do real harm. COUNT CORRECTED
+    2026-12-04. With the four mechanical exclusions applied (footnote definitions,
+    existing wikilinks, quoted spans, and word-boundary matching instead of substring),
+    the figure is 18 hubs with three or more gaps, NOT 33. Across all condition and
+    goal hubs it is 57 with at least one gap and 118 gaps in total. The title''s 33
+    is a ceiling built on a substring match and should be read as such.
+
+    Worst remaining after exclusions: tween-and-teen-skincare 5, seborrhoeic-keratosis
+    5, fungal-acne 5, post-inflammatory-erythema 4, pityriasis-versicolor 4, oily-skin
+    4.
+
+    A MEASUREMENT MISTAKE MADE AND CAUGHT WHILE DOING THIS, worth recording because
+    the obvious implementation is wrong: my first corrected pass reported the count
+    going UP to 52. That was because stripping wikilinks before searching also removes
+    the evidence that a link already exists, so a page linking [[retinoids]] once
+    and also mentioning retinoids in plain prose was counted as a gap. The right shape
+    is to strip footnotes, wikilinks and quotes from the MATCH SURFACE only, while
+    testing "[[slug" against the FULL untouched body to decide whether the page already
+    links it. Anyone rerunning this should use that shape or they will inflate the
+    number by a third.
+
+    Note the remaining 118 still contain class-5 false positives (same word, different
+    referent), which no exclusion can catch, so each one needs reading in its sentence
+    before linking.'

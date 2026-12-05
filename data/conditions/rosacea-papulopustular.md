@@ -59,7 +59,7 @@ tier_list_reviewed:
 - brimonidine
 - mirvaso-brimonidine-gel
 type: condition
-updated: '2026-10-05'
+updated: '2026-12-04'
 videos:
 - title: Rosacea and the Link with Demodex Mites
   creator: Dr. Scott Walter
@@ -136,7 +136,7 @@ Papulopustular rosacea is recognized by inflammatory bumps on a red background. 
 
 **How it differs from Type 1 rosacea.** The erythematotelangiectatic form (Type 1) is dominated by flushing, persistent redness, and visible small vessels, with few or no inflammatory lesions; papulopustular rosacea adds the papules and pustules on top. The distinction guides treatment, because the drugs that clear inflammatory lesions do little for background redness, and the drugs that reduce redness do little for the lesions. The redness-and-flushing subtype, and what topical skincare and light devices can do for it, is covered on [[rosacea-erythematotelangiectatic]].
 
-**Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. Rosacea is a *medical* condition, and papulopustular rosacea that is moderate, severe, or not responding to topicals is generally evaluated by a board-certified dermatologist. Several of the most effective options named here are prescription-only: topical ivermectin, azelaic acid, and metronidazole, oral doxycycline, and (for severe or refractory disease) oral isotretinoin, which carries its own risks and monitoring. Rosacea can also involve the eyes (ocular rosacea) and, in some people, progress to thickening of the skin (phymatous change); both are reasons to see a clinician. Nothing here should be used to delay appropriate medical care.
+**Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. Rosacea is a *medical* condition, and papulopustular rosacea that is moderate, severe, or not responding to topicals is generally evaluated by a board-certified dermatologist. Several of the most effective options named here are prescription-only: topical ivermectin, azelaic acid, and metronidazole, oral doxycycline, and (for severe or refractory disease) oral [[isotretinoin]], which carries its own risks and monitoring. Rosacea can also involve the eyes (ocular rosacea) and, in some people, progress to thickening of the skin (phymatous change); both are reasons to see a clinician. Nothing here should be used to delay appropriate medical care.
 
 > The inflammatory lesions of papulopustular rosacea are among the more treatable parts of rosacea. A Cochrane systematic review of 106 randomized trials rated topical ivermectin and azelaic acid effective on high-quality evidence, topical metronidazole on moderate-quality evidence, and low-dose oral doxycycline on high-quality evidence.[^cochrane] A separate lever is worth naming up front: the vasoconstrictor drugs sold for rosacea redness (brimonidine, oxymetazoline) act on the erythema, not on the bumps and pustules.[^cochrane][^oracea]
 
@@ -179,11 +179,11 @@ Rosacea skin is reactive, so the routine is deliberately short: a gentle cleanse
 
 **Moisturize to support the barrier.** Rosacea skin has an impaired [[skin-barrier-repair|skin barrier]], so a bland, fragrance-free moisturizer reduces stinging and helps the actives be tolerated: [[la-roche-posay-rosaliac-ar-intense-serum|La Roche-Posay Rosaliac AR]] or a plain ceramide or glycerin moisturizer layered underneath.
 
-**Protect from the sun every morning.** Ultraviolet exposure is one of the most common rosacea triggers, so daily broad-spectrum sunscreen is foundational; it manages a trigger rather than treating the lesions. A 100% mineral filter is a reasonable default for reactive skin: [[cetaphil-redness-relieving-daily-facial-moisturizer-spf-40|Cetaphil Redness Relieving SPF 40]] is a tinted mineral option whose green tint also mutes redness. [[eltamd-uv-clear-spf-46|EltaMD UV Clear SPF 46]] is a widely recommended sensitive-skin choice, though it is a hybrid (zinc oxide plus a chemical filter) rather than fully mineral.
+**Protect from the sun every morning.** Ultraviolet exposure is one of the most common rosacea triggers, so daily broad-spectrum sunscreen is foundational; it manages a trigger rather than treating the lesions. A 100% mineral filter is a reasonable default for reactive skin: [[cetaphil-redness-relieving-daily-facial-moisturizer-spf-40|Cetaphil Redness Relieving SPF 40]] is a tinted mineral option whose green tint also mutes redness. [[eltamd-uv-clear-spf-46|EltaMD UV Clear SPF 46]] is a widely recommended sensitive-skin choice, though it is a hybrid ([[zinc-oxide|zinc oxide]] plus a chemical filter) rather than fully mineral.
 
 **For the redness itself (an adjunct, not for the bumps).** If persistent facial redness is the bigger complaint, the vasoconstrictor brimonidine as [[mirvaso-brimonidine-gel|Mirvaso]] temporarily reduces it but does nothing for papules and pustules; the redness subtype and its options are on [[rosacea-erythematotelangiectatic]].
 
-**What to leave out.** Skip physical and chemical exfoliants, benzoyl peroxide, high-strength unbuffered acids, alcohol-heavy toners, and added fragrance, which commonly aggravate rosacea; introduce any retinoid slowly and only with guidance. None of this replaces a dermatologist for the prescription actives that work best.
+**What to leave out.** Skip physical and chemical exfoliants, [[benzoyl-peroxide|benzoyl peroxide]], high-strength unbuffered acids, alcohol-heavy toners, and added fragrance, which commonly aggravate rosacea; introduce any retinoid slowly and only with guidance. None of this replaces a dermatologist for the prescription actives that work best.
 
 ## What's Overhyped
 
