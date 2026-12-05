@@ -605,3 +605,34 @@ three other gap topics (skin tags, molluscum contagiosum, sebaceous hyperplasia)
 returned nothing of his at all. A gap page only gets filled if the creator
 actually covers it, so expect most fallback searches to come back empty and do not
 read that as the search being broken.
+
+## The tool enforces "one fetch per tick" itself, via a 30-minute cooldown file
+
+Worth knowing because it changes what a repeated 429 means and what a second
+attempt costs.
+
+`yt_transcript.py` writes `research-cache/yt-429-cooldown` on the first HTTP 429
+and then SHORT-CIRCUITS subsequent YouTube fetches for the cooldown window,
+reporting `YOUTUBE RATE-LIMIT COOLDOWN ACTIVE: <n>s remaining` and skipping the
+probe rather than sending it. Observed 2026-12-05 with 1,787 seconds left, so the
+window is roughly 30 minutes. TikTok is explicitly unaffected.
+
+Two consequences.
+
+**A second fetch inside one tick is free but useless.** It never reaches the
+platform, so it neither wastes budget nor tells you anything. The "never retry
+twice within a tick" rule is therefore enforced by the tool, not merely by
+discipline, and the cost of forgetting it is a wasted turn rather than a deepened
+throttle.
+
+**Repeated 429s across ticks are separate windows, not one long refusal.**
+Portela's `YUBf8HsvfzI` has now returned 429 on six occasions. Because the
+cooldown would have skipped any attempt inside a window, each of those six was a
+genuine request that the platform refused, spread across six windows.
+
+**One question this leaves open, and the cooldown blocks the cheap test.** It is
+still unknown whether the refusals are endpoint-wide or specific to that video.
+The test is to fetch a DIFFERENT video immediately, but the cooldown skips it, so
+the test only runs as the first fetch of a window. Next time the lane opens, spend
+the first fetch on a different candidate and compare. Do not keep spending every
+window on the same video, which is what the last six ticks effectively did.

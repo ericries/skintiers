@@ -18707,7 +18707,8 @@
   posted: ''
   duration: null
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: drugstore routine picks; neera-nathan is product_recs restricted, and it is a Stitch
 - id: hhVGV-I4JMc
   title: 'rating viral skincare trends! #skincare'
   creator: Dr. Neera Nathan
