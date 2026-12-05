@@ -2173,7 +2173,7 @@
     (PMID 42087426)
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: vascular-occlusion-from-facial-filler
   source: https://pubmed.ncbi.nlm.nih.gov/42087426/
 - name: Soares 2023 - patterns of filler-induced facial skin ischemia, 243 cases,

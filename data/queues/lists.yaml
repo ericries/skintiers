@@ -1263,14 +1263,28 @@
   priority: 6
   status: pending
   discovered_from: pourani-2025-facial-artery-doppler-mapping-pmid-40874402
-  source: Candidate only, and the honest answer may be that the site should not build
-    it yet. [[pourani-2025-facial-artery-doppler-mapping-pmid-40874402]] is currently
-    the only injectable-safety evidence indexed here, and a list needs several graded
-    items to be worth the name; one study is a page, not a ranking. CHECK FIRST whether
-    the site has enough injectable coverage to rank anything (cannula versus needle,
-    aspiration, ultrasound mapping, hyaluronidase availability), and close this if
-    it does not. Flagged so the gap is recorded rather than rediscovered, and because
-    a thin safety list would be worse than none.
+  source: "Candidate only, and the honest answer may be that the site should not build\
+    \ it yet. [[pourani-2025-facial-artery-doppler-mapping-pmid-40874402]] is currently\
+    \ the only injectable-safety evidence indexed here, and a list needs several graded\
+    \ items to be worth the name; one study is a page, not a ranking. CHECK FIRST\
+    \ whether the site has enough injectable coverage to rank anything (cannula versus\
+    \ needle, aspiration, ultrasound mapping, hyaluronidase availability), and close\
+    \ this if it does not. Flagged so the gap is recorded rather than rediscovered,\
+    \ and because a thin safety list would be worse than none. \n\nUPDATE 2026-12-05:\
+    \ a SECOND injectable-safety study is now indexed, so this row's premise that\
+    \ Pourani 2025 is the only one no longer holds. [[lowe-2026-ha-filler-vascular-occlusion-review-pmid-42087426]]\
+    \ speaks directly to two of the four axes this row names. On ASPIRATION it is\
+    \ negative and quotable: \"Aspiration is controversial and cannot reliably exclude\
+    \ intravascular needle placement.\" On HYALURONIDASE AVAILABILITY it supports\
+    \ \"liberal usage\" but reports no dose, no threshold and no effect estimate.\
+    \ It also favours cannula usage and microboluses, which touches the cannula-versus-needle\
+    \ axis.\n\nSTILL NOT ENOUGH TO RANK, and the row should stay pending rather than\
+    \ being built. Two studies is not several graded items, and the new one is a single-author\
+    \ narrative review with no pooled data whose author is a paid consultant and speaker\
+    \ for a filler manufacturer, so it cannot carry a ranking on its own. What it\
+    \ does change: a future list would have a real negative finding to grade (aspiration),\
+    \ which is more useful than three tidy recommendations. Revisit when a third independent\
+    \ injectable-safety source lands, ideally one with numbers."
 - name: What OTC Monograph M020 actually concluded about each sunscreen filter
   type: list
   priority: 3

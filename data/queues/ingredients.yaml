@@ -4061,15 +4061,26 @@
   priority: 4
   status: pending
   discovered_from: vascular-occlusion-from-facial-filler
-  source: 'https://pubmed.ncbi.nlm.nih.gov/38231537/ The reviewed treatment for hyaluronic
-    acid filler vascular occlusion, now cited on vascular-occlusion-from-facial-filler,
-    and absent from the site. SCOPE CARE NEEDED: it is an injected prescription enzyme,
-    not a topical, so it sits closer to the procedures vertical than to the catalog,
-    and the page should be written as reference for the filler-safety hub rather than
-    as a skincare ingredient with a tier for visible benefit. A ready source exists
-    that this tick did not use, PMID 38231537, Hyaluronidase for Dermal Filler Complications,
-    a review of applications and DOSAGE recommendations, so dosing is available but
-    is clinician-facing and should not be presented as instruction.'
+  source: "https://pubmed.ncbi.nlm.nih.gov/38231537/ The reviewed treatment for hyaluronic\
+    \ acid filler vascular occlusion, now cited on vascular-occlusion-from-facial-filler,\
+    \ and absent from the site. SCOPE CARE NEEDED: it is an injected prescription\
+    \ enzyme, not a topical, so it sits closer to the procedures vertical than to\
+    \ the catalog, and the page should be written as reference for the filler-safety\
+    \ hub rather than as a skincare ingredient with a tier for visible benefit. A\
+    \ ready source exists that this tick did not use, PMID 38231537, Hyaluronidase\
+    \ for Dermal Filler Complications, a review of applications and DOSAGE recommendations,\
+    \ so dosing is available but is clinician-facing and should not be presented as\
+    \ instruction. \n\nUPDATE 2026-12-05: a second source is now on the site, [[lowe-2026-ha-filler-vascular-occlusion-review-pmid-42087426]],\
+    \ which supports \"liberal usage of hyaluronidase, heat, and massage\" for acute\
+    \ occlusion and adds antiplatelet agents. IMPORTANT FOR WHOEVER WRITES THIS PAGE:\
+    \ that review reports NO dose, NO time-to-treatment threshold and NO effect estimate\
+    \ of any kind, verified by reading its full PubMed record. So the dosing still\
+    \ has to come from PMID 38231537 as this row already says, and the two must not\
+    \ be blended into one citation. Note also that the Lowe author declares he is\
+    \ a consultant and speaker for Merz Aesthetics, a filler manufacturer, so his\
+    \ reassurance about manageability is not independent of the industry that sells\
+    \ the product being managed. The scope caution in this row stands: injected prescription\
+    \ enzyme, clinician-facing, no visible-benefit tier."
 - name: Geraniol
   type: ingredient
   priority: 3
