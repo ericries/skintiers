@@ -38,6 +38,18 @@ tier_list:
   title: Pityriasis versicolor treatments by evidence
 type: condition
 updated: '2026-08-30'
+videos:
+- title: 'Dermatologist Explains: How to Manage an Itchy and Flaky Scalp'
+  creator: Dr. Daniel Sugai
+  creator_slug: daniel-sugai
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=O2V33OukTWQ
+  posted: '2025-06-28'
+  related: [psoriasis, salicylic-acid, selenium-sulfide]
+  thesis: An itchy, flaky scalp is the subject, and board-certified dermatologist Dr. Daniel Sugai frames dandruff and seborrheic dermatitis as points on a single spectrum that runs on through sebopsoriasis to psoriasis, which is how he says it was taught in his training. He explains that the Malassezia yeast behind it is a normal resident of the scalp that cannot be eradicated, that it takes advantage when immunity is lowered by immunosuppressive drugs or chemotherapy, and that the same yeast on the body produces tinea versicolor, the pale or dark scaly patches that turn up on the upper arms and torso in humid weather. On treatment he favours selenium sulfide, used as a body wash once daily for two to four weeks and sometimes six before pigment normalises, and salicylic acid in a shampoo to lift the scale gently, because scratching or scraping the scalp risks the Koebner phenomenon and makes psoriasis worse.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Pityriasis versicolor (also called tinea versicolor, though "tinea" strictly refers to dermatophyte infections) is "a common yeast infection of the skin, in which flaky discoloured patches appear on the chest and back."[^dermnet] It is caused by an overgrowth of Malassezia yeast, the same genus behind [[fungal-acne]] and [[seborrheic-dermatitis]], and topical antifungals are first-line treatment for all three.[^dermnet]

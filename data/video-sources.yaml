@@ -225,7 +225,7 @@
   last_pulled: '2026-08-30'
 - name: Dr. Daniel Sugai
   creator_slug: daniel-sugai
-  backfill_cursor: 60
+  backfill_cursor: 75
   credential: Board-certified dermatologist
   tier: HIGH
   channel: https://www.youtube.com/@danielsugaimd/videos
