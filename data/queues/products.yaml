@@ -4351,9 +4351,18 @@
     + openFDA applicant Tria Beauty'
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: null
-  source: null
+  source: 'DUPLICATE OF "Tria FRX / SmoothBeauty at-home 1440nm fractional laser",
+    which carries the full openFDA resolution recorded 2026-12-05. Both rows ask the
+    same question about the same device and both say to settle the identity before
+    writing. Work the other row; this one is resolved to avoid two ticks doing the
+    same queries. Summary of what that row now holds: Tria has exactly 5 clearances,
+    only K130459 and K141868 are code ONG, no clearance under any applicant carries
+    the names FRX, SmoothBeauty or Age-Defying across all 36 ONG clearances, so those
+    are marketing names. Which of the two the current retail device ships under is
+    still unknown, because openFDA carries no retail name and triabeauty.com returns
+    a 403 interstitial on both its product page and its products.json.'
 - name: 'Tria Sapphire (K160821, product code OLP, Tria Beauty, cleared 2016-06-15,
     510(k) Summary) - Tria''s blue-light acne device and the firm''s most recent clearance,
     with no page while the site covers other OLP acne-light devices (foreo-espada-blue-light-pen,
@@ -6195,7 +6204,42 @@
     and a page [[tria-fanp-age-defying-laser]] already holds K141868, so check which
     K number is actually this device before writing. Route the category evidence to
     [[home-fractional-nonablative-laser]], which currently has zero video cards and
-    no product page under it.'
+    no product page under it. IDENTITY PARTLY RESOLVED 2026-12-05, and the page is
+    still NOT written, which is what this row instructed. What is now settled, from
+    openFDA rather than inference: Tria Beauty holds exactly FIVE clearances, and
+    only two carry product code ONG for fractional non-ablative output, K130459 (TRIA
+    FAN SYSTEM, 2013-10-25) and K141868 (TRIA FANP, 2014-12-30), both filed with a
+    Summary. The other three are K090312 (acne treatment system, GEX), K120737 (hair
+    removal, GEX) and K160821 (Tria Sapphire, OLP).
+
+    CHECKED WIDER THAN THE ROW ASKED, because an applicant-name search alone could
+    miss a successor company: all 36 clearances under product code ONG were listed.
+    No clearance under ANY applicant carries the names FRX, SmoothBeauty or Age-Defying,
+    and every non-Tria entry is a clinic platform by name and applicant (Fraxel, Clear
+    and Brilliant, AVAVA, CO2 systems, several Chinese manufacturers of in-office
+    systems). So FRX, SmoothBeauty and Age-Defying are MARKETING NAMES, and whichever
+    device Tria sells today must ship under K130459 or K141868.
+
+    WHAT IS STILL UNRESOLVED, and it is the half that blocks the page: WHICH of the
+    two. openFDA''s index carries no retail name, so it cannot answer, and triabeauty.com
+    returns a 403 Cloudflare interstitial of 12,562 bytes on both the product page
+    and the Shopify products.json endpoint this row cited as a source, so the brand''s
+    own name-to-clearance mapping is unavailable. Two guessed retailer URLs are not
+    worth trying; a failed guess establishes nothing.
+
+    HOW TO FINISH IT: read the K130459 and K141868 Summary PDFs from accessdata.fda.gov
+    and compare their stated wavelength, spot count and indication against whatever
+    the current retail listing claims, or find a retailer listing that prints the
+    K number. Do NOT assume the newer FANp is the current product just because it
+    is newer; the row for tria-fanp-age-defying-laser deliberately avoids that claim.
+
+    DONE MEANWHILE: the category evidence went to home-fractional-nonablative-laser,
+    as this row directed. That hub already held both K numbers and the ONG caveat,
+    so the update was small and factual: its cited count of ONG clearances was stale
+    at 35 and is now 36, the new entry being K261276 (AVAVA, 2026-11-13), and the
+    hedge "the two OTC fractional clearances this page could find" is now backed by
+    a full-code check, stated as resting on device names and applicants rather than
+    on reading 34 files.'
 - name: LightStim for Wrinkles (K120775, LED Intellectual)
   type: product
   priority: 5
