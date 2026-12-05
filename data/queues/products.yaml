@@ -6188,58 +6188,93 @@
 - name: Tria FRX / SmoothBeauty at-home 1440nm fractional laser
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: home-fractional-nonablative-laser
-  source: 'SURFACED BY A REJECTED SPONSORED VIDEO, which is exactly why the product
-    deserves an independent page. On 2026-11-08 a 543-second board-certified dermatologist
-    video on this device was rejected: its spoken transcript is clean education with
-    no sponsorship marker anywhere, while its DESCRIPTION states ''This video contains
-    a paid partnership with Tria'', carries a DRDAVIN discount code, affiliate links
-    tagged utm_medium=influencer and an #Ad hashtag. A roughly 700 dollar home device
-    whose most visible dermatologist coverage is paid is precisely the shape this
-    site exists to assess. NOTE THE NAMING: the affiliate links redirect to /products/smoothbeauty-laser,
-    so Tria FRX and SmoothBeauty may be the same device under two names; RESOLVE THAT
-    FIRST from openFDA rather than assuming. There are existing queue rows for ''Tria
-    FRX Skin Rejuvenating Fractional Laser (2nd Gen)'' citing K141868 and K130459
-    and a page [[tria-fanp-age-defying-laser]] already holds K141868, so check which
-    K number is actually this device before writing. Route the category evidence to
-    [[home-fractional-nonablative-laser]], which currently has zero video cards and
-    no product page under it. IDENTITY PARTLY RESOLVED 2026-12-05, and the page is
-    still NOT written, which is what this row instructed. What is now settled, from
-    openFDA rather than inference: Tria Beauty holds exactly FIVE clearances, and
-    only two carry product code ONG for fractional non-ablative output, K130459 (TRIA
-    FAN SYSTEM, 2013-10-25) and K141868 (TRIA FANP, 2014-12-30), both filed with a
-    Summary. The other three are K090312 (acne treatment system, GEX), K120737 (hair
-    removal, GEX) and K160821 (Tria Sapphire, OLP).
-
-    CHECKED WIDER THAN THE ROW ASKED, because an applicant-name search alone could
-    miss a successor company: all 36 clearances under product code ONG were listed.
-    No clearance under ANY applicant carries the names FRX, SmoothBeauty or Age-Defying,
-    and every non-Tria entry is a clinic platform by name and applicant (Fraxel, Clear
-    and Brilliant, AVAVA, CO2 systems, several Chinese manufacturers of in-office
-    systems). So FRX, SmoothBeauty and Age-Defying are MARKETING NAMES, and whichever
-    device Tria sells today must ship under K130459 or K141868.
-
-    WHAT IS STILL UNRESOLVED, and it is the half that blocks the page: WHICH of the
-    two. openFDA''s index carries no retail name, so it cannot answer, and triabeauty.com
-    returns a 403 Cloudflare interstitial of 12,562 bytes on both the product page
-    and the Shopify products.json endpoint this row cited as a source, so the brand''s
-    own name-to-clearance mapping is unavailable. Two guessed retailer URLs are not
-    worth trying; a failed guess establishes nothing.
-
-    HOW TO FINISH IT: read the K130459 and K141868 Summary PDFs from accessdata.fda.gov
-    and compare their stated wavelength, spot count and indication against whatever
-    the current retail listing claims, or find a retailer listing that prints the
-    K number. Do NOT assume the newer FANp is the current product just because it
-    is newer; the row for tria-fanp-age-defying-laser deliberately avoids that claim.
-
-    DONE MEANWHILE: the category evidence went to home-fractional-nonablative-laser,
-    as this row directed. That hub already held both K numbers and the ONG caveat,
-    so the update was small and factual: its cited count of ONG clearances was stale
-    at 35 and is now 36, the new entry being K261276 (AVAVA, 2026-11-13), and the
-    hedge "the two OTC fractional clearances this page could find" is now backed by
-    a full-code check, stated as resting on device names and applicants rather than
-    on reading 34 files.'
+  source: "SURFACED BY A REJECTED SPONSORED VIDEO, which is exactly why the product\
+    \ deserves an independent page. On 2026-11-08 a 543-second board-certified dermatologist\
+    \ video on this device was rejected: its spoken transcript is clean education\
+    \ with no sponsorship marker anywhere, while its DESCRIPTION states 'This video\
+    \ contains a paid partnership with Tria', carries a DRDAVIN discount code, affiliate\
+    \ links tagged utm_medium=influencer and an #Ad hashtag. A roughly 700 dollar\
+    \ home device whose most visible dermatologist coverage is paid is precisely the\
+    \ shape this site exists to assess. NOTE THE NAMING: the affiliate links redirect\
+    \ to /products/smoothbeauty-laser, so Tria FRX and SmoothBeauty may be the same\
+    \ device under two names; RESOLVE THAT FIRST from openFDA rather than assuming.\
+    \ There are existing queue rows for 'Tria FRX Skin Rejuvenating Fractional Laser\
+    \ (2nd Gen)' citing K141868 and K130459 and a page [[tria-fanp-age-defying-laser]]\
+    \ already holds K141868, so check which K number is actually this device before\
+    \ writing. Route the category evidence to [[home-fractional-nonablative-laser]],\
+    \ which currently has zero video cards and no product page under it. IDENTITY\
+    \ PARTLY RESOLVED 2026-12-05, and the page is still NOT written, which is what\
+    \ this row instructed. What is now settled, from openFDA rather than inference:\
+    \ Tria Beauty holds exactly FIVE clearances, and only two carry product code ONG\
+    \ for fractional non-ablative output, K130459 (TRIA FAN SYSTEM, 2013-10-25) and\
+    \ K141868 (TRIA FANP, 2014-12-30), both filed with a Summary. The other three\
+    \ are K090312 (acne treatment system, GEX), K120737 (hair removal, GEX) and K160821\
+    \ (Tria Sapphire, OLP).\nCHECKED WIDER THAN THE ROW ASKED, because an applicant-name\
+    \ search alone could miss a successor company: all 36 clearances under product\
+    \ code ONG were listed. No clearance under ANY applicant carries the names FRX,\
+    \ SmoothBeauty or Age-Defying, and every non-Tria entry is a clinic platform by\
+    \ name and applicant (Fraxel, Clear and Brilliant, AVAVA, CO2 systems, several\
+    \ Chinese manufacturers of in-office systems). So FRX, SmoothBeauty and Age-Defying\
+    \ are MARKETING NAMES, and whichever device Tria sells today must ship under K130459\
+    \ or K141868.\nWHAT IS STILL UNRESOLVED, and it is the half that blocks the page:\
+    \ WHICH of the two. openFDA's index carries no retail name, so it cannot answer,\
+    \ and triabeauty.com returns a 403 Cloudflare interstitial of 12,562 bytes on\
+    \ both the product page and the Shopify products.json endpoint this row cited\
+    \ as a source, so the brand's own name-to-clearance mapping is unavailable. Two\
+    \ guessed retailer URLs are not worth trying; a failed guess establishes nothing.\n\
+    HOW TO FINISH IT: read the K130459 and K141868 Summary PDFs from accessdata.fda.gov\
+    \ and compare their stated wavelength, spot count and indication against whatever\
+    \ the current retail listing claims, or find a retailer listing that prints the\
+    \ K number. Do NOT assume the newer FANp is the current product just because it\
+    \ is newer; the row for tria-fanp-age-defying-laser deliberately avoids that claim.\n\
+    DONE MEANWHILE: the category evidence went to home-fractional-nonablative-laser,\
+    \ as this row directed. That hub already held both K numbers and the ONG caveat,\
+    \ so the update was small and factual: its cited count of ONG clearances was stale\
+    \ at 35 and is now 36, the new entry being K261276 (AVAVA, 2026-11-13), and the\
+    \ hedge \"the two OTC fractional clearances this page could find\" is now backed\
+    \ by a full-code check, stated as resting on device names and applicants rather\
+    \ than on reading 34 files. \n\nRESOLVED 2026-12-05. The blocking question is\
+    \ dissolved rather than answered, and the row's own premise had gone stale: it\
+    \ says \"the page is still NOT written\", but [[tria-fanp-age-defying-laser]]\
+    \ is published and the row names it two sentences earlier. What this tick added,\
+    \ from the two 510(k) Summary PDFs read in full from accessdata.fda.gov with a\
+    \ layout-preserving extractor: K130459 and K141868 are specification-IDENTICAL.\
+    \ Same wavelength, 1450 nm plus or minus 50 nm, stated in both. Same product code\
+    \ ONG, same regulation 21 CFR 878.4810, an indication confined to periorbital\
+    \ wrinkles in both, and on the Indications for Use forms BOTH are marked Over-The-Counter\
+    \ with Prescription blank. The 2014 file says the FANp has \"the same intended\
+    \ use and indication, the same principles of operation, and similar technological\
+    \ characteristics as its predicate device\", that predicate being K130459 itself.\
+    \ So which clearance the retail unit ships under changes NO claim the site makes\
+    \ about it, and the instruction \"do not write the page until that is settled\"\
+    \ was guarding against a dependency that does not exist. Both pages now say so\
+    \ explicitly.\n\nWHY NO SEPARATE FRX PAGE. A page for the FRX or SmoothBeauty\
+    \ retail name would be a page about a name, not a device: no clearance under any\
+    \ applicant carries either name across all 36 ONG clearances, and the two candidate\
+    \ filings are identical on every published spec. It would duplicate the existing\
+    \ device page. The identity gap is recorded on that page as a buyer-facing caution\
+    \ instead, which is its real content.\n\nTWO CORRECTIONS THIS TICK. First, the\
+    \ 1440 nm in this row's own title is UNSOURCED. Both FDA files say 1450 nm plus\
+    \ or minus 50 nm, and the cached brand listing names no wavelength at all, so\
+    \ no source for 1440 has been found. 1440 does fall inside the stated tolerance\
+    \ band, so it is not contradictory, but no page carried it and none should. Second,\
+    \ the goal page footnote claimed K130459's \"text layer yielded no extractable\
+    \ Indications for Use wording\". That was an extraction limitation on the 2026-10-19\
+    \ pass, not a property of the document, and it read as an absence claim about\
+    \ the file. pdftotext -layout recovers the indication, the device description\
+    \ and the clinical section in full. Footnote corrected and the recovered text\
+    \ now cited.\n\nSTILL GENUINELY UNRESOLVED, and not blocking: which clearance\
+    \ the current retail unit sits under. triabeauty.com returns a 12,562-byte Cloudflare\
+    \ interstitial on both the product page and products.json, so the October cache\
+    \ is the last good read. openFDA's index carries no retail name. Reaching it would\
+    \ need a retailer listing that prints a K number, or the brand's own regulatory\
+    \ page.\n\nCARRIED FORWARD: the category page [[home-fractional-nonablative-laser]]\
+    \ still has zero video cards, and the one dermatologist video on this device is\
+    \ the rejected paid-partnership one that created this row. That is the parked\
+    \ gifted/review policy decision, now its fourth instance, and remains the user's\
+    \ call."
 - name: LightStim for Wrinkles (K120775, LED Intellectual)
   type: product
   priority: 5

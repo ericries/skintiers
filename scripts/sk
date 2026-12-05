@@ -301,6 +301,7 @@ def cmd_add_review(args):
     that rewrites the whole file, to replace the entry in place.
     """
     import datetime
+    import re
     import yaml
     log_path = sklib.DATA_DIR / "review-log.yaml"
     existing = yaml.safe_load(log_path.read_text()) if log_path.exists() else {}
@@ -314,9 +315,30 @@ def cmd_add_review(args):
         "note": args.note,
     }
     if args.slug in existing:
-        existing[args.slug] = entry
-        log_path.write_text(yaml.safe_dump(existing, default_flow_style=False,
-                                           allow_unicode=True, sort_keys=False, width=1000))
+        # Splice the one entry in place. Rewriting the whole mapping is correct
+        # YAML but reformats all ~1300 entries: measured 2026-12-05, replacing a
+        # single entry that way produced a 17,859-line diff on a 9,817-line file,
+        # which buries the real change exactly as the queue-wide safe_dump did.
+        # The replacement block is still library-serialized, so escaping is never
+        # hand-built; only its placement is manual.
+        block = yaml.safe_dump({args.slug: entry}, default_flow_style=False,
+                               allow_unicode=True, sort_keys=False, width=1000)
+        lines = log_path.read_text().splitlines(keepends=True)
+        start = None
+        for i, line in enumerate(lines):
+            if re.match(r"^" + re.escape(args.slug) + r":(\s|$)", line):
+                start = i
+                break
+        if start is None:
+            print("ERROR: %s is in the parsed mapping but no top-level line "
+                  "matches it; not touching the file" % args.slug)
+            return 1
+        end = len(lines)
+        for j in range(start + 1, len(lines)):
+            if re.match(r"^[^\s#]", lines[j]):
+                end = j
+                break
+        log_path.write_text("".join(lines[:start]) + block + "".join(lines[end:]))
         action = "updated"
     else:
         block = yaml.safe_dump({args.slug: entry}, default_flow_style=False,

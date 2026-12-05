@@ -417,6 +417,36 @@ round-trip the YAML. The append itself is fine, a clean 21-line diff once the te
 arrives intact, so the whole bug is in getting the text there. A stdin or
 `--text-file` option is queued.
 
+### Fifth instance, same shape, in a tool I had already fixed (2026-12-05)
+
+`sk add-review` was written to avoid exactly the bug above: it serializes the
+entry with `yaml.safe_dump` so escaping is the library's job, and it APPENDS a
+new slug rather than rewriting the file. But its other branch, a repeat slug
+(a re-review), reloaded the whole mapping and re-dumped it. Measured before
+using it: replacing ONE entry that way changed 17,859 lines of a 9,817-line
+file. Valid YAML, every unrelated entry reformatted, long notes unwrapped onto
+single lines, and every entry's keys reordered because the stored file is
+alphabetical while the dump is insertion-ordered. The real change would have
+been invisible in review.
+
+The lesson is not about YAML. It is that **"I already built a safe helper" is
+not the same as "every path through it is safe."** The append path had been
+exercised dozens of times; the update path had not, so it still carried the
+original bug. When a helper has a branch you have never taken, measure that
+branch before trusting it: `cp` the file, run the command, `diff | grep -c
+'^[<>]'`. Two commands.
+
+Fixed by splicing the one entry in place: locate the top-level line matching
+the slug, find the next line starting at column zero, and replace that span
+with the `safe_dump`ed block. Escaping stays with the library, only placement
+is manual. The same edit then produced an 8-insertion/58-deletion diff. Pinned
+by `tests/test_add_review_rereview_is_a_minimal_diff.py`, whose sample had to
+be built to MIRROR the real file's formatting (wrapped notes, alphabetical
+keys) before it could fail: a three-entry sample with short notes round-trips
+through safe_dump unchanged, so the first version of the test passed against
+the unfixed code and proved nothing. A regression test written against a
+sample simpler than production can be green for the wrong reason.
+
 ## A user decision at the head of a queue blocks every row behind it
 
 `sk queue-next` returns the highest-priority PENDING row, so a row that a tick
