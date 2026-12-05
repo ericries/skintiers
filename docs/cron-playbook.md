@@ -485,6 +485,40 @@ What to use instead, cheapest first:
 3. The `Monitor` tool with an until-loop, for a condition no single command
    blocks on.
 
+## A roster edit does NOT reach an already-running cron (2026-12-05)
+
+Found by the image lane firing with the prompt I had already fixed. The
+roster and the generated `research-cache/cron-prompts/product-images.txt`
+both carry the Python value test. The cron that actually fired carried the
+old `grep -qE "^(images|image_unresolvable):"` idiom.
+
+**A live cron executes a frozen copy of its prompt, taken when it was
+created.** `cron_watchdog.py` matches on the `[SkinTiers ...]` header and
+only CREATES entries that are MISSING; it never rewrites the prompt of one
+that is already running. So editing the roster changes what a cron will say
+the NEXT time it is created, which in practice means after it hits the
+7-day expiry, or never, if the watchdog keeps it alive by header.
+
+CLAUDE.md said "changing any cron's instructions = edit
+data/cron-roster.yaml (the watchdog picks it up next run)". That is true for
+ADDING and REMOVING a cron and false for CHANGING a live one's text. Fixed
+there.
+
+**To make a prompt change take effect now,** the cron has to be deleted and
+re-created (CronDelete then CronCreate with the regenerated `.txt`). That is
+a change to a scheduled trigger, so it is flagged for the user rather than
+done unprompted.
+
+**The wider lesson, and it is the third instance of this shape.** The
+regression test `tests/test_image_lane_tests_value_not_key.py` reads the
+ROSTER, and its docstring justifies that by noting the `.txt` files are
+build artifacts. Both true, and neither is what a running cron executes.
+The test was green while the live lane still had the bug. Compare the two
+earlier instances: lint and verify checked SOURCE while the bugs lived in
+the RENDERED html, and a cache-path test passed locally while failing every
+fresh checkout. Each time the gate examined a real artifact that was not
+the one in production. When pinning a fix, ask which copy actually runs.
+
 And the general rule: **a wait whose duration you never measured is not a
 wait.** If a loop is meant to pace itself, print a timestamp on each pass, or
 check the elapsed time once at the end. One clock reading would have caught
