@@ -578,3 +578,30 @@ So: when a video 429s repeatedly, run `--list-subs` before forming any view abou
 the video itself. If `en` is listed, the candidate is sound and only the endpoint
 is in the way, so leave the row pending. If `en` is genuinely absent, THEN the
 video can be resolved as caption-less with evidence rather than inference.
+
+## A hashtag-stuffed title is not a Short, and the cursor can outrun the catalogue
+
+2026-12-04, Landriscina slice 61-75. Two things that will recur.
+
+**I misread the slice on sight and had to correct it.** Every title in it looks
+like a Short: `"If you have melasma..." #dermreacts #skincare #melasma`,
+`Toner Basics #skincare #dermatologist`. The duration check says otherwise: 209,
+277, 307, 329, 397 and 472 seconds. They are three-to-eight-minute videos with
+Shorts-style titles, and the SKIP rule for "Shorts-style hashtag-stuffed clips"
+would have thrown away every one of them. CHECK THE DURATION, not the title's
+punctuation.
+
+**The demand-driven fallback can return a video already carded.** STEP 2c sent me
+to the condition gaps, and the best match for the gap page
+`squamous-cell-carcinoma` was `srjyjMHp7HM`, which `keratinocyte-carcinoma`
+ALREADY carries, with squamous-cell-carcinoma already in that card's `related`
+list. So the fallback rediscovered existing work. Nothing was wasted here, because
+the SCC page genuinely had zero embedded cards and now has one, but the lesson is
+to check the chosen video against `--list-pending`'s carded diff AND against the
+target's siblings before treating it as new.
+
+Also note what the fallback could NOT do: searching this creator's catalogue for
+three other gap topics (skin tags, molluscum contagiosum, sebaceous hyperplasia)
+returned nothing of his at all. A gap page only gets filled if the creator
+actually covers it, so expect most fallback searches to come back empty and do not
+read that as the search being broken.

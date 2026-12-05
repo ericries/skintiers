@@ -6,6 +6,18 @@ slug: squamous-cell-carcinoma
 status: published
 type: condition
 updated: '2026-09-22'
+videos:
+- title: How UV Causes Cancer
+  creator: Dr. Angelo Landriscina (DermAngelo)
+  creator_slug: angelo-landriscina
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=srjyjMHp7HM
+  posted: '2025-05-13'
+  related: [keratinocyte-carcinoma, melanoma, sun-damage-photoaging, actinic-keratosis]
+  thesis: Squamous cell carcinoma is one of the ultraviolet-driven skin cancers, and board-certified dermatologist Dr. Angelo Landriscina explains the DNA-level mechanism behind that link. He describes UV energy fusing two adjacent pyrimidine bases into a dimer, which the enzymes copying DNA can then misread during cell division, producing a silent, missense or nonsense mutation. He notes most of this damage is repaired by excision repair, which is why ordinary sun exposure does not mutate everyone, and points to the inherited repair defect xeroderma pigmentosum as what happens when that system fails, with affected children developing many skin cancers very young. The mutations that matter most, he says, are activating ones in proto-oncogenes and deactivating ones in tumour suppressor genes.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Squamous cell carcinoma (SCC) is a cancer that starts in the squamous cells, the thin, flat cells that form the top layer of the epidermis, and with [[basal-cell-carcinoma]] it is one of the two most common types of skin cancer, together called nonmelanoma skin cancer.[^nci] The American Academy of Dermatology describes it as a cancer that "often looks like a scaly patch, dome-shaped growth, or sore" that "tends to grow slowly," and notes that "when found early, squamous cell carcinoma is highly treatable."[^aad] This is a medical disease diagnosed and treated by physicians, typically with surgery such as simple excision or Mohs micrographic surgery and other physician-directed options, and it is entirely outside the scope of skincare products.[^nci]
