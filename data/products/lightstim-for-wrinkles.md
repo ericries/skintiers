@@ -8,6 +8,14 @@ analyzed: '2026-12-04'
 assurance: sonnet
 brand: LightStim
 category: Devices
+image_unresolvable: 'incidecoder MISSes (it is an INCI database and does not cover
+  devices) and lightstim.com returns a 403 Cloudflare interstitial of 12,543 bytes,
+  which is a bot-block rather than data. The FDA file behind this page contains no
+  product photograph. NOT established: that no retailer photo exists. Two guessed
+  retailer SKU paths returned 404, and a failed URL guess is not evidence of absence,
+  so that avenue is untested rather than exhausted. Apify was deliberately not spent:
+  it is the only metered service here and a product photograph does not justify it,
+  though a future tick with a real retailer URL in hand could resolve this cheaply.'
 comparator: '[[pro-x-otc-5-la-lumiere-wrinkle-mask]], the one LED filing on this site
   that ran a placebo-controlled trial. This one ran a trial too, which is already
   unusual for the category, but with every participant on the device and nobody on
