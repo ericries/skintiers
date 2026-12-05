@@ -1,6 +1,7 @@
 ---
 analyzed: '2026-07-27'
 assurance: opus
+brand: CeraVe
 category: Moisturizers
 comparator: other moisturizers
 grades:

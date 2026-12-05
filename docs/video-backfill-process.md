@@ -646,3 +646,35 @@ The block is intermittent at the ENDPOINT level. One fetch succeeded on 2026-12-
 (Bunting's `iMI-wGxABPs`, a full transcript) between refusals on either side, so
 windows do open. The only workable posture is one fetch per window on the
 highest-value candidate, and the cached-transcript reservoir for everything else.
+
+## 2026-12-05: one caption fetch succeeded all day, then nothing
+
+The timeline, from the transcript cache's own mtimes and the tick logs:
+
+- 04:58 UTC, `O2V33OukTWQ` fetched successfully. Last YouTube caption to
+  arrive that day.
+- Three later attempts, roughly 09:xx, 15:45 and 22:05, all HTTP 429. Each
+  was a COLD start: the `research-cache/yt-429-cooldown` marker was about 360
+  minutes stale before the 15:45 and 22:05 attempts, so the tool's own 30
+  minute cooldown had long expired and was not the cause.
+
+**Hypothesis, recorded as a hypothesis.** One success early and then refusals
+all day, from cold starts hours apart, fits a budget that is consumed once per
+period rather than random intermittency. That would mean the earlier note
+calling the block "intermittent" understates it: intermittent implies a retry
+in an hour might work, and three spread across thirteen hours did not. What
+would confirm it is a success at a similar early hour tomorrow followed by
+refusals again. What would refute it is any success later in a day. Not
+asserted as fact: nothing here observes a quota directly, and the platform
+publishes no number this can be checked against.
+
+**Operational effect, which is the part that matters.** The YouTube video lane
+produced zero cards on 2026-12-05 across two ticks, and the candidate queue
+now holds 406 pending YouTube rows against 137 TikTok. The backlog grows while
+the lane is blocked. TikTok is unaffected and has its own cron, so this is a
+YouTube-specific stall rather than a video-wide one.
+
+**What NOT to do.** Do not pass `--ignore-cooldown`, do not mark a 429'd video
+transcript-less, and do not advance a creator's `last_pulled` for a transcript
+never read. All three convert a temporary platform refusal into permanent bad
+data. The correct outcome of a 429 tick is "none found", with the reason.

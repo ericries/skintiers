@@ -884,71 +884,91 @@
   priority: 3
   status: pending
   discovered_from: the-ordinary
-  source: 'SYSTEMIC GAP found 2026-11-19 while servicing a brand tick. The brand type''s
-    stated job is to link to products, and 28 of the site''s brand pages do not link
-    products that carry their brand field. Worst offenders at the time: the-ordinary
-    (11 of 15 unlinked, now FIXED), nuface (8 of 12), naturium (6 of 9), paulas-choice
-    (6 of 11), cerave (5 of 19), neutrogena (4 of 9), skin1004 (4 of 6), tower-28
-    (4 of 5). Detection is one pass: map brand field to product slugs, check each
-    slug string appears in the brand page body. SECOND BUG found in the same sweep:
-    four The Ordinary product pages had NO brand field at all, so they were invisible
-    to that mapping; sweep for empty brand fields across all products too. Do a few
-    brand pages per tick rather than all at once PROGRESS 2026-11-20: 29 down to 27.
-    nuface fixed (4 of 12 linked, now all 12, grouped as handles / Trinity attachments
-    / conductives and serums) and prequel fixed (2 of its 4 gaps were pages I shipped
-    earlier today). Detector used: for each brand page, collect product pages whose
-    brand: frontmatter matches, subtract slugs already wikilinked in the body. Worst
-    remaining: paulas-choice 6, naturium 6, cerave 5, tower-28 4 PROGRESS 2026-11-23:
-    paulas-choice fixed, 5 of 11 linked to all 11. Count holds at 27 brand pages because
-    two of its six ''unlinked'' products turned out to be DUPLICATE PAGES of products
-    the page already linked, not missing links; that is filed separately at priority
-    2. Worst remaining: naturium 6, cerave 5, tower-28 4 PROGRESS 2026-12-02: 23 brand
-    pages remain with unlinked products, down from 27. naturium fixed: it linked 3
-    of its 9 products and now links all 9. The page was rewritten as a genuine linked
-    list rather than three mini-reviews plus six bare links, because nine descriptive
-    clauses in the old style would have blown the 180-word lean standard; the body
-    is now 100 words with all nine links, grouped as actives, exfoliants, and peptides/toner/moisturizer.
-    The three existing product clauses were preserved, compressed; note they carried
-    no footnotes of their own on the brand page, so the sourced versions live on the
-    product pages that own them, which is what the no-re-explaining rule wants.
-
-    READ EVERY STRENGTH IN CONTEXT BEFORE WRITING IT. The mandelic product name says
-    12% while its page contains the string "Mandelic Acid 10%", which looked like
-    a contradiction and was not: the 10% is The Ordinary comparator, and the page
-    states the Naturium serum is at a labeled 12%. The other two added strengths were
-    verified the same way, 2% salicylic on the BHA exfoliant and 2% alpha-arbutin
-    on the arbutin serum. None of the three was taken from the product name alone.
-
-    WORST REMAINING: cerave 5 of 19, tower-28 4 of 5, skin1004 4 of 6, neutrogena
-    4 of 9, then youth-to-the-people, vanicream and the-inkey-list at 2 each.
-
-    THE EMPTY-BRAND-FIELD BUG IS MUCH BIGGER THAN THIS ROW RECORDED. The row noted
-    four The Ordinary pages with no brand field; the real count today is 46 product
-    pages, of which 34 have a slug beginning with an existing brand page slug, so
-    the brand is usually recoverable from the slug but must still be confirmed against
-    the page itself. Those 46 are invisible to the brand-to-product mapping, which
-    means the 23 figure above UNDERSTATES the gap. Filed as its own row. PROGRESS
-    2026-12-04: 22 brand pages remain with unlinked products, down from 23. tower-28
-    fixed: it linked 1 of its 5 and now links all 5, grouped as the two hypochlorous-acid
-    products and the three other SOS items. Body is 105 words, inside the 180-word
-    lean standard, and the existing founder line and seal claim were left exactly
-    as they were since both are already attributed to the brand.
-
-    TAGS TAKEN FROM THE SITE''S OWN STRUCTURED DATA, not from my reading of the names:
-    each product''s key_actives field gave the active (hypochlorous-acid for the spray
-    and the serum, zinc-oxide for the sunscreen) and category gave the format for
-    the two with empty key_actives (Cleansers for the gel cleanser and the body wash).
-    That is why the cleanser and body wash get a format word rather than an invented
-    benefit claim.
-
-    Checked for the paulas-choice duplicate-page trap first: all five Tower 28 products
-    are distinct, no pair shares a name.
-
-    WORST REMAINING: cerave 5 of 19, skin1004 4 of 6, neutrogena 4 of 9, then youth-to-the-people,
-    vanicream and the-inkey-list at 2 each. NOTE on neutrogena: three of its four
-    unlinked products are T/Gel and T/Sal therapeutic shampoos and one is an LED mask,
-    so that page needs a grouping that is not just skincare, and the brand standard''s
-    180-word limit will bite harder there than here.'
+  source: "SYSTEMIC GAP found 2026-11-19 while servicing a brand tick. The brand type's\
+    \ stated job is to link to products, and 28 of the site's brand pages do not link\
+    \ products that carry their brand field. Worst offenders at the time: the-ordinary\
+    \ (11 of 15 unlinked, now FIXED), nuface (8 of 12), naturium (6 of 9), paulas-choice\
+    \ (6 of 11), cerave (5 of 19), neutrogena (4 of 9), skin1004 (4 of 6), tower-28\
+    \ (4 of 5). Detection is one pass: map brand field to product slugs, check each\
+    \ slug string appears in the brand page body. SECOND BUG found in the same sweep:\
+    \ four The Ordinary product pages had NO brand field at all, so they were invisible\
+    \ to that mapping; sweep for empty brand fields across all products too. Do a\
+    \ few brand pages per tick rather than all at once PROGRESS 2026-11-20: 29 down\
+    \ to 27. nuface fixed (4 of 12 linked, now all 12, grouped as handles / Trinity\
+    \ attachments / conductives and serums) and prequel fixed (2 of its 4 gaps were\
+    \ pages I shipped earlier today). Detector used: for each brand page, collect\
+    \ product pages whose brand: frontmatter matches, subtract slugs already wikilinked\
+    \ in the body. Worst remaining: paulas-choice 6, naturium 6, cerave 5, tower-28\
+    \ 4 PROGRESS 2026-11-23: paulas-choice fixed, 5 of 11 linked to all 11. Count\
+    \ holds at 27 brand pages because two of its six 'unlinked' products turned out\
+    \ to be DUPLICATE PAGES of products the page already linked, not missing links;\
+    \ that is filed separately at priority 2. Worst remaining: naturium 6, cerave\
+    \ 5, tower-28 4 PROGRESS 2026-12-02: 23 brand pages remain with unlinked products,\
+    \ down from 27. naturium fixed: it linked 3 of its 9 products and now links all\
+    \ 9. The page was rewritten as a genuine linked list rather than three mini-reviews\
+    \ plus six bare links, because nine descriptive clauses in the old style would\
+    \ have blown the 180-word lean standard; the body is now 100 words with all nine\
+    \ links, grouped as actives, exfoliants, and peptides/toner/moisturizer. The three\
+    \ existing product clauses were preserved, compressed; note they carried no footnotes\
+    \ of their own on the brand page, so the sourced versions live on the product\
+    \ pages that own them, which is what the no-re-explaining rule wants.\nREAD EVERY\
+    \ STRENGTH IN CONTEXT BEFORE WRITING IT. The mandelic product name says 12% while\
+    \ its page contains the string \"Mandelic Acid 10%\", which looked like a contradiction\
+    \ and was not: the 10% is The Ordinary comparator, and the page states the Naturium\
+    \ serum is at a labeled 12%. The other two added strengths were verified the same\
+    \ way, 2% salicylic on the BHA exfoliant and 2% alpha-arbutin on the arbutin serum.\
+    \ None of the three was taken from the product name alone.\nWORST REMAINING: cerave\
+    \ 5 of 19, tower-28 4 of 5, skin1004 4 of 6, neutrogena 4 of 9, then youth-to-the-people,\
+    \ vanicream and the-inkey-list at 2 each.\nTHE EMPTY-BRAND-FIELD BUG IS MUCH BIGGER\
+    \ THAN THIS ROW RECORDED. The row noted four The Ordinary pages with no brand\
+    \ field; the real count today is 46 product pages, of which 34 have a slug beginning\
+    \ with an existing brand page slug, so the brand is usually recoverable from the\
+    \ slug but must still be confirmed against the page itself. Those 46 are invisible\
+    \ to the brand-to-product mapping, which means the 23 figure above UNDERSTATES\
+    \ the gap. Filed as its own row. PROGRESS 2026-12-04: 22 brand pages remain with\
+    \ unlinked products, down from 23. tower-28 fixed: it linked 1 of its 5 and now\
+    \ links all 5, grouped as the two hypochlorous-acid products and the three other\
+    \ SOS items. Body is 105 words, inside the 180-word lean standard, and the existing\
+    \ founder line and seal claim were left exactly as they were since both are already\
+    \ attributed to the brand.\nTAGS TAKEN FROM THE SITE'S OWN STRUCTURED DATA, not\
+    \ from my reading of the names: each product's key_actives field gave the active\
+    \ (hypochlorous-acid for the spray and the serum, zinc-oxide for the sunscreen)\
+    \ and category gave the format for the two with empty key_actives (Cleansers for\
+    \ the gel cleanser and the body wash). That is why the cleanser and body wash\
+    \ get a format word rather than an invented benefit claim.\nChecked for the paulas-choice\
+    \ duplicate-page trap first: all five Tower 28 products are distinct, no pair\
+    \ shares a name.\nWORST REMAINING: cerave 5 of 19, skin1004 4 of 6, neutrogena\
+    \ 4 of 9, then youth-to-the-people, vanicream and the-inkey-list at 2 each. NOTE\
+    \ on neutrogena: three of its four unlinked products are T/Gel and T/Sal therapeutic\
+    \ shampoos and one is an LED mask, so that page needs a grouping that is not just\
+    \ skincare, and the brand standard's 180-word limit will bite harder there than\
+    \ here. \n\nPROGRESS 2026-12-05: cerave done, and the measurement was wrong in\
+    \ a way worth recording. This row listed \"WORST REMAINING: cerave 5 of 19\".\
+    \ Counting in Python found 19 products with brand 'CeraVe' of which 14 were already\
+    \ linked, so the live gap was 5 unlinked, not 5 linked. All five are now linked\
+    \ and the page links every CeraVe product on the site: cerave-hydrating-cream-to-foam-cleanser,\
+    \ cerave-hydrating-micellar-water, cerave-cream-to-water-makeup-melter, cerave-hydrating-hyaluronic-acid-serum\
+    \ and cerave-hydrating-sheer-sunscreen-spf-30. Appended as plain list items to\
+    \ the existing \"Products reviewed here\" section, so no prose was added.\n\n\
+    THE REAL FINDING, which affects this row's own numbers for every brand. There\
+    \ are 23 cerave-prefixed product pages, not 19. Three carried NO brand field at\
+    \ all (cerave-foaming-facial-cleanser, cerave-hydrating-facial-cleanser, cerave-moisturizing-cream)\
+    \ and one carries \"CeraVe (L'Oreal)\". A query keyed on brand == CeraVe cannot\
+    \ see any of those four, so the per-brand counts in this row are computed from\
+    \ a field that is not reliably populated. All four happened to be linked already,\
+    \ so the link gap was unaffected this time, but that was luck rather than method.\
+    \ The three empty fields are now set to CeraVe. The \"CeraVe (L'Oreal)\" value\
+    \ was LEFT ALONE deliberately: it encodes ownership that the brand page also covers,\
+    \ and canonicalising brand strings is a schema decision rather than an edit.\n\
+    \nRECOMMENDATION FOR THE NEXT PAGE IN THIS ROW: count by filename prefix AND by\
+    \ brand field, then compare. Where they disagree, the brand field is the unreliable\
+    \ one. Do not trust a per-brand gap figure that was produced by a brand-field\
+    \ query alone, including the figures still listed in this row for skin1004, neutrogena,\
+    \ youth-to-the-people, vanicream and the-inkey-list.\n\nSTILL OVER THE LEAN STANDARD,\
+    \ and not fixed here: the cerave body is 644 words against the 180-word brand\
+    \ standard. That is the separate trimming job this row already flags, and it needs\
+    \ care because the page carries sourced ownership and claim material with footnotes.\
+    \ Linking added 5 list lines and 10 words; it did not cause the overage."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

@@ -1,6 +1,7 @@
 ---
 analyzed: '2026-07-28'
 assurance: opus
+brand: CeraVe
 category: Cleansers
 comparator: other gentle, fragrance-free facial cleansers
 grades:
