@@ -506,6 +506,56 @@ What to use instead, cheapest first:
 3. The `Monitor` tool with an until-loop, for a condition no single command
    blocks on.
 
+## The CI gate answered the wrong question (2026-12-05)
+
+A tick pushed 04377d9, ran `ci_status.py`, got `CI GREEN: last completed run
+succeeded`, and reported the page as shipped. The green belonged to fd9308d,
+the PREVIOUS tick's commit. HEAD's own run was still in flight and the URL
+returned HTTP 404 with the site's 136KB fallback page. The live fetch caught
+it. The gate that exists to catch exactly this did not.
+
+The script was not lying: its docstring said plainly that it reports on the
+last COMPLETED run, and that is the right design for cheap pipeline-health
+polling. The defect was in the pairing. All 18 cron prompts call it directly
+after `git push`, under "A PUSH IS NOT A SHIP", and in that position a bare
+`CI GREEN` is read as "my commit shipped". One output was being used to answer
+two different questions, and the commit-shipped reading is the one that was
+wrong.
+
+**Fixed by leading with HEAD's own state** and reporting pipeline health
+second. Four distinct first lines now: `SHIPPED`, `CI RED FOR YOUR COMMIT`,
+`NOT SHIPPED YET: ... still in flight`, and `NOT SHIPPED YET: no run exists
+for HEAD`. The pending line says outright that a green pipeline line below
+belongs to an earlier commit. Verdict logic is a pure function so the states
+are testable; pinned by
+`tests/test_ci_status_reports_head_not_just_latest.py`, including a replay of
+this exact misread from the real run data.
+
+Note what exit 0 means now: nothing is FAILING. It does not mean HEAD
+shipped. Read the first line.
+
+**The shape, which is the fourth instance.** Lint and verify checked source
+while bugs lived in rendered HTML. A test read the roster while the bug lived
+in the running cron. The cache-path test passed locally and failed every fresh
+checkout. Now a CI check reported a different commit's result. Each time the
+gate measured something real that was not the thing in question. Asking
+"which copy actually runs?" catches the first three; this one needs the
+companion question: **"is this answer about the thing I just did?"**
+
+**A second mistake while fixing the first, worth more than the fix.** The
+rewrite replaced the output's leading tokens, turning `CI GREEN:` into
+`pipeline: ... GREEN`. Six existing tests in `tests/test_ci_status.py` went
+red, which is how I learned there WAS an existing test file for this script.
+Those tests were not being fussy: `data/cron-roster.yaml` references `CI RED`
+ten times, telling agents what to do when they see it, so the exact strings are
+an interface that 18 prompts consume. Restored, with the HEAD verdict as a new
+first line above them rather than a replacement for them.
+
+Two rules fall out. Check for an existing test file before rewriting a script,
+not after the suite tells you. And treat a tool's printed vocabulary as an
+interface when anything greps it: adding a line is safe, renaming one is a
+breaking change.
+
 ## A roster edit does NOT reach an already-running cron (2026-12-05)
 
 Found by the image lane firing with the prompt I had already fixed. The
