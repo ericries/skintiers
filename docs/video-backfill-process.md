@@ -651,11 +651,17 @@ highest-value candidate, and the cached-transcript reservoir for everything else
 
 The timeline, from the transcript cache's own mtimes and the tick logs:
 
-- 04:58 UTC, `O2V33OukTWQ` fetched successfully. Last YouTube caption to
-  arrive that day.
-- Three later attempts, roughly 09:xx, 15:45 and 22:05, all HTTP 429. Each
-  was a COLD start: the `research-cache/yt-429-cooldown` marker was about 360
-  minutes stale before the 15:45 and 22:05 attempts, so the tool's own 30
+- 04:58 **local (PST)**, `O2V33OukTWQ` fetched successfully, read from the
+  transcript cache's mtime. Last YouTube caption to arrive that day. NOTE A
+  CORRECTION: this bullet first said "04:58 UTC", which was wrong. `ls -lt`
+  prints local time while the CI timestamps quoted elsewhere in these notes
+  are UTC, and mixing the two in one timeline is how an eight-hour error gets
+  written down as a finding. 04:58 PST is 12:58 UTC.
+- Three later attempts the same day, all HTTP 429. Exact clock times are not
+  pinned here because they were reconstructed from tick order rather than
+  logged, and after the timezone error above an unpinned time is not worth
+  stating to the minute. Each was a COLD start: the `research-cache/yt-429-cooldown` marker was about 360
+  minutes stale before the later two attempts, so the tool's own 30
   minute cooldown had long expired and was not the cause.
 
 **Hypothesis, recorded as a hypothesis.** One success early and then refusals
@@ -678,3 +684,63 @@ YouTube-specific stall rather than a video-wide one.
 transcript-less, and do not advance a creator's `last_pulled` for a transcript
 never read. All three convert a temporary platform refusal into permanent bad
 data. The correct outcome of a 429 tick is "none found", with the reason.
+
+### 2026-12-05 16:57 PST: the UTC-midnight reset is ruled out
+
+A fourth attempt, `eJqoHQi6JqA`, at 16:57 PST, which is **00:57 UTC on
+2026-12-06**. Still HTTP 429, cold start, cooldown marker about two hours
+stale.
+
+That time is deliberate and it tests the hypothesis above. If the budget were
+a per-calendar-day allowance on UTC, a fetch 57 minutes into a new UTC day
+would have succeeded. It did not. So whatever is throttling this is NOT a
+UTC-midnight daily reset.
+
+What remains open: a rolling window (a 24-hour or multi-hour lookback rather
+than a calendar boundary), a reset on some other timezone's midnight, or a
+block at the IP or client level that has nothing to do with per-period
+counting. The cheapest discriminator is still a fetch at a very different hour
+with no attempts preceding it, so the FIRST caption attempt of a day remains
+the measurement worth protecting: do not spend it on a speculative candidate.
+
+The success at 04:58 PST on 2026-12-05 was also the first attempt of that day.
+That is consistent with every hypothesis still standing and discriminates
+between none of them.
+
+### A ranked slice held open rather than retired (2026-12-05)
+
+STEP 4 says to advance `backfill_cursor` by the slice. I did NOT, for
+alexis-stephens, and the reason generalises.
+
+Slice 61 to 75 was listed and fully assessed. Four titles matched existing
+pages, were view-ranked, and three passed the 30k floor:
+
+| id | views | target page | cards on it |
+|---|---|---|---|
+| `eJqoHQi6JqA` OLIVE OIL SKINCARE? | 210,499 | `olive-oil` | **0** |
+| `7UPUMcbgFPc` Your Period Vs Your Skin | 100,997 | `hormonal-acne` | 3 |
+| `YEHDt2VCWxU` FUNGAL ACNE vs NORMAL ACNE | 67,997 | `fungal-acne` | 2 |
+
+(`aJ_AM5O5mjg` FULL BODY SKIN EXAM, 17,688, is LOW and its target
+`skin-cancer-screening` already has 2 cards, so the no-video exception does
+not apply to it.)
+
+All three failed on the caption 429, not on merit. Advancing the cursor to 75
+would retire this slice from the walk and lose them, and there is nowhere to
+park them: `video_scan.py` appends NEW uploads only, so a 2020 back-catalog
+video cannot be pushed into `data/queues/video-candidates.yaml`. Re-walking
+the slice later costs one `--flat-playlist` call.
+
+**So the rule is: advance the cursor when a slice has been JUDGED and found
+empty, not when it has been judged and found blocked.** An empty slice is
+work completed; a blocked slice is work pending. Advancing on a transient
+platform failure converts the best find of a sweep into a permanent miss,
+and the top row above is the case in point, a 210k-view video for a page that
+has no video at all.
+
+Whoever picks this up next: the ranking above is done, so go straight to a
+transcript fetch on `eJqoHQi6JqA` and card it to `olive-oil`. Creator is
+`product_recs: restricted`, so keep to the educational reading and note that
+her roster conflict field is one of the two truncated ones ("SkinBetter Scie
+[TAIL LOST]"), meaning this site's record of her partnerships is known to be
+incomplete.
