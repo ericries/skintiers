@@ -2645,3 +2645,33 @@
   status: pending
   discovered_from: null
   source: https://pubmed.ncbi.nlm.nih.gov/43123808/
+- name: Henning 2023 - EADV position statement on Malassezia folliculitis diagnosis
+    and treatment (PMID 36912427)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: fungal-acne
+  source: 'https://pubmed.ncbi.nlm.nih.gov/36912427/ Cited on fungal-acne and load-bearing
+    there: the page''s treatment-algorithm paragraph rests on it (confirm diagnosis
+    first, separate pathways for immunocompetent, immunocompromised and impaired liver
+    function). J Eur Acad Dermatol Venereol 2023;37(7):1268-1275. Absence confirmed
+    2026-12-05 by searching the PMID across data/, which appears only in fungal-acne.md,
+    not by a name guess. A position statement is not a trial, so the study page must
+    say so plainly and report what evidence the recommendations rest on rather than
+    treating the algorithm as an outcome.'
+- name: Saunte 2020 - Malassezia-associated skin diseases, diagnostics and treatment
+    review (PMC7098993)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: fungal-acne
+  source: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7098993/ The single most load-bearing
+    citation on fungal-acne: it supplies the topical regimens (selenium sulfide once
+    daily for three days then weekly; propylene glycol 50% twice daily), the systemic
+    effect figures (itraconazole 69 to 100%, fluconazole 80%), the maintenance-therapy
+    practice and the predisposing-factor list. Front Cell Infect Microbiol 2020;10:112.
+    Absence confirmed 2026-12-05 by searching PMC7098993 across data/, present only
+    in fungal-acne.md. CAUTION FOR WHOEVER WRITES IT: those percentages are described
+    on the condition page as reported clinical effect, so check in the source whether
+    they are pooled across studies, single-study figures, or a range of reported values
+    before restating them.'

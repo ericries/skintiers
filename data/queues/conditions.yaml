@@ -1439,90 +1439,97 @@
   priority: 3
   status: pending
   discovered_from: keratinocyte-carcinoma
-  source: 'MEASURED 2026-12-02, grounded in a real instance fixed the same tick. keratinocyte-carcinoma
-    named "topical fluorouracil and imiquimod" as precisely why the page exists and
-    linked NEITHER, although fluorouracil-topical and imiquimod both have ingredient
-    pages. A hub that names an entity it does not link is the condition/goal equivalent
-    of the brand pages that do not link their own products, and condition/goal hubs
-    exist to drive discovery, so this is the type failing at its stated job.
-
-    SCOPE: a detector that looks for each page name appearing in a hub body with no
-    corresponding wikilink finds 33 condition and goal hubs naming three or more such
-    pages. Worst: rosacea-papulopustular 8, oily-skin 8, anti-aging 8, skin-barrier-repair
-    6, reading-a-sunscreen-label 6, tween-and-teen-skincare 5, seborrhoeic-keratosis
-    5, rosacea-erythematotelangiectatic 5.
-
-    THE DETECTOR OVER-REPORTS AND MUST NOT BE APPLIED BLIND. Three false-positive
-    classes seen in the sample: (1) STUDY slugs, which anti-aging and skin-barrier-repair
-    both hit, where the name appears inside a footnote as an author-year citation
-    and a wikilink there would be wrong; (2) a passing mention, where naming another
-    condition in one clause does not mean the hub is about it; (3) brand names like
-    galderma or scientis appearing as the attribution of a claim, which may or may
-    not deserve a link depending on the sentence. So read each match in its sentence
-    before linking, exactly as the mandatory-scan rule requires for sponsorship hits,
-    and link only where a reader following the hub would actually want to go there.
-
-    Work a few hubs per tick. Add nothing gratuitous: the win is a reader reaching
-    the page that owns the topic, not maximising wikilink count. FIRST HUB DONE 2026-12-04,
-    and the headline count needs heavy discounting. rosacea-papulopustular was the
-    worst case at 8 flagged matches. Reading each one in its sentence, as this row
-    requires, only THREE were real links: benzoyl-peroxide ("Skip exfoliants, benzoyl
-    peroxide, high-strength acids, which commonly aggravate rosacea"), isotretinoin
-    ("oral isotretinoin, which carries its own risks and monitoring") and zinc-oxide
-    ("it is a hybrid, zinc oxide plus a chemical filter"). Those three are now linked.
-    FIVE of eight were false positives, which is a 62 percent rate on the worst page,
-    so the 33-hub figure in this row''s title is a ceiling and the real number of
-    hubs needing work is much lower.
-
-    THE FIVE FALSE-POSITIVE CLASSES, three of which this row did not anticipate:
-
-    1. CITATION. "Galderma" appears only inside a footnote reading "FDA prescribing
-    information (DailyMed), Galderma Laboratories". A brand named as the source of
-    a citation is not a link the prose wants. (This row anticipated something like
-    it.)
-
-    2. NAME INSIDE ANOTHER PAGE''S WIKILINK SLUG. "Glycerin" matched only inside [[prequel-gleanser-glycerin-cleanser|Prequel
-    Gleanser]]. The page already links out at that point, to a different page. NEW.
-
-    3. NAME INSIDE A VERBATIM QUOTE. "Melasma" appears only within a quoted systematic-review
-    finding, "more effective than vehicle for rosacea, acne and melasma". Inserting
-    a wikilink there would edit a quotation. NEW, and it means a naive fixer would
-    corrupt sourced text.
-
-    4. SAME WORD, DIFFERENT REFERENT, and this is the dangerous one. "Peptides" matched
-    "rosacea-type cathelicidin peptides", which are antimicrobial peptides in the
-    skin''s immune response, NOT the cosmetic signal peptides the ingredients/peptides
-    page is about. Linking it would send a reader to a page about anti-aging serums
-    from a sentence about inflammation in mice. NEW.
-
-    5. SUBSTRING COLLISION. "Tretinoin" matched only as a substring of "isotretinoin".
-    NEW, and the same generator as the alias mis-resolutions found today in ingredients.
-
-    METHOD CORRECTION for the remaining hubs: before linking, check that the match
-    is not inside a footnote, inside an existing wikilink, inside a quoted span, or
-    a substring of a longer word, and that the matched word means the same thing the
-    target page is about. A script can exclude the first four mechanically; only the
-    fifth needs a human read, and it is the one that would do real harm. COUNT CORRECTED
-    2026-12-04. With the four mechanical exclusions applied (footnote definitions,
-    existing wikilinks, quoted spans, and word-boundary matching instead of substring),
-    the figure is 18 hubs with three or more gaps, NOT 33. Across all condition and
-    goal hubs it is 57 with at least one gap and 118 gaps in total. The title''s 33
-    is a ceiling built on a substring match and should be read as such.
-
-    Worst remaining after exclusions: tween-and-teen-skincare 5, seborrhoeic-keratosis
-    5, fungal-acne 5, post-inflammatory-erythema 4, pityriasis-versicolor 4, oily-skin
-    4.
-
-    A MEASUREMENT MISTAKE MADE AND CAUGHT WHILE DOING THIS, worth recording because
-    the obvious implementation is wrong: my first corrected pass reported the count
-    going UP to 52. That was because stripping wikilinks before searching also removes
-    the evidence that a link already exists, so a page linking [[retinoids]] once
-    and also mentioning retinoids in plain prose was counted as a gap. The right shape
-    is to strip footnotes, wikilinks and quotes from the MATCH SURFACE only, while
-    testing "[[slug" against the FULL untouched body to decide whether the page already
-    links it. Anyone rerunning this should use that shape or they will inflate the
-    number by a third.
-
-    Note the remaining 118 still contain class-5 false positives (same word, different
-    referent), which no exclusion can catch, so each one needs reading in its sentence
-    before linking.'
+  source: "MEASURED 2026-12-02, grounded in a real instance fixed the same tick. keratinocyte-carcinoma\
+    \ named \"topical fluorouracil and imiquimod\" as precisely why the page exists\
+    \ and linked NEITHER, although fluorouracil-topical and imiquimod both have ingredient\
+    \ pages. A hub that names an entity it does not link is the condition/goal equivalent\
+    \ of the brand pages that do not link their own products, and condition/goal hubs\
+    \ exist to drive discovery, so this is the type failing at its stated job.\nSCOPE:\
+    \ a detector that looks for each page name appearing in a hub body with no corresponding\
+    \ wikilink finds 33 condition and goal hubs naming three or more such pages. Worst:\
+    \ rosacea-papulopustular 8, oily-skin 8, anti-aging 8, skin-barrier-repair 6,\
+    \ reading-a-sunscreen-label 6, tween-and-teen-skincare 5, seborrhoeic-keratosis\
+    \ 5, rosacea-erythematotelangiectatic 5.\nTHE DETECTOR OVER-REPORTS AND MUST NOT\
+    \ BE APPLIED BLIND. Three false-positive classes seen in the sample: (1) STUDY\
+    \ slugs, which anti-aging and skin-barrier-repair both hit, where the name appears\
+    \ inside a footnote as an author-year citation and a wikilink there would be wrong;\
+    \ (2) a passing mention, where naming another condition in one clause does not\
+    \ mean the hub is about it; (3) brand names like galderma or scientis appearing\
+    \ as the attribution of a claim, which may or may not deserve a link depending\
+    \ on the sentence. So read each match in its sentence before linking, exactly\
+    \ as the mandatory-scan rule requires for sponsorship hits, and link only where\
+    \ a reader following the hub would actually want to go there.\nWork a few hubs\
+    \ per tick. Add nothing gratuitous: the win is a reader reaching the page that\
+    \ owns the topic, not maximising wikilink count. FIRST HUB DONE 2026-12-04, and\
+    \ the headline count needs heavy discounting. rosacea-papulopustular was the worst\
+    \ case at 8 flagged matches. Reading each one in its sentence, as this row requires,\
+    \ only THREE were real links: benzoyl-peroxide (\"Skip exfoliants, benzoyl peroxide,\
+    \ high-strength acids, which commonly aggravate rosacea\"), isotretinoin (\"oral\
+    \ isotretinoin, which carries its own risks and monitoring\") and zinc-oxide (\"\
+    it is a hybrid, zinc oxide plus a chemical filter\"). Those three are now linked.\
+    \ FIVE of eight were false positives, which is a 62 percent rate on the worst\
+    \ page, so the 33-hub figure in this row's title is a ceiling and the real number\
+    \ of hubs needing work is much lower.\nTHE FIVE FALSE-POSITIVE CLASSES, three\
+    \ of which this row did not anticipate:\n1. CITATION. \"Galderma\" appears only\
+    \ inside a footnote reading \"FDA prescribing information (DailyMed), Galderma\
+    \ Laboratories\". A brand named as the source of a citation is not a link the\
+    \ prose wants. (This row anticipated something like it.)\n2. NAME INSIDE ANOTHER\
+    \ PAGE'S WIKILINK SLUG. \"Glycerin\" matched only inside [[prequel-gleanser-glycerin-cleanser|Prequel\
+    \ Gleanser]]. The page already links out at that point, to a different page. NEW.\n\
+    3. NAME INSIDE A VERBATIM QUOTE. \"Melasma\" appears only within a quoted systematic-review\
+    \ finding, \"more effective than vehicle for rosacea, acne and melasma\". Inserting\
+    \ a wikilink there would edit a quotation. NEW, and it means a naive fixer would\
+    \ corrupt sourced text.\n4. SAME WORD, DIFFERENT REFERENT, and this is the dangerous\
+    \ one. \"Peptides\" matched \"rosacea-type cathelicidin peptides\", which are\
+    \ antimicrobial peptides in the skin's immune response, NOT the cosmetic signal\
+    \ peptides the ingredients/peptides page is about. Linking it would send a reader\
+    \ to a page about anti-aging serums from a sentence about inflammation in mice.\
+    \ NEW.\n5. SUBSTRING COLLISION. \"Tretinoin\" matched only as a substring of \"\
+    isotretinoin\". NEW, and the same generator as the alias mis-resolutions found\
+    \ today in ingredients.\nMETHOD CORRECTION for the remaining hubs: before linking,\
+    \ check that the match is not inside a footnote, inside an existing wikilink,\
+    \ inside a quoted span, or a substring of a longer word, and that the matched\
+    \ word means the same thing the target page is about. A script can exclude the\
+    \ first four mechanically; only the fifth needs a human read, and it is the one\
+    \ that would do real harm. COUNT CORRECTED 2026-12-04. With the four mechanical\
+    \ exclusions applied (footnote definitions, existing wikilinks, quoted spans,\
+    \ and word-boundary matching instead of substring), the figure is 18 hubs with\
+    \ three or more gaps, NOT 33. Across all condition and goal hubs it is 57 with\
+    \ at least one gap and 118 gaps in total. The title's 33 is a ceiling built on\
+    \ a substring match and should be read as such.\nWorst remaining after exclusions:\
+    \ tween-and-teen-skincare 5, seborrhoeic-keratosis 5, fungal-acne 5, post-inflammatory-erythema\
+    \ 4, pityriasis-versicolor 4, oily-skin 4.\nA MEASUREMENT MISTAKE MADE AND CAUGHT\
+    \ WHILE DOING THIS, worth recording because the obvious implementation is wrong:\
+    \ my first corrected pass reported the count going UP to 52. That was because\
+    \ stripping wikilinks before searching also removes the evidence that a link already\
+    \ exists, so a page linking [[retinoids]] once and also mentioning retinoids in\
+    \ plain prose was counted as a gap. The right shape is to strip footnotes, wikilinks\
+    \ and quotes from the MATCH SURFACE only, while testing \"[[slug\" against the\
+    \ FULL untouched body to decide whether the page already links it. Anyone rerunning\
+    \ this should use that shape or they will inflate the number by a third.\nNote\
+    \ the remaining 118 still contain class-5 false positives (same word, different\
+    \ referent), which no exclusion can catch, so each one needs reading in its sentence\
+    \ before linking. \n\nPROGRESS 2026-12-05: fungal-acne closed, 5 gaps to 0. Linked\
+    \ selenium-sulfide, propylene-glycol, itraconazole and fluconazole in the treatment\
+    \ paragraph, and folliculitis in the opening sentence where the page explains\
+    \ that \"fungal acne\" is shorthand for Malassezia folliculitis. Each of the five\
+    \ was read in its own sentence first; all five were class-1 genuine, the target\
+    \ page meaning exactly what the word meant in context. Re-measured after the edit:\
+    \ zero remaining gaps on that hub. Lint, verify and style clean.\n\nA SIXTH FALSE-POSITIVE\
+    \ CLASS, not in this row's list of five: ALREADY LINKED AS A MARKDOWN LINK. seborrhoeic-keratosis\
+    \ appeared to have 5 gaps, but two of them are linked in the page already as [salicylic\
+    \ acid](/ingredients/salicylic-acid/) and [Smoothing skin texture](/goals/smoothing-skin-texture/).\
+    \ A detector that tests only for \"[[slug\" cannot see those, so it reports a\
+    \ link that exists as missing. The exclusion is a search for a markdown link whose\
+    \ target path contains the slug.\n\nMEASURED, so the correction is not overstated:\
+    \ adding that exclusion moves the total from 120 gaps to 116, across the same\
+    \ 56 hubs. Four false positives, not a large inflation. My first instinct was\
+    \ to call the 118 figure materially wrong; it is not, and the honest statement\
+    \ is that this class is real but small. The earlier wikilink-stripping mistake\
+    \ was the big one at roughly a third.\n\nMy own count of 120/56 differs slightly\
+    \ from the 118/57 recorded on 2026-12-04, which is expected drift from pages published\
+    \ since and is not worth reconciling.\n\nWORST REMAINING, recomputed today with\
+    \ all six exclusions: use the figures on the previous note but subtract any markdown-linked\
+    \ matches before working a hub, and read every match in its sentence regardless,\
+    \ since the class-5 problem (same word, different referent) is still uncatchable\
+    \ mechanically."

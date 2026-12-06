@@ -5809,20 +5809,12 @@ frontal-fibrosing-alopecia:
   score: 9
   verdict: publish
 fungal-acne:
-  last_reviewed: '2026-08-21'
-  note: 'CONDITION cron: curatorial tier_list maintenance (no new page - the queued
-    "Malassezia folliculitis (fungal acne)" was a DUPLICATE of this existing page,
-    since fungal acne IS Malassezia folliculitis; resolved that phantom queue item).
-    The anti-Malassezia tier_list had only ONE item (benzoyl-peroxide minimal), omitting
-    ketoconazole, the best-evidenced azole antifungal. Added ketoconazole tier:strong
-    as the top item, grounded in the page''s existing Saunte citation ("azole antifungals"
-    first-line topical) + the [[ketoconazole]] page; honestly noted its highest-quality
-    RCTs are in seborrheic dermatitis, not fungal acne specifically. No new external
-    source (reused Saunte), verify clean. Consistent with the page''s existing Dr
-    Zubritsky video card that names ketoconazole for fungal acne. Opus critic agent
-    unavailable (cap); verified in the Opus main loop; page assurance unchanged (sonnet).'
+  last_reviewed: '2026-12-05'
   score: 9
   verdict: publish
+  note: 'CONDITION tick, main-loop. Hub-gap row: premise CHECKED and found already corrected (the row''s own 2026-12-04 note replaces the title''s 33 with 18 hubs at 3-or-more gaps), so the row was worked rather than resolved as stale. Closed fungal-acne, 5 gaps to 0: selenium-sulfide, propylene-glycol, itraconazole and fluconazole in the treatment paragraph, and folliculitis in the sentence explaining that the popular name is shorthand for Malassezia folliculitis. Every match was read in its own sentence before linking; all five were genuine rather than same-word-different-referent. Deliberately did NOT link the four drug names appearing inside video-card theses in frontmatter, since cards are self-contained lay prose and wikilinks do not belong there. Re-measured after the edit: zero gaps remain on the hub. FOUND A SIXTH FALSE-POSITIVE CLASS the row did not list: already linked as a MARKDOWN link rather than a wikilink, which a detector testing only for double-bracket-slug cannot see.
+    seborrhoeic-keratosis showed 5 gaps of which 2 are already linked that way. MEASURED rather than asserted: the exclusion moves the site-wide total from 120 to 116 across the same 56 hubs, so it is real but small, four false positives and not the large inflation I first assumed. Recorded as such on the row, including that my 120/56 differs trivially from the recorded 118/57 through drift. Cross-feed: nothing product or ingredient to queue, because every entity the page names already has a page and is now linked, which is the honest result rather than a skipped step. Queued two STUDY candidates instead, both load-bearing citations on the page with no study page of their own, and both absences confirmed by searching the identifier across data/ rather than by a name guess: Henning 2023 (PMID 36912427, the EADV position statement whose algorithm the page''s treatment paragraph rests on) and Saunte 2020 (PMC7098993, the source of the regimens, the 69-to-100% and 80% effect figures, and the
+    predisposing-factor list).'
 fur:
   last_reviewed: '2026-10-03'
   note: Lean brand discovery aid (<=180 words). Self-description quotes ("daily pubic

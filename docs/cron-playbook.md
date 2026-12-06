@@ -521,8 +521,14 @@ until the suite finished.
 
 What to use instead, cheapest first:
 
-1. A command that blocks on the condition itself. For CI, `gh run watch <id>
-   --exit-status`. No polling logic to get wrong.
+1. A command that blocks on the condition itself. For CI, `gh run watch <id>`.
+   CORRECTED 2026-12-05: this is less reliable than first written. It returned
+   BEFORE the run finished at least three times that day, so "watch returned"
+   is not proof of completion. Always re-read the authoritative state
+   afterwards (`gh run view <id> --json status,conclusion`, or
+   `scripts/ci_status.py`, whose first line names HEAD's own state). Also note
+   `WATCH_EXIT=$?` after piping into `tail` captures tail, not the watch, which
+   is how `--exit-status` once reported success on a failed run.
 2. Start the long job with `run_in_background` and stop. The harness
    re-invokes on completion, which costs nothing while waiting.
 3. The `Monitor` tool with an until-loop, for a condition no single command

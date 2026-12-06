@@ -1,22 +1,26 @@
 ---
-analyzed: '2026-08-13'
+analyzed: '2026-12-05'
 assurance: sonnet
 name: Fungal acne
 slug: fungal-acne
 status: published
 tier_list:
   by: how well each option's own evidence for acting against Malassezia holds up,
-    not exfoliating or antibacterial strength; the best-evidenced treatments are
-    prescription antifungals, so the over-the-counter actives listed here, even the
-    ones with a genuine anti-Malassezia evidence trail, sit well below the antifungal
-    drugs
+    not exfoliating or antibacterial strength; the best-evidenced treatments are prescription
+    antifungals, so the over-the-counter actives listed here, even the ones with a
+    genuine anti-Malassezia evidence trail, sit well below the antifungal drugs
+  caption: The evidence-backed treatment targets the yeast, not the bacteria or comedones
+    behind ordinary acne, with topical azole antifungals, selenium sulfide, or propylene
+    glycol, stepping up to oral itraconazole or fluconazole for resistant cases; standard
+    acne antibiotics do not treat Malassezia and broad-spectrum antibiotic use is
+    itself a listed risk factor for the condition.
   items:
   - note: The best-evidenced topical antifungal against Malassezia and the representative
       azole. Azole antifungals are the first-line topical treatment for fungal acne
       (Saunte), and ketoconazole, over the counter as a 1% shampoo used as a short-contact
       wash and prescription at 2%, has the strongest anti-Malassezia clinical track
-      record, detailed on [[ketoconazole]]. Its highest-quality randomized trials are
-      in seborrheic dermatitis rather than fungal acne specifically.
+      record, detailed on [[ketoconazole]]. Its highest-quality randomized trials
+      are in seborrheic dermatitis rather than fungal acne specifically.
     slug: ketoconazole
     tier: strong
   - note: A topical antifungal wash named in the Malassezia-folliculitis treatment
@@ -30,48 +34,72 @@ tier_list:
       is thin and dated; see [[propylene-glycol]].
     slug: propylene-glycol
     tier: weak
-  - note: An in vitro study exposed *Malassezia furfur*, *M. restricta*, and *M.
-      globosa* to benzoyl peroxide (0.25-2 mmol/L, 1 hour) and found viable fungal
-      counts markedly decreased, with electron microscopy showing destroyed *M.
-      restricta* cell walls at the highest concentration. Laboratory evidence of
-      anti-Malassezia activity, not a clinical trial in fungal acne patients.
+  - note: An in vitro study exposed *Malassezia furfur*, *M. restricta*, and *M. globosa*
+      to benzoyl peroxide (0.25-2 mmol/L, 1 hour) and found viable fungal counts markedly
+      decreased, with electron microscopy showing destroyed *M. restricta* cell walls
+      at the highest concentration. Laboratory evidence of anti-Malassezia activity,
+      not a clinical trial in fungal acne patients.
     slug: benzoyl-peroxide
     tier: minimal
   title: Topical actives with anti-Malassezia evidence, for fungal acne
-  caption: The evidence-backed treatment targets the yeast, not the bacteria or
-    comedones behind ordinary acne, with topical azole antifungals, selenium sulfide,
-    or propylene glycol, stepping up to oral itraconazole or fluconazole for resistant
-    cases; standard acne antibiotics do not treat Malassezia and broad-spectrum
-    antibiotic use is itself a listed risk factor for the condition.
 type: condition
-updated: '2026-09-15'
+updated: '2026-12-05'
 videos:
-- title: "Solutions For Common Skin Concerns — From A Derm"
-  creator: 'Dr. Lindsey Zubritsky (DermGuru)'
-  creator_slug: 
-  credential: 'Board-certified dermatologist'
-  platform: YouTube
-  url: https://www.youtube.com/watch?v=cIldVGJyAF0
+- creator: Dr. Lindsey Zubritsky (DermGuru)
+  creator_slug: null
+  credential: Board-certified dermatologist
   duration: 37
-  posted: '2026-08-15'
-  related: [vitamin-c, retinol, retinoids, salicylic-acid, sulfur, glycolic-acid, lactic-acid]
-  thesis: "Board certified dermatologist Dr. Lindsey Zubritsky (DermGuru) runs through quick, condition specific fixes in this short: ketoconazole for fungal acne, salicylic acid and sulfur for sebaceous filaments, vitamin C and retinol for dark circles, retinoids for milia, caffeine and green tea for puffy under eyes, and lactic acid plus glycolic acid for skin congestion. For fungal acne specifically, she names the antifungal ketoconazole rather than a standard acne active as her recommended treatment."
-  note: "Verified from the video's transcript (yt-dlp, read in full); no sponsorship."
-- title: Fungal Acne | Why does it happen | How to treat
-  creator: Dr. Aanchal MD
-  creator_slug: dr-aanchal-md
-  credential: Dr. Aanchal Panth, MD Dermatology (AIIMS New Delhi); consultant dermatologist, Surat, India
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
   platform: YouTube
-  url: https://www.youtube.com/watch?v=-oHzrbvAyXM
+  posted: '2026-08-15'
+  related:
+  - vitamin-c
+  - retinol
+  - retinoids
+  - salicylic-acid
+  - sulfur
+  - glycolic-acid
+  - lactic-acid
+  thesis: 'Board certified dermatologist Dr. Lindsey Zubritsky (DermGuru) runs through
+    quick, condition specific fixes in this short: ketoconazole for fungal acne, salicylic
+    acid and sulfur for sebaceous filaments, vitamin C and retinol for dark circles,
+    retinoids for milia, caffeine and green tea for puffy under eyes, and lactic acid
+    plus glycolic acid for skin congestion. For fungal acne specifically, she names
+    the antifungal ketoconazole rather than a standard acne active as her recommended
+    treatment.'
+  title: Solutions For Common Skin Concerns — From A Derm
+  url: https://www.youtube.com/watch?v=cIldVGJyAF0
+- creator: Dr. Aanchal MD
+  creator_slug: dr-aanchal-md
+  credential: Dr. Aanchal Panth, MD Dermatology (AIIMS New Delhi); consultant dermatologist,
+    Surat, India
   duration: 512
+  note: Verified from the video transcript (yt-dlp, read in full); no sponsorship
+    or affiliate mention (treatments discussed as categories only). Creator maintains
+    an affiliate storefront, so this card reflects treatment categories, not product
+    picks.
+  platform: YouTube
   posted: '2022-09-01'
-  related: [zinc-pyrithione, ketoconazole, salicylic-acid, seborrheic-dermatitis, acne]
-  thesis: Dermatologist Dr. Aanchal Panth explains fungal acne (Malassezia folliculitis), a yeast-driven condition often mistaken for regular acne. She describes how steroids, immunosuppressants, long-term antibiotics, seborrheic dermatitis, and hot humid climates let the yeast Malassezia overgrow in hair follicles, and how to tell it apart from acne vulgaris by its uniform small bumps with no blackheads or whiteheads. Treatment categories covered include oral antifungals (fluconazole, itraconazole, ketoconazole), topical antifungals (ketoconazole, zinc pyrithione, ciclopirox), salicylic acid, and sulfur lotion, alongside lifestyle steps like avoiding hair oil and synthetic fabric and showering promptly after sweating.
-  note: Verified from the video transcript (yt-dlp, read in full); no sponsorship or affiliate mention (treatments discussed as categories only). Creator maintains an affiliate storefront, so this card reflects treatment categories, not product picks.
-
+  related:
+  - zinc-pyrithione
+  - ketoconazole
+  - salicylic-acid
+  - seborrheic-dermatitis
+  - acne
+  thesis: Dermatologist Dr. Aanchal Panth explains fungal acne (Malassezia folliculitis),
+    a yeast-driven condition often mistaken for regular acne. She describes how steroids,
+    immunosuppressants, long-term antibiotics, seborrheic dermatitis, and hot humid
+    climates let the yeast Malassezia overgrow in hair follicles, and how to tell
+    it apart from acne vulgaris by its uniform small bumps with no blackheads or whiteheads.
+    Treatment categories covered include oral antifungals (fluconazole, itraconazole,
+    ketoconazole), topical antifungals (ketoconazole, zinc pyrithione, ciclopirox),
+    salicylic acid, and sulfur lotion, alongside lifestyle steps like avoiding hair
+    oil and synthetic fabric and showering promptly after sweating.
+  title: Fungal Acne | Why does it happen | How to treat
+  url: https://www.youtube.com/watch?v=-oHzrbvAyXM
 ---
 
-"Fungal acne" is not acne, and treating it like acne will not clear it. The name is popular shorthand for Malassezia (formerly Pityrosporum) folliculitis, an itchy eruption caused by overgrowth of the Malassezia yeast that normally lives on skin, inside hair follicles, rather than the bacterial, comedone-driven process behind [[acne]].[^saunte] Because the cause is a yeast, the fix is an antifungal, not a standard acne active, and the clearest tell is bumps that will not budge, or even worsen, on antibiotics.
+"Fungal acne" is not acne, and treating it like acne will not clear it. The name is popular shorthand for Malassezia (formerly Pityrosporum) [[folliculitis]], an itchy eruption caused by overgrowth of the Malassezia yeast that normally lives on skin, inside hair follicles, rather than the bacterial, comedone-driven process behind [[acne]].[^saunte] Because the cause is a yeast, the fix is an antifungal, not a standard acne active, and the clearest tell is bumps that will not budge, or even worsen, on antibiotics.
 
 It produces monomorphic (uniform-looking), 2 to 4 mm itchy papules and papulopustules, most often on the chest, back, upper arms, neck, and face, and StatPearls describes a characteristic "cape-like distribution over the patient's shoulders, back, and neck."[^saunte][^statpearls] It is routinely mistaken for acne or bacterial folliculitis, and it does not respond to the antibiotics that treat ordinary acne because those drugs do not target yeast; StatPearls specifically flags clinical suspicion in patients diagnosed with acne "that has failed to respond or even worsened, after antibiotic treatment," and broad-spectrum antibiotic use is itself listed among the condition's predisposing factors.[^statpearls][^saunte]
 
@@ -89,7 +117,7 @@ These are the features clinicians use to recognize Malassezia folliculitis. They
 
 ## Management
 
-Because the driver is yeast rather than bacteria or clogged pores, the treatments with real evidence behind them are antifungal. Topical options with reported benefit include azole antifungals such as [[ketoconazole]], selenium sulfide applied once daily for three days and then weekly, and propylene glycol 50% applied twice daily.[^saunte] For cases that do not clear topically, systemic treatment is used: itraconazole 100 to 200 mg daily for one to four weeks has been reported with a clinical effect of 69 to 100%, and fluconazole at the same dose and duration with a clinical effect of 80%.[^saunte][^statpearls] StatPearls notes itraconazole has more supporting evidence, but "fluconazole is often the treatment of choice secondary to its better side effect profile."[^statpearls] A 2023 position statement from the European Academy of Dermatology and Venereology's Mycology Task Force built a treatment algorithm around confirming the diagnosis first, with separate pathways for patients who are immunocompetent, immunocompromised, or have impaired liver function.[^henning]
+Because the driver is yeast rather than bacteria or clogged pores, the treatments with real evidence behind them are antifungal. Topical options with reported benefit include azole antifungals such as [[ketoconazole]], [[selenium-sulfide|selenium sulfide]] applied once daily for three days and then weekly, and [[propylene-glycol|propylene glycol]] 50% applied twice daily.[^saunte] For cases that do not clear topically, systemic treatment is used: [[itraconazole]] 100 to 200 mg daily for one to four weeks has been reported with a clinical effect of 69 to 100%, and [[fluconazole]] at the same dose and duration with a clinical effect of 80%.[^saunte][^statpearls] StatPearls notes itraconazole has more supporting evidence, but "fluconazole is often the treatment of choice secondary to its better side effect profile."[^statpearls] A 2023 position statement from the European Academy of Dermatology and Venereology's Mycology Task Force built a treatment algorithm around confirming the diagnosis first, with separate pathways for patients who are immunocompetent, immunocompromised, or have impaired liver function.[^henning]
 
 Recurrence is common once treatment stops. Saunte and colleagues report that clinicians use maintenance therapy, weekly topical or monthly oral antifungals, to prevent it.[^saunte] Standard acne antibiotics do not treat the underlying yeast, and broad-spectrum antibiotic use is itself one of the condition's listed predisposing factors, alongside heat, sweating, and occlusion.[^saunte]
 
