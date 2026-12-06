@@ -4,17 +4,10 @@ aliases:
 - Thayers Alcohol-Free Rose Petal Witch Hazel Toner
 - Thayers Rose Water Toner
 - Thayers Facial Toner Rose Petal
-analyzed: '2026-11-09'
+analyzed: '2026-12-05'
 assurance: sonnet
 brand: Thayers
 category: Toners
-images:
-- file: thayers-rose-petal-facial-toner-incidecoder.jpg
-  source: incidecoder (front-of-bottle photograph; it shows the PRIOR packaging, the label
-    bearing the founder portrait and SINCE 1847, and incidecoder's own ingredient listing for
-    this product is the prior 9-entry formula rather than the 16-entry list the brand publishes
-    today, so the photo is used for identification only and no composition claim rests on it)
-  source_url: https://incidecoder.com/products/thayers-rose-petal-facial-toner
 comparator: '[[thayers-rapid-acne-treatment-sulfur-10]], the same brand''s treatment
   product, which contains no witch hazel at all'
 grades:
@@ -40,6 +33,14 @@ grades:
     two individually labelled fragrance allergens. That is a tension on the label
     itself, not a claim that it will irritate any given person'
   use: Suitability for sensitive skin
+images:
+- file: thayers-rose-petal-facial-toner-incidecoder.jpg
+  source: incidecoder (front-of-bottle photograph; it shows the PRIOR packaging, the
+    label bearing the founder portrait and SINCE 1847, and incidecoder's own ingredient
+    listing for this product is the prior 9-entry formula rather than the 16-entry
+    list the brand publishes today, so the photo is used for identification only and
+    no composition claim rests on it)
+  source_url: https://incidecoder.com/products/thayers-rose-petal-facial-toner
 key_actives:
 - witch-hazel
 - glycerin
@@ -47,7 +48,7 @@ name: Thayers Rose Petal Facial Toner
 slug: thayers-rose-petal-facial-toner
 status: published
 type: product
-updated: '2026-11-09'
+updated: '2026-12-05'
 ---
 
 ## Summary
@@ -73,6 +74,10 @@ The flagship of [[thayers]], an alcohol-free witch hazel and rose water toner, $
 **Composition, in full**
 - The declared list is AQUA / WATER / EAU, GLYCERIN, HAMAMELIS VIRGINIANA BARK/LEAF/TWIG EXTRACT, ROSA DAMASCENA FLOWER WATER, ALOE BARBADENSIS LEAF EXTRACT, POTASSIUM HYDROXIDE, CAPRYLYL GLYCOL, CITRIC ACID, ETHYLHEXYLGLYCERIN, POLYSORBATE 20, POTASSIUM SORBATE, SODIUM BENZOATE, PHENOXYETHANOL, PARFUM / FRAGRANCE, GERANIOL, CITRONELLOL.[^brand] Sixteen entries, no alcohol among them, which supports the alcohol-free claim.
 - The brand highlights four of those as "Key Ingredients: Rose, Aloe, Witch Hazel, Glycerin".[^brand] Aloe sits fifth and rose water fourth, so three of the four marketed ingredients sit behind glycerin.
+
+**An older formula is still circulating in reference listings.** The sixteen entries above come from the brand's own product page and describe the bottle currently sold.[^brand] A widely used ingredient-reference site lists a different and shorter formula for the same product name: nine entries, beginning with purified water and a certified organic witch hazel and aloe blend, then glycerin and phenoxyethanol, then Rosa centifolia flower water, fragrance, citric acid and grapefruit seed extract. Read the two side by side and four things change. The rose is a different species, centifolia in the older listing against damascena on the brand's current label. [[witch-hazel]] moves from the second position, inside the opening blend, to third on its own. Grapefruit seed extract disappears. And two labelled fragrance allergens, [[geraniol]] and [[citronellol]], appear on the current label and are absent from the older one, which declares only "fragrance". The preservative system also broadens, from phenoxyethanol alone to caprylyl glycol, ethylhexylglycerin, potassium sorbate, sodium benzoate and phenoxyethanol together.
+
+Both listings were re-checked on 2026-12-05, the brand's from the cached copy of its own product page and the reference listing from the live site. What is established is that two different formulas circulate under one product name; and the longer of the two is the brand's own. That the shorter list is a PRIOR formula rather than a regional variant or a stale record is an inference, supported by the front-of-bottle photograph on this page showing the older packaging, with the founder portrait and the words SINCE 1847, and not by any dated statement from the brand. No reformulation announcement was found, and none was searched for beyond the brand's own product page. The practical consequence is narrow and worth stating: anyone avoiding geraniol or citronellol should read the bottle in hand rather than a reference listing, because the two disagree about exactly that.
 
 ## The Evidence
 

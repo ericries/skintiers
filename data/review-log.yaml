@@ -14632,29 +14632,12 @@ thanawala-2025-oral-turmeric-extract-facial-skin-health:
   score: 8
   verdict: publish
 thayers-rose-petal-facial-toner:
-  assurance: sonnet
-  notes: 'THE FIRST DRAFT OF THIS PAGE WAS WRONG AND WAS SCRAPPED, which is the main
-    thing to record. Searching the RAW HTML for ingredient tokens returned almost
-    nothing, so the draft argued that a brand built on witch hazel publishes no ingredient
-    list, and separately that the page never says whether the product is alcohol-free.
-    Both were false. The text is split across tags and script blocks; searching the
-    CACHED TEXT EXTRACTION instead immediately produced the full 16-entry INCI, fourteen
-    occurrences of alcohol-free, and a third size and price the raw grep had mistaken
-    for an SVG coordinate. The page was rewritten from the extraction and the method
-    note is kept in its footnote so the mistake is not repeated. LESSON: grep the
-    extraction, not the markup. All 16 quoted spans then machine-checked verbatim,
-    with one further error caught and fixed (the sensitive-skin claim opens Calms
-    and nourishes, not finishes). The substantive findings are that glycerin sits
-    SECOND and witch hazel THIRD, so the hydration the marketing attributes to the
-    botanical is most likely the glycerin; that the 50% and 22% figures are asterisked
-    to an unpublished evaluation of facial toner generically, with 73 and 75 subjects
-    given on the same page and no design, control, blinding or timepoint; and that
-    a formula marketed as ideal for irritated or sensitive skin declares PARFUM plus
-    GERANIOL and CITRONELLOL. Reviewed in the main loop, no subagent, hence assurance
-    sonnet.'
-  reviewed: '2026-11-09'
-  reviewer: main-loop self-verification
+  last_reviewed: '2026-12-05'
+  score: 9
   verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction), published with --force at assurance sonnet. Bounded row: one paragraph pair on an existing page, no new page. Both sources re-verified first as the row required, then all 13 comparison claims checked programmatically against the two re-fetched texts, zero failures: the aggregator''s nine-entry list live via inci_lookup.py (SSR, one cheap call) and the brand''s sixteen entries from the local cache of its own product page (150,939 chars), confirming DAMASCENA, GERANIOL and CITRONELLOL present and CENTIFOLIA and GRANDIS absent. Four differences the row named all held: rose species centifolia vs damascena, witch hazel position two inside the opening blend vs three on its own, grapefruit seed extract present then gone, and geraniol plus citronellol declared on the current label against a bare "fragrance" in the older listing. A FIFTH the row did not name: the preservative system broadens from phenoxyethanol
+    alone to five entries. AGGREGATOR NOT CITED IN A FOOTNOTE, per the row and because sk verify errors on aggregators; it is described in prose as a widely used ingredient-reference site, with only the brand footnoted. THE INFERENCE IS LABELLED AS ONE: the page states that two formulas circulate under one product name, which is established, and that the shorter being a PRIOR formula is an inference supported by the front-of-bottle photograph showing the older packaging and not by any dated brand statement. It also says no reformulation announcement was found and none was searched for beyond the brand''s product page, so the gap is stated rather than implied. Style gate caught my own site self-reference ("what this page grades") and it was rewritten; that is the correct catch, since the phrase is meta-commentary the style guide forbids. Reader-facing consequence kept narrow and concrete: anyone avoiding geraniol or citronellol should read the bottle in hand, because the two listings disagree
+    about exactly those.'
 the-inkey-list:
   last_reviewed: '2026-08-08'
   note: 'Lean brand discovery-aid page (daily-drain, Sonnet-only, no Opus critic per

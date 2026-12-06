@@ -1990,9 +1990,18 @@
   priority: 5
   status: pending
   discovered_from: jen-novakovich
-  source: The most widely used cosmetic preservative, declared on many products already
-    profiled here (incl. REMEDY azelaic, Anua peach); the preservatives hub cannot
-    link it
+  source: "The most widely used cosmetic preservative, declared on many products already\
+    \ profiled here (incl. REMEDY azelaic, Anua peach); the preservatives hub cannot\
+    \ link it \n\nGROUNDING ADDED 2026-12-05 from thayers-rose-petal-facial-toner,\
+    \ which now carries a reformulation comparison. Phenoxyethanol is the ONE preservative\
+    \ common to both circulating formulas of that product: it is the sole preservative\
+    \ in the older nine-entry reference listing, and it survives into the current\
+    \ sixteen-entry brand label alongside caprylyl glycol, ethylhexylglycerin, potassium\
+    \ sorbate and sodium benzoate. That makes it a good illustration for the page\
+    \ of how a single-preservative system gets broadened rather than replaced. Not\
+    \ queued twice: this row already existed, so the finding is recorded here instead\
+    \ of opening a duplicate, which is the mistake that left five separate miconazole\
+    \ rows unworked."
 - name: Capryloyl salicylic acid
   type: ingredient
   priority: 5
@@ -5158,3 +5167,31 @@
     for glycolic-acid on exactly these grounds: it is the class, it resolves to lactic-acid,
     and aliasing it to one member would mis-point every query about the class. Vitamin
     A was refused for retinol for the same reason.'
+- name: Potassium sorbate and sodium benzoate, the acid-preservative pair
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: thayers-rose-petal-facial-toner
+  source: 'Both named on the current Thayers Rose Petal Facial Toner label (brand''s
+    own product page, cached), where they sit in a five-part preservative system alongside
+    caprylyl glycol, ethylhexylglycerin and phenoxyethanol. Neither has a page and
+    neither is queued, confirmed 2026-12-05 by checking data/ingredients for the files
+    AND searching the ingredient queue, not by a name search alone. Worth ONE page
+    covering the pair, following the precedent of the existing ''1,2-Hexanediol and
+    ethylhexylglycerin (preservative boosters)'' row: they are used together, both
+    depend on pH to work, and that pH dependence is the only interesting thing to
+    say about them. Grade for VISIBLE SKIN BENEFIT as none, since they are preservatives;
+    the useful content is formulation and the sorbate/benzoate irritation question
+    if any evidence exists.'
+- name: Caprylyl glycol
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: thayers-rose-petal-facial-toner
+  source: Named on the current Thayers Rose Petal Facial Toner label (brand's own
+    product page, cached) as part of its preservative system. No page and not queued,
+    confirmed 2026-12-05 against the ingredient files and the queue rather than by
+    a name search. A 1,2-diol that acts as a humectant and a preservative booster
+    rather than a preservative in its own right, which is the distinction a page should
+    make, and it is adjacent to the queued 1,2-Hexanediol row so check whether they
+    belong together before writing two pages.

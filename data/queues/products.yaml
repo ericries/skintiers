@@ -6452,24 +6452,55 @@
 - name: Add the Thayers Rose Petal reformulation finding to its page
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: thayers-rose-petal-facial-toner
-  source: 'https://incidecoder.com/products/thayers-rose-petal-facial-toner NOT A
-    NEW PAGE. One paragraph on the existing thayers-rose-petal-facial-toner page,
-    which already carries the brand''s CURRENT 16-entry list correctly. THE FINDING,
-    surfaced 2026-11-09 by the image cron cross-checking the INCI: incidecoder lists
-    a 9-entry formula for the same product, Purified Water then a certified organic
-    witch hazel and aloe blend, then Glycerin, Phenoxyethanol, Rosa CENTIFOLIA Flower
-    Water, Fragrance, Citric Acid and Citrus Grandis seed extract. The brand''s current
-    list instead has Aqua, GLYCERIN, Hamamelis, Rosa DAMASCENA, Aloe, plus potassium
-    hydroxide, caprylyl glycol, ethylhexylglycerin, polysorbate 20, potassium sorbate,
-    sodium benzoate, parfum, geraniol and citronellol. Different rose species, witch
-    hazel demoted from second to third, grapefruit seed extract gone, and two labelled
-    fragrance allergens added. The front photo on the page shows the PRIOR packaging,
-    which is consistent with the aggregator holding the prior formula. VERIFY BOTH
-    SOURCES AGAIN before writing, and do not cite incidecoder in a footnote since
-    sk verify errors on aggregators; cite the brand for the current list and describe
-    the aggregator listing in prose as this note does.'
+  source: "https://incidecoder.com/products/thayers-rose-petal-facial-toner NOT A\
+    \ NEW PAGE. One paragraph on the existing thayers-rose-petal-facial-toner page,\
+    \ which already carries the brand's CURRENT 16-entry list correctly. THE FINDING,\
+    \ surfaced 2026-11-09 by the image cron cross-checking the INCI: incidecoder lists\
+    \ a 9-entry formula for the same product, Purified Water then a certified organic\
+    \ witch hazel and aloe blend, then Glycerin, Phenoxyethanol, Rosa CENTIFOLIA Flower\
+    \ Water, Fragrance, Citric Acid and Citrus Grandis seed extract. The brand's current\
+    \ list instead has Aqua, GLYCERIN, Hamamelis, Rosa DAMASCENA, Aloe, plus potassium\
+    \ hydroxide, caprylyl glycol, ethylhexylglycerin, polysorbate 20, potassium sorbate,\
+    \ sodium benzoate, parfum, geraniol and citronellol. Different rose species, witch\
+    \ hazel demoted from second to third, grapefruit seed extract gone, and two labelled\
+    \ fragrance allergens added. The front photo on the page shows the PRIOR packaging,\
+    \ which is consistent with the aggregator holding the prior formula. VERIFY BOTH\
+    \ SOURCES AGAIN before writing, and do not cite incidecoder in a footnote since\
+    \ sk verify errors on aggregators; cite the brand for the current list and describe\
+    \ the aggregator listing in prose as this note does. \n\nDONE 2026-12-05. One\
+    \ paragraph pair added to thayers-rose-petal-facial-toner under Composition, as\
+    \ the row specified. No new page, and the aggregator is NOT cited in a footnote:\
+    \ it is described in prose as \"a widely used ingredient-reference site\", with\
+    \ only the brand carrying a footnote.\n\nBOTH SOURCES RE-VERIFIED before writing,\
+    \ as the row required, and all 13 comparison claims were then checked programmatically\
+    \ against the two re-fetched texts with zero failures. The aggregator's nine-entry\
+    \ list was re-read live via inci_lookup.py (SSR, one cheap call) and matches what\
+    \ this row recorded in November. The brand's sixteen entries were re-read from\
+    \ the local cache of its own product page, 150,939 chars, where DAMASCENA, GERANIOL\
+    \ and CITRONELLOL are present and CENTIFOLIA and GRANDIS are absent.\n\nTHE FOUR\
+    \ DIFFERENCES, each verified both directions: rose species, centifolia in the\
+    \ older listing against damascena on the brand label; witch hazel at position\
+    \ two inside the opening blend against position three on its own; grapefruit seed\
+    \ extract present then gone; and geraniol plus citronellol declared on the current\
+    \ label while the older listing says only \"fragrance\". A fifth difference the\
+    \ row did not name: the preservative system broadens from phenoxyethanol alone\
+    \ to caprylyl glycol, ethylhexylglycerin, potassium sorbate, sodium benzoate and\
+    \ phenoxyethanol together.\n\nWHAT THE PAGE DOES NOT CLAIM, and this is deliberate.\
+    \ It does not assert that the shorter list IS the prior formula. What is established\
+    \ is that two formulas circulate under one product name. Prior-formula is an inference,\
+    \ supported by the front-of-bottle photograph showing the older packaging with\
+    \ the founder portrait and SINCE 1847, and NOT by any dated statement from the\
+    \ brand. The page says so, and says that no reformulation announcement was found\
+    \ and none was searched for beyond the brand's own product page. That gap is stated\
+    \ rather than implied.\n\nTHE READER-FACING POINT the row was really after: anyone\
+    \ avoiding geraniol or citronellol must read the bottle in hand, because the brand\
+    \ label and the reference listing disagree about exactly those two.\n\nCROSS-FED,\
+    \ without duplicating: potassium sorbate with sodium benzoate as one ingredient\
+    \ row, and caprylyl glycol. Phenoxyethanol and ethylhexylglycerin were already\
+    \ queued, so the finding was added as a note to the existing Phenoxyethanol row\
+    \ instead of opening a sixth-miconazole-style duplicate."
 - name: ThermaClear (K060653, DermaCare acne device)
   type: product
   priority: 4
