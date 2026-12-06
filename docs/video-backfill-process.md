@@ -685,27 +685,39 @@ transcript-less, and do not advance a creator's `last_pulled` for a transcript
 never read. All three convert a temporary platform refusal into permanent bad
 data. The correct outcome of a 429 tick is "none found", with the reason.
 
-### 2026-12-05 16:57 PST: the UTC-midnight reset is ruled out
+### The caption-429 attempt log
 
-A fourth attempt, `eJqoHQi6JqA`, at 16:57 PST, which is **00:57 UTC on
-2026-12-06**. Still HTTP 429, cold start, cooldown marker about two hours
-stale.
+One row per attempt, local time (PST). Extend this table rather than adding a
+paragraph per failure, which is how this file started growing linearly with a
+platform problem nobody here controls.
 
-That time is deliberate and it tests the hypothesis above. If the budget were
-a per-calendar-day allowance on UTC, a fetch 57 minutes into a new UTC day
-would have succeeded. It did not. So whatever is throttling this is NOT a
-UTC-midnight daily reset.
+| when (PST) | video | outcome | gap since previous attempt |
+|---|---|---|---|
+| 2026-12-05 04:58 | `O2V33OukTWQ` | SUCCESS | first attempt of the day |
+| 2026-12-05 ~09 | (unlogged) | 429 | ~4 h |
+| 2026-12-05 ~15:45 | (unlogged) | 429 | ~7 h |
+| 2026-12-05 16:57 | `eJqoHQi6JqA` | 429 | ~1 h |
+| 2026-12-05 21:16 | `dZTTnH7BgyU` | 429 | ~4 h |
 
-What remains open: a rolling window (a 24-hour or multi-hour lookback rather
-than a calendar boundary), a reset on some other timezone's midnight, or a
-block at the IP or client level that has nothing to do with per-period
-counting. The cheapest discriminator is still a fetch at a very different hour
-with no attempts preceding it, so the FIRST caption attempt of a day remains
-the measurement worth protecting: do not spend it on a speculative candidate.
+Five attempts, one success, and the success was the first attempt of the day.
+Every refusal was a cold start with the cooldown marker hours stale, so the
+tool's own 30-minute throttle is never the cause. Different videos and
+different creators, so it is not per-video.
 
-The success at 04:58 PST on 2026-12-05 was also the first attempt of that day.
-That is consistent with every hypothesis still standing and discriminates
-between none of them.
+**Ruled out.** A UTC-calendar-day reset: the 16:57 PST attempt was 00:57 UTC
+on 2026-12-06, 57 minutes into a new UTC day, and refused. A short rolling
+window: refusals span 04:58 to 21:16 with gaps of one to seven hours between
+them.
+
+**Still open.** A daily budget on some other boundary, a rolling window of
+roughly a day, or a block at the IP or client level that is not counting
+anything.
+
+**The measurement that would discriminate** is a single attempt after a long
+quiet gap, ideally the first of a local morning, with nothing fetched before
+it. So the FIRST caption attempt of a day is the scarce resource: do not
+spend it on a speculative candidate, and do not spend it at all if a tick has
+already burned one.
 
 ### A ranked slice held open rather than retired (2026-12-05)
 
