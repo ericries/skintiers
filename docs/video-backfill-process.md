@@ -699,39 +699,39 @@ platform problem nobody here controls.
 | 2026-12-05 16:57 | `eJqoHQi6JqA` | 429 | ~1 h |
 | 2026-12-05 21:16 | `dZTTnH7BgyU` | 429 | ~4 h |
 | 2026-12-06 04:06 | `dZTTnH7BgyU` | 429 | ~7 h, and the FIRST attempt of a new local day |
+| 2026-12-06 10:27 | `dZTTnH7BgyU` | **SUCCESS** | 29.5 h since the previous SUCCESS |
 
-Six attempts, one success.
-Every refusal was a cold start with the cooldown marker hours stale, so the
-tool's own 30-minute throttle is never the cause. Different videos and
-different creators, so it is not per-video.
+Seven attempts, two successes, and the pattern is now settled.
 
-**Ruled out.** A UTC-calendar-day reset: the 16:57 PST attempt was 00:57 UTC
-on 2026-12-06, 57 minutes into a new UTC day, and refused. A short rolling
-window: refusals span 04:58 to 21:16 with gaps of one to seven hours between
-them. And, as of 2026-12-06, "the first attempt of a local day succeeds": the
-2026-12-05 success was at 04:58 and the 2026-12-06 refusal at 04:06, nearly
-the same hour of the morning, one each way.
+**CONFIRMED: one caption fetch per rolling ~24 hours, measured from the last
+SUCCESS.** The same video refused at 04:06 on 2026-12-06, which was 23.1
+hours after the 2026-12-05 success, and fetched cleanly at 10:27 the same
+day, 29.5 hours after it. Nothing else changed between those two attempts:
+same video, same creator, same machine, same cold-start cooldown state.
 
-**The leading hypothesis now, with its own test.** Count from the last
-SUCCESS rather than from the last attempt. 2026-12-05 04:58 to 2026-12-06
-04:06 is 23.1 hours, just under a day. If the allowance is one fetch per
-rolling 24 hours measured from the previous success, that attempt was 54
-minutes early and every other refusal is also explained. The discriminating
-measurement is a SINGLE attempt after about 05:00 PST on 2026-12-06, which is
-past the 24-hour mark. If it succeeds, the rule is 24 hours from the last
-success. If it refuses, the remaining explanation is a client or IP level
-block that is not counting fetches at all, and the lane should be treated as
-down rather than throttled.
+That explains every row above. It also explains the one thing that looked
+like intermittency: the successes were not "first attempt of a day", they
+were simply the first attempts that happened to fall more than a day after
+the previous success.
 
-**Still open.** A daily budget on some other boundary, a rolling window of
-roughly a day, or a block at the IP or client level that is not counting
-anything.
+**What this means operationally, and it is a scheduling problem rather than
+a bug.** The fleet currently runs four `video pull` firings and two `video
+backfill` firings a day, six chances at a resource that refills once. Five
+of six are guaranteed to fail, and worse, an early failure does not consume
+the budget but a success resets the 24-hour clock, so the lane's throughput
+is one card a day no matter how many ticks fire.
 
-**The measurement that would discriminate** is a single attempt after a long
-quiet gap, ideally the first of a local morning, with nothing fetched before
-it. So the FIRST caption attempt of a day is the scarce resource: do not
-spend it on a speculative candidate, and do not spend it at all if a tick has
-already burned one.
+Until the schedule changes, the rule for any caption-consuming tick is:
+
+1. Check the newest mtime in `research-cache/transcripts/`. That is the last
+   success.
+2. If it is less than about 24 hours ago, DO NOT FETCH. Report the lane as
+   throttled with the time remaining, and spend the tick on something else.
+3. If it is more than 24 hours ago, you have the day's one fetch. Rank
+   candidates fully before spending it, and prefer a page with no video.
+
+Narrowing the cron schedule to one caption-consuming firing a day, with the
+others doing non-caption work, is the real fix and belongs to the user.
 
 ### A ranked slice held open rather than retired (2026-12-05)
 

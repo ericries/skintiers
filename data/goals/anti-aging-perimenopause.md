@@ -70,6 +70,16 @@ videos:
   related: [anti-aging, skin-barrier-repair]
   thesis: 'Board-certified dermatologist Dr. Shereene Idriss explains why skin can seem to change abruptly in the early 40s: perimenopause, the hormonal transition that can begin up to ten years before menopause. She stresses that the driver is hormonal instability and fluctuation, not simply hormone loss, and that because skin relies on hormonal signaling for hydration, barrier function, collagen production, and inflammation control, the instability shows up as dryness, pigment changes, breakouts, and redness, often all at once. Her guidance is to respond with a calm, consistent plan rather than panic, trend-chasing, or over-treatment.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Menopause Changes Your Skin, Hair & Body: Dermatologist Explains'
+  creator: Andrea Suarez (Dr Dray)
+  creator_slug: andrea-suarez-dr-dray
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=dZTTnH7BgyU
+  posted: '2026-11-13'
+  related: [hair-loss-thinning, glycerin, ceramides, retinoids, petrolatum]
+  thesis: 'Board-certified dermatologist Andrea Suarez (Dr Dray) explains what menopause does to skin, hair and nails, and argues that treating it as simply less estrogen is a misconception. She says declining estrogen does affect collagen, skin thickness, hydration and elasticity, and recommends keeping a routine simple with a gentle cleanser, a barrier moisturizer and daily broad-spectrum sunscreen, naming glycerin and ceramides for hydration and petrolatum for areas that are particularly dry. Her repeated caution is against attributing every midlife change to hormones: for thinning hair she says the question should be which hair loss disorder a person has rather than which oil to use, and she warns that supplements marketed for menopausal hair can carry enough biotin to interfere with blood tests.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
