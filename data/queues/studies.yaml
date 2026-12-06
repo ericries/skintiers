@@ -2675,3 +2675,20 @@
     on the condition page as reported clinical effect, so check in the source whether
     they are pooled across studies, single-study figures, or a range of reported values
     before restating them.'
+- name: Kim 2016 - where to assess comedogenicity, and the rabbit ear model's oversensitivity
+    (PMID 26094640)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: reading-a-brands-clinical-claim
+  source: 'https://pubmed.ncbi.nlm.nih.gov/26094640/ Skin Research and Technology
+    2016, publication type Clinical Trial, 66 female subjects with mild to moderate
+    facial acne. Now load-bearing on reading-a-brands-clinical-claim for the non-comedogenic
+    section: it supplies the rabbit-ear-model quotes (useful as an early-stage human
+    replacement, but ''a number of studies pointed out its disadvantage that it overreacts
+    to comedogenic materials'') and the conclusion recommending both back and direct-face
+    testing. Absence confirmed 2026-12-05 by searching the PMID across data/, present
+    only on that page. CAUTION: the overreaction remark is the authors summarising
+    OTHER studies, not a result of this one, and the study is about WHERE on the body
+    to assess, not a validation of any product''s non-comedogenic label. A study page
+    must keep that distinction.'

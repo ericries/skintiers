@@ -1294,14 +1294,47 @@
     with no agreed definition'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: reading-a-brands-clinical-claim
-  source: The phrase-level companion to label-words-alcohol-free-fragrance-free-hypoallergenic,
-    which covers single words with FDA positions. These three are claims ABOUT testing
-    rather than about contents, and none has an agreed definition. Non-comedogenic
-    in particular has a measurable-sounding history (the rabbit ear assay) that is
-    worth checking against what is actually required now. Source from FDA and FTC
-    guidance, not brand copy
+  source: "The phrase-level companion to label-words-alcohol-free-fragrance-free-hypoallergenic,\
+    \ which covers single words with FDA positions. These three are claims ABOUT testing\
+    \ rather than about contents, and none has an agreed definition. Non-comedogenic\
+    \ in particular has a measurable-sounding history (the rabbit ear assay) that\
+    \ is worth checking against what is actually required now. Source from FDA and\
+    \ FTC guidance, not brand copy \n\nRESOLVED 2026-12-05 BY EXTENDING, NOT BY BUILDING.\
+    \ The premise was PARTLY STALE: this row proposed a phrase-level companion page\
+    \ for three phrases, but one of them was already owned. reading-a-brands-clinical-claim\
+    \ carried a section headed \"A note on the phrase clinically proven\", so a new\
+    \ hub would have split that topic across two pages, which is the near-duplicate\
+    \ failure the GOAL instructions warn about. The other two phrases were genuinely\
+    \ uncovered: neither \"dermatologist tested\" nor \"non-comedogenic\" appeared\
+    \ on any page.\n\nWHAT WAS DONE INSTEAD. That section on reading-a-brands-clinical-claim\
+    \ was rewritten as \"Three phrases that describe testing without defining it\"\
+    , covering all three, and the page went from 828 to 1697 words. Two footnotes\
+    \ added, both primary, both quote-verified programmatically.\n\nAN UNSOURCED CLAIM\
+    \ OF OURS GOT SOURCED. The old section asserted flatly that \"clinically proven\"\
+    \ has no agreed definition, with no citation. FDA's own Cosmetics Labeling Claims\
+    \ page supplies the grounding: \"FDA does not have a list of approved or accepted\
+    \ claims for cosmetics\", the only binding standard is that claims \"must be truthful\
+    \ and not misleading\", and \"Because FDA does not have the authority to approve\
+    \ claims before cosmetics go on the market, you may see cosmetics with claims\
+    \ that go beyond what the law permits.\" It also records that FTC, not FDA, governs\
+    \ advertising claims.\n\nNON-COMEDOGENIC, which this row singled out, checked\
+    \ out as suspected. The rabbit ear assay history is real and the literature's\
+    \ own verdict is that the model is OVERSENSITIVE: PMID 26094640, a 2016 Clinical\
+    \ Trial in Skin Research and Technology with 66 subjects, calls it useful as an\
+    \ early-stage human replacement while noting \"a number of studies pointed out\
+    \ its disadvantage that it overreacts to comedogenic materials\", and recommends\
+    \ both back and direct-face testing. So the phrase names no model, concentration\
+    \ or population.\n\nAN ABSENCE DELIBERATELY NARROWED. FDA's claims resource set\
+    \ covers ten topics and neither of these two phrases is among them. The footnote\
+    \ says exactly that, and explicitly does NOT claim FDA has never addressed the\
+    \ terms anywhere: one index is not the agency's whole position, and no search\
+    \ of guidance documents, warning letters or the Federal Register was run. That\
+    \ gap is stated rather than implied.\n\nCROSS-FED: PMID 26094640 queued as a study\
+    \ (load-bearing here, no page of its own), and a row to add cosmeceutical to the\
+    \ label-words page, since FDA publishes a dedicated resource on that word and\
+    \ a bare query for it currently mis-resolves to the cotz BRAND at 80."
 - name: 'Handpieces and accessories: why a named part often has no clearance of its
     own'
   type: goal
@@ -1490,3 +1523,19 @@
     entry does with geranial and neral. Do NOT take the count from a blog, and if
     the table cannot be read cleanly, say so and leave the figure out again rather
     than rounding to 80.'
+- name: Add cosmeceutical to the label-words page, since FDA publishes a position
+    on it
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: reading-a-brands-clinical-claim
+  source: EXTEND, DO NOT CREATE A HUB. FDA's Cosmetics Labeling Claims resource set
+    (fetched 2026-12-05, cited as [^fdaclaims] on reading-a-brands-clinical-claim)
+    lists a dedicated resource for 'Cosmeceutical' alongside Alcohol Free, Hypoallergenic,
+    Cruelty Free and Organic. label-words-alcohol-free-fragrance-free-hypoallergenic
+    is exactly the page for single words that have an FDA position, and it already
+    mentions the word in passing, as do glass-skin and reading-a-brands-clinical-claim,
+    but no page states FDA's position on it. So the work is a section on the label-words
+    page, not a new hub; a bare query for cosmeceutical currently resolves to the
+    cotz BRAND at 80, which is a mis-resolution worth closing. Source the section
+    from FDA's own cosmeceutical resource rather than brand copy.

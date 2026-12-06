@@ -20996,27 +20996,11 @@ geraniol:
   reviewer: main-loop
   verdict: publish
 reading-a-brands-clinical-claim:
-  assurance: sonnet
-  notes: 'Method page, curatorial over material this site had already verified. It
-    introduces NO new primary source by design and the footnote says so; the single
-    quoted string was machine-checked against the page it is reproduced from. The
-    page exists because spotting-a-fabricated-clinical-claim covers invented studies
-    while the commoner failure is a real study with no control arm, and nothing addressed
-    that. Three checks, each needing no scientific expertise: is there a control arm,
-    who employed the authors, can you find the study at all. Each is illustrated from
-    a case researched here the hard way rather than invented to fit, which the Evidence
-    section states as the honest test of whether the checks are worth anything. Two
-    deliberate fairnesses, both carried over from the list this page extends: industry
-    funding is NOT treated as disqualifying, since the realistic alternative to a
-    company study is usually no study, and the Strataderm trial is held up as the
-    good version where a manufacturer paid only the open-access fee. And the page
-    states plainly what the checks cannot do, that they sort claims by assessability
-    rather than by whether a product works, with Hughes 2013 as a study that passes
-    all three and still supports only a narrow conclusion. The converse is stated
-    too: an ingredient with no good study is unproven, not useless.'
-  reviewed: '2026-11-19'
-  reviewer: main-loop
+  last_reviewed: '2026-12-05'
+  score: 9
   verdict: publish
+  note: 'GOAL tick, main-loop self-verification, no subagent (standing instruction), published with --force at assurance sonnet. PREMISE CHECK CHANGED THE WORK: the row asked for a new phrase-level hub covering clinically proven, dermatologist tested and non-comedogenic, but reading-a-brands-clinical-claim already carried a section on "clinically proven", so a new page would have split that topic. Extended the owning page instead, per the prefer-extending instruction, rewriting its section as "Three phrases that describe testing without defining it". Page went 828 to 1697 words. Two sources, both primary, no Apify, no cache needed since fda.gov and pubmed both classify primary. All 8 new quotes verified verbatim programmatically against the fetched FDA page and the PubMed XML, zero failures. SOURCED AN UNSOURCED CLAIM OF OURS: the old section asserted that "clinically proven" has no agreed definition with no citation; FDA''s Cosmetics Labeling Claims page now grounds it, including that FDA
+    keeps no approved-claims list, that the only binding standard is truthful and not misleading, that claims beyond what the law permits are expected to appear, and that FTC rather than FDA governs advertising. NON-COMEDOGENIC checked out as the row suspected: PMID 26094640, a 2016 Clinical Trial with 66 subjects, records the rabbit ear model as useful early-stage but notes that "a number of studies pointed out its disadvantage that it overreacts to comedogenic materials", and recommends both back and direct-face testing. ABSENCE DELIBERATELY NARROWED rather than overstated: FDA''s claims resource set covers ten topics and neither phrase is among them, and the footnote says exactly that while explicitly declining to claim FDA has never addressed the terms anywhere, noting that no search of guidance, warning letters or the Federal Register was run. Also kept out of the prose: any suggestion that products carrying these claims perform worse, which the sources do not support.'
 prequel-retinal-renew:
   assurance: sonnet
   notes: 'Built from the brand''s cached products.json export plus a live fetch of

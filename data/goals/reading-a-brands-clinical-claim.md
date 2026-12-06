@@ -4,14 +4,14 @@ aliases:
 - Clinically proven meaning
 - How to check a skincare study
 - Clinical study sample size
-analyzed: '2026-11-19'
+analyzed: '2026-12-05'
 assurance: sonnet
 name: 'Reading a Brand''s Clinical Claim: Sample Size, Control Arm, and Whether It
   Is Citeable'
 slug: reading-a-brands-clinical-claim
 status: published
 type: goal
-updated: '2026-11-19'
+updated: '2026-12-05'
 ---
 
 Most skincare studies are real. That is the problem: real and uncontrolled, real and run by the seller, or real and impossible to find. **Bottom line:** three questions separate a claim you can weigh from one you cannot, and none of them requires understanding the science.
@@ -54,9 +54,19 @@ None of its own, deliberately. This is a method page and it makes no claim about
 
 That is also the honest test of whether these checks are any use: they were derived from cases this site had already researched the hard way, not proposed in the abstract and illustrated afterwards.
 
-## A note on the phrase clinically proven
+## Three phrases that describe testing without defining it
 
-It has no agreed definition in cosmetic marketing, in the same way the label words at [[label-words-alcohol-free-fragrance-free-hypoallergenic]] do not. Treat it as a prompt to ask the three questions above rather than as an answer to them.
+These are claims about how a product was tested, not about what is in it. The single words with FDA positions behind them are at [[label-words-alcohol-free-fragrance-free-hypoallergenic]]; these three have no such position to cite.
+
+**Start with what the regulator actually provides.** FDA states that "The law does not require cosmetic labeling to have FDA approval before cosmetic products go on the market, and FDA does not have a list of approved or accepted claims for cosmetics", and that the binding standard is only that "information on cosmetic labeling, including claims, must be truthful and not misleading".[^fdaclaims] It adds the consequence plainly: "Because FDA does not have the authority to approve claims before cosmetics go on the market, you may see cosmetics with claims that go beyond what the law permits."[^fdaclaims] Advertising is a separate jurisdiction, since "while FDA regulates cosmetic labeling claims, the Federal Trade Commission regulates advertising claims".[^fdaclaims]
+
+**"Clinically proven"** has no agreed definition in cosmetic marketing. Treat it as a prompt to ask the three questions above rather than as an answer to them.
+
+**"Dermatologist tested"** says a dermatologist was involved and nothing about what was measured, how many people took part, whether there was a control, or what the result was. A test that found a product unimpressive is still a test it was subjected to. FDA's own set of label-claim resources addresses ten topics, including alcohol free, hypoallergenic, cruelty free and organic, and this phrase is not among them, so there is no published FDA definition of it to hold a brand to.[^fdaclaims]
+
+**"Non-comedogenic"** is the interesting one, because it sounds like it names a measurement. Historically the screening method was the rabbit ear model, and the literature's own verdict on it is that it is oversensitive: a 2016 study in *Skin Research and Technology* describes the model as "a useful method that can replace human in examining materials and products in early developmental stage" while noting that "a number of studies pointed out its disadvantage that it overreacts to comedogenic materials".[^rem] That study tested 66 women with mild to moderate facial acne and concluded that comedogenicity assessment should use "both of the methods of testing on back and directly testing on face according to the characteristics of the materials".[^rem] So the phrase does not tell you which model was used, on whom, or at what concentration, and a label cannot be assumed to rest on a human test of the finished product. Nor does FDA's claims resource set address the term.[^fdaclaims]
+
+**What none of this establishes.** That these claims are false, or that products carrying them perform worse. The point is narrower: the phrases describe a process without reporting its result, so they cannot be compared between two products. Ask the three questions above of the study, not of the phrase.
 
 ## See Also
 
@@ -67,3 +77,7 @@ It has no agreed definition in cosmetic marketing, in the same way the label wor
 ## Sources
 
 [^krave]: The quoted phrase "an independent clinical study on 20 participants" is reproduced from [[kravebeauty-great-barrier-relief]], where it is recorded as the brand's own wording and was verified against the brand's copy when that page was researched. This page did not re-fetch it. Every other case discussed here is likewise carried on the page linked beside it, with its sources verified there: the company affiliations on the Jeon and Gopaul study pages, the trial design and disclosure wording on the Strataderm page, and the design and funder on the Hughes page. Nothing on this page introduces a new primary source, by design; it is a method page over material this site has already checked. https://kravebeauty.com (as cited on that page)
+
+[^fdaclaims]: US Food and Drug Administration, "Cosmetics Labeling Claims", fda.gov, page content current as of 11/21/2022, fetched and read in full on 2026-12-05. Quotations verified verbatim against the fetched page: "The law does not require cosmetic labeling to have FDA approval before cosmetic products go on the market, and FDA does not have a list of approved or accepted claims for cosmetics."; "information on cosmetic labeling, including claims, must be truthful and not misleading"; "Because FDA does not have the authority to approve claims before cosmetics go on the market, you may see cosmetics with claims that go beyond what the law permits."; and "while FDA regulates cosmetic labeling claims, the Federal Trade Commission regulates advertising claims". The page links a set of label-claim resources covering Alcohol Free, Aromatherapy, "Cosmeceutical", Cruelty Free/Not Tested on Animals, Hypoallergenic Cosmetics, "Is It a Cosmetic, a Drug, or Both?", "Organic" Cosmetics, Thigh Creams (Cellulite Creams), Wrinkle Treatments and Other Anti-aging Products, and Expiration Dating. WHAT THIS PAGE CLAIMS FROM THAT LIST, PRECISELY: neither "dermatologist tested" nor "non-comedogenic" appears among those resources, so no published FDA definition of either was found HERE. That is a statement about this resource set, not a claim that FDA has never addressed the terms anywhere; a single index is not the agency's complete position, and no wider search of FDA guidance, warning letters or the Federal Register was run on this pass. https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims (accessed 2026-12-05)
+
+[^rem]: Kim BY, Choi JW, Park KC, Youn SW. "Analysis of comedone, sebum and porphyrin on the face and body for comedogenicity assay." Skin Research and Technology, 2016 May. PMID 26094640, publication types Clinical Trial and Journal Article. PubMed abstract fetched via the NCBI E-utilities efetch API and read in full on 2026-12-05; the full article was not read. Quotations verified verbatim against that abstract: the rabbit ear model is "a useful method that can replace human in examining materials and products in early developmental stage"; "a number of studies pointed out its disadvantage that it overreacts to comedogenic materials"; and the conclusion recommending "both of the methods of testing on back and directly testing on face according to the characteristics of the materials". Population as stated: "Sixty-six female subjects (age 32.48 ± 10 years; range 20-52 years) with mild to moderate facial acne lesions". NOTE WHAT IS NOT CLAIMED ABOVE: this study is about where on the body to assess comedogenicity, not a validation or refutation of any product's non-comedogenic label, and the overreaction remark is the authors' summary of other studies rather than a result of this one. No regulatory standard for the term is cited by it. https://pubmed.ncbi.nlm.nih.gov/26094640/ (accessed 2026-12-05)
