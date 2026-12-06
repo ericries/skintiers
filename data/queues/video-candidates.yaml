@@ -4417,7 +4417,8 @@
   conflict: null
   posted: '2026-09-14'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: promotes a seasonal subscription/PR box ('The fall box is officially here'), which is promotional rather than education
 - id: '7685671720623262996'
   title: 'chatty french pharmacy anti redness sunscreen try on 🧴 timestamps: 0:...'
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -4444,7 +4445,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-14'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: makeup content (pink lip liners); no skincare page to attach to
 - id: '7685313196101618964'
   title: 'ad | pov: you text me to ask about Vitamin C C E Ferulic is especiall...'
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)

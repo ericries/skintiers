@@ -698,8 +698,9 @@ platform problem nobody here controls.
 | 2026-12-05 ~15:45 | (unlogged) | 429 | ~7 h |
 | 2026-12-05 16:57 | `eJqoHQi6JqA` | 429 | ~1 h |
 | 2026-12-05 21:16 | `dZTTnH7BgyU` | 429 | ~4 h |
+| 2026-12-06 04:06 | `dZTTnH7BgyU` | 429 | ~7 h, and the FIRST attempt of a new local day |
 
-Five attempts, one success, and the success was the first attempt of the day.
+Six attempts, one success.
 Every refusal was a cold start with the cooldown marker hours stale, so the
 tool's own 30-minute throttle is never the cause. Different videos and
 different creators, so it is not per-video.
@@ -707,7 +708,20 @@ different creators, so it is not per-video.
 **Ruled out.** A UTC-calendar-day reset: the 16:57 PST attempt was 00:57 UTC
 on 2026-12-06, 57 minutes into a new UTC day, and refused. A short rolling
 window: refusals span 04:58 to 21:16 with gaps of one to seven hours between
-them.
+them. And, as of 2026-12-06, "the first attempt of a local day succeeds": the
+2026-12-05 success was at 04:58 and the 2026-12-06 refusal at 04:06, nearly
+the same hour of the morning, one each way.
+
+**The leading hypothesis now, with its own test.** Count from the last
+SUCCESS rather than from the last attempt. 2026-12-05 04:58 to 2026-12-06
+04:06 is 23.1 hours, just under a day. If the allowance is one fetch per
+rolling 24 hours measured from the previous success, that attempt was 54
+minutes early and every other refusal is also explained. The discriminating
+measurement is a SINGLE attempt after about 05:00 PST on 2026-12-06, which is
+past the 24-hour mark. If it succeeds, the rule is 24 hours from the last
+success. If it refuses, the remaining explanation is a client or IP level
+block that is not counting fetches at all, and the lane should be treated as
+down rather than throttled.
 
 **Still open.** A daily budget on some other boundary, a rolling window of
 roughly a day, or a block at the IP or client level that is not counting
