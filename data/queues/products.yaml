@@ -6506,7 +6506,56 @@
   priority: 4
   status: pending
   discovered_from: silkn-blue
-  source: https://www.accessdata.fda.gov/cdrh_docs/pdf12/K121435.pdf
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf12/K121435.pdf \n\nRESEARCH\
+    \ DONE 2026-12-06, PAGE NOT WRITTEN. The machine was at load average 131 to 203\
+    \ from unrelated processes; sk find took minutes, a cat timed out at five minutes,\
+    \ and a background job was killed at its ceiling. Writing a page that cannot be\
+    \ run through lint, verify, style and build would ship ungated content, so the\
+    \ tick stopped. Everything below is already verified from primary sources so the\
+    \ next tick need not re-fetch any of it.\n\nTHIS ROW'S SOURCE URL IS WRONG. It\
+    \ points at accessdata pdf12/K121435.pdf, which is SILKN BLUE (Home Skinovations\
+    \ Ltd., decision 2013-02-22, product code OLP, Summary). That is the 510(k) of\
+    \ silkn-blue, the page this row was discovered FROM, not ThermaClear's. The K\
+    \ number in the row NAME is the correct one: K060653 is THERMACLEAR (DermaCare,\
+    \ Inc., decision 2006-10-24, product code GEX, filed with a Summary). Anyone following\
+    \ the URL would have read the wrong device's file. Correct file: https://www.accessdata.fda.gov/cdrh_docs/pdf6/K060653.pdf\
+    \ (HTTP 200, 134,763 bytes, fetched 2026-12-06).\n\nVERIFIED FROM THE K060653\
+    \ SUMMARY, quotes checked against the extracted text: common name \"Acne Treatment\
+    \ Device\"; classification name \"Class II Laser instrument, surgical, powered\
+    \ (21 CFR-878.4810, Product Code GEX)\"; description \"ThermaClear is a portable\
+    \ hand-held device that uses a short thermal pulse to treat mild to moderate inflammatory\
+    \ acne\", with a tip of \"biocompatible material\" that \"delivers a short duration\
+    \ thermal pulse that heats the area being treated\", and the device \"is powered\
+    \ by two AA alkaline batteries\"; indication, in full, \"ThermaClear is indicated\
+    \ for the treatment of individual acne pimples in persons with mild to moderate\
+    \ inflammatory acne\"; predicates Tyrell Inc. Zeno (K043377) and Radiancy (Israel)\
+    \ Ltd. Radiancy Acne System With ClearTouch (K032205). Owner DermaCare Inc., Livermore\
+    \ CA; date prepared 2006-03-02; dated 2006-07-24, received 2006-07-26.\n\nTHE\
+    \ TWO FINDINGS WORTH BUILDING THE PAGE ON. First, the product code describes a\
+    \ technology this device does not use: GEX is \"Powered Laser Surgical Instrument\"\
+    \ (openFDA classification, class 2, regulation 878.4810, whose regulation name\
+    \ is \"Laser surgical instrument for use in general and plastic surgery and in\
+    \ dermatology\"), yet the Summary itself describes a thermal pulse and never claims\
+    \ a laser. That is the same lesson as the ONG code on home-fractional-nonablative-laser,\
+    \ in a sharper form: here the code names the wrong modality, not merely a broader\
+    \ category. Second, and unusually for a home device, the file states \"The controlled\
+    \ clinical study design was a randomized, blinded study\", conducted \"in both\
+    \ a controlled practitioner office environment and a consumer home-use environment\"\
+    . It reports NO sample size, NO effect size and NO result, and its stated purpose\
+    \ is \"to confirm that ThermaClear is as safe and effective as the predicate device\"\
+    , so the endpoint is equivalence rather than improvement over no treatment. A\
+    \ better design than most comparators publish, with nothing published from it.\n\
+    \nALSO IN THE SE SECTION, worth quoting carefully because it is an assertion rather\
+    \ than a finding: the predicates \"are all devices that use either heat or light\
+    \ to treat the dermatological condition of mild to moderate acne by exposing the\
+    \ surface of the skin to a precise energy fluence\", and \"The delivered energy\
+    \ heats the skin to accelerate resolution of the acne lesion with no risk of bums\"\
+    \ (the typo for burns is the scan's own).\n\nNOT ESTABLISHED, do not assert: whether\
+    \ ThermaClear is still sold. The clearance is from 2006 and no brand or retailer\
+    \ page was fetched, so availability is unknown rather than discontinued. Grade\
+    \ suggestion for the cleared use, matching what the file supports: effect unknown\
+    \ on preliminary evidence, with the note crediting the randomized blinded design\
+    \ while recording that no result from it appears in the file."
 - name: Quasar Blue Light Therapy System (K093963, Silver Bay)
   type: product
   priority: 4
