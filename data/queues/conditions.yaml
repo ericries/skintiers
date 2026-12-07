@@ -921,14 +921,28 @@
   priority: 5
   status: pending
   discovered_from: lac-hydrin-ammonium-lactate-lotion-12
-  source: 'FDA-approved indication on the Lac-Hydrin label, DailyMed SPL 3d94a218
-    One of the two FDA-approved indications for 12% ammonium lactate, and the site
-    has no hub for it. Grounded in the Lac-Hydrin SPL (set id 3d94a218): ''indicated
-    for the treatment of dry, scaly skin (xerosis) and ichthyosis vulgaris''. Buxman
-    1986 (PMID 3539006, cited on [[ammonium-lactate]]) is the vehicle-controlled trial.
-    Keep the hub tight and host a tier_list over the keratolytics that already have
-    pages (ammonium-lactate, urea, lactic-acid, salicylic-acid) rather than writing
-    an essay; link to [[dry-skin]] rather than re-explaining xerosis.'
+  source: "FDA-approved indication on the Lac-Hydrin label, DailyMed SPL 3d94a218\
+    \ One of the two FDA-approved indications for 12% ammonium lactate, and the site\
+    \ has no hub for it. Grounded in the Lac-Hydrin SPL (set id 3d94a218): 'indicated\
+    \ for the treatment of dry, scaly skin (xerosis) and ichthyosis vulgaris'. Buxman\
+    \ 1986 (PMID 3539006, cited on [[ammonium-lactate]]) is the vehicle-controlled\
+    \ trial. Keep the hub tight and host a tier_list over the keratolytics that already\
+    \ have pages (ammonium-lactate, urea, lactic-acid, salicylic-acid) rather than\
+    \ writing an essay; link to [[dry-skin]] rather than re-explaining xerosis. \n\
+    \nGROUNDING ADDED 2026-12-07 from the new study page dinardo-1996-glycolic-acid-ph-and-concentration-pmid-8634803.\
+    \ That 1996 study's entire population is \"ichthyotic/xerotic skin\", and it is\
+    \ the only study indexed here that varies the pH of an exfoliating acid directly,\
+    \ so this condition is where its findings actually apply: glycolic acid at pH\
+    \ 3.25 to 4.40 and 3.25 to 13.00 percent, twice daily for three weeks, reported\
+    \ clinical normalisation with stratum corneum thinning, viable epidermal thickening\
+    \ and increased glycosaminoglycan and collagen on shave biopsy. CAUTION FOR WHOEVER\
+    \ WRITES THIS PAGE: the abstract gives no participant count, no control arm and\
+    \ no p-values, and its headline that higher pH trended more effective is a TREND\
+    \ the authors describe rather than a tested comparison, so it must not be presented\
+    \ as establishing either direction. Note also that the site currently routes xerotic\
+    \ skin to dry-skin, which mentions ichthyosis, so check whether this belongs as\
+    \ its own hub or as a section there before building a near-duplicate. Not queued\
+    \ twice: this row already existed, so the grounding is recorded here."
 - name: Surgical and wound scars (care during healing)
   type: condition
   priority: 4
