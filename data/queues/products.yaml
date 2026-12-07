@@ -6504,7 +6504,7 @@
 - name: ThermaClear (K060653, DermaCare acne device)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: silkn-blue
   source: "https://www.accessdata.fda.gov/cdrh_docs/pdf12/K121435.pdf \n\nRESEARCH\
     \ DONE 2026-12-06, PAGE NOT WRITTEN. The machine was at load average 131 to 203\
@@ -6555,7 +6555,39 @@
     \ page was fetched, so availability is unknown rather than discontinued. Grade\
     \ suggestion for the cleared use, matching what the file supports: effect unknown\
     \ on preliminary evidence, with the note crediting the randomized blinded design\
-    \ while recording that no result from it appears in the file."
+    \ while recording that no result from it appears in the file. \n\nDONE 2026-12-07.\
+    \ Page shipped as thermaclear-acne-treatment-device, built entirely from the K060653\
+    \ Summary and openFDA, both primary, with all 16 quoted strings verified verbatim\
+    \ against the extracted PDF text and zero failures.\n\nTHE TWO FINDINGS THE PAGE\
+    \ LEADS ON. First, the product code names a technology the device does not use:\
+    \ the classification line reads \"Class II Laser instrument, surgical, powered\
+    \ (21 CFR-878.4810, Product Code GEX)\" and openFDA gives GEX the device name\
+    \ \"Powered Laser Surgical Instrument\", while the Summary describes \"a short\
+    \ thermal pulse\" and never claims a laser. Checked directly: the words laser\
+    \ and light appear in that document only in the classification name, the regulation\
+    \ title on the clearance letter, and the predicate-grouping sentence. Second,\
+    \ the file says \"The controlled clinical study design was a randomized, blinded\
+    \ study\", a better design than most at-home device files disclose, and then reports\
+    \ no sample size, no effect size and no result, with the stated purpose being\
+    \ to confirm equivalence to the predicate. So the page credits the design and\
+    \ nothing more.\n\nALSO SEPARATED OUT: the equivalence section's assertion that\
+    \ \"The delivered energy heats the skin to accelerate resolution of the acne lesion\
+    \ with no risk of bums\" (the typo is the scan's own). That is the sponsor's claim\
+    \ inside an argument for equivalence, not a measured safety finding, and \"no\
+    \ risk\" is a strong phrase for a device that works by heating skin. The page\
+    \ says so.\n\nLEFT UNASSERTED on purpose: whether ThermaClear is still sold, and\
+    \ any price. The clearance is nineteen years old and no retailer or brand page\
+    \ was fetched, so availability is unknown rather than discontinued, and the page\
+    \ states that rather than implying it.\n\nA MEASUREMENT CAVEAT worth recording:\
+    \ an automated absence check flagged \"nm\" as present in the PDF, which looked\
+    \ like a wavelength and would have undercut the thermal-not-optical framing. It\
+    \ was a substring inside \"environment\". Same class as the other substring false\
+    \ positives on record; check the context of any short-token hit before believing\
+    \ it.\n\nCROSS-FED: both predicates queued as products, Tyrell Zeno (K043377)\
+    \ and Radiancy Acne System with ClearTouch (K032205), each absent-checked against\
+    \ the product files AND the queue rather than by name search. DermaCare was NOT\
+    \ queued as a brand: it would link exactly one product, which fails the brand\
+    \ standard's only job."
 - name: Quasar Blue Light Therapy System (K093963, Silver Bay)
   type: product
   priority: 4
@@ -7621,3 +7653,35 @@
     or link-out sentence states a figure owned by another page and trips the uncited-statistic
     rule. If several pages do it, the rule and the link-out convention are in tension
     and that is worth resolving once rather than per page.'
+- name: Tyrell Zeno acne device (K043377)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: thermaclear-acne-treatment-device
+  source: 'Named as a predicate on the ThermaClear 510(k) Summary (K060653), verified
+    from the FDA document on 2026-12-06. Absence confirmed the same day against data/products
+    files AND the product queue, not by a name search alone. It is the other half
+    of the heat-based at-home acne device pair: ThermaClear''s substantial-equivalence
+    argument groups Zeno with it as devices that ''use either heat or light to treat
+    the dermatological condition of mild to moderate acne by exposing the surface
+    of the skin to a precise energy fluence''. START FROM openFDA k_number K043377
+    and the accessdata Summary PDF rather than retailer copy, and CHECK THE PRODUCT
+    CODE against the described mechanism: ThermaClear''s code GEX is named ''Powered
+    Laser Surgical Instrument'' while the device is a thermal-pulse device, so do
+    not assume Zeno''s code describes its technology either. Availability is unknown;
+    the clearance is from 2004 and nothing has been fetched about whether it is still
+    sold.'
+- name: Radiancy Acne System with ClearTouch (K032205)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: thermaclear-acne-treatment-device
+  source: 'The second predicate named on the ThermaClear 510(k) Summary (K060653),
+    applicant given there as Radiancy (Israel) Ltd., verified from the FDA document
+    on 2026-12-06. Absence confirmed against data/products files AND the product queue
+    rather than by a name search. Same cluster as the Zeno row: FDA treated heat-based
+    and light-based acne devices as equivalent for clearance purposes, which is a
+    finding worth a page of its own once two or three of these devices are covered.
+    START FROM openFDA k_number K032205 and the accessdata Summary. Note that Radiancy''s
+    later consumer brand history is complicated, so resolve the device identity from
+    the filing before using any retail name.'
