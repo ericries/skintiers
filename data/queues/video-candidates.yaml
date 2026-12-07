@@ -2148,7 +2148,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-13'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: eyebrow/makeup content; no skincare page to attach to
 - id: '7684919535249509652'
   title: pale cool mauve blush swatches! Which one should we try on next? prod...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -2987,7 +2988,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-12'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: kristin-leite picks/comparison clip; her roster conflict routes picks through an affiliate storefront, so picks are treated as effectively paid
 - id: '7684304761121803533'
   title: IMO the best eye masks for travel because it’s so thick and doesn’t s...
   creator: Kristin Leite (kristingl)
@@ -4172,8 +4174,9 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-13'
   feed_rank: 1
-  status: pending
+  status: skipped
   duration: 231
+  skip_reason: 'product roundup whose caption tags SIX brands plus the retailer @Ulta Beauty; no #ad, code or storefront, but the tagged set (cocokind, byoma, anua, Dr.Althea, SKIN1004) is narrower than the brands discussed (La Roche-Posay, Vichy, Vanicream untagged), which is the shape of a seeded or paid multi-brand placement'
 - id: '7684648081773710606'
   title: Skincare - especially acne - is not one size fits all, do what’s best...
   creator: Ella (@your.estie.ella)

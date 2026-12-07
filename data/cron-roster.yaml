@@ -258,6 +258,8 @@ crons:
 
     CHECK DURATION EVEN WHEN THE FILTER PASSED A ROW (2026-12-05): a row whose scanned duration was None slipped a --min-duration 25 filter and proved to be a 17-second clip. The filter cannot exclude what it does not know.
 
+    CORRECTION 2026-12-07: the parenthetical above calling the 24-hour period "confirmed by a controlled pair" is WITHDRAWN. A third attempt refused at 27.8 hours against a success at 29.5, so no flat threshold from the last success fits, and the period is UNKNOWN. What survives and is what matters for THIS lane: YouTube captions refuse most attempts, TikTok is a separate endpoint that has kept working through those refusals, so this lane remains the productive video lane on a day when YouTube is blocked. Do not quote a YouTube period as settled.
+
     '
 - cron: 37 0 * * *
   label: video-scan
@@ -279,5 +281,7 @@ crons:
     --- THE PENDING-QUEUE GATE IS USUALLY THE WHOLE TICK (2026-12-06) ---
 
     The queue held 539 pending candidates (406 YouTube, 133 TikTok) across 2026-12-05 and 2026-12-06, so the STEP 1b gate fired both days and the sweep was correctly skipped. That is the expected steady state, not a fault: detection has far outrun ingestion. The YouTube caption endpoint allows about ONE successful fetch per rolling 24 hours, so the ingest side absorbs roughly one card a day while a full sweep can add dozens. Adding candidates does not help. Run the sweep only when the pending queue is genuinely thin.
+
+    CORRECTION 2026-12-07: the "about one successful fetch per rolling 24 hours" figure above is WITHDRAWN as a measured period; a refusal at 27.8 hours against a success at 29.5 refutes any flat threshold from the last success. The inference that still holds, and the one this gate rests on, is weaker and sufficient: YouTube caption fetches succeed RARELY and unpredictably, so ingestion absorbs on the order of one card a day while a full sweep can add dozens. Detection outrunning ingestion is the reason to skip, and it does not depend on knowing the period.
 
     '
