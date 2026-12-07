@@ -11233,18 +11233,10 @@ peng-2026-oral-jak-inhibitors-as-a-promising-therapeutic-strategy-for-:
   score: 9
   verdict: revise-then-fixed
 peptides:
-  last_reviewed: '2026-07-28'
-  note: 'Cosmetic-peptides overview, drafted + critic-gated in the parallel drain.
-    Critic verified every quote/stat verbatim (Nukaly MD 0.27/p=0.04 with the oral-driven
-    subgroup MD 1.5/p=0.01; Michalek ''sparse''; Robinson n=93 split-face; Blanes-Mira
-    Argireline ''up to 30%''; Zdrada AH-8 penetration ''remains uncertain''; Pickart
-    GHK; Gorouhi four classes; Griffiths tretinoin ''gold standard''), honest/relative
-    grading, health-vs-cosmetic separated. Critic''s one blocker (an uncited FDA regulatory
-    paragraph) fixed: reworded to contrast with our FDA-approved [[azelaic-acid]]/retinoid
-    pages and describe what the peptide evidence actually measures (appearance), removing
-    the uncited FDA assertions. lint/style/verify clean.'
+  last_reviewed: '2026-12-07'
   score: 9
   verdict: publish
+  note: 'LIST tick, main-loop. Added ONE prose link, not a See Also dump: peptides now links peptides-by-evidence at the sentence stating that enzyme-inhibitor peptides are not separately graded here, which is exactly where a reader starts wanting the grades. The list ranks three peptides by independent human evidence while the ingredient page explains the four classes, so they complement rather than duplicate. Lint, verify and style clean.'
 peptides-by-evidence:
   last_reviewed: '2026-08-18'
   note: 'LIST cron (curatorial ladder, no fresh critic). Built ''Peptides by evidence''

@@ -206,7 +206,7 @@ Neurotransmitter-inhibiting peptides are the "botox-like" story. Argireline (the
 
 Carrier peptides move trace metals. Copper tripeptide-1 (GHK-Cu) binds copper and, in laboratory systems, drives fibroblasts to synthesize collagen, elastin, and glycosaminoglycans, and has a long history in wound-healing research.[^pickart] That work is mostly experimental, and its major reviews are written by the peptide's discoverer, who frames the actions as health-positive "according to our current knowledge."[^pickart]
 
-Enzyme-inhibitor peptides, the fourth class, are proposed to slow the breakdown of skin-matrix proteins; they have the least controlled human data of the four and are not separately graded here.[^gorouhi]
+Enzyme-inhibitor peptides, the fourth class, are proposed to slow the breakdown of skin-matrix proteins; they have the least controlled human data of the four and are not separately graded here.[^gorouhi] The three peptides that do carry enough independent human evidence to rank are graded at [[peptides-by-evidence]].
 
 ## The Evidence
 

@@ -2042,26 +2042,67 @@
   priority: 3
   status: pending
   discovered_from: prescription-acne-rosacea-topicals-by-regulatory-status
-  source: 'FOUND 2026-12-04. prescription-acne-rosacea-topicals-by-regulatory-status
-    had ZERO inbound links from any content page until this tick, despite being complete,
-    verified and six weeks old. It was found only because a queue row asked for a
-    list that already existed. That is the orphan-page shape, and it is the inverse
-    of the hub-does-not-link-what-it-names row filed for conditions and goals: there,
-    a page names an entity and fails to link it; here, a finished page is named by
-    nobody at all.
-
-    SCOPE IT: for every published page, count inbound wikilinks from other published
-    pages. A page with zero inbound links is unreachable except through the index,
-    so whatever work went into it is largely wasted. LISTS are the likeliest victims
-    because nothing automatically points at them, unlike products which brands link
-    and ingredients which products link.
-
-    Then fix a few per tick by linking each orphan from the page whose prose already
-    raises its topic, exactly as this tick did: off-label-prescribing at the sentence
-    distinguishing off-label use from a never-approved drug, and fda-approved-vs-cleared-skincare
-    at its unapproved-drug tier. DO NOT bulk-insert See Also entries to drive the
-    number down; the win is a reader arriving from a sentence that made them want
-    the page, which is also why this cannot be done by script.'
+  source: "FOUND 2026-12-04. prescription-acne-rosacea-topicals-by-regulatory-status\
+    \ had ZERO inbound links from any content page until this tick, despite being\
+    \ complete, verified and six weeks old. It was found only because a queue row\
+    \ asked for a list that already existed. That is the orphan-page shape, and it\
+    \ is the inverse of the hub-does-not-link-what-it-names row filed for conditions\
+    \ and goals: there, a page names an entity and fails to link it; here, a finished\
+    \ page is named by nobody at all.\nSCOPE IT: for every published page, count inbound\
+    \ wikilinks from other published pages. A page with zero inbound links is unreachable\
+    \ except through the index, so whatever work went into it is largely wasted. LISTS\
+    \ are the likeliest victims because nothing automatically points at them, unlike\
+    \ products which brands link and ingredients which products link.\nThen fix a\
+    \ few per tick by linking each orphan from the page whose prose already raises\
+    \ its topic, exactly as this tick did: off-label-prescribing at the sentence distinguishing\
+    \ off-label use from a never-approved drug, and fda-approved-vs-cleared-skincare\
+    \ at its unapproved-drug tier. DO NOT bulk-insert See Also entries to drive the\
+    \ number down; the win is a reader arriving from a sentence that made them want\
+    \ the page, which is also why this cannot be done by script. \n\nPREMISE CORRECTED\
+    \ 2026-12-07, AND THE HEADLINE NUMBER IS A FALSE POSITIVE. Measuring inbound wikilinks\
+    \ between published SOURCE files returns 287 of 1291 pages with zero inbound,\
+    \ which looks alarming and is not what it seems. Re-measuring on the RENDERED\
+    \ site gives TRUE zero-inbound: 0. Not one published page is unreachable.\n\n\
+    WHY THE SOURCE MEASUREMENT IS WRONG HERE. The build generates navigation that\
+    \ no wikilink expresses: a video card's creator_slug renders as a link to the\
+    \ person page, a footnote citation renders as a link to the study page, and tier_list\
+    \ and related entries render as links too. Checked concretely in _site: andrea-suarez-dr-dray\
+    \ has 99 inbound rendered pages against 0 source wikilinks, soares-2023-filler-facial-skin-ischemia\
+    \ has 5, and best-vitamin-c-serums-by-evidence has 22. This is the fifth instance\
+    \ of measuring the SOURCE when the thing in question lives in the RENDER, the\
+    \ same shape as the lint-versus-rendered-html gap and the roster-versus-running-cron\
+    \ gap in docs/cron-playbook.md. Anyone rerunning this must count links in _site/*.html,\
+    \ not in data/.\n\nALSO WRONG: THE TYPE HYPOTHESIS. This row guessed that LISTS\
+    \ are the likeliest victims because nothing automatically points at them. By source\
+    \ wikilinks the 287 break down as studies 106, people 64, brands 31, products\
+    \ 31, ingredients 25, lists 19, goals 8, conditions 3. Studies and people are\
+    \ 59 percent of it, and both are precisely the types whose natural inbound route\
+    \ is generated rather than written: a study is reached from the footnote that\
+    \ cites it, a person from the cards they appear on. So for those two types a missing\
+    \ prose link is not a defect at all.\n\nWHAT THE ROW IS ACTUALLY ABOUT, restated\
+    \ so it stays useful: not reachability, which is fine, but whether a page is ever\
+    \ reached from a SENTENCE that made a reader want it. That is a real editorial\
+    \ goal and it is what the originating fix did. The meaningful candidates are the\
+    \ types where prose linking is the expected route: lists 19, ingredients 25, products\
+    \ 31, brands 31, goals 8, conditions 3. Ignore the studies and people counts.\n\
+    \nNEXT MOST AT RISK, measured on the render: 37 pages have only 1 or 2 inbound\
+    \ links. Eight people pages have exactly one (heather-d-rogers, renee-rouleau,\
+    \ adam-friedman, peter-lio, ron-robinson, anjali-mahto, david-kim-dermatologist,\
+    \ marisa-plescia), and perioral-dermatitis-treatments-by-evidence has two.\n\n\
+    FIXED THIS TICK, one prose link, not a See Also dump: ingredients/peptides now\
+    \ links [[peptides-by-evidence]] at the sentence saying enzyme-inhibitor peptides\
+    \ \"are not separately graded here\", which is the exact point a reader starts\
+    \ wanting the grades. The list ranks three peptides by independent human evidence\
+    \ while the ingredient page explains the four classes, so they are complementary\
+    \ rather than duplicative.\n\nFOUND AND NOT LINKED, because it is a different\
+    \ problem: psoriasis-topical-treatments-by-evidence appears to be a near-duplicate\
+    \ of the psoriasis hub's OWN tier_list. The hub carries a tier_list whose `by`\
+    \ and `caption` cover the same over-the-counter self-care topicals, with coal\
+    \ tar strongest and salicylic acid an adjunct, and the standalone list is 347\
+    \ words with its own tier_list over the same ground. Linking the hub to a page\
+    \ that restates the hub's own ranking would paper over that. Whether to merge,\
+    \ retire the list, or keep both with distinct scopes is a structural call for\
+    \ the user, so it is recorded here rather than resolved."
 - name: Place LightStim for Wrinkles on the LED disclosure list
   type: list
   priority: 4
