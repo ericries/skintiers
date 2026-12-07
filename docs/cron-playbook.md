@@ -691,3 +691,49 @@ build, then `successfully uploaded` to clear the artifact. If all three are
 present the failure is in `deploy-pages` and belongs to GitHub. Only then does the
 distinction between the two modes matter, and in neither case is editing the
 workflow the right first move while the two-job split remains the user's call.
+
+## channel_health conflates a TIMEOUT with a dead channel (2026-12-07)
+
+The weekly check reported four TikTok handles as UN-PULLABLE and invited
+muting them: hannah-english, ife-rodney, kristin-leite, your-estie-ella. All
+four failures were **timeouts**, 20 to 40 seconds:
+
+    -> ERROR: ... Read timed out. (read timeout=20.0)
+    -> timed out after 40s
+
+That is NOT the failure the check exists to catch. Its own prompt describes
+the jam as a handle that returns HTTP 200 while yt-dlp cannot list it, with
+the signature "Unable to extract secondary user ID" or "no videos posted".
+A timeout is a different thing entirely: it says nothing about whether the
+handle resolves, only that this host did not get an answer in time.
+
+**Why muting would have been wrong.** The day before, live yt-dlp metadata
+calls against two of those creators' video URLs succeeded and returned real
+duration, upload date and caption text: your-estie-ella's clip
+7685587363455667470 and hannah-english's 7686653980667022613. Those accounts
+were serving data from this host on 2026-12-05. Muting sets `channel: ''`
+and adds `channel_broken:`, which permanently removes a live creator from
+the rotation and silences this check for them, so a false positive here is
+expensive and self-concealing.
+
+**The confounder was in plain sight.** Load average on this machine ran 122
+to 203 earlier the same day and was still 27 to 40 when the check ran. A
+20-second socket timeout under that load is unremarkable. Measure the
+machine before believing a network verdict, which is the same rule as the
+earlier "measure the machine before blaming the code" entries.
+
+**So the roster was left untouched** and nothing was muted. What a tick
+should do with this output:
+
+1. Read the ERROR text, not the headline count. Only the "secondary user ID"
+   or "no videos posted" signature is evidence of a dead handle.
+2. Treat a timeout as unknown. Re-run when the machine is quiet, and mute
+   only on the real signature or a confirmed 404.
+3. Check the transcript cache and recent tick history before muting anyone:
+   a successful fetch within the last few days is direct evidence the
+   account is alive.
+
+The fix belongs in the script, which should report timeouts in a separate
+bucket from un-pullable handles rather than inviting the same action for
+both. Flagged rather than changed, since altering what the health check
+mutes is a judgement about the roster.
