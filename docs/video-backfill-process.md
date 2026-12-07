@@ -700,19 +700,30 @@ platform problem nobody here controls.
 | 2026-12-05 21:16 | `dZTTnH7BgyU` | 429 | ~4 h |
 | 2026-12-06 04:06 | `dZTTnH7BgyU` | 429 | ~7 h, and the FIRST attempt of a new local day |
 | 2026-12-06 10:27 | `dZTTnH7BgyU` | **SUCCESS** | 29.5 h since the previous SUCCESS |
+| 2026-12-07 ~22:00 | `YUBf8HsvfzI` | 429 | 27.8 h since the previous success, first attempt in that window |
 
-Seven attempts, two successes, and the pattern is now settled.
+Eight attempts, two successes, and the pattern is NOT settled.
 
-**CONFIRMED: one caption fetch per rolling ~24 hours, measured from the last
-SUCCESS.** The same video refused at 04:06 on 2026-12-06, which was 23.1
-hours after the 2026-12-05 success, and fetched cleanly at 10:27 the same
-day, 29.5 hours after it. Nothing else changed between those two attempts:
-same video, same creator, same machine, same cold-start cooldown state.
+**RETRACTED: the "one fetch per rolling 24 hours from the last success" rule
+is refuted.** It was written up as confirmed on 2026-12-06 from a controlled
+pair: a refusal at 23.1 hours and a success at 29.5 hours, same video,
+creator, machine and cold-start state. A third attempt in the same shape
+breaks it. On 2026-12-07 the first and only attempt of its window refused at
+27.8 hours. No flat threshold measured from the last success produces both a
+refusal at 27.8 and a success at 29.5.
 
-That explains every row above. It also explains the one thing that looked
-like intermittency: the successes were not "first attempt of a day", they
-were simply the first attempts that happened to fall more than a day after
-the previous success.
+**What that episode is really about.** Two points in the right order looked
+like a mechanism, and I wrote them into six cron prompts and the roster as
+MEASURED and CONFIRMED before a third point existed. The pair was consistent
+with the hypothesis and also consistent with several others, which is what a
+sample of two usually is. The honest statement all along was "successes are
+rare and hours apart, and no tested threshold predicts them".
+
+**What IS established across the eight attempts:** the endpoint refuses most
+attempts; successes happen; both successes followed gaps of more than a day;
+and a gap of more than a day is NOT sufficient, since 27.8 hours refused.
+Still unexplained: whether the gate is a longer period, a fixed clock-time
+reset, an IP-reputation effect, or something with a random component.
 
 **What this means operationally, and it is a scheduling problem rather than
 a bug.** The fleet currently runs four `video pull` firings and two `video
