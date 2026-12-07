@@ -1,4 +1,8 @@
 ---
+aliases:
+- 4-Methylbenzylidene camphor
+- 4-MBC
+- Eusolex 6300
 analyzed: '2026-08-23'
 assurance: opus
 name: Enzacamene (4-Methylbenzylidene Camphor)

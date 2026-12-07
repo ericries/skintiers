@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tinosorb A2B
+- TBPT
 analyzed: '2026-08-23'
 assurance: opus
 name: Tris-Biphenyl Triazine (Tinosorb A2B)

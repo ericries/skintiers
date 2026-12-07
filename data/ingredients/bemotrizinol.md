@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tinosorb S
+- Bis-ethylhexyloxyphenol methoxyphenyl triazine
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Bemotrizinol (Tinosorb S)

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Benzophenone-3
+- Bp-3
 analyzed: '2026-08-20'
 name: Oxybenzone
 slug: oxybenzone

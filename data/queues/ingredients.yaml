@@ -4942,7 +4942,59 @@
     \ every time: two of twelve candidates were synonyms of a different noun or an\
     \ explicitly-disclaimed representative structure.\n\nTIER CHECK: all 9 pages already\
     \ carried a tier field (good, mid, weak as appropriate), so none needed one added.\n\
-    \nREMAINING: 181 of 237 ingredient pages still carry no aliases."
+    \nREMAINING: 181 of 237 ingredient pages still carry no aliases. \n\nBATCH 2026-12-07:\
+    \ 17 aliases across 10 pages, all sunscreen UV filters, chosen as a set because\
+    \ US-versus-INCI naming is where this problem bites hardest. Every alias taken\
+    \ from the page's own first sentence, each verified to resolve at 92 afterwards,\
+    \ every control re-checked.\n\nTWO ACTIVE MIS-RESOLUTIONS FIXED, which is the\
+    \ real payoff. \"OMC\" resolved to the mg217-medicated-coal-tar-ointment PRODUCT\
+    \ at 80, and \"Benzophenone-3\" resolved to the downs-2016-oxybenzone-coral-toxicity\
+    \ STUDY at 80. Both are sunscreen-filter names and both now resolve to their ingredient\
+    \ at 92: OMC to octinoxate, Benzophenone-3 to oxybenzone. Same shape as the earlier\
+    \ BPO and ethylhexyl-salicylate fixes, where the active's own name pointed at\
+    \ something that merely contains or discusses it.\n\nADDED: avobenzone gets Butyl\
+    \ methoxydibenzoylmethane (its INCI, which is what EU labels print); bemotrizinol\
+    \ gets Tinosorb S and Bis-ethylhexyloxyphenol methoxyphenyl triazine; bisoctrizole\
+    \ gets Tinosorb M and Methylene bis-benzotriazolyl tetramethylbutylphenol; octinoxate\
+    \ gets Ethylhexyl methoxycinnamate, Octyl methoxycinnamate and OMC; oxybenzone\
+    \ gets Benzophenone-3 and Bp-3; homosalate gets Homomenthyl salicylate; enzacamene\
+    \ gets 4-Methylbenzylidene camphor, 4-MBC and Eusolex 6300; polysilicone-15 gets\
+    \ Parsol SLX and Dimethicodiethylbenzalmalonate; diethylamino-hydroxybenzoyl-hexyl-benzoate\
+    \ gets Uvinul A Plus; tris-biphenyl-triazine-tinosorb-a2b gets Tinosorb A2B and\
+    \ TBPT.\n\nBEFORE: nine of the eleven checked resolved to NOTHING or to a weak\
+    \ guess, so those filters were unreachable by the name printed on a European label\
+    \ or used in the trade.\n\nCONTROLS, all still correct: mg217-medicated-coal-tar-ointment\
+    \ resolves to itself by name, the downs-2016 study still resolves, and avobenzone,\
+    \ oxybenzone, octinoxate, octisalate, homosalate, bemotrizinol and bisoctrizole\
+    \ all still resolve to themselves at 100. ethylhexyl-triazone and octyl triazone\
+    \ from the previous batch are unaffected at 95 and 92.\n\nTIER CHECK: all ten\
+    \ pages already carried a tier (good, mid or weak), so none needed one added.\n\
+    \nMY EARLIER ESTIMATE WAS WRONG, and the correction matters for planning. The\
+    \ previous note said roughly 13 scanned candidates remained. Re-running the scan\
+    \ with a wider pattern set, adding \"(INCI\" with flexible spacing and \"also\
+    \ spelled\" to the original five phrases, returns 47 alias-less published ingredient\
+    \ pages carrying a synonym phrase. So the reservoir is about three and a half\
+    \ times what I recorded, and the earlier figure reflected the narrowness of my\
+    \ pattern list rather than the state of the site.\n\nWHAT IS LEFT IN THAT 47,\
+    \ pre-triaged so the next batch need not re-read them. Strong and unused: mineral-oil\
+    \ (Paraffinum Liquidum, liquid paraffin), shea-butter (Butyrospermum Parkii Butter),\
+    \ dimethicone (Polydimethylsiloxane), tocopherol (Vitamin E), panthenol (Provitamin\
+    \ B5), retinaldehyde (Retinal), piroctone-olamine (Octopirox), thiamidol (Isobutylamido\
+    \ thiazolyl resorcinol), cocamidopropyl-betaine (CAPB), phenylethyl-resorcinol\
+    \ (Symwhite 377), iron-oxides (CI 77491/77492/77499), green-tea-egcg (Camellia\
+    \ Sinensis Leaf Extract, EGCG), silica (Silicon dioxide), stearic-acid (Octadecanoic\
+    \ acid), hexylresorcinol (4-Hexylresorcinol), vitamin-k-topical (Phytonadione),\
+    \ acetyl-dipeptide-1-cetyl-ester (Calmosensine), methyl-estradiol-propanoate-mep\
+    \ (MEP), palmitoyl-tripeptide-1 (Pal-GHK), ciclopirox (Ciclopirox olamine), tetrahexyldecyl-ascorbate\
+    \ (Ascorbyl tetraisopalmitate, ATIP, though note the page qualifies this as true\
+    \ \"in the vast majority of commercial ingredients\" rather than universally).\n\
+    ALREADY-CHECKED REFUSALS, do not revisit: coco-glucoside (the offered name is\
+    \ an explicitly-disclaimed representative congener), doxycycline-oral-subantimicrobial\
+    \ (the synonym governs kallikrein 5, a different noun), genistein, climbazole,\
+    \ cholesterol, bentonite, octocrylene, propylene-glycol, coco-betaine, phytosphingosine,\
+    \ madecassoside, retinyl-palmitate and retinyl-retinoate (each offers only its\
+    \ own page name), and retinyl-esters (its four ester names would collide with\
+    \ the retinyl-palmitate page)."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

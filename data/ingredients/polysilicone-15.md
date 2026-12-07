@@ -1,4 +1,7 @@
 ---
+aliases:
+- Parsol SLX
+- Dimethicodiethylbenzalmalonate
 analyzed: '2026-08-14'
 assurance: sonnet
 name: Polysilicone-15

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Uvinul A Plus
 analyzed: '2026-08-04'
 assurance: sonnet
 name: Diethylamino Hydroxybenzoyl Hexyl Benzoate

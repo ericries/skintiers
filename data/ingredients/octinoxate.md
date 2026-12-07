@@ -1,4 +1,8 @@
 ---
+aliases:
+- Ethylhexyl methoxycinnamate
+- Octyl methoxycinnamate
+- OMC
 analyzed: '2026-07-28'
 assurance: opus
 name: Octinoxate

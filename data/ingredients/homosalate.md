@@ -1,4 +1,6 @@
 ---
+aliases:
+- Homomenthyl salicylate
 analyzed: '2026-07-28'
 assurance: opus
 name: Homosalate
