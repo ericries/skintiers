@@ -1,4 +1,6 @@
 ---
+aliases:
+- Silicon dioxide
 analyzed: '2026-07-30'
 assurance: opus
 name: Silica

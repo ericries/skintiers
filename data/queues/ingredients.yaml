@@ -4996,7 +4996,65 @@
     \ cholesterol, bentonite, octocrylene, propylene-glycol, coco-betaine, phytosphingosine,\
     \ madecassoside, retinyl-palmitate and retinyl-retinoate (each offers only its\
     \ own page name), and retinyl-esters (its four ester names would collide with\
-    \ the retinyl-palmitate page)."
+    \ the retinyl-palmitate page). BATCH 2026-12-08: 10 aliases across 8 pages, every\
+    \ one taken from the page's own first sentence, each verified to resolve at 92\
+    \ afterwards, every control re-checked.\n\nCOUNT CORRECTED FIRST: the row's last\
+    \ recorded figure was 181 of 237 ingredient pages without aliases. Re-measured\
+    \ today it was 161 before this batch and is 153 after, so earlier batches plus\
+    \ a 19-page pass have moved it further than the row recorded.\n\nTHREE ACTIVE\
+    \ MIS-RESOLUTIONS FIXED, which is the payoff rather than mere reachability:\n\
+    \  - \"polydimethylsiloxane\" resolved to NOTHING AT ALL, so dimethicone was unreachable\
+    \ by its chemical name. Now 92.\n  - \"Vitamin E\" resolved to the trader-joes-nourish-vitamins-c-e-facial-serum\
+    \ PRODUCT at 80. Now tocopherol at 92.\n  - \"EGCG\" resolved to the the-ordinary-caffeine-solution-5-egcg\
+    \ PRODUCT at 80. Now green-tea-egcg at 92.\nThree more returned weak guesses only\
+    \ (provitamin B5, Camellia Sinensis Leaf Extract, Butyrospermum Parkii Butter,\
+    \ silicon dioxide); two were soft 80s via the page name and are now exact (Paraffinum\
+    \ Liquidum, liquid paraffin, Retinal).\n\nADDED: mineral-oil gets Paraffinum Liquidum\
+    \ and Liquid paraffin (\"(INCI: Paraffinum Liquidum, also called liquid paraffin)\"\
+    ); dimethicone gets Polydimethylsiloxane (\"(INCI Dimethicone; polydimethylsiloxane)\"\
+    ); tocopherol gets Vitamin E (\"(INCI Tocopherol; vitamin E)\"); panthenol gets\
+    \ Provitamin B5 (\"also called provitamin B5\"); retinaldehyde gets Retinal (\"\
+    also called retinal\"); shea-butter gets Butyrospermum Parkii Butter (\"INCI name\
+    \ Butyrospermum Parkii Butter\"); green-tea-egcg gets Camellia Sinensis Leaf Extract\
+    \ and EGCG (\"INCI names include Camellia Sinensis Leaf Extract\" and EGCG used\
+    \ throughout); silica gets Silicon dioxide (\"(INCI Silica; silicon dioxide)\"\
+    ).\n\nCONTROLS, all still correct after the batch. The two products that previously\
+    \ owned \"Vitamin E\" and \"EGCG\" still resolve by their own names (trader-joes\
+    \ 95, the-ordinary-caffeine-solution 83, timeless 80), so the ingredient taking\
+    \ the chemical or vitamin name did NOT shadow them; same ownership split as the\
+    \ earlier BPO and Dapsone fixes. All eight pages still resolve to themselves at\
+    \ 100, and retinol and retinoids are unaffected at 100.\n\nWHY \"VITAMIN E\" WAS\
+    \ SAFE HERE WHEN \"VITAMIN A\" WAS REFUSED FOR RETINOL. The retinol refusal held\
+    \ because that page itself distinguishes retinol from the vitamin A family and\
+    \ retinyl-esters has its own page, so the class name would mis-point. I checked\
+    \ the same way here: sk find returns NO page for tocopheryl acetate and NO page\
+    \ for tocotrienol, so within this site vitamin E is unambiguous, and the tocopherol\
+    \ page's own first sentence equates the two. The test is whether a sibling page\
+    \ exists that the class name would shadow, not whether the name happens to be\
+    \ a class in general.\n\nTWO REFUSALS:\n  - DEXPANTHENOL was NOT aliased onto\
+    \ panthenol. The page states panthenol \"is also formulated as dexpanthenol, a\
+    \ more penetrant precursor form\", which makes it a distinct substance rather\
+    \ than a synonym; aliasing it would assert an identity the page denies. Same shape\
+    \ as the coco-glucoside refusal. Queued as its own ingredient row instead.\n \
+    \ - VITAMIN A was NOT added to retinaldehyde, even though its first sentence calls\
+    \ it \"an over-the-counter vitamin A ingredient\". That is the class, exactly\
+    \ as with retinol.\n\nMETHOD NOTE WORTH KEEPING: do NOT use frontmatter.dump to\
+    \ add an alias. I tried it first and the round-trip reordered keys, converted\
+    \ flow-style related: [a, b] lists to block lists and re-wrapped every thesis,\
+    \ producing 127 insertions and 50 deletions across 8 pages and rewriting video-card\
+    \ data that had nothing to do with aliases. Reverted and inserted the aliases:\
+    \ block as literal lines straight after the opening delimiter instead: 18 insertions,\
+    \ 0 deletions, purely additive. This is the same class as the playbook's \"never\
+    \ repair a queue note by round-tripping the YAML\".\n\nREMAINING: 153 of 237 ingredient\
+    \ pages carry no aliases. Still unused from the pre-triaged strong list: piroctone-olamine\
+    \ (Octopirox), thiamidol (Isobutylamido thiazolyl resorcinol), cocamidopropyl-betaine\
+    \ (CAPB), phenylethyl-resorcinol (Symwhite 377), iron-oxides (CI 77491/77492/77499),\
+    \ stearic-acid (Octadecanoic acid), hexylresorcinol (4-Hexylresorcinol), vitamin-k-topical\
+    \ (Phytonadione), acetyl-dipeptide-1-cetyl-ester (Calmosensine), methyl-estradiol-propanoate-mep\
+    \ (MEP), palmitoyl-tripeptide-1 (Pal-GHK), ciclopirox (Ciclopirox olamine), tetrahexyldecyl-ascorbate\
+    \ (Ascorbyl tetraisopalmitate, ATIP, qualified on the page as true in most commercial\
+    \ ingredients rather than universally). Each still needs its governing sentence\
+    \ read."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -5249,3 +5307,43 @@
     rather than a preservative in its own right, which is the distinction a page should
     make, and it is adjacent to the queued 1,2-Hexanediol row so check whether they
     belong together before writing two pages.
+- name: Dexpanthenol (the more penetrant panthenol form, no page)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: panthenol
+  source: 'Grounded in data/ingredients/panthenol.md, which states panthenol ''is
+    also formulated as dexpanthenol, a more penetrant precursor form used in the same
+    way''. sk find returns NO match for dexpanthenol on 2026-12-08, so it is unreachable
+    here by that name. It was deliberately NOT added as an alias of panthenol on 2026-12-08:
+    the page describes it as a distinct, more penetrant form, so aliasing would assert
+    a chemical identity the page itself denies (the same reasoning that refused coco-glucoside''s
+    representative congener). A page is only worth opening if dexpanthenol has its
+    own topical evidence separable from panthenol''s; if it does not, the better outcome
+    is a sourced sentence on the panthenol page explaining the difference, and this
+    row should be resolved saying so rather than creating a near-duplicate. Note dexpanthenol
+    is a real pharmaceutical ingredient (Bepanthen and similar), so check DailyMed
+    and the EU/CIR record before treating it as cosmetic-only.'
+- name: Nine published ingredient pages carry no tier:, and five of them may not warrant
+    one
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: tocopherol
+  source: 'MEASURED 2026-12-08: of 237 published ingredient pages, 9 lack the top-level
+    evidence tier: field that entity_tier and the routine builder read. They are ergothioneine,
+    feverfew-extract, microplastics-in-cosmetics, palmitoyl-pentapeptide-4-matrixyl,
+    preservatives, probiotics, retinoids, sunscreen-uv-filters and vitamin-d-topical.
+    Down from the 25 recorded earlier, so this lane has been working. THE REASON THIS
+    NEEDS A DECISION RATHER THAN A BATCH: five of the nine are CATEGORY or umbrella
+    pages, not single ingredients (preservatives, probiotics, retinoids, sunscreen-uv-filters,
+    microplastics-in-cosmetics). A single best/good/mid/weak grade for ''retinoids''
+    or ''sunscreen-uv-filters'' would average across members whose evidence differs
+    by an order of magnitude, and for microplastics-in-cosmetics the page is about
+    a safety concern rather than a skin benefit, so a benefit tier may be meaningless.
+    The cron instruction says the tier must match the page''s own rubric verdict for
+    a visible skin benefit and must never be invented. So: add tier: to the four genuine
+    single ingredients from their existing rubrics (ergothioneine, feverfew-extract,
+    palmitoyl-pentapeptide-4-matrixyl, vitamin-d-topical), and treat the five umbrella
+    pages as a schema question for the user, since whether category pages should carry
+    a tier at all is a schema decision and not a tick''s call.'

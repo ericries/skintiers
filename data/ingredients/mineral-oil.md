@@ -1,4 +1,7 @@
 ---
+aliases:
+- Paraffinum Liquidum
+- Liquid paraffin
 analyzed: '2026-08-30'
 assurance: opus
 name: Mineral Oil (Paraffinum Liquidum)

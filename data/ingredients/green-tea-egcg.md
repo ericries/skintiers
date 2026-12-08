@@ -1,4 +1,7 @@
 ---
+aliases:
+- Camellia Sinensis Leaf Extract
+- EGCG
 analyzed: '2026-08-30'
 assurance: opus
 name: Green Tea Extract / EGCG (Camellia sinensis)
