@@ -1546,4 +1546,29 @@
     \ all six exclusions: use the figures on the previous note but subtract any markdown-linked\
     \ matches before working a hub, and read every match in its sentence regardless,\
     \ since the class-5 problem (same word, different referent) is still uncatchable\
-    \ mechanically."
+    \ mechanically. \n\nPROGRESS 2026-12-07: pityriasis-versicolor closed, 4 gaps\
+    \ to 0. Linked clotrimazole at the ciclopirox head-to-head clause, and itraconazole,\
+    \ fluconazole and terbinafine in the oral-antifungal sentence. All four read as\
+    \ genuine in their own sentences, and the terbinafine one is worth the link precisely\
+    \ because the claim is NEGATIVE: the page says oral terbinafine does not work\
+    \ for this yeast despite treating dermatophytes, which is exactly the kind of\
+    \ thing a reader should be able to follow through to the ingredient. Re-measured\
+    \ after the edit: zero gaps remain. Lint and style clean; the dermnetnz verify\
+    \ WARN was confirmed identical at HEAD.\n\nDELIBERATELY NOT LINKED, same rule\
+    \ as the fungal-acne tick: the clotrimazole mention inside the tier_list note\
+    \ in frontmatter, and the mentions inside the Sources footnotes. Wikilinks do\
+    \ not belong in either.\n\nA CLASS-5 FALSE POSITIVE FOUND AND LEFT ALONE, which\
+    \ is the useful part of this tick. seborrhoeic-keratosis shows 3 gaps after all\
+    \ six exclusions, and one of them is NOT a gap: the word hyperpigmentation appears\
+    \ there inside a list of adverse-event percentages, \"39% hyperpigmentation, 24%\
+    \ vesicles, 19% hypopigmentation\", describing side effects of a treatment rather\
+    \ than referring to the hyperpigmentation condition hub. Linking it would send\
+    \ a reader from a side-effect table to a condition page they did not ask for.\
+    \ Its other two, squamous-cell-carcinoma and melanoma, ARE genuine, since the\
+    \ page discusses them as the differential diagnosis. So seborrhoeic-keratosis\
+    \ is a 2-gap page, not 3, and the next tick should link only those two.\n\nSTILL\
+    \ OPEN after this tick, with the caveat that each needs its sentences read: post-inflammatory-erythema\
+    \ 4 (hydroquinone, tranexamic-acid, post-inflammatory-hyperpigmentation, rosacea,\
+    \ all appearing in genuine treatment or differential prose), seborrhoeic-keratosis\
+    \ 2 real of 3 reported, tween-and-teen-skincare 5 and oily-skin 4 from the earlier\
+    \ count."

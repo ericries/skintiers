@@ -2692,3 +2692,18 @@
     OTHER studies, not a result of this one, and the study is about WHERE on the body
     to assess, not a validation of any product''s non-comedogenic label. A study page
     must keep that distinction.'
+- name: Gupta and Foley 2015 - Antifungal Treatment for Pityriasis Versicolor (J Fungi)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: pityriasis-versicolor
+  source: 'J Fungi (Basel). 2015;1(1):13-29. Load-bearing on pityriasis-versicolor,
+    which cites it for the relapse figure quoted verbatim there, ''PV is difficult
+    to cure, as relapse following treatment can be as high as 80% within 2 years'',
+    for the ketoconazole cream trial figures, and for the ciclopirox-versus-clotrimazole
+    head-to-head. Absence confirmed 2026-12-07 by searching the journal citation and
+    the article title across data/studies, not by a name search alone. A study page
+    should pin WHAT KIND of review it is before restating any number: the condition
+    page treats it as the efficacy backbone alongside DermNet, and an 80 percent relapse
+    figure is the sort of headline that needs its denominator and follow-up window
+    checked at source. Start from PubMed rather than the condition page''s own summary.'

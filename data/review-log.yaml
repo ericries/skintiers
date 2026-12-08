@@ -11489,15 +11489,11 @@ piroctone-olamine:
   score: 9
   verdict: publish
 pityriasis-versicolor:
-  last_reviewed: '2026-08-30'
-  note: 'NEW HUB (condition). Malassezia trunk discoloration (lighter/darker patches).
-    Opus critic (93): all 5 antifungal slugs + DermNet/Gupta 2015 verbatim; FIXED
-    a blocking error (ciclopirox mislabeled as azole - it is a hydroxypyridone). Honest:
-    clearing the yeast != color returning (takes months, not failure); relapse up
-    to 80%/2yr means maintenance. Routes [[fungal-acne]]/[[seborrheic-dermatitis]].
-    Disclaimer. No dashes. Opus critic inline (workflow pipeline); assurance opus.'
+  last_reviewed: '2026-12-07'
   score: 9
   verdict: publish
+  note: 'CONDITION tick, main-loop. Hub-gap row, premise current (its own 2026-12-04 correction stands). Closed pityriasis-versicolor, 4 gaps to 0: clotrimazole at the ciclopirox head-to-head clause, and itraconazole, fluconazole and terbinafine in the oral-antifungal sentence. Each read in its own sentence first; all four genuine. The terbinafine link matters most because the claim is negative, that oral terbinafine does NOT work for this yeast despite treating dermatophytes, which a reader should be able to follow to the ingredient. Deliberately skipped the clotrimazole mention inside the frontmatter tier_list note and the mentions inside Sources footnotes. Re-measured: zero gaps remain. dermnetnz WARN confirmed identical at HEAD. ALSO FOUND a class-5 false positive on a different hub and left it alone: seborrhoeic-keratosis reports 3 gaps but one is the word hyperpigmentation inside an adverse-event percentage list, a side effect rather than the condition hub, so that page is really 2
+    gaps and the row now says so. Cross-fed one study, Gupta and Foley 2015 in J Fungi, which is load-bearing here for the 80-percent-relapse quote and the ketoconazole trial figures and has no page; absence confirmed by searching the journal citation and title across data/studies.'
 platelet-rich-plasma-acne-scars:
   last_reviewed: '2026-10-13'
   note: 'Three sources that disagree productively: PMID 41081097 (PeerJ 2025 Bayesian
