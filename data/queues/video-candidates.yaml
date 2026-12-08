@@ -1980,7 +1980,8 @@
   conflict: null
   posted: '2026-09-10'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: personal/lifestyle clip about balancing work, not skincare education; no page to attach to
 - id: '7683532935349210382'
   title: Those "red freckles" that popped up out of nowhere might not be what ...
   creator: Fatima Fahs
@@ -3854,7 +3855,8 @@
   conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
   posted: '2026-09-09'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: engagement-gated promo for the creator's own podcast episode ('Comment DPP to watch'), which drives to her own content rather than teaching in the clip
 - id: '7682825808049655071'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
   creator: Dr. Sheila Farhang (dr.sheila_derm)

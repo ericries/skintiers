@@ -6656,13 +6656,38 @@
   priority: 4
   status: pending
   discovered_from: el-global-trade-deepskin-dep100
-  source: 'https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252621.pdf The sole predicate
-    named in the DEP100 filing, cleared 2013-09-17, and absent from this site. DISAMBIGUATION
-    REQUIRED IN THE PAGE ITSELF: Nu Skin Enterprises is NOT NuFACE, whose microcurrent
-    devices the site already covers, and the similar names are an obvious confusion
-    for a reader. A 2026 device resting its entire case on this 2013 clearance makes
-    the parent worth reading on its own terms, including whether IT published any
-    clinical data.'
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252621.pdf The sole predicate\
+    \ named in the DEP100 filing, cleared 2013-09-17, and absent from this site. DISAMBIGUATION\
+    \ REQUIRED IN THE PAGE ITSELF: Nu Skin Enterprises is NOT NuFACE, whose microcurrent\
+    \ devices the site already covers, and the similar names are an obvious confusion\
+    \ for a reader. A 2026 device resting its entire case on this 2013 clearance makes\
+    \ the parent worth reading on its own terms, including whether IT published any\
+    \ clinical data. \n\nIDENTITY VERIFIED 2026-12-08, PAGE NOT YET WRITTEN. openFDA\
+    \ confirms K122711 = device name \"FACIAL SPA\", applicant \"Nuskin\", decision\
+    \ 2013-09-17, product code NFO, clearance type Traditional, filed with a Summary.\
+    \ So the row's K number and date are correct.\n\nTHIS ROW'S SOURCE URL IS WRONG,\
+    \ and this is the THIRD consecutive device row with the same defect. It points\
+    \ at accessdata pdf25/K252621.pdf, which is the EL Global Trade DEP100 filing,\
+    \ the page this row was discovered FROM, not Nu Skin's own file. The correct file\
+    \ is K122711's own Summary. The same inheritance happened on the ThermaClear and\
+    \ Quasar rows, both of which carried silkn-blue's K121435 URL. In all three cases\
+    \ the row NAME carried the right K number and the URL carried the originating\
+    \ page's, which is the only reason each was catchable. The rule is in docs/cron-playbook.md;\
+    \ this third instance makes it a reliable pattern rather than a coincidence, and\
+    \ anyone working a device row discovered from another device page should assume\
+    \ the URL is the parent's until proven otherwise.\n\nTHE ROW'S OWN DISAMBIGUATION\
+    \ REQUIREMENT STANDS and should be honoured in the page: Nu Skin Enterprises is\
+    \ NOT NuFACE, whose microcurrent devices this site already covers. openFDA records\
+    \ the applicant as \"Nuskin\" with no space, which is a third spelling to keep\
+    \ straight. Product code NFO is not the microcurrent code used by the NuFACE devices,\
+    \ so the two are distinguishable on the filing as well as the name; confirm NFO's\
+    \ classification name before writing, the way GEX and OLP were checked on the\
+    \ ThermaClear and Quasar pages, because both of those turned out to name a modality\
+    \ the device did not use.\n\nNEXT STEP: fetch pdf12/K122711.pdf from accessdata\
+    \ (the 2013 clearance sits in the pdf12 directory by FDA's convention of filing\
+    \ by submission year, which is 2012 for a K12 number), read it in full, and check\
+    \ in particular whether IT published any clinical data, since the row notes a\
+    \ 2026 device rests its entire case on this clearance."
 - name: Add the Boisnic 2010 trial to pollogen-stop-u-tripollar, the TriPollar page
     that omits it
   type: product
