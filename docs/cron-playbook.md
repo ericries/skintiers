@@ -821,3 +821,31 @@ circulation (415 nm, 50 mW/cm2, 10 cm2) really do come from that Silk'n Blue
 comparison table, and reading Quasar's own file showed it contains no such
 figures. So cite the borrowed filing as a third party's characterisation,
 which is what it is, and never as the entity's own record.
+
+## A green run is not a 404: read the live URL off the build, never guess it
+
+Added 2026-12-08, after I nearly reported a deploy failure that did not exist.
+The ship check for `nu-skin-facial-spa` fetched
+`ericries.github.io/skintiers/products/nu-skin-facial-spa/` and got 404 on a run
+that had completed green. The run was fine. **The site builds FLAT**: `build.py`
+writes `_site/<slug>.html`, with no type directory, so the live URL is
+`ericries.github.io/skintiers/<slug>.html`. I had invented the `/products/`
+segment from the `data/products/` source path, which is the one place the type
+appears.
+
+The tell that it was my URL and not the deploy: an older page known to be live,
+`quasar-blue-light-therapy-system`, 404s at the same shape. **Before concluding a
+page did not ship, fetch a page you know is live and compare.** One 404 proves
+nothing on its own.
+
+So the ship check is `ls _site/` (or `find _site -name "*<slug>*"`) to read the
+real path, then curl that. This is the same error as guessing a slug instead of
+asking `sk find`: the artifact knows the answer and I substituted a plausible
+shape for it. It is also the fifth time in one session that a check measured the
+wrong layer, after roster-versus-running-cron, lint-versus-rendered-HTML,
+CI-green-versus-HEAD, and source-wikilinks-versus-rendered-links. The pattern is
+consistent enough to be worth a habit: name the layer the claim is about, then
+confirm the check reads THAT layer.
+
+Note also that `skintiers.com` does not resolve from this machine, so live
+verification goes via `ericries.github.io/skintiers` regardless.
