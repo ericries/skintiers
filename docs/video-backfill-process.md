@@ -797,3 +797,37 @@ transcript fetch on `eJqoHQi6JqA` and card it to `olive-oil`. Creator is
 her roster conflict field is one of the two truncated ones ("SkinBetter Scie
 [TAIL LOST]"), meaning this site's record of her partnerships is known to be
 incomplete.
+
+## The prune never runs, and it matters less than it looks (2026-12-07)
+
+`video_scan.py` prunes queue rows whose video has since been carded. That
+prune lives inside `do_scan`, and `main` only calls `do_scan` when `--scan`
+is passed. The scan is correctly skipped most days by its own STEP 1b gate,
+which says to stop when the pending queue already holds dozens. So the prune
+has not run for days, and there is a loop in principle: the gate protects
+against a 30-minute sweep, skipping the sweep skips the prune, and an
+unpruned queue keeps the gate firing.
+
+**I nearly wrote that up as the reason Ella's clips keep reappearing in the
+TikTok lane, and that is wrong.** `rank_pending` filters ingested rows out of
+every listing (`str(q.get("id")) not in ingested`), so an already-carded row
+is never shown to a pull cron no matter what its stored status says. No tick
+has wasted assessment effort on one. I checked this only because the
+conclusion felt too convenient, which is the same overclaiming shape as the
+caption-period retraction two entries up.
+
+**The real consequence, stated at its true size.** Seven of 534 pending rows
+are already carded and still marked pending. The stored pending count is
+therefore inflated by seven, and that count is what the STEP 1b gate reads.
+Seven of 534 does not change that gate's decision, so nothing is actually
+blocked. It is a bookkeeping staleness, not a lane failure, and it does not
+justify a code change on its own.
+
+**Worth knowing if anyone does touch it.** No card anywhere on the site
+stores an `id` field: all 783 carry the video id only inside `url`, and
+`ingested_ids()` parses it back out with a regex that handles `?v=`,
+`youtu.be/`, `/shorts/` and TikTok's `/video/<digits>`. So any future tooling
+that wants to match cards by id must parse the url rather than read a field.
+A `--prune` flag that loads the queue, prunes and writes without touching the
+network would close the loop cheaply, but the loop is currently costing
+almost nothing, so it is recorded rather than built.
