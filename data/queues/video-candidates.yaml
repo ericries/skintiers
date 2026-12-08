@@ -6257,8 +6257,9 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-19'
   feed_rank: 3
-  status: pending
+  status: skipped
   duration: 462
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
 - id: '7687066447255768334'
   title: 'Anti-aging benefits from every step of your routine ✨ @epii Global #e...'
   creator: Ella (@your.estie.ella)
@@ -8225,7 +8226,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-26'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
 - id: OfiKRvqV-Qk
   title: 'rating dollar tree skincare 🙌🏾 #skincare'
   creator: Dr. Neera Nathan
@@ -8280,7 +8282,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-27'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
 - id: '7689940537108925710'
   title: 'Don’t overthink it babe ✨ #azelaicacid #vitaminc #pigmentation #acnem...'
   creator: Ella (@your.estie.ella)
@@ -8536,7 +8539,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-28'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
 - id: 5bLIr_DuqGw
   title: 'Dermatologist Rates Viral Skincare Hacks: Part 2'
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -17774,7 +17778,8 @@
   posted: ''
   duration: 1030
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
 - id: Hz6MKqLgxrw
   title: 'US Sunscreens just got better! #skincare #sunscreen #dermangelo (sponsor)'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -19571,7 +19576,8 @@
   posted: '2026-11-21'
   duration: 68
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
 - id: '7710352470274231565'
   title: 'Thank you for coming to my TED Talk 🎤 #azelaicacid #adapalene #hormon...'
   creator: Ella (@your.estie.ella)
@@ -19670,4 +19676,5 @@
   posted: '2026-11-21'
   duration: 99
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
