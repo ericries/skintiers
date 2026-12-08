@@ -737,3 +737,48 @@ The fix belongs in the script, which should report timeouts in a separate
 bucket from un-pullable handles rather than inviting the same action for
 both. Flagged rather than changed, since altering what the health check
 mutes is a judgement about the roster.
+
+## I fabricated an author list and nearly shipped it (2026-12-07)
+
+Writing the pressure-garment goal page, the first draft of its Cochrane
+footnote read:
+
+    Kandasamy J, Atkin C, Bull S, et al. "Pressure-garment therapy for
+    preventing hypertrophic scarring after burn injury."
+
+Those names are invented. The record gives Harris IM, Lee KC, Deeks JJ,
+Moore DJ, Moiemen NS, Dretzke J. I had fetched the XML, extracted the title,
+journal, abstract and publication types from it, verified ten quotations
+against it, confirmed six absences in it, and then written an author list
+from nothing.
+
+**How it happened, because the mechanism matters.** My extraction script for
+that record printed title, journal, types and abstract, and did NOT print
+authors. The field was simply absent from what I had in front of me, and I
+filled the gap with something that had the right shape instead of going back
+for it. Every other fact on the page was verified; the one field I had not
+extracted is the one I invented. A citation is a format with slots, and an
+empty slot invites plausible filler in a way a sentence does not.
+
+**It was caught by chance, not by a gate.** Nothing in lint, verify or style
+checks an author list against a source, and all three passed clean. I caught
+it only because I paused to ask whether I had actually read those names. The
+page now carries the real six and a note recording the correction.
+
+**Rules this earns:**
+
+1. Extract EVERY field a citation will carry in the same pass that fetches
+   the record: authors, journal, date, identifiers, types. If a field was
+   not in the extraction output, it was not read, and it cannot be written.
+2. After drafting any footnote, re-read it field by field and ask of each
+   one: did I see this, or does it merely look right? Quote verification
+   does not cover metadata, which is exactly where this slipped.
+3. Treat "et al." as a tell. Writing it means claiming to know the authors
+   you are eliding. If the extraction did not list them, say the list was
+   not captured rather than naming any of them.
+
+Two notes on scope. This is a different failure from the unsupported-absence
+class that recurs elsewhere in this file: that one over-reads real evidence,
+this one manufactures evidence that was never there. And it is worse,
+because an absence claim can be checked against the source while an invented
+name looks exactly like a read one.
