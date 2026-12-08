@@ -1019,3 +1019,19 @@
     is a different question: either the brand needs a page or the product belongs
     to a house or generic label, and that should be recorded per product rather than
     forced.'
+- name: St. Ives (brand, and the Apricot Scrub in particular)
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: perry-romanowski
+  source: Grounded in data/people/perry-romanowski.md, which sources (Chemists Corner
+    and Learn Cosmetic Formulation bios, both cached) that he was a senior project
+    leader in Alberto Culver's hair care innovation group working on brands including
+    VO5, TRESemme, Nexxus and St. Ives. Of those four, St. Ives is the one squarely
+    in this site's skincare scope, and sk find on 2026-12-08 returned no St. Ives
+    brand page, no apricot scrub product page and no match for 'apricot scrub'. A
+    weak sk find is NOT proof of absence, so confirm before creating. The St. Ives
+    Apricot Scrub is a high-traffic physical-exfoliant question the site has an evidence
+    view on, so a product page may be worth more than the brand page; check what the
+    site's exfoliation pages already say and prefer extending them if they own it.
+    Keep any brand page to the lean standard.

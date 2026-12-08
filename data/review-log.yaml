@@ -9968,30 +9968,33 @@ periorbital-wrinkles:
   reviewer: main-loop
   verdict: publish
 perry-romanowski:
-  last_reviewed: '2026-08-05'
-  note: 'Person page fleshed from stub (Sonnet draft + controller''s own lint/verify/style + accuracy
-    check; no Opus
-
-    critic, per biographical convention). Cosmetic chemist; every biographical fact cited to a fetched+cached
-
-    public source (7 sources): DePaul B.S. (own bio; conference bio''s BS+MS discrepancy noted honestly),
-    Element
-
-    44 VP, Alberto Culver brands, SCC past president AND 2026 national VP (cited to SCC''s own election
-    press
-
-    release), IFSCC Praesidium Chair of Education since 2019, Beauty Brains (2006, first 165 eps, Schueller
-
-    retired 2018, Valerie George co-host), Chemists Corner, books. Omitted per when-in-doubt: exact presidency
-
-    year, a Guinness record claim, unverified press appearances. Trimmed the one Beauty Brains mission
-    quote to
-
-    <15 words (copyright). assurance=sonnet (--force). lint+verify+style clean.
-
-    '
-  score: 9
-  verdict: self-reviewed
+  last_reviewed: '2026-12-08'
+  score: 8
+  verdict: publish
+  note: 'PERSON tick, lean inline draft, no subagent and no critic (correct for this type per the playbook),
+    published with --force at assurance sonnet. MAINTENANCE REWRITE of an existing page, not a new one.
+    It was an 801-word biography essay with ZERO wikilinks, breaking the person standard on both axes
+    at once: the standard is a discovery aid of at most 150 words whose job is to link. Now 147 words
+    with four links (randy-schueller, valerie-george, reading-a-brands-clinical-claim, label-words-alcohol-free-fragrance-free-hypoallergenic),
+    each grounded in something the page already sourced rather than in an assumed association, because
+    inventing ''topics he covers'' from a job title would be an unverified claim about a living person.
+    CUT AN UNVERIFIABLE QUOTE: the old page quoted The Beauty Brains on helping readers cut through misleading
+    beauty-company information. The local source cache for that URL holds only two sentences and this
+    was not one of them, and the live page now returns HTTP 403 here, so it could not be re-verified and
+    was removed; the footnote records the removal and why. The cache DOES support the co-founding, the
+    first 165 episodes and Schueller''s 2018 retirement, which is what the page now states, and the co-hosting
+    detail is stated without a quotation with its basis noted. Both load-bearing claims about a living
+    person were re-verified against cache rather than trusted from the prior page: the SCC release gives
+    ''Effective January 1, 2026'' and ''Vice President Perry Romanowski - Element 44, Inc'', and the conference
+    bio gives ''Previously President of the Society of Cosmetic Chemists (USA & Canada)''. Added a disclosure
+    the old page lacked: he is VP of Element 44, which sells formulation courses, so he has a commercial
+    interest in cosmetic-science education. Dropped two footnotes (pcf, goodreads) whose claims the lean
+    version no longer makes. ROW PREMISE WAS STALE: it claimed ''10 creators with cards but no wikilinks'';
+    measured across all 80 published person pages, 17 link nothing in prose and ZERO of those carry a
+    card, so that set is empty. Re-filed the corrected measurement with the remaining 16 ranked worst-first
+    by body length. Cross-fed a valerie-george row (the same cached SCC release lists her as Vice President-Elect
+    at ''Simply Formulas'', an office her page omits and an employer that differs from what it states,
+    flagged as a discrepancy to resolve rather than an error to assume) and a St. Ives row.'
 peter-lio:
   last_reviewed: '2026-08-08'
   note: 'Lean person discovery-aid (Sonnet-only). Honest credential + linked on-site studies/products.

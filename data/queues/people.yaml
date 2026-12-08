@@ -889,7 +889,7 @@
 - name: 'Person pages that link nothing: 10 more creators with cards but no wikilinks'
   type: person
   priority: 3
-  status: pending
+  status: done
   discovered_from: andrea-suarez-dr-dray
   source: "MEASURED 2026-11-30 across all 80 published person pages. The PERSON type's\
     \ stated job is 'who they are, an honest credential, and the products/videos they\
@@ -940,7 +940,34 @@
     \ own disclosure or publish the restriction without the specifics, and do not\
     \ let a tidy-looking roster string become a published claim about a person.\n\n\
     REMAINING 8, by cards: dustin-portela 30, shereene-idriss 23, joyce-park 17, whitney-bowe\
-    \ 14, muneeb-shah 9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2."
+    \ 14, muneeb-shah 9, javon-ford 7, cassandra-bankson 3, ranella-hirsch 2. PREMISE\
+    \ RE-MEASURED 2026-12-08 AND IT IS STALE AS WORDED. This row says \"10 more creators\
+    \ with cards but no wikilinks\". Measured across all 80 published person pages:\
+    \ 17 have NO wikilink anywhere in their prose, and ZERO of those 17 carry a video\
+    \ card. So \"creators with cards but no wikilinks\" is now an empty set; the pages\
+    \ that have cards acquired links along with them. The real remaining defect is\
+    \ 17 card-less person pages whose prose links nothing, which is a different and\
+    \ larger problem than the row describes.\n\nDID THE WORK THE ROW WAS POINTING\
+    \ AT, on the worst offender: perry-romanowski. It was an 801-word biography essay\
+    \ with zero links, so it broke the person standard on both axes at once (the standard\
+    \ is a <=150-word discovery aid whose job is to link). Rewritten to 147 words\
+    \ with four links: randy-schueller, valerie-george, reading-a-brands-clinical-claim\
+    \ and label-words-alcohol-free-fragrance-free-hypoallergenic. Every link is grounded\
+    \ in something the page already sourced, not in an assumed association.\n\nREMOVED\
+    \ AN UNVERIFIABLE QUOTE WHILE DOING IT. The old page quoted The Beauty Brains\
+    \ as helping readers \"cut through the confusing, misleading and sometimes false\
+    \ information\" from beauty companies. The local source cache for that URL holds\
+    \ only two sentences and this is not one of them, and the live page now returns\
+    \ HTTP 403 to this machine, so the quote could not be re-verified. Cut it. The\
+    \ cache DOES support the co-founding, the first 165 episodes and Schueller's 2018\
+    \ retirement, which are the facts the page now states; the co-hosting detail is\
+    \ stated without a quotation and the footnote records that it rests on the 2026-08\
+    \ read.\n\nTHE 16 REMAINING PAGES are queued separately with the corrected measurement.\
+    \ Worst first by body length, since length without links is the clearest sign\
+    \ of a biography essay: ranella-hirsch (716 words), marisa-plescia (224), joyce-park\
+    \ (181), renee-rouleau (123), muneeb-shah (118), adam-friedman (102), javon-ford\
+    \ (100), dustin-portela (99), heather-d-rogers (95), cassandra-bankson (94), anjali-mahto\
+    \ (67), peter-lio (60), david-kim-dermatologist (55)."
 - name: REPAIR the two truncated roster conflict fields (jenny-liu and alexis-stephens)
   type: person
   priority: 4
@@ -959,3 +986,43 @@
     rather than by hand, and keep it short enough not to be capped again. Do NOT infer
     the missing brands from the visible prefix even where it looks obvious, and do
     NOT infer a partnership from which products the creator has cards on'
+- name: 'Person pages whose prose links nothing: 16 remaining, re-measured'
+  type: person
+  priority: 5
+  status: pending
+  discovered_from: perry-romanowski
+  source: 'RE-MEASURED 2026-12-08 across all 80 published person pages, superseding
+    a row that said ''10 creators with cards but no wikilinks'' (that set is now EMPTY:
+    pages with video cards all have links). The real defect: 17 person pages had no
+    wikilink anywhere in their prose and NONE of them carry a video card. perry-romanowski
+    is now fixed, leaving 16. Worst first by body length, because length without links
+    is the clearest sign of a biography essay rather than the <=150-word discovery
+    aid the standard asks for: ranella-hirsch (716 words), marisa-plescia (224), joyce-park
+    (181), renee-rouleau (123), muneeb-shah (118), adam-friedman (102), javon-ford
+    (100), dustin-portela (99), heather-d-rogers (95), cassandra-bankson (94), anjali-mahto
+    (67), peter-lio (60), david-kim-dermatologist (55). METHOD THAT WORKED on perry-romanowski:
+    link only entities the page ALREADY sources (collaborators with person pages,
+    brands it says they formulated for, and the site goal page matching a theme it
+    already describes); do NOT invent ''topics they cover'' from a job title, which
+    would be an unverified claim about a living person. ALSO CHECK THE SOURCE CACHE
+    while you are in there: that page carried a verbatim quote absent from the cache
+    whose live URL now 403s, and it had to be cut.'
+- name: 'valerie-george: SCC Vice President-Elect office missing, and an employer
+    discrepancy to resolve'
+  type: person
+  priority: 5
+  status: pending
+  discovered_from: perry-romanowski
+  source: 'Found 2026-12-08 in the LOCAL SOURCE CACHE of the SCC 2026 board press
+    release while verifying perry-romanowski. That release lists ''Vice President-Elect
+    Valerie George - Simply Formulas; Dallas, TX; SCC Southwest Chapter'', effective
+    January 1, 2026. Two gaps on data/people/valerie-george.md: (1) it does not mention
+    any Society of Cosmetic Chemists office, and VP-Elect of her professional body
+    is exactly the kind of honest credential the person standard wants; (2) it describes
+    her as ''Vice President of Research & Development for hair color and hair care
+    at a salon brand'', sourced to thebeautybrains.com About accessed 2026-08-08,
+    while the SCC release names Simply Formulas. DO NOT ASSUME EITHER IS WRONG: they
+    may be true at different dates, or the About page may be stale. Resolve from a
+    primary source before editing, and note that thebeautybrains.com now returns HTTP
+    403 to this machine so the cache is the only copy of it here. Source: scconline.org
+    press release PDF, already cached.'

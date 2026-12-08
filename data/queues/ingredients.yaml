@@ -3489,10 +3489,12 @@
 - name: Ubiquinone (CoQ10, topical)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: dr-dennis-gross-alpha-beta-universal-daily-peel
   source: Seventh on this peel's declared Step 2 list; a common topical antioxidant
     with no page here, also named in the Doctorly AlphaRet discussion carded on skinbetter-science-alpharet-overnight-cream
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Ubiquinone
+    (CoQ10, topical)'' (queue_reconcile)'
 - name: Tirbanibulin (topical, 1% ointment)
   type: ingredient
   priority: 5

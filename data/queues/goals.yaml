@@ -1152,12 +1152,15 @@
 - name: Pressure garment therapy for burn scars
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: strataderm-silicone-scar-gel
   source: The comparator arm in Wiseman 2020 (PMID 31565952), which found it no different
     from silicone gel. The site covers silicone for scars but has no page on pressure
     garments at all, so the trial's central comparison has only one side documented
     here. Hospital-prescribed rather than retail, which is itself worth explaining
+  resolved_reason: 'auto-reconciled: the goal page ''pressure-garment-therapy-for-scars''
+    is the single best match for ''Pressure garment therapy for burn scars'' at find_entities
+    score >= 80 (queue_reconcile)'
 - name: 'Toners: what the category actually is and whether any of it matters'
   type: goal
   priority: 3
@@ -1350,7 +1353,7 @@
 - name: Pressure garment therapy for burn and hypertrophic scars
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: wiseman-2020-silicone-gel-vs-pressure-garment-burn-scars-children-pmid-31565952
   source: ALREADY QUEUED ONCE from strataderm-silicone-scar-gel; this study page is
     a second route to the same gap, which is a signal. Wiseman 2020 (PMID 31565952)
@@ -1358,6 +1361,8 @@
     comparison has only one side documented here. Hospital-prescribed rather than
     retail, which is itself worth explaining to a reader who will not find it on a
     shelf
+  resolved_reason: 'auto-reconciled: a goal page already exists for ''Pressure garment
+    therapy for burn and hypertrophic scars'' (queue_reconcile)'
 - name: Menopause and skin
   type: goal
   priority: 3
