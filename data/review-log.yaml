@@ -14414,17 +14414,32 @@ zhang-2025-forearm-tape-strip-capsaicin-model-pmid-39381993:
   reviewer: main-loop self-verification
   verdict: publish
 zhang-2026-comprehensive-evaluation-of-a-cream-with-advanced-soothing-:
-  last_reviewed: '2026-08-08'
-  note: 'Opus re-fetched PubMed abstract (PMID 41622613); verified design (randomized double-blind split-face
-    RCT, n=30 healthy women, TTS cream vs moisturizing toner post-IPL), all timepoints, and every number
-    verbatim: hydration Δ=12.79 vs 0.32 C.U., D28 erythema index Δ=-54.61, erythema area Δ=-7.02%, TEWL
-    Δ=-4.41 g/m2 h (all p<0.01), satisfaction 100%/96.67%, no adverse effects. Abstract-only access is
-    disclosed, no effect size beyond the abstract is asserted, and link-out discipline is respected. Verdict:
-    publish.
-
-    '
-  score: 10
+  last_reviewed: '2026-12-08'
+  score: 9
   verdict: publish
+  note: 'LIST tick, main-loop self-verification, no subagent (standing instruction). The row asked for
+    the site''s orphan pages; the answer depends entirely on which layer you measure, so all three were
+    measured across 1296 published pages: 299 have no inbound SOURCE wikilink, ZERO have no inbound rendered
+    href from any page, and 10 have none from another CONTENT page. 299 is the alarming-looking number
+    a naive source sweep returns and it is inflated by 658 generated pages (type indexes, feed, a per-creator
+    videos page); reporting it as ''orphans'' would have been a false claim about the site. The editorial
+    layer is the real defect and it is 10 pages. Second time this session a check nearly measured the
+    source layer for a claim about the rendered one. FIXED ONE, and it carried two real errors rather
+    than just a missing link. This study page now has an inbound link from 4-t-butylcyclohexanol, confirmed
+    at the rendered layer (orphans 10 -> 9, inbound count 1). (1) STALE ABSENCE CORRECTED: the page claimed
+    none of its three actives has an evidence page here; 4-t-butylcyclohexanol is published with tier:
+    weak. (2) AFFILIATIONS ADDED: re-fetching the PubMed XML showed the authors are affiliated with Simcare
+    Biotechnology Group and N.O.D. Topia (Hongkong) Biotechnology, two cosmetic-ingredient companies,
+    against a stated ''The authors declare no conflicts of interest.'' That was absent from a page already
+    carrying assurance: opus. (3) Its interpretation was asserted in this site''s voice as supporting
+    ''a genuine barrier-recovery and anti-erythema effect''; now attributed to the authors and weighed
+    against who ran it. All figures re-verified against the XML with zero mismatches (-54.61, -7.02, -4.41,
+    n=30, split-face, double-blind, three actives by name). The ingredient page gained the third trial
+    in its Evidence section with both reasons it does not lift the grade (three actives moved together
+    so nothing is attributable to one; not independent given the affiliations). tier: weak deliberately
+    UNCHANGED. Left undone on purpose rather than half-done: liu-2026 is still an editorial orphan, because
+    citing it means verifying a second study''s figures first; queued, with a note to check its affiliations
+    too since this page''s omission may be a pattern.'
 zhang-2026-pumecitinib-3-gel-atopic-dermatitis-phase-2b:
   last_reviewed: '2026-10-09'
   note: 'All 20 quoted strings verified verbatim against the live PubMed record for PMID 40973120. Every

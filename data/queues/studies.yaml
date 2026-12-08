@@ -2744,3 +2744,24 @@
     paper was confirmed by enrolment window and tumour counts. Cost per se is not
     this site''s core value, so keep it compact and only if it bears on the treatment
     choice.'
+- name: 'liu-2026 lidocaine study: no inbound content link, cite it from microneedling'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: zhang-2026-comprehensive-evaluation-of-a-cream-with-advanced-soothing-
+  source: 'Found by the editorial-orphan measurement on 2026-12-08 (method banked
+    on the resolved ''Find the orphan pages'' list row). data/studies/liu-2026-comparison-of-compound-lidocaine-cream-and-lidocaine-prilocai.md
+    (PMID 42003110) is reachable only via generated index pages: no other CONTENT
+    page cites it, and it has no outbound wikilinks either, so it is isolated in both
+    directions. It is a single-centre RCT, n=100, comparing compound lidocaine cream
+    against lidocaine-prilocaine cream for pain before facial rejuvenation procedures.
+    LIKELY HOST: the microneedling goal page (sk find scores it 100), since numbing
+    cream is part of that procedure. WORD IT CAREFULLY: the trial says ''facial rejuvenation
+    procedures'' and does NOT specify microneedling, so do not imply it tested microneedling.
+    VERIFY ITS FIGURES AGAINST PUBMED FIRST, as a health claim; the mean pain scores
+    2.51 plus or minus 1.80 versus 3.75 plus or minus 1.74 and the adverse-reaction
+    rates 4.3 percent versus 11.3 percent are on the page but were taken from the
+    abstract in August. ALSO CHECK its author affiliations and conflict statement,
+    which the page does not record: the sibling zhang-2026 page turned out to omit
+    two cosmetic-company affiliations, so treat that omission as a pattern to check
+    rather than a one-off.'

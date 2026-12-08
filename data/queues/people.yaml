@@ -1026,3 +1026,23 @@
     primary source before editing, and note that thebeautybrains.com now returns HTTP
     403 to this machine so the cache is the only copy of it here. Source: scconline.org
     press release PDF, already cached.'
+- name: 'The 8 doubly-isolated person pages: no outbound links AND no inbound content
+    link'
+  type: person
+  priority: 5
+  status: pending
+  discovered_from: zhang-2026-comprehensive-evaluation-of-a-cream-with-advanced-soothing-
+  source: 'Measured 2026-12-08. Eight person pages are editorial orphans (no inbound
+    href from any CONTENT page, reachable only via generated indexes): adam-friedman,
+    anjali-mahto, david-kim-dermatologist, heather-d-rogers, marisa-plescia, peter-lio,
+    renee-rouleau, ron-robinson. SEVEN OF THESE EIGHT also appear in the separately
+    queued list of 16 person pages whose own prose links nothing, so this cluster
+    is isolated in BOTH directions and the two rows are the same underlying problem:
+    person pages written as standalone biographies instead of as the linking discovery
+    aids the standard asks for. Fixing outbound links (the other row) does NOT fix
+    inbound; a page needs to be CITED from somewhere a reader already is. Practical
+    approach: when a person page names a product, ingredient or video the site covers,
+    add the reciprocal mention on that page, which is what gives the person page an
+    inbound content link. Do not manufacture mentions; if a person genuinely connects
+    to nothing the site covers, that is worth recording rather than papering over,
+    and may mean the page should not exist.'

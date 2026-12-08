@@ -2040,7 +2040,7 @@
 - name: 'Find the orphan pages: published pages with zero inbound links'
   type: list
   priority: 3
-  status: pending
+  status: done
   discovered_from: prescription-acne-rosacea-topicals-by-regulatory-status
   source: "FOUND 2026-12-04. prescription-acne-rosacea-topicals-by-regulatory-status\
     \ had ZERO inbound links from any content page until this tick, despite being\
@@ -2102,7 +2102,45 @@
     \ words with its own tier_list over the same ground. Linking the hub to a page\
     \ that restates the hub's own ranking would paper over that. Whether to merge,\
     \ retire the list, or keep both with distinct scopes is a structural call for\
-    \ the user, so it is recorded here rather than resolved."
+    \ the user, so it is recorded here rather than resolved. MEASURED 2026-12-08 AT\
+    \ THREE LAYERS, BECAUSE THE ANSWER DEPENDS ENTIRELY ON WHICH ONE YOU ASK ABOUT.\
+    \ Across 1296 published pages:\n\n  SOURCE layer, pages with no inbound [[wikilink]]\
+    \ from any other page:            299\n  RENDERED layer, pages with no inbound\
+    \ href from ANY page in _site:                 0\n  EDITORIAL layer, pages with\
+    \ no inbound href from another CONTENT page:            10\n\nSo the row as worded\
+    \ (\"zero inbound links\") is FALSE at the layer that decides whether a reader\
+    \ can reach a page: nothing on this site is unreachable. 299 is the number that\
+    \ looks alarming and is the one a naive source-wikilink sweep returns; it is inflated\
+    \ because the build emits links the markdown never contains (type indexes, the\
+    \ feed, and a generated <creator>-videos page for every rostered creator, 658\
+    \ generated pages in all). Reporting 299 as \"orphans\" would have been a false\
+    \ claim about the site, and this is the second time this session that a check\
+    \ nearly measured the source layer when the claim was about the rendered one.\n\
+    \nTHE REAL DEFECT IS THE EDITORIAL LAYER AND IT IS SMALL: 10 pages reachable only\
+    \ through generated index pages, never cited by another page's content. Method,\
+    \ so it can be re-run: treat an _site/<name>.html as a CONTENT page only if <name>\
+    \ is a published slug, then count inbound href=\"<slug>.html\" from content pages\
+    \ alone.\n\nFIXED ONE THIS TICK, the higher-value of the two non-person cases,\
+    \ and it turned out to carry two real errors rather than just a missing link.\
+    \ zhang-2026-comprehensive-evaluation-of-a-cream-with-advanced-soothing- now has\
+    \ an inbound link from 4-t-butylcyclohexanol, verified at the rendered layer (orphans\
+    \ 10 -> 9). While wiring it:\n  - CORRECTED A STALE ABSENCE on the study page.\
+    \ It claimed \"none of the three actives ... has an independent evidence page\
+    \ on this site yet\". 4-t-butylcyclohexanol is published with tier: weak. The\
+    \ page now links it and says plainly why the trial does not lift that grade.\n\
+    \  - ADDED AFFILIATIONS THE PAGE OMITTED. Re-fetching the PubMed record showed\
+    \ the authors are affiliated with Simcare Biotechnology Group and N.O.D. Topia\
+    \ (Hongkong) Biotechnology, two cosmetic-ingredient companies, while the paper\
+    \ states \"The authors declare no conflicts of interest.\" That was absent from\
+    \ a page carrying assurance: opus. Its interpretation sentence was also stated\
+    \ in this site's voice as supporting \"a genuine barrier-recovery and anti-erythema\
+    \ effect\"; it is now attributed to the authors and weighed against who ran it.\n\
+    \  - All figures re-verified against the XML with zero mismatches (-54.61, -7.02,\
+    \ -4.41, n=30, split-face, double-blind, the three actives by name).\n\nNOT DONE,\
+    \ left deliberately rather than half-done: liu-2026 (topical anaesthetics before\
+    \ facial rejuvenation) still has no inbound content link. Its natural host is\
+    \ the microneedling goal page, but citing it means verifying its figures against\
+    \ PubMed first, and that is a second study's worth of work. Queued separately."
 - name: Place LightStim for Wrinkles on the LED disclosure list
   type: list
   priority: 4
