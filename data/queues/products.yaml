@@ -7832,3 +7832,20 @@
     I listing) and its own claims. Note the one place it loses: it trended toward
     more itchiness (10.8% vs 5.0%, P = 0.11, not significant) and is nurse-applied
     every 1 to 2 weeks rather than self-applied.'
+- name: '43 product pages carry no brand: field, which hides brand-linking gaps'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: stratpharma
+  source: 'MEASURED 2026-12-08 while servicing the brand-linking row. 43 published
+    product pages have no brand: field. This is upstream of the brand-linking defect:
+    the roll-up measurement matches products to brand pages through that field, so
+    a product without it is invisible to both the measurement and any brand page.
+    The current ''brand pages with unlinked products'' count of 18 is therefore a
+    FLOOR rather than the true number, and filling these fields will make it go UP
+    before it goes down. stratacel-film-forming-dressing is one of the 43 and is the
+    clearest case: its three sibling Stratpharma products all carry brand: Stratpharma
+    and it does not. Each fix is a one-line frontmatter insert, but the brand value
+    must match the brand page''s name field exactly or the roll-up still misses it,
+    so resolve each with scripts/sk find rather than guessing the spelling. Do a bounded
+    batch, not all 43 at once.'

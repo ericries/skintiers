@@ -968,7 +968,38 @@
     \ and not fixed here: the cerave body is 644 words against the 180-word brand\
     \ standard. That is the separate trimming job this row already flags, and it needs\
     \ care because the page carries sourced ownership and claim material with footnotes.\
-    \ Linking added 5 list lines and 10 words; it did not cause the overage."
+    \ Linking added 5 list lines and 10 words; it did not cause the overage. PREMISE\
+    \ RE-MEASURED 2026-12-08: the row says 28 brand pages have unlinked products.\
+    \ The real figure was 19 before this tick and is 18 after, so earlier passes have\
+    \ moved it and the row's snapshot is stale rather than wrong in kind.\n\nMETHOD,\
+    \ so it can be re-run: for each published brand page, collect the wikilinks in\
+    \ its body; for each published product page, read its `brand:` field; a product\
+    \ is \"unlinked\" when its brand's page does not link it. Match brand pages to\
+    \ products by the brand page's `name`, not its slug.\n\nDID THE WORST OFFENDER:\
+    \ stratpharma, which had 3 of 3 products unlinked, the worst ratio of any brand\
+    \ page, and which I had just worked for the StrataXRT product tick. It now links\
+    \ all four of its covered products (strataxrt-film-forming-gel, stratacel-film-forming-dressing,\
+    \ stratamed-film-forming-wound-dressing, strataderm-silicone-scar-gel) at 179\
+    \ words, inside the 180-word brand limit. Also corrected a sentence that had gone\
+    \ stale: the old page said \"The homepage names Stratamark, StrataXRT and StrataCTX;\
+    \ the range is wider than this site covers\", written when StrataXRT had no page.\n\
+    \nADDED ONE THING THAT IS ACTUALLY USEFUL RATHER THAN DECORATIVE: the brand's\
+    \ own FDA establishment listing splits its range across two product codes, the\
+    \ dressings under NAD and the scar products under MDA. That is the reason not\
+    \ to read scar-gel evidence across to the dressings, and it belongs on the brand\
+    \ page because it is a fact about the range rather than about any one product.\
+    \ Sourced to a registration-listing query made 2026-12-08 and recorded in the\
+    \ footnote.\n\nA SECOND, LARGER GAP FOUND WHILE MEASURING, and it is the upstream\
+    \ cause of part of this one: 43 published product pages carry NO `brand:` field\
+    \ at all. Those products are invisible to this measurement and to any brand-page\
+    \ roll-up, because the match depends on that field. So the 18 figure is a FLOOR,\
+    \ not the true count. stratacel-film-forming-dressing is one of the 43 and is\
+    \ already queued separately. Anyone continuing this row should fix the missing\
+    \ `brand:` fields FIRST, then re-measure, because filling them will reveal more\
+    \ unlinked products rather than fewer.\n\nREMAINING 18, worst ratios first: el-global-trade\
+    \ (1/1), thayers (2/3), murad (2/3), youth-to-the-people (2/3), the-inkey-list\
+    \ (2/4), paulas-choice (2/11), neutrogena (4/9), panoxyl (1/2), la-roche-posay\
+    \ (1/20), and nine more with one or two each."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

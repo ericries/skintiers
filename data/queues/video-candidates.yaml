@@ -18410,7 +18410,8 @@
   posted: ''
   duration: 388
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: reaction video, hashtag-stuffed title, 388s; not single-topic and no matching page
 - id: '7709724210154769677'
   title: 'Vitamin C glow is my favorite '
   creator: Dr. Chris Tomassian
@@ -18773,7 +18774,8 @@
   posted: ''
   duration: 620
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 'own-brand promotion: ''9 Products I Formulated'' is her own line, and her roster conflict says treat all product mentions as own-brand'
 - id: uUsSduj7zI0
   title: 'Doctor: Your Sunscreen Is Giving You Dark Spots'
   creator: Dr. Vanita Rattan (Doctor V)
@@ -18958,7 +18960,8 @@
   posted: ''
   duration: 1175
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: product review/showdown from a creator whose picks route through affiliate storefronts; treated as effectively paid per her roster conflict, so skipped at title level
 - id: '7710109062062443790'
   title: 'Vegas night 2 let’s goooo @SkinCeuticals @Paulina #skincare #beauty #...'
   creator: Dr. Chris Tomassian
