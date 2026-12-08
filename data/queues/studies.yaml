@@ -2707,3 +2707,40 @@
     page treats it as the efficacy backbone alongside DermNet, and an 80 percent relapse
     figure is the sort of headline that needs its denominator and follow-up window
     checked at source. Start from PubMed rather than the condition page''s own summary.'
+- name: 'Mosterd 2008: the 5-year report of the SAME Mohs-vs-excision trial (PMID
+    19010733)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: van-loo-2014-mohs-vs-surgical-excision-facial-bcc-pmid-25262378
+  source: 'https://pubmed.ncbi.nlm.nih.gov/19010733/ Lancet Oncol 2008 Dec. VERIFIED
+    2026-12-08 as the same trial as the published 10-year page: identical enrolment
+    window (Oct 5 1999 to Feb 27 2002) and identical 408 pBCC / 204 rBCC, with overlapping
+    authors (Mosterd, Krekels, Ostertag, Dirksen, Steijlen, Neumann, Kelleners-Smeets).
+    WHY THIS IS WORTH A PAGE AND NOT A DUPLICATE: the 10-year paper found that 56
+    percent of primary-BCC recurrences surfaced after year five, so this 5-year report
+    is the publication that finding revises. A page comparing what the trial concluded
+    at 5 years against what it concluded at 10 is a direct demonstration that a five-year
+    cure figure understates recurrence, which is a claim the site already makes and
+    currently supports only from the later paper. ALSO: this abstract supplies a detail
+    the 2014 abstract omits, ''patients from seven hospitals in the Netherlands'',
+    which is what the 2014 record''s Multicenter Study index actually refers to. Do
+    not restate the 10-year analysis; link to it.'
+- name: 'Essers 2006: cost-effectiveness of Mohs vs surgical excision for facial BCC
+    (PMID 16490846)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: van-loo-2014-mohs-vs-surgical-excision-facial-bcc-pmid-25262378
+  source: 'https://pubmed.ncbi.nlm.nih.gov/16490846/ Arch Dermatol 2006 Feb, title
+    ''Cost-effectiveness of Mohs Micrographic Surgery vs Surgical Excision for Basal
+    Cell Carcinoma of the Face''. Identity confirmed from the PubMed esummary record
+    on 2026-12-08; the full record was NOT yet read, so resolve it before drafting.
+    GROUNDING: three pages on this site (mohs-micrographic-surgery, surgical-excision-skin-cancer
+    and the new van Loo 2014 study page) all state explicitly that the trial''s cost
+    analysis was NOT read and make no claim about it. This is that analysis, by Essers,
+    with Dirksen as the health-economics author shared with the trial papers. Confirm
+    it is the same Maastricht trial before treating it as such, the way the 5-year
+    paper was confirmed by enrolment window and tumour counts. Cost per se is not
+    this site''s core value, so keep it compact and only if it bears on the treatment
+    choice.'

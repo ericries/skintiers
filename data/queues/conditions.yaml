@@ -1572,3 +1572,20 @@
     \ all appearing in genuine treatment or differential prose), seborrhoeic-keratosis\
     \ 2 real of 3 reported, tween-and-teen-skincare 5 and oily-skin 4 from the earlier\
     \ count."
+- name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
+    prose'
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: van-loo-2014-mohs-vs-surgical-excision-facial-bcc-pmid-25262378
+  source: 'EXTEND THE EXISTING PAGE, do not create a new hub (data/conditions/basal-cell-carcinoma.md).
+    Measured 2026-12-08: the words subtype, H-zone, nodular, superficial and infiltrative
+    appear in that page exactly once between them, and that single occurrence is inside
+    a VIDEO CARD thesis, not in the page''s own prose. So the page does not itself
+    explain BCC subtypes or the H-zone. The gap is load-bearing because the van Loo
+    trial''s high-risk definition, quoted on three pages here, is ''diameter at least
+    1cm, H-zone location or aggressive histological subtype'' and a reader cannot
+    act on that without knowing what the H-zone is or which subtypes are aggressive.
+    Source the subtype names and the H-zone definition from a primary dermatology
+    reference, not from the trial, which only names the category. Keep it tight; the
+    hub prefers a tier_list over an essay.'

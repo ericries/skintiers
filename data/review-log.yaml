@@ -18712,3 +18712,36 @@ nu-skin-facial-spa:
     no metered Apify call was spent on it. The subject device''s own output figures are quoted nowhere
     on the page because each cell carries a second parenthesised figure the document never explains. Style
     gate caught ''not a finding'' as defensive meta-commentary and that passage was rewritten affirmatively.'
+van-loo-2014-mohs-vs-surgical-excision-facial-bcc-pmid-25262378:
+  last_reviewed: '2026-12-08'
+  score: 9
+  verdict: publish
+  note: 'STUDY tick, main-loop self-verification, no subagent (standing instruction), published with --force
+    at assurance sonnet. Built from the PubMed record fetched in full as XML via E-utilities on 2026-12-08;
+    the full article was not read and the page says so. All 19 quoted strings verified verbatim against
+    that XML, zero failures; 6 absences confirmed by search (no CoiStatement, no confidence interval,
+    no hazard ratio, no relative risk, no cosmetic or adverse-event outcome); the two arithmetic claims
+    re-computed (12.2-4.4=7.8, 13.5-3.9=9.6) and labelled on the page as this page''s subtraction rather
+    than the authors'' figures. CITATION FIELDS EXTRACTED IN THE SAME PASS AS THE CONTENT, per the 2026-12-07
+    author-fabrication lesson: all ten authors in order, journal, Nov 2014, volume 50, issue 17, pages
+    3011-20, DOI. The ten-author list independently matched what mohs-micrographic-surgery''s footnote
+    already recorded from a 2026-10-21 read, which cross-validates both. VERIFICATION CAUGHT A FACTUAL
+    ERROR OF MINE: I wrote ''eight of the ten authors give Maastricht addresses''. All ten do; two of
+    those ten ADDITIONALLY list a Mohs practice. Corrected before publish. I ALSO CUT MY OWN DRAFT BY
+    THREE SECTIONS. After drafting, reading mohs-micrographic-surgery showed it already owns the p-value
+    split, the interpretation-overreach argument, the late-recurrence finding and the affiliations, and
+    makes a sharper point than mine (a trial run partly by Mohs specialists reported a non-significant
+    result for its larger stratum, which is not what an interested party would engineer). That is exactly
+    the redundancy this cron forbids, so those three sections were compressed to link-outs and the body
+    came down to 685 words. WHAT THE PAGE KEEPS BECAUSE IT IS GENUINELY NEW: the unit of analysis (612
+    tumours randomised, not patients, and NO patient count anywhere in the abstract, so the number of
+    people in the trial is unknown from this record), the absolute effect sizes with the explicit absence
+    of any CI or ratio measure, the generalisability boundary, and the denominator clarification that
+    56 percent is a share of recurrences rather than of patients. Linked in from both goal pages'' prose
+    so it is not an orphan. Cross-fed three grounded rows: the 5-year report of the SAME trial (PMID 19010733,
+    confirmed same trial by identical enrolment window and identical 408/204 tumour counts, which makes
+    it the paper the 10-year late-recurrence finding revises), the cost analysis all three pages say was
+    never read (PMID 16490846, identity confirmed from esummary only and flagged as needing resolution
+    before drafting), and an EXTENSION of basal-cell-carcinoma rather than a new hub, after measuring
+    that subtype and H-zone appear there only inside a video-card thesis. No product or ingredient candidates
+    were queued: a surgical trial surfaces none, and inventing them would be worse than reporting that.'
