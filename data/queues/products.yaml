@@ -6654,7 +6654,7 @@
 - name: Nu Skin Facial Spa (K122711, Nu Skin Enterprises)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: el-global-trade-deepskin-dep100
   source: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252621.pdf The sole predicate\
     \ named in the DEP100 filing, cleared 2013-09-17, and absent from this site. DISAMBIGUATION\
@@ -6687,7 +6687,40 @@
     \ (the 2013 clearance sits in the pdf12 directory by FDA's convention of filing\
     \ by submission year, which is 2012 for a K12 number), read it in full, and check\
     \ in particular whether IT published any clinical data, since the row notes a\
-    \ 2026 device rests its entire case on this clearance."
+    \ 2026 device rests its entire case on this clearance. SHIPPED as nu-skin-facial-spa\
+    \ on 2026-12-08.\n\nCORRECTION TO THIS ROW'S OWN EARLIER NOTE. It said: \"Product\
+    \ code NFO is not the microcurrent code used by the NuFACE devices, so the two\
+    \ are distinguishable on the filing as well as the name.\" That is FALSE, and\
+    \ I wrote it. NuFACE's own devices are cleared under exactly this code: K072260,\
+    \ K103472, K131251, K133823, K171588, K182424, K191672 and K201906 are all Carol\
+    \ Cole Company under NFO (openFDA applicant query, 2026-12-08). They are NOT distinguishable\
+    \ by product code, regulation or class. The real relationship is stronger than\
+    \ a name collision: K122711's sole predicate IS NuFACE Plus (K103472), so Nu Skin's\
+    \ clearance was granted by comparison to NuFACE's device. The page says so instead.\n\
+    \nURL DEFECT CONFIRMED, third consecutive device row. The row pointed at pdf25/K252621.pdf,\
+    \ which is the DEP100 parent it was discovered from. The correct file is pdf12/K122711.pdf.\
+    \ It fetched cleanly at 179 KB, confirming FDA's submission-year directory convention\
+    \ for a third time (K12 number, 2013 decision, pdf12 directory).\n\nTHE ROW'S\
+    \ OPEN QUESTION IS ANSWERED: K122711 published NO clinical data. A string search\
+    \ of the full extracted text returns zero occurrences of clinical, study, patient,\
+    \ trial, randomi, placebo, endpoint, efficacy, wrinkle, firm, lift or contour;\
+    \ the only three hits for \"subject\" are the table header \"Subject Device\"\
+    \ and two \"subject to\" instances in the clearance letter. Its testing is IEC\
+    \ 60601-1, 60601-1-2, 60601-2-10 and 60601-1-4 safety and EMC, plus ISO 10993-10\
+    \ and 10993-12 biocompatibility. Nothing measures an effect.\n\nTHE PAYOFF, which\
+    \ is why this row was worth working. The DEP100 page already records that filing\
+    \ declining a clinical study because \"it is substantially equivalent to the predicate\
+    \ device, and thus requires no additional clinical data to prove its safety and\
+    \ efficacy\". That predicate is this device, and this device has no study. Its\
+    \ predicate nuface-plus has none either, by a documented full-text read on 2026-11-03.\
+    \ So the chain DEP100 (2026) -> Facial Spa (2013) -> NuFACE Plus (2011) -> K072260\
+    \ (2007) contains no clinical study at any link, and every link was filed with\
+    \ a Summary, so unlike the Quasar chain it can all be read.\n\nONE NEW FINDING\
+    \ WORTH REUSING: two FDA filings print different maximum output currents for the\
+    \ SAME predicate. K122711's table gives the NuFACE Plus 274 uA at 500 ohms; K171588's\
+    \ table gives the same predicate \"400 microamps at 500 ohms\" and K103472 describes\
+    \ a 0 to 400 microamp user adjustment. No document says whether that is measured\
+    \ against nominal. Do not read a device's output off a single 510(k)."
 - name: Add the Boisnic 2010 trial to pollogen-stop-u-tripollar, the TriPollar page
     that omits it
   type: product
@@ -7745,3 +7778,38 @@
     START FROM openFDA k_number K032205 and the accessdata Summary. Note that Radiancy''s
     later consumer brand history is complicated, so resolve the device identity from
     the filing before using any retail name.'
+- name: Foreo BEAR (K200803, Foreo Inc.)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: nu-skin-facial-spa
+  source: 'openFDA device/510k query on product_code NFO, 2026-12-08: K200803, device
+    name ''BEAR and BEAR mini'', applicant Foreo, Inc., decision 2020-07-31, same
+    product code and regulation 882.5890 as the Nu Skin Facial Spa. The site has a
+    FOREO brand page and a foreo-luna-4-plus product page but no page for the BEAR
+    microcurrent line. Read its own filing before drafting; do not assume it published
+    clinical data, and note that the NFO filings read so far publish none.'
+- name: Myolift QT (K213078, Johari Digital Healthcare)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: nu-skin-facial-spa
+  source: 'openFDA device/510k query on product_code NFO, 2026-12-08: K213078, applicant
+    Johari Digital Healthcare Limited, decision 2023-04-27, regulation 882.5890. No
+    page and no brand page on the site; sk find returns no match for Myolift. Johari
+    also holds K112351 ''ULTRA BEAUTY'' (2012-03-30) under the same code. Resolve
+    whether Myolift is sold to consumers or to professionals before drafting, since
+    that changes whether it belongs in the home-device lists.'
+- name: TheraFace Microcurrent (K212238, Theragun Inc.) - identity to resolve against
+    the existing LED ring page
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: nu-skin-facial-spa
+  source: 'openFDA device/510k query on product_code NFO, 2026-12-08: K212238, device
+    name ''TheraFace Microcurrent'', applicant Theragun, Inc., decision 2021-09-29,
+    regulation 882.5890. IDENTITY MUST BE RESOLVED FIRST: the site already has data/products/theraface-led-light-ring.md
+    and a Therabody brand page, and it is not established whether this clearance covers
+    a separate product, an attachment, or the microcurrent function of the TheraFace
+    PRO. Do not open a second page until that is settled from the filing itself; extending
+    the existing page may be the right move.'
