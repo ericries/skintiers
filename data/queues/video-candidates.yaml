@@ -1218,7 +1218,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-09-11'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 14s, under the 25s floor; also a routine clip rather than single-topic education
 - id: '7681782220863900941'
   title: Laser season is here at the TDC! And we have discounts running for La...
   creator: Dr. Chris Tomassian
@@ -2330,7 +2331,8 @@
   conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
   posted: '2026-09-08'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 17s, under the 25s floor (queue duration was None so the filter could not exclude it); and the caption tail is a booking promo for her own clinic, 'Book your consultation with Eternal Dermatology'
 - id: '7683229332571000094'
   title: Have you noticed these “age spots” (DPNs) and wondering what your opt...
   creator: Dr. Ife Rodney (@driferodney)
@@ -2612,7 +2614,8 @@
   conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
   posted: '2026-09-13'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: '80s and clears the floor, but the caption carries a brand @-mention plus brand hashtag (@ELTCOSMETIC, #eltcosmetics) from a creator whose roster conflict runs #ad posts and treats product content as effectively promotional; rejected under the strict reading, same shape as the 2026-12-05 #muradskincare case'
 - id: '7683924120949624078'
   title: 'Day 3 part 4: how do you fix oily skin? #oilyskin #acne #acnetreatmen...'
   creator: Jenn Lexi (@jennlexi_)
@@ -3400,7 +3403,8 @@
   conflict: 'Past paid brand-consultant roles: Kiehl''s (''NEW US Consulting Dermatologist'', ~5yr-old campaign) and Clinique Derm Pro spokesperso; no YouTube; TikTok/IG intake'
   posted: '2026-08-30'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 'hosted brand experience: caption thanks SHA Wellness Mexico for a multi-day stay, which is the gifted pattern at resort scale; and the subject is hyperbaric oxygen, cryotherapy and IV therapy, the non-topical longevity vertical the playbook defers'
 - id: '7654201879039134989'
   title: I was just on @nbcnews with @Savannah Sellers discussing sunscreen sa...
   creator: Dr. Michelle Henry, MD FAAD
@@ -4892,7 +4896,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-15'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 11s, far under the 25s floor; queue duration was None so the filter could not exclude it
 - id: jf3SZ-HIv8g
   title: 'how it started vs how its going #dermatologist #haircarebrand #haircare #hairgrowth #rhute'
   creator: Dr Aamna Adel
@@ -5238,7 +5243,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-09-17'
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 19s, under the 25s floor; also a multi-product routine rather than single-topic education
 - id: ILFe7bn7j_g
   title: Why your dermatologist may be running behind
   creator: Dr. Daniel Sugai
