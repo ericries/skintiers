@@ -2765,3 +2765,24 @@
     which the page does not record: the sibling zhang-2026 page turned out to omit
     two cosmetic-company affiliations, so treat that omission as a pattern to check
     rather than a one-off.'
+- name: MASCC 2026 oncodermatology consensus statement on barrier-forming agents for
+    radiation dermatitis (PMID 42831962)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: strataxrt-film-forming-gel
+  source: 'https://pubmed.ncbi.nlm.nih.gov/42831962/ Support Care Cancer 2026;34(10),
+    doi 10.1007/s00520-026-11244-2, publication types Consensus Statement, Journal
+    Article, Review. Record already fetched as XML on 2026-12-08 and quoted on strataxrt-film-forming-gel,
+    so the quotes are verified and available. WORTH ITS OWN PAGE because it is the
+    authority both the StrataXRT page and a future radiation-dermatitis hub lean on,
+    and because its self-description needs recording precisely: MASCC says Clinical
+    Practice Statements ''are practice-oriented resources designed to support clinicians
+    by addressing areas of clinical need where high-quality evidence is limited''
+    and ''reflect expert consensus'', which is a weaker warrant than a guideline derived
+    from strong trials and should not be cited as if it were one. Its load-bearing
+    sentence for this site is ''Among these agents, StrataXRT currently has the most
+    robust supporting evidence.'' Literature cut-off 23 April 2026. Only the abstract
+    has been read; the full statement would be needed for the patient-selection and
+    application-schedule recommendations it mentions but does not enumerate in the
+    abstract.'

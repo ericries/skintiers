@@ -18763,3 +18763,43 @@ van-loo-2014-mohs-vs-surgical-excision-facial-bcc-pmid-25262378:
     before drafting), and an EXTENSION of basal-cell-carcinoma rather than a new hub, after measuring
     that subtype and H-zone appear there only inside a video-card thesis. No product or ingredient candidates
     were queued: a surgical trial surfaces none, and inventing them would be worse than reporting that.'
+strataxrt-film-forming-gel:
+  last_reviewed: '2026-12-08'
+  score: 9
+  verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction), published with
+    --force at assurance sonnet. Unusually strong sourcing for this site: three records fetched in full
+    as XML via E-utilities on 2026-12-08, all primary or near-primary (an intrapatient noninferiority
+    RCT in Int J Radiat Oncol Biol Phys, a PRISMA systematic review with meta-analysis, and a MASCC consensus
+    statement), plus Stratpharma''s own FDA establishment listing and the brand''s product site. All 27
+    quoted strings verified, zero substantive mismatches. THE FINDING THE MARKETING INVERTS: the brand
+    calls it ''A breakthrough in the prevention and treatment of radiation dermatitis'', while the one
+    trial that tested it head to head reports it ''did not meet the noninferiority threshold in the primary
+    outcome and is considered inferior'' to Mepitel Film (mean TWA grade difference 0.19, 95% CI 0.12-0.26,
+    P < .001), and the meta-analysis found Mepitel Film significantly better for grade 2 or 3 dermatitis.
+    Both of those sit beside a MASCC statement saying StrataXRT ''currently has the most robust supporting
+    evidence'' among barrier agents. The page carries all three rather than choosing the flattering one,
+    and the grades are split accordingly: modest/solid for prevention, unknown/mixed for beating Mepitel
+    Film, modest/solid for the second-line use the trial authors themselves endorse. A MISREADING I CAUGHT
+    AND ANNOTATED: the trial''s thermoluminescent-dosimeter sentence says dose did not differ between
+    medial and lateral rectangles. That establishes the within-patient comparison was fair; it is NOT
+    evidence for the brand''s separate ''No bolus effect'' claim, and the page says so explicitly so the
+    next reader does not make that step. REGULATORY STATUS ESTABLISHED SEPARATELY, as the row demanded
+    rather than inherited from the sibling: Stratpharma AG''s own listing puts StrataXRT in the SAME NAD
+    entry as Stratacel (class I, 878.4020, exempt), and device/510k returns ''No matches found!'' for
+    applicant Stratpharma. So the sibling''s status does carry over, but it is now checked rather than
+    assumed. Also noted that the company''s scar line sits under a different code (MDA), which is why
+    scar-gel evidence should not be read across. The CFR exemption text is linked to the Stratacel page,
+    not restated. TYPOGRAPHIC NORMALISATION RECORDED after it caused four false verification failures:
+    the meta-analysis record prints thin spaces (U+2009) around every equals sign and marks up I-squared
+    as a superscript. Re-checked with those normalised, zero mismatches, and the footnote now records
+    the substitution. An em dash inside a brand caption was removed for the style gate, with the removal
+    recorded rather than silently dropped. DELIBERATELY NOT ESTABLISHED: composition (the site gives no
+    INCI; the ''100 percent silicones'' line on this site is Stratacel''s FAQ naming Stratacel''s own
+    silicones and was NOT read across), price (shop gated by country), and any head-and-neck claim (MASCC
+    singles that setting out but the head-and-neck publications were not read). No images block and no
+    image_unresolvable marker, deliberately, so the product-images lane can work it. The biggest open
+    gap is stated on the page: no trial read here compared StrataXRT against a plain moisturiser, so its
+    benefit over ordinary skin care is not quantified. ROW PREMISE CORRECTED: it said the site covered
+    only stratacel from this brand; it had three. Cross-fed four rows including Mepitel Film, which the
+    evidence favours over the product just shipped.'

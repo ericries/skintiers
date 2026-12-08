@@ -1589,3 +1589,23 @@
     Source the subtype names and the H-zone definition from a primary dermatology
     reference, not from the trial, which only names the category. Keep it tight; the
     hub prefers a tier_list over an essay.'
+- name: Radiation dermatitis (no hub exists)
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: strataxrt-film-forming-gel
+  source: 'Grounded in strataxrt-film-forming-gel, published 2026-12-08, whose entire
+    subject is this condition and which now carries three primary records about it.
+    sk find returns no match for ''radiation dermatitis prevention'' and only a weak
+    guess for ''radiation dermatitis'' on 2026-12-08, so confirm before creating but
+    it appears absent. WHY IT IS WORTH A HUB RATHER THAN LEAVING IT ON THE PRODUCT
+    PAGE: the meta-analysis states radiation dermatitis ''affects up to 90% of patients
+    receiving post-mastectomy radiotherapy, with moist desquamation causing significant
+    morbidity'' (PMID 41973133), and the site will soon have at least two products
+    competing for it once Mepitel Film is written, which is exactly the shape that
+    wants a hub with a tier_list rather than two product pages arguing separately.
+    The 2026 MASCC consensus statement (PMID 42831962) is the natural anchor for the
+    prevention section and says barrier agents are for patients ''at considerable
+    risk of developing high-grade ARD, particularly in treatment sites with irregular
+    anatomical contours, such as head and neck cancers''. Keep the hub tight and prefer
+    a tier_list; do not restate the silicone mechanism, which belongs to silicone-gel-and-sheeting-for-scars.'

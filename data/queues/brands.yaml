@@ -1035,3 +1035,22 @@
     view on, so a product page may be worth more than the brand page; check what the
     site's exfoliation pages already say and prefer extending them if they own it.
     Keep any brand page to the lean standard.
+- name: 'Stratpharma coverage: five products with no page, and stratacel is missing
+    its brand: field'
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: strataxrt-film-forming-gel
+  source: 'MEASURED 2026-12-08 while writing strataxrt-film-forming-gel, and it corrects
+    that row''s premise, which claimed the site ''currently covers only stratacel-film-forming-dressing
+    from this brand''. It actually had three (stratacel, strataderm-silicone-scar-gel,
+    stratamed-film-forming-wound-dressing) and now four. TWO REAL GAPS. (1) Stratpharma
+    AG''s own FDA establishment listing names five products with no page here: StrataCTX,
+    StrataGRT and StrataMGT under product code NAD (Dressing, Wound, Occlusive) and
+    Stratamark and StrataTriz under MDA (Elastomer, Silicone, For Scar Management);
+    sk find returns no match for any of the five. Stratamark is the stretch-mark product
+    and is the most squarely in scope. (2) data/products/stratacel-film-forming-dressing.md
+    carries NO brand: field, while the other three Stratpharma pages do, so the brand
+    page cannot roll it up. That is a one-line frontmatter fix and should be done
+    before anyone rewrites the brand page. Keep any brand-page work to the lean standard:
+    its job is to link the products, not to narrate the company.'
