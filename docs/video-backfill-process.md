@@ -700,7 +700,8 @@ platform problem nobody here controls.
 | 2026-12-05 21:16 | `dZTTnH7BgyU` | 429 | ~4 h |
 | 2026-12-06 04:06 | `dZTTnH7BgyU` | 429 | ~7 h, and the FIRST attempt of a new local day |
 | 2026-12-06 10:27 | `dZTTnH7BgyU` | **SUCCESS** | 29.5 h since the previous SUCCESS |
-| 2026-12-07 ~22:00 | `YUBf8HsvfzI` | 429 | 27.8 h since the previous success, first attempt in that window |
+| 2026-12-07 14:15 | `YUBf8HsvfzI` | 429 | 27.8 h since the previous success |
+| 2026-12-07 16:57 | `eJqoHQi6JqA` | 429 | **30.5 h**, a LONGER gap than the 29.5 h that succeeded |
 
 Eight attempts, two successes, and the pattern is NOT settled.
 
@@ -719,11 +720,26 @@ with the hypothesis and also consistent with several others, which is what a
 sample of two usually is. The honest statement all along was "successes are
 rare and hours apart, and no tested threshold predicts them".
 
-**What IS established across the eight attempts:** the endpoint refuses most
-attempts; successes happen; both successes followed gaps of more than a day;
-and a gap of more than a day is NOT sufficient, since 27.8 hours refused.
-Still unexplained: whether the gate is a longer period, a fixed clock-time
-reset, an IP-reputation effect, or something with a random component.
+**ELAPSED TIME IS NOT THE VARIABLE AT ALL (2026-12-07, ninth attempt).** The
+27.8-hour refusal only ruled out a 24-hour threshold. The 30.5-hour refusal
+rules out every monotonic one: a LONGER gap refused where 29.5 hours had
+succeeded. No function of "time since last success" can produce both, so
+stop fitting one.
+
+**What IS established across nine attempts:** two successes, seven refusals;
+successes are rare and not predicted by any gap length tested; the tool's
+own 30-minute cooldown is never the cause, since every refusal came from a
+cold start. Remaining candidates are a fixed clock-time quota window, an
+IP-or-client reputation effect, or a random component. Mapping UTC times
+against outcomes does not separate them either: successes at 12:58 and 18:27
+UTC, refusals at 12:06, 22:15 and 00:57.
+
+**The operational consequence is to stop measuring and start budgeting.** No
+check can tell a tick whether a fetch will work, so the mtime check is a way
+to avoid pointless attempts rather than a predictor. Attempt at most once
+per tick when the last success is over about a day old, expect refusal, and
+treat a success as a windfall. Do not chain attempts, do not pass
+--ignore-cooldown, and do not let an empty tick look like a fault.
 
 **What this means operationally, and it is a scheduling problem rather than
 a bug.** The fleet currently runs four `video pull` firings and two `video
