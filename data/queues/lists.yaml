@@ -2142,3 +2142,22 @@
     N, splicing the one field in place rather than re-dumping the YAML, exactly as
     sk add-review was fixed to do on 2026-12-05. Low risk, and it closes the last
     reason anyone would reach for a hand edit.'
+- name: Add Quasar Blue (K093963) to the LED-disclosure list as its weakest entry
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: quasar-blue-light-therapy-system
+  source: 'home-led-devices-by-what-the-file-publishes ranks home LED devices by what
+    their own FDA file discloses, and quasar-blue-light-therapy-system (shipped 2026-12-07)
+    is a new floor for that axis, verified from K093963 itself on 2026-12-07. Its
+    entire technical characteristics section is one sentence with no numbers, ''The
+    Quasar Blue Light Therapy System has similar physical and technical characteristics
+    to the predicate devices'', and its entire performance section asserts that ''ALL
+    necessary testing has been performed'' without naming a study, design, population
+    or result. Confirmed by string search of the full extracted text that nm, mW,
+    wavelength, irradiance and cm2 appear nowhere in it. WORSE STILL for the disclosure
+    axis: its predicate K072767 was filed with a STATEMENT rather than a Summary,
+    so following the chain back reaches a file with no published basis at all. Check
+    how the list''s tier_list is keyed before editing, and keep the Silk''n-Blue-sourced
+    415 nm figure OUT of the entry, since it comes from a competitor''s comparison
+    table and not from Silver Bay.'

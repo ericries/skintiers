@@ -6591,14 +6591,49 @@
 - name: Quasar Blue Light Therapy System (K093963, Silver Bay)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: silkn-blue
-  source: 'https://www.accessdata.fda.gov/cdrh_docs/pdf12/K121435.pdf Named as a predicate
-    in the Silk''n Blue filing, which also publishes its specs in a comparison table:
-    415 nm, 50 mW/cm2, 10 cm2 treatment area. Those figures come from a competitor''s
-    filing rather than from Silver Bay, so treat them as reported-by-a-third-party
-    until confirmed against K093963 itself. Uncovered on this site, and an OLP-family
-    blue-light acne device like dpl-spotlite and silkn-blue.'
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf12/K121435.pdf Named as a predicate\
+    \ in the Silk'n Blue filing, which also publishes its specs in a comparison table:\
+    \ 415 nm, 50 mW/cm2, 10 cm2 treatment area. Those figures come from a competitor's\
+    \ filing rather than from Silver Bay, so treat them as reported-by-a-third-party\
+    \ until confirmed against K093963 itself. Uncovered on this site, and an OLP-family\
+    \ blue-light acne device like dpl-spotlite and silkn-blue. \n\nDONE 2026-12-07.\
+    \ Page shipped as quasar-blue-light-therapy-system, built from K093963's own Summary\
+    \ and openFDA. All 14 quoted strings verified verbatim against the extracted PDF,\
+    \ zero failures, and 10 absences confirmed by string search.\n\nTHIS ROW'S SOURCE\
+    \ URL WAS WRONG, the same way the ThermaClear row's was: it pointed at pdf12/K121435.pdf,\
+    \ which is SILK'N BLUE's filing. Quasar's own file is pdf9/K093963.pdf. Four rows\
+    \ in this queue cite K121435 and only one is about Silk'n Blue; the pattern and\
+    \ the rule are now in docs/cron-playbook.md. The row's NAME carried the right\
+    \ K number, which is the only reason this was catchable.\n\nTHE ROW'S CAUTION\
+    \ WAS EXACTLY RIGHT AND IS NOW SETTLED. It said to treat the 415 nm, 50 mW/cm2\
+    \ and 10 cm2 figures as reported-by-a-third-party until confirmed against K093963\
+    \ itself. Confirmed: they are NOT in K093963. The file's entire technical characteristics\
+    \ section reads \"The Quasar Blue Light Therapy System has similar physical and\
+    \ technical characteristics to the predicate devices\", and string search of the\
+    \ full text finds nm, mW, wavelength, irradiance and cm2 nowhere in it. So those\
+    \ numbers originate in a competitor's equivalence argument and the page cites\
+    \ them as such rather than as Silver Bay's specifications.\n\nTWO FINDINGS BEYOND\
+    \ WHAT THE ROW ASKED. First, the 2010 clearance is a LABEL CHANGE, not a device\
+    \ review: the Summary says the home-use version \"is identical to the company's\
+    \ previously cleared Quasar Blue Light Therapy System (K072767)\" and that \"\
+    Only the Operators Manual. and the Patient Treatment Protocol have been modified\
+    \ to reflect the home use of the product.\" Nothing about the hardware was re-examined;\
+    \ what changed is who may buy it. Second, the chain dead-ends: that predicate\
+    \ K072767 (2007-10-15, product code GEX) was filed with a STATEMENT rather than\
+    \ a Summary, so no public summary of safety and effectiveness exists for it at\
+    \ all. Note also the code changed from GEX to OLP between the two clearances,\
+    \ and both code names call this blue-light device a laser.\n\nPERFORMANCE SECTION,\
+    \ quoted in full because its brevity is the point: \"ALL necessary testing has\
+    \ been performed for the Quasar Blue Light Therapy System to assure substantial\
+    \ equivalence to the predicate devices.\" No study, design, population, endpoint\
+    \ or result. Graded unknown on anecdotal rather than given a low grade, because\
+    \ there is nothing to grade.\n\nCROSS-FED: a list row to add this device to home-led-devices-by-what-the-file-publishes,\
+    \ where it is a new floor for the disclosure axis. Declined a Silver Bay brand\
+    \ page, which would link exactly one product. K072767 was NOT queued as a separate\
+    \ product: it is the same device under a prescription indication, not a different\
+    \ thing."
 - name: 'CHECK: is the Tanda Skincare System (K080591) the same device as tanda-mini-skincare-system
     (K124042)'
   type: product

@@ -782,3 +782,42 @@ class that recurs elsewhere in this file: that one over-reads real evidence,
 this one manufactures evidence that was never there. And it is worse,
 because an absence claim can be checked against the source while an invented
 name looks exactly like a read one.
+
+## A queued row's source URL must be the NEW entity's, not the page it came from (2026-12-07)
+
+Four rows in `data/queues/products.yaml` cite
+`accessdata.fda.gov/cdrh_docs/pdf12/K121435.pdf` as their source. That file
+is SILK'N BLUE's own 510(k). Only one of the four is about Silk'n Blue. The
+other three, ThermaClear (K060653), Quasar Blue (K093963) and a Tanda
+identity check (K080591), were discovered FROM the silkn-blue page and
+inherited its source URL instead of carrying their own.
+
+**What it nearly cost.** Working the ThermaClear row on 2026-12-06, the row
+NAMED K060653 while its URL pointed at K121435. Following the URL would have
+produced a page about the wrong device under the right title. It was caught
+only because the two identifiers disagreed and openFDA was queried for both.
+A row whose name and URL agree on the wrong thing would not be caught that
+way at all.
+
+**Why it happens.** A row is written while reading page A, about an entity
+mentioned on page A, and the URL to hand is page A's primary source. The
+`--source` text is free-form, so nothing objects.
+
+**Rules:**
+
+1. When queueing an entity discovered on another page, the `--source` URL
+   must point at THAT ENTITY's own primary record. For a device that is its
+   own `accessdata` PDF or openFDA query, not the filing that mentioned it.
+2. If the entity's own record has not been located yet, say so in the source
+   text and give the identifier instead of a borrowed URL: "named as a
+   predicate in K121435; its own file is K060653, not yet fetched".
+3. Before building from any row that carries both a NAME and a URL, check
+   they refer to the same thing. Two identifiers are a free consistency
+   check and this is the second row where they disagreed.
+
+Worth noting what the borrowed URL is legitimately good for: it is the
+provenance of the CLAIM that the entity exists. The Quasar specs in
+circulation (415 nm, 50 mW/cm2, 10 cm2) really do come from that Silk'n Blue
+comparison table, and reading Quasar's own file showed it contains no such
+figures. So cite the borrowed filing as a third party's characterisation,
+which is what it is, and never as the entity's own record.
