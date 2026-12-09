@@ -108,6 +108,16 @@ videos:
   related: [skin-barrier-repair, contact-dermatitis]
   thesis: 'Dermatologist Onyeka Obioha explains the difference between a lotion and a cream in formulation terms: lotions are water based while creams are oil based, and she says creams are more hydrating because they contain less water and more oil, which she describes as helping to nourish the skin barrier. Her practical point is about travel, since she brings her own fragrance free cream rather than using the scented lotions hotels provide. She also claims that wearing a heavily fragranced lotion outdoors invites mosquito bites, which is her own assertion and is not supported by any source cited here.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: How to avoid irritated dry skin during the winter and/or using tretinoin
+  creator: Jenn Lexi
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  platform: TikTok
+  url: https://www.tiktok.com/@jennlexi_/video/7708911367994035470
+  posted: '2026-11-16'
+  related: [tretinoin, skin-barrier-repair, retinoids]
+  thesis: Esthetician Jenn Lexi, who identifies herself as an esthetician rather than a dermatologist or cosmetic chemist, explains why skin flakes around the nose and mouth in winter and on tretinoin. She says tretinoin collects in the crevices of the face, that cold air holds less humidity while wind strips moisture away, so the two compound each other, and she warns that licking chapped lips makes it worse because saliva carries a digestive enzyme. Her fixes are the sandwich method, meaning moisturiser applied before the tretinoin and again after, which she says slows absorption and reduces irritation, plus keeping tretinoin off the mouth, lips and nose and layering a thick occlusive only on the dry patches so a heavy cream does not clog the rest of the face.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
