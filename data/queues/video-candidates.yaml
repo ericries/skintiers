@@ -17020,7 +17020,8 @@
   conflict: Paid Chief Medical Advisor to Nutrafol (hair-growth supplement brand); bio links a stan.store link-in-bio storefront (possible aff
   posted: '2026-11-09'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: Women's Health Summit appearance clip; not single-topic education
 - id: '7706125274642959630'
   title: Had a wonderful time at the @scienceofskinsummit ✨ Always one of my f...
   creator: Dr. Heather Woolery-Lloyd (drheathermd)
@@ -18546,7 +18547,8 @@
   posted: '2026-11-16'
   duration: null
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'vague agenda clip; creator promotes her own Dermy Doc Box and is product_recs: restricted'
 - id: '7709684778777316628'
   title: I won’t travel without these btw
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -18693,7 +18695,8 @@
   posted: '2026-11-16'
   duration: 73
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: product endorsement (Dear Klairs EGF serum) from a creator with an Amazon affiliate storefront and product_recs not ok
 - id: '7708828802985643277'
   title: 'Which one are you picking? 🔔 CORRECTION: the ingredients ending in ME...'
   creator: Kristin Leite (kristingl)
@@ -18895,7 +18898,8 @@
   posted: '2026-11-17'
   duration: 35
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: product-layering clip tagging two brands (@byoma, @Peach Slices); strict reading pending the brand-tag POLICY ruling
 - id: '7709257743311359245'
   title: 'Sales: @Remedy Science 11/23-11/30 25% off  @dieux 11/23-11/30 20-30%...'
   creator: Ella (@your.estie.ella)
@@ -19328,7 +19332,8 @@
   posted: '2026-11-20'
   duration: 31
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: F1 Las Vegas event clip tagging @SkinCeuticals; brand activation, not single-topic education
 - id: dNoik2f16IA
   title: 20+ Skincare Products I'm Thankful For in 2026
   creator: Dr. Daniel Sugai

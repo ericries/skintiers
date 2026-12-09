@@ -28,6 +28,18 @@ tier_list:
   title: Retinoids by Potency, Ranked
 type: list
 updated: '2026-08-09'
+videos:
+- title: Pick the retinoid strength you can use four to six nights a week
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7706192690798415117
+  posted: '2026-11-09'
+  related: [tretinoin, retinoids, azelaic-acid]
+  thesis: 'Licensed esthetician Ella, who is not a dermatologist or cosmetic chemist, argues that where a retinoid sits on a potency ranking matters less than how often skin will tolerate it: a gentler over the counter retinoid used four to six nights a week will, she says, outperform a prescription tretinoin strong enough that it can only be used two or three nights a week. She treats retinoid as the umbrella term covering retinol, retinal, adapalene and retinoic acid, and pairs whichever one the skin tolerates with azelaic acid each morning and daily sunscreen, saying that combination needs six to twelve months before its effect can be judged. The frequency over potency comparison is her own clinical opinion as an esthetician, not a result she cites from any trial.'
+  note: Verified from the clip's own TikTok subtitles (manual track, read in full, 171s). Sponsorship scan of the transcript AND the full untruncated caption returned zero hits for sponsor, ad, paid partnership, gifted, code, affiliate, link in bio or ShopMy; the caption is a single line with no brand tag and no tail. One incidental brand mention (a Paula's Choice azelaic acid offered as an example of a salicylic acid combination) with no superlative framing, not relied on here. One sentence of the subtitle track reads that a retinoid is 'only one conversion step below a tretinoin', which cannot be literally true of the umbrella category she defines elsewhere in the same clip, so it is likely a mistranscription of retinal; it is not interpreted or relied on above.
+
 ---
 
 Compares the topical [[retinoids]] the site has profiled by potency and evidence, from prescription drugs to the mildest over-the-counter esters. Most of these compounds sit on one vitamin-A conversion pathway, retinyl ester to [[retinol]] to [[retinaldehyde]] to retinoic acid ([[tretinoin]]), and each step is an oxidation the skin must perform before the molecule can bind a retinoic acid receptor. The fewer conversion steps a retinoid needs, the closer its evidence sits to prescription-grade; more steps generally means a milder, slower, better-tolerated product with a thinner trial record.
