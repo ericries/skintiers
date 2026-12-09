@@ -18900,3 +18900,33 @@ nuface-trinity-plus-device:
     and a measured curation gap where home-device-wrinkle-claims-by-cleared-scope links none of the 13
     product pages citing NFO, flagged for triage rather than bulk-add since several of those 13 are gels
     and serums that merely mention the code.'
+theraface-mask:
+  last_reviewed: '2026-12-09'
+  score: 9
+  verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction), published with
+    --force at assurance sonnet. Built from K230293''s own Summary (fetched 2026-12-09 from accessdata
+    pdf23, 933,687 bytes, clean text layer), openFDA, and the brand''s product feed (cached, non-primary).
+    24 PDF strings verified verbatim, 5 feed values, 3 cross-checks against the sibling page, 4 absences
+    confirmed. THE FINDING, and it is the reason the page is worth having: the $649.99 mask and the firm''s
+    own $99.99 LED ring publish IDENTICAL output. Red 73 plus or minus 5 mW/cm2, blue 64 plus or minus
+    5, red plus infrared 73 plus or minus 5 and 55 plus or minus 5, at 633, 415 and 830 nm, in BOTH filings.
+    The difference is the cleared AREA: the ring is for periorbital wrinkles, the mask for full face.
+    So the 6.5x price buys coverage, not stronger light, and nothing in either file compares them. Verified
+    by checking the ring page''s own recorded strings, not by recollection. SECOND FINDING: the mask is
+    the better-disclosing of the two. It publishes dose (13.14 and 11.52 plus or minus 0.9 J/cm2) and
+    session length, which the ring filing does not; the ring page records J/cm2 among its ABSENCES. And
+    it names four standards with report numbers, including both IEC 62471:2006 and IEC 60601-2-57:2011,
+    which no other filing on the photobiological list does. Added to Rung 1 there as the one device naming
+    both, count Eight to Nine and scope Nineteen to Twenty. AND IT RAN NO TRIAL: section 9 states ''There
+    were no clinical studies performed.'' Best disclosure in the category, zero evidence, which is the
+    page''s bottom line. TWO VERIFICATION FAILURES, BOTH COLUMN-SPLIT ARTEFACTS, and this is now the THIRD
+    instance in two days after the Gel Primer phrase on nuface-trinity-plus-device. A multi-column 510(k)
+    comparison table does not yield contiguous quotable strings under layout-preserving extraction: ''Complies
+    with IEC'' and ''62471'' fall on separate lines with other columns interleaved, as do the two halves
+    of the Treatment Duration row. Both are now REPORTED with their figures rather than wrapped in quotation
+    marks, and the footnote states the rule explicitly so the next device page does not repeat it. DELIBERATELY
+    NOT ASSERTED: whether the $379.99 Mask Glo falls under K230293 or a separate clearance, flagged on
+    the page and queued; and no marketing copy is quoted because the feed carries no claim text and no
+    brand product page was fetched, which the Common Marketing Claims section says rather than leaving
+    a reader to wonder. Cross-fed the Glo and the primary predicate K213184.'

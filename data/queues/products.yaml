@@ -6922,7 +6922,7 @@
 - name: Therabody TheraFace Mask (K230293)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: therabody
   source: 'openFDA applicant ''Therabody'' queried 2026-11-11: K230293 ''TheraFace
     Mask'', product code OHS under 21 CFR 878.4810, decision 2023-06-09, published
@@ -7956,3 +7956,39 @@
     Omnilux file. Also check whether any stray mW or nm is OCR noise rather than a
     specification, which the Omnilux scan''s date stamp was. A filing that names no
     standard belongs in Rung 3 as a finding, not excluded as a gap.'
+- name: TheraFace Mask Glo ($379.99) - which clearance covers it is UNRESOLVED
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: theraface-mask
+  source: 'Grounded in the Therabody product feed read and cached 2026-12-09, which
+    lists ''TheraFace Mask Glo'' at 379.99 and available, alongside the TheraFace
+    Mask at 649.99. DO NOT ASSUME ITS REGULATORY BASIS. openFDA returns exactly TWO
+    clearances for applicant Therabody (K230293 TheraFace Mask, K241256 JetBoots PRO
+    Plus) and the firm''s earlier filings sit under the applicant name ''Theragun,
+    Inc.'' instead, so the Glo could be a second SKU under K230293, a device under
+    a Theragun-named filing, or outside the cleared range altogether. Resolve it by
+    searching openFDA on BOTH applicant names and on device_name, and read whichever
+    Summary covers it before writing anything about its indication. THE INTERESTING
+    QUESTION, given the finding on theraface-mask: the Mask and the $99.99 LED ring
+    publish IDENTICAL power density and wavelengths and differ only in cleared area,
+    so check whether the cheaper Glo also publishes the same output or genuinely emits
+    less. If it is the same light again, that is a three-device pattern worth stating
+    on the brand page.'
+- name: K213184 LightMAX Supercharged LED Mask 2.0, the predicate behind the TheraFace
+    Mask
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: theraface-mask
+  source: 'Named in K230293''s Summary (read in full 2026-12-09) as ''LightMAX Supercharged
+    LED Mask 2.0 K213184 (Primary Predicate Device)''. sk find was NOT run on it before
+    queueing, so resolve the name first; it may already be covered under a different
+    title. WHY IT MATTERS: the TheraFace Mask is cleared by comparison to this mask
+    rather than to the firm''s own ring, which is why its indication covers the FULL
+    FACE while the ring is limited to periorbital wrinkles. If K213184 publishes power
+    density and dose the way K230293 does, it belongs on home-led-devices-by-photobiological-standard
+    and home-led-devices-by-what-the-file-publishes too. The secondary predicate K192295
+    (LED Therapy Device) and the shared reference device K162489 (RED Light Device)
+    are also uncovered and can be checked in the same pass, since K162489 is referenced
+    by BOTH Therabody filings.'
