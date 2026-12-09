@@ -5054,7 +5054,37 @@
     \ (MEP), palmitoyl-tripeptide-1 (Pal-GHK), ciclopirox (Ciclopirox olamine), tetrahexyldecyl-ascorbate\
     \ (Ascorbyl tetraisopalmitate, ATIP, qualified on the page as true in most commercial\
     \ ingredients rather than universally). Each still needs its governing sentence\
-    \ read."
+    \ read. BATCH 2026-12-09 (second today): 15 aliases across 11 pages, every one\
+    \ taken from the page's own first sentence, each verified to resolve at 92 afterwards,\
+    \ all controls re-checked. Remaining: 142 of 237 ingredient pages carry no aliases.\n\
+    \nEIGHT OF TWELVE CHECKED ALIASES RESOLVED TO NOTHING AT ALL beforehand, the highest\
+    \ miss rate of any batch so far: Isobutylamido thiazolyl resorcinol, CAPB, Symwhite\
+    \ 377, CI 77491, Octadecanoic acid, 4-Hexylresorcinol, Vitamin K1, Calmosensine,\
+    \ Pal-GHK and Ciclopirox olamine. Two were soft 80s via the page name (Octopirox,\
+    \ Phytonadione). No mis-resolutions to fix this time, unlike the Vitamin E and\
+    \ EGCG cases this morning.\n\nADDED: piroctone-olamine gets Octopirox (\"INCI\
+    \ name, trade name Octopirox\"); thiamidol gets Isobutylamido thiazolyl resorcinol\
+    \ (its INCI); cocamidopropyl-betaine gets CAPB (\"INCI name, CAPB\"); phenylethyl-resorcinol\
+    \ gets Symwhite 377 (\"sold commercially by Symrise as Symwhite 377\"); iron-oxides\
+    \ gets CI 77491, CI 77492 and CI 77499 (its three INCI colour indices); stearic-acid\
+    \ gets Octadecanoic acid; hexylresorcinol gets 4-Hexylresorcinol; vitamin-k-topical\
+    \ gets Phytonadione and Vitamin K1; acetyl-dipeptide-1-cetyl-ester gets Calmosensine\
+    \ (\"trade name Calmosensine\"); palmitoyl-tripeptide-1 gets Pal-GHK; ciclopirox\
+    \ gets Ciclopirox olamine and Ciclopiroxolamine (the page names both INCI forms).\n\
+    \nTHE COLLISION I CHECKED FOR AND DID NOT FIND: three of these pages are resorcinol\
+    \ derivatives (thiamidol, phenylethyl-resorcinol, hexylresorcinol) and the site\
+    \ HAS a parent resorcinol page at 100. None of the aliases added is bare \"resorcinol\"\
+    , so nothing shadows the parent, and resorcinol still resolves to itself at 100\
+    \ afterwards. Same check for ciclopirox (no separate olamine-salt page), vitamin\
+    \ K (no separate class page, and this page is specifically topical vitamin K1)\
+    \ and iron oxides (no per-colour pages).\n\nCONTROLS AFTER THE BATCH, all still\
+    \ correct: resorcinol 100, ciclopirox 100, hexylresorcinol 100, thiamidol 100,\
+    \ stearic-acid 100, iron-oxides 100, piroctone-olamine 100, and bare \"vitamin\
+    \ K\" still reaches vitamin-k-topical at 80.\n\nTIER CHECK: all 11 pages already\
+    \ carried a tier (good, mid or weak), so none needed one added.\n\nMETHOD UNCHANGED\
+    \ AND IT KEEPS WORKING: insert the aliases block as literal lines after the opening\
+    \ delimiter. 26 insertions, 0 deletions across 11 files. Do NOT use frontmatter.dump,\
+    \ which reordered keys and reflowed video cards when tried this morning."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

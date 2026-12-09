@@ -6953,7 +6953,7 @@
 - name: 'SKIN1004 range: use the brand feed, not a metered lookup'
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: skin1004-centella-soothing-cream
   source: 'Already queued separately as ''SKIN1004 Centella Ampoule (Signature Soothing
     Ampoule)''; this row adds the SOURCING now that the brand feed is known readable.
@@ -6964,7 +6964,32 @@
     claims must be scoped to what the brand actually prints; incidecoder has fuller
     lists but is an aggregator and cannot be a footnote. SECOND CAVEAT: the first
     image in each feed entry is a model shot, not the product; take a later silo image
-    and composite it onto white, since the PNGs carry transparency that renders green.'
+    and composite it onto white, since the PNGs carry transparency that renders green.
+    RESOLVED 2026-12-09. This row carried no outstanding work and its central factual
+    claim is wrong.
+
+
+    THE WORK IT SUPPORTED IS DONE. It exists to supply sourcing for ''SKIN1004 Centella
+    Ampoule (Signature Soothing Ampoule)'', and both ampoule rows are already marked
+    done with the page published at skin1004-centella-ampoule (sk find, 92).
+
+
+    THE "IS CACHED" CLAIM IS FALSE, and I checked it the careful way rather than by
+    guessing URLs. Four plausible cache keys for the feed all missed, which proves
+    nothing on its own, so I then enumerated every cache entry mentioning skin1004:
+    there are three, and none is the feed. Two are small product-page extracts (www.skin1004.com/products/skin1004-madagascar-centella-ampoule
+    at 1,125 bytes and a target.com listing at 1,079 bytes) and the third is an unrelated
+    Stylevana page. So a future tick following this row would look for a cached feed,
+    not find one, and have to re-fetch skin1004.com/products.json. That is fine and
+    still unmetered, but the row promised a cache that does not exist.
+
+
+    THE TWO CAVEATS WERE WORTH KEEPING AND GENERALISE BEYOND THIS BRAND, so they are
+    now in docs/cron-playbook.md rather than living only here: a brand''s short "Key
+    Ingredients" line is not an ordered INCI and composition claims must be scoped
+    to what the brand actually prints; and in a Shopify products.json the FIRST image
+    is typically a model shot rather than the product, so take a later silo image
+    and composite it onto white because the PNGs carry transparency that renders green.'
 - name: SKIN1004 Hyalu-Cica First Ampoule
   type: product
   priority: 5

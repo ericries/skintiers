@@ -1,4 +1,6 @@
 ---
+aliases:
+- Octadecanoic acid
 analyzed: '2026-08-30'
 assurance: opus
 name: Stearic Acid

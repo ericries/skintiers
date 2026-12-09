@@ -1,4 +1,6 @@
 ---
+aliases:
+- 4-Hexylresorcinol
 analyzed: '2026-08-30'
 assurance: opus
 name: Hexylresorcinol

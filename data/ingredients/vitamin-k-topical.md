@@ -1,4 +1,7 @@
 ---
+aliases:
+- Phytonadione
+- Vitamin K1
 analyzed: '2026-08-30'
 assurance: opus
 name: Vitamin K (Topical, Phytonadione)

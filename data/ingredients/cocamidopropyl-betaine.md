@@ -1,4 +1,6 @@
 ---
+aliases:
+- CAPB
 analyzed: '2026-08-30'
 assurance: opus
 name: Cocamidopropyl Betaine

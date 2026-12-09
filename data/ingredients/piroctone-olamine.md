@@ -1,4 +1,6 @@
 ---
+aliases:
+- Octopirox
 analyzed: '2026-08-27'
 assurance: opus
 name: Piroctone Olamine (Octopirox)

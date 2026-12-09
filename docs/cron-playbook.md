@@ -870,3 +870,24 @@ confirm the check reads THAT layer.
 
 Note also that `skintiers.com` does not resolve from this machine, so live
 verification goes via `ericries.github.io/skintiers` regardless.
+
+## Two things a Shopify brand feed will mislead you about (2026-12-09)
+
+Both learned on SKIN1004 and both generalise to any `products.json` feed, which is
+the cheapest unmetered source this project has.
+
+**A brand's "Key Ingredients" line is not an ordered INCI.** Several brands publish a
+short highlight list and nothing else. Scope any composition claim to what the brand
+actually prints, and say so; incidecoder has fuller lists but is an aggregator and
+cannot be a footnote.
+
+**The FIRST image in a feed entry is usually a model shot, not the product.** Take a
+later silo image. Two further traps, measured: the served bytes may not match the URL
+extension (a `.webp` URL on the TheraFace Mask returned PNG data, so name the file for
+what `file` reports, not for what the URL claims), and brand PNGs often carry
+transparency that renders green, so composite onto white.
+
+**And check the size, because the lane's >3KB floor cannot catch the opposite problem.**
+A brand `og:image` for StrataXRT arrived at 5,204,436 bytes and 9500x4350 pixels, which
+is 147x the 35KB mean of the 400-odd images already in `static/images`. Resample to
+roughly 700px wide before committing.

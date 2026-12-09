@@ -36,6 +36,10 @@ grades:
     5 and 55 plus or minus 5, at 633, 415 and 830 nm in both filings. What the extra
     $550 buys is cleared AREA, full face against periorbital, not stronger light'
   use: What the price difference against the ring actually buys
+images:
+- file: theraface-mask-brand.png
+  source: brand
+  source_url: https://cdn.shopify.com/s/files/1/0671/4097/6867/files/Blush-Pink-TheraFace-Mask-Product-Card.webp
 name: TheraFace Mask (Therabody, K230293)
 slug: theraface-mask
 status: published

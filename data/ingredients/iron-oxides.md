@@ -1,4 +1,8 @@
 ---
+aliases:
+- CI 77491
+- CI 77492
+- CI 77499
 analyzed: '2026-08-30'
 assurance: opus
 name: Iron Oxides
