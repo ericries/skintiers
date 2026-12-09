@@ -34,6 +34,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site/
+      # MEASURED READ-AFTER-WRITE RACE, fixed 2026-12-09. deploy-pages queries the
+      # artifact-metadata API immediately after the upload finalizes, and below roughly
+      # 800 ms that query returns "Found 0 artifact(s)" even though the upload reported
+      # success with an artifact ID. Observed windows: 787 ms found it; 654, 594, 379 and
+      # 209 ms did not. Four runs failed this way on 2026-12-08/09, one of them with no
+      # later commit behind it, so a finished page sat in the repo and 404'd on the site.
+      # Re-running via workflow_dispatch does NOT help: it re-runs the same tight sequence.
+      # 20 s is ~25x the observed threshold and costs nothing next to the 1200 s deploy.
+      - run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
