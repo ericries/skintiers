@@ -185,19 +185,40 @@ fetch. The `error_count: 10` in its config is unrelated to this and buys nothing
 to propagate. Four of five runs that day were green, so it is intermittent, not
 constant.
 
-**WHAT TO DO:** nothing, usually. Check `gh run list` first — if a later commit has
-already triggered a new run, that run deploys the same content and supersedes the
-failure, so do NOT re-run and do NOT start editing the pipeline. Only when the failed
-run is still the newest does the deploy need re-triggering, and then it must be
-`workflow_dispatch` from the Actions tab, NOT `gh run rerun --failed`: the single-job
-layout re-uploads the artifact and the deploy then aborts with "Multiple artifacts
-named github-pages were unexpectedly found" (already noted in the workflow file).
+**UPDATE 2026-12-09: FIXED, AND THE OLD REMEDY TURNED OUT NOT TO WORK.** The analysis
+above was right about the cause and wrong about what to do. Two corrections, both
+measured:
 
-**THE REAL FIX IS A JUDGMENT CALL, SO IT IS FLAGGED, NOT MADE.** Splitting build and
-deploy into two jobs is GitHub's canonical layout and would close the race (job
-scheduling latency gives the API time) AND remove the rerun limitation above. It is
-not done here because it is the deploy pipeline, it cannot be tested locally, and a
-mistake stops the site deploying entirely. That is the user's call.
+1. **`workflow_dispatch` does NOT rescue it.** Tried on 2026-12-09 after run 48334890056
+   failed with the failed run still newest. The dispatch run 48336885518 failed the same
+   way, because it re-runs the identical tight sequence and loses the same race. So when
+   the failure is on the newest commit there was NO working remedy, and a finished page
+   (`theraface-mask`) sat in the repo 404ing on the live site until the pipeline was
+   actually fixed.
+2. **The window is measurable and the threshold is just under about 800 ms.** Time from
+   `Artifact github-pages has been successfully uploaded` to `Found N artifact(s)`:
+   787 ms found it; 654 ms, 594 ms, 379 ms and 209 ms did not. Faster uploads lose more
+   often, which is why this got worse as the site's deploy got quicker.
+
+**THE FIX NOW IN THE WORKFLOW:** a `- run: sleep 20` step between
+`upload-pages-artifact` and `deploy-pages`, about 25x the observed threshold and
+negligible beside the 1200 s deploy timeout. Verified on run for commit 005bddf: window
+20.6 s, `Found 1 artifact(s)`, and the previously-404ing page returned 200. If this
+failure ever reappears, CHECK THAT STEP IS STILL THERE before re-diagnosing, and widen
+it rather than concluding the API got slower.
+
+**`gh run rerun --failed` is still unusable** on the single-job layout: it re-uploads the
+artifact and the deploy aborts with "Multiple artifacts named github-pages were
+unexpectedly found" (noted in the workflow file).
+
+**THE TWO-JOB SPLIT IS STILL FLAGGED, NOT MADE, AND THE SLEEP DOES NOT REPLACE IT.**
+Splitting build and deploy into two jobs is GitHub's canonical layout. It would close
+this race structurally (job scheduling latency gives the API time) AND remove the
+`gh run rerun --failed` limitation, which the sleep does not touch: a transient deploy
+failure still has no cheap remedy, because re-running means re-running tests and build
+too. It is not done here because it is the deploy pipeline, it cannot be tested locally,
+and a mistake stops the site deploying entirely. That remains the user's call. The sleep
+is a stop-the-bleeding repair made on 2026-12-09 because the site could not publish.
 
 **A wrinkle on "a newer run supersedes it", learned immediately after writing it.**
 The workflow sets `concurrency: group: pages, cancel-in-progress: true`, so every push
