@@ -1605,3 +1605,25 @@
     confusion. Source CIR''s own stated scope and funding from cir-safety.org directly
     rather than only through FDA''s characterisation of it, and cache that fetch since
     the domain is not a durable primary.'
+- name: 'Predicate devices and reference devices: why a 510(k) safety argument can
+    point at something you cannot look up'
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: nuface-trinity-plus-device
+  source: 'GROUNDED IN A CONCRETE FINDING made 2026-12-08 on nuface-trinity-plus-device.
+    That filing admits its Boost feature ''can temporarily increase the microcurrent
+    output to a level that exceeds that of the predicate device'', then justifies
+    it on the basis that the raised level ''does not exceed that of a legally marketed
+    reference device with the same intended use and classification''. That reference
+    device is never identified anywhere in the six-page Summary, so a reader cannot
+    check the bound on the one capability that exceeds the predicate. sk find returns
+    no page for ''reference device'' or ''predicate device'' on 2026-12-08. WHAT THE
+    PAGE SHOULD DO: explain the difference between a predicate (the device equivalence
+    is claimed to) and a reference device (invoked for a specific characteristic),
+    and that a published Summary is not required to name the latter. This site quotes
+    predicates constantly and now has a case where the reference device matters and
+    is absent, so the distinction is load-bearing rather than academic. It pairs with
+    fda-approved-vs-cleared-skincare, which does the same calibration job for approved
+    versus cleared. Source the definitions from FDA''s own 510(k) guidance, not from
+    a secondary explainer, and keep it tight.'

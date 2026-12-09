@@ -2199,3 +2199,24 @@
     how the list''s tier_list is keyed before editing, and keep the Silk''n-Blue-sourced
     415 nm figure OUT of the entry, since it comes from a competitor''s comparison
     table and not from Silver Bay.'
+- name: home-device-wrinkle-claims-by-cleared-scope links none of the 13 product pages
+    that cite NFO
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: nuface-trinity-plus-device
+  source: 'MEASURED 2026-12-08: 13 published product pages reference product code
+    NFO or regulation 882.5890, and home-device-wrinkle-claims-by-cleared-scope links
+    NONE of them. It does link nuface-trinity-microcurrent-device, which does not
+    itself cite the code, so the list is not empty of NuFACE, just of everything the
+    code sweep finds. TRIAGE FIRST, DO NOT BULK-ADD: the 13 are el-global-trade-deepskin-dep100,
+    foreo-luna-4-plus, nu-skin-facial-spa, nubody-skin-toning-device, nuface-fix-microwand,
+    nuface-gel-primer, nuface-mini-microcurrent-device, nuface-plus, nuface-super-peptide-booster-serum,
+    nuface-trinity-ele-attachment, nuface-trinity-plus-device, nuface-trinity-plus-wrinkle-reducer
+    and theraface-led-light-ring, and several of those are a gel, a serum, a cleansing
+    device and an LED ring that merely MENTION the code while discussing the family.
+    The list''s axis is what a filing publishes about wrinkle claims, so only devices
+    whose own clearance is in scope belong on it, and nuface-trinity-plus-wrinkle-reducer
+    is the strongest candidate since it is the one NuFACE clearance whose indication
+    names a wrinkle. Keep the existing tier_list structure; this is a curation task,
+    not a rewrite.'

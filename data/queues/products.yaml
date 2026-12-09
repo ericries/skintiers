@@ -6800,7 +6800,7 @@
 - name: NuFACE Trinity Plus Device (K201782)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: nuface-trinity-plus-wrinkle-reducer
   source: 'openFDA applicant ''Carol Cole'' queried 2026-11-11, 14 records: K201782
     ''NuFace Trinity Plus Device'', decision 2021-01-22, product code NFO. This is
@@ -7870,3 +7870,22 @@
     and not proof of absence. Check DailyMed and the Drugs@FDA record. The condition
     hub already owns the efficacy-versus-adverse-event argument, so link it rather
     than restating.'
+- name: NuFACE Model NU-4003 (K072260, 2007) - the root of the whole NuFACE clearance
+    chain
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: nuface-trinity-plus-device
+  source: Grounded in two published pages here. nuface-plus states that the NuFACE
+    Plus 'is a link in the chain rather than its root' and names K072260 from 2007
+    as what it was claimed equivalent to; the new nuface-trinity-plus-device page
+    extends that chain forward (K072260 2007 -> K103472 2011 -> K181008 2018 -> K201782
+    2021). sk find returns NO match for K072260 or NU-4003 on 2026-12-08, so the root
+    has no page. openFDA records it as K072260, device name 'NUFACE, MODEL NU-4003',
+    applicant Carol Cole Company, decision 2007-11-27, product code NFO, filed with
+    a Summary (confirmed in the applicant query run 2026-12-08). WORTH IT because
+    every later NuFACE clearance ultimately rests here, and the site now covers five
+    devices in the chain without covering what the chain is anchored to. Fetch its
+    own Summary from accessdata pdf7 by the submission-year convention (K07 number)
+    and check in particular whether the 2007 filing published any clinical data, since
+    none of its descendants did.
