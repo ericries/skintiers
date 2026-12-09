@@ -45,6 +45,10 @@ grades:
     and it caused itching in 1 patient against 3 on Mepitel Film'
   use: Second choice where Mepitel Film is impractical, or where self-application
     matters (health)
+images:
+- file: strataxrt-film-forming-gel-brand.png
+  source: brand
+  source_url: https://strataxrt.com/
 name: StrataXRT (Stratpharma's film-forming gel for radiation dermatitis)
 slug: strataxrt-film-forming-gel
 status: published
