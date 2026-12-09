@@ -18930,3 +18930,32 @@ theraface-mask:
     the page and queued; and no marketing copy is quoted because the feed carries no claim text and no
     brand product page was fetched, which the Common Marketing Claims section says rather than leaving
     a reader to wonder. Cross-fed the Glo and the primary predicate K213184.'
+micali-2021-cradle-cap-gel-cream-pmid-33934474:
+  last_reviewed: '2026-12-09'
+  score: 9
+  verdict: publish
+  note: 'STUDY tick, main-loop self-verification, no subagent (standing instruction), published with --force
+    at assurance sonnet. Built from the PubMed record fetched in full as XML on 2026-12-09; abstract only,
+    stated on the page. 13 quotes verified verbatim, zero failures. THE PAGE''S POINT IS THE MISSING ARM:
+    open-label, 10 infants, every one given the test cream and measured against their own baseline, in
+    a condition the paper''s own first sentence calls ''benign and self-limiting''. Improvement from baseline
+    is what cradle cap does unaided, so the design cannot separate the cream from time. Framed as a limitation
+    of the design, not a criticism of the authors, who themselves conclude only that it ''may represent
+    a valid option''. Also recorded: four outcome scales described in detail and NOT ONE point value,
+    p-value or confidence interval for any of them, so ''significant'' is uncheckable from this record;
+    microbiology on five of ten; PubMed indexes it as Clinical Trial and NOT Randomized Controlled Trial;
+    the product is never named; and it sits in a four-page supplement issue with ''None to declare.''
+    as its COI. No sponsorship asserted because none is stated either way. A VERIFICATION SCOPE ERROR
+    OF MY OWN, CAUGHT AND THEN RESOLVED IN MY FAVOUR: my absence check flagged placebo x2 and blind x2,
+    which would have made the footnote false. All four are inside the record''s REFERENCE LIST, where
+    this paper cites other trials; the AbstractText elements contain zero of all six terms. So the claim
+    was correct and my search was too broad. The footnote now states that scope explicitly and names the
+    false hits, so a later reader running a whole-record grep does not think they have caught an error.
+    QUEUE HYGIENE WAS THE REAL PREMISE CHECK THIS TICK. The queue head was van Loo 2014, which I had PUBLISHED
+    the day before and failed to resolve; queue-reconcile did not catch it because it matches a name-derived
+    slug and my slug reversed the comparison order. A PMID sweep then found 11 of 140 pending study rows
+    pointing at an already-covered PMID; I read each, resolved the FIVE that were genuinely done, and
+    left the SIX that merely cite a covered PMID while asking for different work. Detector precision 5
+    of 11, which is recorded on the tooling row so nobody closes them in bulk. Cross-fed the reconcile
+    fix and noted on the dependent list row that its dependency is now cleared, including that its own
+    text already claimed three data points existed when one did not.'

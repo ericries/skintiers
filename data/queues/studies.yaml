@@ -1261,7 +1261,7 @@
 - name: Malekan 2026 baricitinib vs azathioprine head-to-head RCT (PMID 41239194)
   type: study
   priority: 5
-  status: pending
+  status: done
   discovered_from: azathioprine
   source: https://pubmed.ncbi.nlm.nih.gov/41239194/ - NCT05969730, single-centre OPEN-LABEL,
     40 adults, 12 weeks. Cited by the azathioprine page for the 65% vs 15% EASI 75
@@ -1336,7 +1336,7 @@
     (PMID 42771826)
   type: study
   priority: 5
-  status: pending
+  status: done
   discovered_from: acne-scar-treatments-by-downtime-and-pain
   source: 'https://pubmed.ncbi.nlm.nih.gov/42771826/ - 27 studies, 1137 participants,
     17 RCTs, PRISMA 2020, searched to 9 April 2026. Cited by the downtime list for
@@ -1757,7 +1757,7 @@
 - name: Costa 2018 Cochrane review of oral isotretinoin for acne
   type: study
   priority: 5
-  status: pending
+  status: done
   discovered_from: microdosing-isotretinoin
   source: PMID 30484286, Cochrane Database Syst Rev 2018;11(11), first author Costa
     CS (verified from the PubMed Author elements) - 31 RCTs, 3836 participants; the
@@ -2237,7 +2237,7 @@
     25262378)'
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: surgical-excision-skin-cancer
   source: 'PMID 25262378, van Loo 2014, Eur J Cancer 50(17):3011-20. It is now the
     spine of TWO published hubs, [[mohs-micrographic-surgery]] and [[surgical-excision-skin-cancer]],
@@ -2254,7 +2254,7 @@
 - name: Micali 2021 (PMID 33934474), the unqueued third arm of the comparator list
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: best-affordable-drugstore-dupes
   source: 'DEPENDENCY, made visible 2026-11-12: the queued list row ''Sensitive-skin
     moisturiser trials by what their comparator actually was'' cannot be built until
@@ -2348,7 +2348,7 @@
     10 studies (PMID 40843925)'
   type: study
   priority: 6
-  status: pending
+  status: done
   discovered_from: axillary-hyperpigmentation
   source: J Cosmet Dermatol 2025;24(8):e70418. The only systematic review of this
     site-specific condition and the sole source behind the new hub; a structured study
@@ -2800,3 +2800,28 @@
   status: pending
   discovered_from: null
   source: https://pubmed.ncbi.nlm.nih.gov/43116956/
+- name: queue-reconcile misses study rows whose slug reorders the title; match PMIDs
+    too
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: micali-2021-cradle-cap-gel-cream-pmid-33934474
+  source: 'TOOLING GAP MEASURED 2026-12-09. The study queue handed out van Loo 2014
+    as pending work AFTER its page had been published the previous day, and sk queue-reconcile
+    did not close it. Cause: reconcile matches a row to a page by deriving a slug
+    from the row NAME, and the row read ''van Loo 2014: surgical excision vs Mohs
+    ...'' while the page slug is van-loo-2014-MOHS-VS-SURGICAL-EXCISION-..., the comparison
+    reversed. sk find DOES resolve it, at 92, via the page''s ''PMID 25262378'' alias,
+    so the information needed was present and reconcile did not use it. THE FIX: for
+    study rows, extract any 7-to-8-digit PMID from the row name and source and close
+    the row if any published study page carries that PMID in its slug, name or aliases.
+    MEASURED IMPACT: a PMID sweep found 11 of 140 pending study rows pointing at a
+    PMID that already has a page; FIVE were genuine false-pending and were resolved
+    by hand today (van Loo, Malekan 2026, Almahzoum 2026, Costa 2018, Vahabi 2025).
+    THE OTHER SIX WERE FALSE POSITIVES and the detector must not close them blind:
+    a row can legitimately CITE a covered PMID while asking for different work, for
+    example ''a properly reported RCT of oral hyaluronic acid with effect sizes''
+    names the meta-analysis whose gap it exposes, and ''liu-2026 lidocaine study:
+    no inbound content link'' is a linking task on an existing page. So match by PMID,
+    then require that the row NAME be about that study rather than merely mentioning
+    it.'
