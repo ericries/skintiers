@@ -1420,18 +1420,58 @@
 - name: 'Over-exfoliation: the gap the exfoliation hub points at but has no page for'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: exfoliation
-  source: 'GROUNDED 2026-11-30: sk add-video dropped ''over-exfoliation'' as an unresolved
-    related slug while carding Ella''s exfoliant explainer, and sk find returns no
-    page for it under that name or ''physical exfoliation scrub''. The clip makes
-    the case directly: PHAs and LHAs appear in serums not marketed as exfoliants,
-    so a reader can exceed their tolerance without choosing to, and she treats scrubbing
-    acne as actively harmful. The site grades every individual acid but has no hub
-    for the failure mode of using too many at once, which is the single most common
-    self-inflicted problem an esthetician describes. Check first whether the existing
-    [[exfoliation]] goal hub should own this as a section rather than a new page,
-    per the toner and fragrance-free precedents'
+  source: "GROUNDED 2026-11-30: sk add-video dropped 'over-exfoliation' as an unresolved\
+    \ related slug while carding Ella's exfoliant explainer, and sk find returns no\
+    \ page for it under that name or 'physical exfoliation scrub'. The clip makes\
+    \ the case directly: PHAs and LHAs appear in serums not marketed as exfoliants,\
+    \ so a reader can exceed their tolerance without choosing to, and she treats scrubbing\
+    \ acne as actively harmful. The site grades every individual acid but has no hub\
+    \ for the failure mode of using too many at once, which is the single most common\
+    \ self-inflicted problem an esthetician describes. Check first whether the existing\
+    \ [[exfoliation]] goal hub should own this as a section rather than a new page,\
+    \ per the toner and fragrance-free precedents RESOLVED BY EXTENDING, NOT BY CREATING,\
+    \ which is what this row itself asked to check first.\n\nThe row said: \"Check\
+    \ first whether the existing [[exfoliation]] goal hub should own this as a section\
+    \ rather than a new page, per the toner and fragrance-free precedents.\" It should,\
+    \ and it now does. A separate over-exfoliation page would have sat between two\
+    \ hubs that already own both halves of it: exfoliation owns the practice and skin-barrier-repair\
+    \ owns the consequence and the repair. That is the near-duplicate shape the precedents\
+    \ warn about, and sk find already resolved \"over-exfoliation\" to the exfoliation\
+    \ hub at 80, so a reader searching the term was reaching the right page before\
+    \ the section existed.\n\nWHAT WAS ADDED, and the point is that it is sourced\
+    \ rather than sensible-sounding. A new section on the exfoliation hub, built entirely\
+    \ from FDA's own \"Alpha Hydroxy Acids\" page fetched 2026-12-08, with all 11\
+    \ quotations verified verbatim against the fetched HTML:\n  - FDA's own dose-response\
+    \ observation, which is the strongest single sentence available for this topic:\
+    \ \"The more serious adverse reactions appear to occur most often with products\
+    \ that cause the greatest degree of exfoliation, such as 'skin peelers.'\"\n \
+    \ - The dose variables, stated by FDA: type, concentration, pH and other ingredients.\n\
+    \  - The adverse-report tally, 114 reports between 1992 and February 2004 with\
+    \ the itemised counts, presented as a description of HOW these products fail and\
+    \ explicitly NOT as a risk figure, because passive reports over twelve years have\
+    \ no denominator. FDA's own note that frequency fell in later years is included.\n\
+    \  - The stacking mechanism, grounded rather than asserted: FDA notes AHAs are\
+    \ sometimes used \"to adjust the pH\", so acid can be present in a product sold\
+    \ for something else, which is how tolerance is exceeded without a decision.\n\
+    \nTHE CORRECTION THAT MAY MATTER MOST, because the figures are everywhere and\
+    \ usually misattributed: the 10 percent and pH 3.5 conditions are the COSMETIC\
+    \ INGREDIENT REVIEW panel's, reported by FDA, not limits FDA sets. FDA describes\
+    \ CIR as \"the industry's self-regulatory body for reviewing the safety of cosmetic\
+    \ ingredients\" and says its conclusion was reached \"Based on industry-sponsored\
+    \ studies\". Verified by absence too: a search of the fetched page found no FDA\
+    \ concentration limit for AHAs in cosmetics. The section states the attribution\
+    \ explicitly.\n\nA CLAIM OF MY OWN THAT I CHECKED RATHER THAN ASSERTED: my first\
+    \ draft of the footnote said the Sunburn Alert statement is quoted \"where that\
+    \ labelling question is argued\" on this site. Before shipping I grepped: it is\
+    \ on four product pages that carry the label text, not on a page arguing the labelling\
+    \ question. The footnote now names two of those pages instead of describing a\
+    \ page that does not exist.\n\nNOT DONE DELIBERATELY: no tier_list. The goal type\
+    \ prefers one, but a ranking here would have to be of exfoliants by harm, and\
+    \ nothing read for this section supports ordering them that way; the per-acid\
+    \ grades live on the ingredient pages and exfoliating-acids-by-strength already\
+    \ ranks by strength."
 - name: 'Verify the LED irradiance discrepancy: published 30 mW/cm2 measured at 18.5'
   type: goal
   priority: 3
@@ -1544,3 +1584,24 @@
     page, not a new hub; a bare query for cosmeceutical currently resolves to the
     cotz BRAND at 80, which is a mis-resolution worth closing. Source the section
     from FDA's own cosmeceutical resource rather than brand copy.
+- name: What the Cosmetic Ingredient Review panel is, and what its conclusions are
+    worth
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: exfoliation
+  source: 'MEASURED 2026-12-08: 19 pages on this site cite the Cosmetic Ingredient
+    Review, and sk find returns no page explaining what it is. A reader meeting ''the
+    CIR panel concluded'' on nineteen pages has nowhere to learn whose conclusion
+    that is. THE AUTHORITATIVE ONE-LINE DESCRIPTION IS ALREADY VERIFIED and sits in
+    the footnote on data/goals/exfoliation.md: FDA calls CIR ''the industry''s self-regulatory
+    body for reviewing the safety of cosmetic ingredients'' and notes its AHA conclusion
+    was reached ''Based on industry-sponsored studies'' (FDA Alpha Hydroxy Acids page,
+    fetched 2026-12-08, quotes verified verbatim). THE POINT OF THE PAGE is calibration,
+    not debunking: CIR reviews are real, systematic and usually the only safety assessment
+    a cosmetic ingredient gets, AND they are industry-funded self-regulation rather
+    than regulatory action, and a reader should be able to hold both. It pairs naturally
+    with fda-approved-vs-cleared-skincare, which does the same job for the approved-versus-cleared
+    confusion. Source CIR''s own stated scope and funding from cir-safety.org directly
+    rather than only through FDA''s characterisation of it, and cache that fetch since
+    the domain is not a durable primary.'

@@ -15321,25 +15321,40 @@ silkn:
     the two openFDA responses, including the database''s own odd spacing in ''Home Skinovations , Ltd.''.
     Linked from silkn-titan-allways. No Apify call.'
 exfoliation:
-  last_reviewed: '2026-10-26'
+  last_reviewed: '2026-12-08'
   score: 9
   verdict: publish
-  note: 'GOAL tick, new hub, and I verified it was NOT a duplicate before writing: sk find ''exfoliation''
-    returned no match, and on the two closest pages the words physical, mechanical, scrub, desquamation
-    and cell turnover each appeared ZERO times. exfoliating-acids-by-strength is a 624-word strength ranking
-    and the retinoids page never uses the phrase cell turnover, so the conceptual distinction genuinely
-    had no home. Two deliberate restraint decisions. First, NO tier_list despite the scope preferring
-    one: grading the acids here would duplicate exfoliating-acids-by-strength, so the hub owns only the
-    three-way mechanism distinction and links out for strength, which is the link-out-not-re-explain rule.
-    Second, physical exfoliation is explicitly NOT graded. My first two PubMed queries returned zero and
-    I nearly wrote that the evidence does not exist; broader queries returned a small mechanical-exfoliation
-    literature and 16-plus microdermabrasion records, so the page states what was searched, that none
-    of it was read, and that microdermabrasion is a professional procedure rather than a home scrub, instead
-    of converting my own search failure into an absence claim. The mechanism source is cited with its
-    own hedge intact (''exact mechanism of action is unknown'') and characterised accurately as a 2000
-    clinical-guidelines article with no pooled estimate whose safety claim rests on ''our experience and
-    in the literature''. All 5 quoted strings verified character-exact. Linked from exfoliating-acids-by-strength
-    and retinoids. No Apify call.'
+  note: 'GOAL tick, main-loop self-verification, no subagent (standing instruction), published with --force
+    at assurance sonnet. MAINTENANCE EXTENSION of an existing hub, not a new page, and that was the row''s
+    own first instruction: it asked whether the exfoliation hub should own over-exfoliation as a section
+    rather than becoming a second page. It should. A separate page would have sat between two hubs that
+    already own both halves, exfoliation for the practice and skin-barrier-repair for the consequence,
+    which is the near-duplicate shape the toner and fragrance-free precedents warn about; sk find already
+    resolved ''over-exfoliation'' to this hub at 80, so readers were arriving at the right page already.
+    Built entirely from FDA''s own Alpha Hydroxy Acids page, fetched 2026-12-08 (HTTP 200, 42,526 bytes).
+    All 11 quotations verified verbatim against the fetched HTML, zero failures. verify passed with no
+    allowlist warning, so fda.gov is a durable primary and no cache entry was needed. THE STRONGEST MATERIAL
+    IS FDA''S OWN DOSE-RESPONSE SENTENCE: ''The more serious adverse reactions appear to occur most often
+    with products that cause the greatest degree of exfoliation, such as skin peelers.'' That is the regulator
+    saying the failure mode of this category is dose. THE ADVERSE-REPORT TALLY IS PRESENTED AS A FAILURE
+    PROFILE, NOT A RISK FIGURE: 114 reports between 1992 and February 2004 with itemised counts, with
+    the page stating plainly that passive reports over twelve years have no denominator so no rate can
+    be computed, and including FDA''s own note that the frequency fell in later years. That restraint
+    is deliberate; the easy error here is quoting 114 as if it measured incidence. THE CORRECTION MOST
+    LIKELY TO MATTER: the 10 percent and pH 3.5 figures that circulate as FDA limits are the Cosmetic
+    Ingredient Review panel''s, reported by FDA, which describes CIR as ''the industry''s self-regulatory
+    body'' and its conclusion as based on ''industry-sponsored studies''. Verified by absence as well:
+    a search of the fetched page found no FDA concentration limit for AHAs in cosmetics. The stacking
+    mechanism is grounded rather than asserted, on FDA''s note that AHAs are sometimes used ''to adjust
+    the pH'', which is why acid can be present in a product sold as something else. I CHECKED A CLAIM
+    OF MY OWN: the first footnote draft said the Sunburn Alert statement is quoted on this site ''where
+    that labelling question is argued''. A grep showed it is on four PRODUCT pages carrying the label
+    text, with no page arguing the labelling question, so the footnote now names two of those pages instead
+    of describing a page that does not exist. NO tier_list, deliberately: the goal type prefers one, but
+    ranking exfoliants by harm is not supported by anything read here, and exfoliating-acids-by-strength
+    already ranks by strength. Cross-fed two rows the section genuinely surfaced: a CIR explainer (19
+    pages cite the panel and none explains it) and citric acid (FDA names it among the commonest AHAs,
+    no page here, and its real role is usually pH adjustment rather than exfoliation).'
 theraface-led-light-ring:
   last_reviewed: '2026-10-26'
   score: 9

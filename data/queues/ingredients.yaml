@@ -5364,3 +5364,23 @@
     and note that the adverse-event profile on the condition hub is severe (99% erythema,
     97% stinging) which should temper any benefit grade. Do not restate the ESKATA
     trial, which the condition hub owns and the product row will cover.'
+- name: Citric acid (an AHA with no page, named by FDA as one of the commonest)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: exfoliation
+  source: 'Grounded in the FDA Alpha Hydroxy Acids page fetched 2026-12-08 for the
+    exfoliation hub, which states: ''The most common AHAs in cosmetic products are
+    glycolic acid and lactic acid. Among others are citric acid, hydroxycaprylic acid,
+    and hydroxycapric acid.'' This site has pages for glycolic-acid and lactic-acid
+    but sk find returned NO match for ''citric acid'' on 2026-12-08 (confirm before
+    creating; a failed find is not proof of absence). WHY IT IS WORTH A PAGE AND LIKELY
+    A LOW TIER: citric acid appears in a very large number of formulas, but overwhelmingly
+    as a pH adjuster at fractions of a percent rather than as an exfoliating active,
+    which is exactly the distinction the new over-exfoliation section on the exfoliation
+    hub makes using FDA''s note that AHAs are sometimes used ''to adjust the pH''.
+    So the page''s job is to stop a reader counting citric acid in an ingredient list
+    as another acid they are exfoliating with. Set tier: from whatever its own rubric
+    argues and do not assume its AHA membership implies AHA-level evidence. hydroxycaprylic
+    and hydroxycapric acid also have no pages but are rare enough that they are probably
+    not worth one each.'
