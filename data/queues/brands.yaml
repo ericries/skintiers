@@ -999,7 +999,33 @@
     \ unlinked products rather than fewer.\n\nREMAINING 18, worst ratios first: el-global-trade\
     \ (1/1), thayers (2/3), murad (2/3), youth-to-the-people (2/3), the-inkey-list\
     \ (2/4), paulas-choice (2/11), neutrogena (4/9), panoxyl (1/2), la-roche-posay\
-    \ (1/20), and nine more with one or two each."
+    \ (1/20), and nine more with one or two each. PROGRESS 2026-12-09 (second pass\
+    \ today): skin1004 closed, 4 unlinked to 0 effective. Re-measured first: the figure\
+    \ is 20, not the 28 in this row's title and not the 18 I left it at yesterday.\n\
+    \nWHY IT WENT UP RATHER THAN DOWN, which is worth knowing before anyone reads\
+    \ 20 as a regression: I published theraface-mask and nuface-trinity-plus-device\
+    \ earlier today, and each new product page creates a fresh unlinked-product gap\
+    \ on its brand page. This row's count will keep rising as the product lane works,\
+    \ so it is a rate, not a backlog. Judge progress by which brands are clean, not\
+    \ by the total.\n\nskin1004 now links four products (air-fit-suncream, hyalu-cica-water-fit-sun-serum-uv,\
+    \ light-cleansing-oil, centella-soothing-cream) at 118 words, inside the 180-word\
+    \ brand limit.\n\nTHE FIFTH PRODUCT WAS NOT LINKED, DELIBERATELY. skin1004-centella-ampoule\
+    \ and skin1004-madagascar-centella-asiatica-100-ampoule both describe a seven-ingredient\
+    \ centella ampoule with identical key_actives, and the newer one carries 'SKIN1004\
+    \ Signature Soothing Ampoule' among its aliases, which is the brand's newer retail\
+    \ name. Listing both as separate products would assert they are different SKUs,\
+    \ which nothing on either page establishes. The brand page links the older one\
+    \ and states the open question in one clause; the identity is queued for resolution\
+    \ from the brand feed, and a merge would be the user's call.\n\nWORST REMAINING,\
+    \ measured today: skinmedica 3/3, neutrogena 4/9, paulas-choice 2/11, vanicream\
+    \ 2/5, the-inkey-list 2/4, thayers 2/3, murad 2/3, youth-to-the-people 2/3.\n\n\
+    TAKE skinmedica NEXT, BUT KNOW WHAT IT IS: it links one product of four AND it\
+    \ is 1275 words, five times the 180-word brand limit, built from Origin, Ownership\
+    \ and history and Positioning sections carrying acquisition figures and dates.\
+    \ So it is not a link fix, it is the same double defect as perry-romanowski (an\
+    \ 801-word biography with no links, trimmed to 147 words on 2026-12-08). Expect\
+    \ to delete sourced prose, and keep whatever establishes that the brand is physician-dispensed\
+    \ and Allergan-owned, since that is what a reader needs to weight it."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

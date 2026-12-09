@@ -8019,3 +8019,22 @@
     (LED Therapy Device) and the shared reference device K162489 (RED Light Device)
     are also uncovered and can be checked in the same pass, since K162489 is referenced
     by BOTH Therabody filings.'
+- name: 'SKIN1004 ampoule pages: one SKU or two? resolve before either is edited again'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: skin1004
+  source: 'IDENTITY QUESTION, not a page request. Two published pages describe a seven-ingredient
+    SKIN1004 centella ampoule: skin1004-madagascar-centella-asiatica-100-ampoule (analyzed
+    2026-08-07, 716 words, no aliases) and skin1004-centella-ampoule (analyzed 2026-11-12,
+    1009 words, aliases include ''SKIN1004 Signature Soothing Ampoule''). Both carry
+    key_actives centella-asiatica and glycerin. The names differ only by ''Asiatica
+    100''. The brand renamed this line, so the newer page may be the same SKU under
+    a newer retail name, OR ''100'' may denote the variant using centella extract
+    in place of water, which would make them genuinely different. RESOLVE FROM THE
+    BRAND''S OWN FEED, which is unmetered: fetch skin1004.com/products.json (NOT cached,
+    despite an earlier row claiming so) and compare handles, variant sizes and prices.
+    If one SKU, MERGING OR RENAMING A PUBLISHED PAGE IS THE USER''S DECISION, so report
+    the finding rather than acting. The brand page currently links only the older
+    one and says why. A 2026-11-03 row already flagged this and was closed as done
+    without settling it, which is how both pages came to exist.'
