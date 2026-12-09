@@ -277,6 +277,15 @@ crons:
 
     CORRECTION 2026-12-07: the parenthetical above calling the 24-hour period "confirmed by a controlled pair" is WITHDRAWN. A third attempt refused at 27.8 hours against a success at 29.5, so no flat threshold from the last success fits, and the period is UNKNOWN. What survives and is what matters for THIS lane: YouTube captions refuse most attempts, TikTok is a separate endpoint that has kept working through those refusals, so this lane remains the productive video lane on a day when YouTube is blocked. Do not quote a YouTube period as settled.
 
+
+    --- A EUPHEMISM DEFEATS THE MARKER LIST TOO (2026-12-09) ---
+
+    Add "linked you know where", "you know where", "linked in my bio", "in my bio" and "check my bio" to the markers you scan for, and treat a pitch for the creator''s OWN paid products (courses, guides, ebooks, one-to-one consults, a subscription box, a clinic booking) exactly as you treat a third-party sponsorship.
+
+    OBSERVED 2026-12-09 on clip 7710352470274231565: 516 seconds, manual captions, genuinely clean ingredient education with ZERO products and ZERO brands named anywhere, and a normalised marker scan returning NO hits. The tail then read "I do have a bunch of courses and all sorts of guides that linked you know where but I also take clients virtually and help you build a skincare routine ... but all of that is linked you know where". That is a link-in-bio callout phrased as a euphemism, so it defeats a literal search for "link in bio" the same way the 2026-11-16 spaced-out "''d in b i o" did. The scan passed it; READING THE TAIL caught it, which is why STEP 3 orders the caption read before the decision.
+
+    WHY IT WAS REJECTED RATHER THAN CARDED WITH THE PLUG LEFT OUT: the service she sells is routine-building and the clip''s content IS routine-building advice, so the plug and the content are not separable the way an unrelated own-brand serum would be. Note this is the one case where the marker list in this prompt and the backfill prompt''s "a single own-brand plug inside a long educational video is not mainly promoting it" lesson point OPPOSITE WAYS. Until the user rules on the POLICY row, apply the strict reading, which is also what rejecting a clinic-booking tail on 2026-12-08 did.
+
     '
 - cron: 37 0 * * *
   label: video-scan
