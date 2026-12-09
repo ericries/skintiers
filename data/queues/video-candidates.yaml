@@ -19038,7 +19038,8 @@
   posted: ''
   duration: 6183
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 103-minute long-form interview about cancer risk and cancer myths with an oncologist; not a single-topic match to any site page, and general oncology rather than topical skincare. Same unusable category as the multi-hour conference recordings already noted in the cache
 - id: '7709907547779616013'
   title: Some habits just hit different when you're a dermatologist 🤗 After ye...
   creator: Fatima Fahs
