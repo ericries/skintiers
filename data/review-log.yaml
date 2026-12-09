@@ -5848,6 +5848,31 @@ home-led-devices-by-photobiological-standard:
   reviewed: '2026-11-11'
   reviewer: main-loop self-verification
   verdict: publish
+  last_reviewed: '2026-12-09'
+  score: 9
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction). Maintenance read
+    of an existing filing, not a new page. ROW PREMISE PARTLY STALE AND CORRECTED: the row said these
+    devices'' filings had ''never been read in full, so no absence claim can be made''. The omnilux-new-u
+    page already quoted the filing''s Indications for Use, its full Performance Data paragraph, the 633
+    nm and 830 nm outputs and the classification mismatch between the firm''s summary and FDA''s letter.
+    What was genuinely open was only the STANDARDS question, which is what the list needs, so the work
+    was narrower than described and I did that. K072459 re-fetched 2026-12-09 (137,801 bytes) and searched
+    in full. IT NAMES NO STANDARD OF ANY KIND: zero occurrences of 62471, 60601, IEC, ISO, ''EN 6'', photobiolog,
+    optical, irradiance, J/cm or biocompat, and the word ''standard'' does not appear at all. Its entire
+    Performance Data content is section 6, one paragraph asserting no significant difference from three
+    predecessors, quoted verbatim and verified. SO IT IS A STRONGER CASE THAN RUNG 3''s NINE RATHER THAN
+    AN EQUAL ONE, and the list now says so: the nine publish a testing list that contains nothing optical,
+    this one publishes no testing list. Rung 3 reads ''Ten devices'' with the nine described separately,
+    and the scope note records that it was excluded until its filing was read and now appears because
+    naming no standard is a finding rather than a gap. TWO VERIFICATION CATCHES. (1) A case-insensitive
+    substring search for the standards body UL returns 15 hits in this file, every one inside an ordinary
+    word (particular, population, Boulevard, Regulatory, adulteration, regulations). My first footnote
+    claimed zero substring occurrences, which was false; it now states that UL was searched as a whole-word
+    token and says the draft was wrong. Same class as nm inside environment. (2) The single appearance
+    of the letters mW is OCR noise from a header date stamp rendering as ''MWAR - 3 2'', not a power spec,
+    checked explicitly because an irradiance figure would have changed the dose reading on the device
+    page. Both pages republished. Successor row queued for dpl-nuve-for-wrinkles with the method and both
+    gotchas recorded, leaving exactly three light devices excluded for genuinely unread filings.'
 home-led-light-therapy:
   last_reviewed: '2026-10-12'
   note: 'All 45 quotes verified verbatim against freshly-fetched abstracts for PMID 42545315 (2026 GRADE
@@ -16329,17 +16354,32 @@ study-pages-recorded-as-unusable:
     page states. Also deliberately did not re-rank the Wang disclosure problem, which manufacturer-authored-studies-by-what-they-disclosed
     already owns and where Wang already appears; linked out instead.'
 omnilux-new-u:
-  last_reviewed: '2026-11-01'
+  last_reviewed: '2026-12-09'
   score: 9
   verdict: publish
-  note: 'Main-loop self-verification at assurance=sonnet. 510(k) PDF read in full as images from the FDA
-    archive (trailing-? gotcha again); every quote transcribed directly from the document. All three predicate
-    K numbers re-queried individually in openFDA rather than trusted from the summary, which surfaced
-    a real discrepancy: the firm''s summary calls K030426 ''Omnilux Revive'' while the FDA index device_name
-    is ''OMNILUX RED''. Reported, not resolved. Catalogue absence re-checked programmatically (45 products,
-    0 ''new u'' matches) and all five current device prices re-read from the feed. No price recorded since
-    the brand does not sell it. Marketing-claims section says plainly there are no claims to quarantine
-    rather than being omitted.'
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction). Maintenance read
+    of an existing filing, not a new page. ROW PREMISE PARTLY STALE AND CORRECTED: the row said these
+    devices'' filings had ''never been read in full, so no absence claim can be made''. The omnilux-new-u
+    page already quoted the filing''s Indications for Use, its full Performance Data paragraph, the 633
+    nm and 830 nm outputs and the classification mismatch between the firm''s summary and FDA''s letter.
+    What was genuinely open was only the STANDARDS question, which is what the list needs, so the work
+    was narrower than described and I did that. K072459 re-fetched 2026-12-09 (137,801 bytes) and searched
+    in full. IT NAMES NO STANDARD OF ANY KIND: zero occurrences of 62471, 60601, IEC, ISO, ''EN 6'', photobiolog,
+    optical, irradiance, J/cm or biocompat, and the word ''standard'' does not appear at all. Its entire
+    Performance Data content is section 6, one paragraph asserting no significant difference from three
+    predecessors, quoted verbatim and verified. SO IT IS A STRONGER CASE THAN RUNG 3''s NINE RATHER THAN
+    AN EQUAL ONE, and the list now says so: the nine publish a testing list that contains nothing optical,
+    this one publishes no testing list. Rung 3 reads ''Ten devices'' with the nine described separately,
+    and the scope note records that it was excluded until its filing was read and now appears because
+    naming no standard is a finding rather than a gap. TWO VERIFICATION CATCHES. (1) A case-insensitive
+    substring search for the standards body UL returns 15 hits in this file, every one inside an ordinary
+    word (particular, population, Boulevard, Regulatory, adulteration, regulations). My first footnote
+    claimed zero substring occurrences, which was false; it now states that UL was searched as a whole-word
+    token and says the draft was wrong. Same class as nm inside environment. (2) The single appearance
+    of the letters mW is OCR noise from a header date stamp rendering as ''MWAR - 3 2'', not a power spec,
+    checked explicitly because an irradiance figure would have changed the dose reading on the device
+    page. Both pages republished. Successor row queued for dpl-nuve-for-wrinkles with the method and both
+    gotchas recorded, leaving exactly three light devices excluded for genuinely unread filings.'
 pulsaderm:
   last_reviewed: '2026-11-01'
   score: 9

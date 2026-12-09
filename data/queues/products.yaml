@@ -6846,7 +6846,7 @@
 - name: Read the testing section of one excluded LED filing (Omnilux New-U first)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: home-led-devices-by-photobiological-standard
   source: 'EXCLUDED FROM the photobiological-standard list for lack of a recorded
     testing section, which is exactly the gap worth closing. These are light-emitting
@@ -6856,7 +6856,54 @@
     list), omnilux-new-u, neutrogena-light-therapy-acne-mask-plus and the reVive Lux
     range. Pick ONE, read its 510(k) Summary from accessdata, and record the complete
     testing list the way dpl-spotlite and tanda-mini-skincare-system do. Each one
-    read moves a device from excluded to placeable on that list.'
+    read moves a device from excluded to placeable on that list. DONE FOR OMNILUX
+    NEW-U 2026-12-09, and the row''s premise needed correcting first.
+
+
+    THE PREMISE WAS PARTLY STALE. The row says these are "devices with pages here
+    whose filings this site has never read in full, so no absence claim can be made
+    about them". That is not true of omnilux-new-u: its page already quoted the filing''s
+    Indications for Use, its complete Performance Data paragraph, the 633 nm and 830
+    nm outputs, and the classification mismatch between the firm''s own summary and
+    FDA''s clearance letter. What the page had NOT established was the standards question
+    specifically, which is what the list needs, so the real work was narrower than
+    the row described and I did that instead.
+
+
+    WHAT THE RE-READ ESTABLISHED. K072459 fetched again on 2026-12-09 and searched
+    in full: it names NO standard of any kind. Zero occurrences of 62471, 60601, IEC,
+    ISO, "EN 6", photobiolog, optical, irradiance, J/cm or biocompat, and it does
+    not contain the word "standard" at all. Its entire Performance Data section is
+    section 6, one paragraph asserting no significant difference from three predecessors.
+
+
+    SO IT IS A STRONGER CASE THAN RUNG 3''s NINE, NOT AN EQUAL ONE. The other nine
+    publish a testing list that happens to contain nothing optical. This one publishes
+    no testing list. It is now in Rung 3 at the bottom with that distinction stated,
+    Rung 3 reads "Ten devices" with the nine described separately, and the scope note
+    says it was excluded until its filing was read and now appears because naming
+    no standard is a finding rather than a gap.
+
+
+    TWO VERIFICATION CATCHES WORTH CARRYING TO THE NEXT ONE OF THESE.
+
+    1. A naive case-insensitive search for the standards body UL returns 15 hits in
+    this file, every one inside an ordinary word: particular, population, Boulevard,
+    Regulatory, adulteration, regulations. My first footnote claimed zero substring
+    occurrences and that was false. Search UL as a whole-word token. Same class as
+    nm inside environment, already in docs/cron-playbook.md.
+
+    2. The scan carries OCR noise in its header where a date stamp renders as "MWAR
+    - 3 2". That is the ONLY appearance of the letters mW in the file and it is not
+    a power specification. Worth checking explicitly on these old scans, because an
+    irradiance figure would change the dose reading on the device page.
+
+
+    STILL EXCLUDED, and the row''s framing is correct for these three: dpl-nuve-for-wrinkles
+    (K141181), neutrogena-light-therapy-acne-mask-plus and the reVive Lux range. Their
+    filings have genuinely not been read. Note that dpl-nuve-for-wrinkles is the one
+    whose page already records a usability study and conclusions without a standards
+    list, so it is the next most likely to be placeable.'
 - name: Trinity Classic Lifting & Smoothing Lip & Eye Attachment (K131251?)
   type: product
   priority: 5
@@ -7889,3 +7936,23 @@
     own Summary from accessdata pdf7 by the submission-year convention (K07 number)
     and check in particular whether the 2007 filing published any clinical data, since
     none of its descendants did.
+- name: Read dpl-nuve-for-wrinkles K141181's testing section (next placeable LED filing)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: home-led-devices-by-photobiological-standard
+  source: 'Successor to the Omnilux New-U row closed 2026-12-09. The photobiological-standard
+    list now excludes exactly three light devices whose filings this site has not
+    read: dpl-nuve-for-wrinkles (K141181), neutrogena-light-therapy-acne-mask-plus
+    and the reVive Lux range. dpl-nuve-for-wrinkles is the most likely to be placeable,
+    because its page already records a usability study and conclusions but no standards
+    list, so the filing has been partly read and only the standards question is open.
+    METHOD THAT WORKED on Omnilux: fetch the Summary from accessdata (K14 number means
+    the pdf14 directory by FDA''s submission-year convention), extract with a layout-preserving
+    extractor, then search the WHOLE document case-insensitively for 62471, 60601,
+    IEC, ISO, EN followed by a number, standard, photobiolog, optical, irradiance,
+    J/cm and biocompat. SEARCH SHORT TOKENS LIKE UL AS WHOLE WORDS: a substring search
+    for UL returned 15 false hits inside words like regulatory and population on the
+    Omnilux file. Also check whether any stray mW or nm is OCR noise rather than a
+    specification, which the Omnilux scan''s date stamp was. A filing that names no
+    standard belongs in Rung 3 as a finding, not excluded as a gap.'
