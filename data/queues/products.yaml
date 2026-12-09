@@ -7849,3 +7849,24 @@
     must match the brand page''s name field exactly or the roll-up still misses it,
     so resolve each with scripts/sk find rather than guessing the spelling. Do a bounded
     batch, not all 43 at once.'
+- name: ESKATA (hydrogen peroxide 40% topical solution, Aclaris, NDA 209305)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: seborrhoeic-keratosis
+  source: 'Grounded in data/conditions/seborrhoeic-keratosis.md, which already quotes
+    its FDA label in detail: two double-blind vehicle-controlled trials in 937 subjects,
+    four clinically typical raised keratoses each, treated at baseline and again at
+    day 22, assessed at day 106, plus the full adverse-reaction table (99% erythema,
+    97% stinging, 91% edema, 90% scaling, 81% crusting, 58% pruritus, 39% hyperpigmentation,
+    24% vesicles, 19% hypopigmentation). sk find returns NO match for Eskata on 2026-12-08.
+    UNUSUAL AND WORTH COVERING: this is a genuine NDA approval, NDA 209305, approved
+    14 December 2017, not an OTC monograph product and not a cleared device, so ''FDA-approved''
+    is accurate here where it is wrong on most of this site''s products. That makes
+    it a useful contrast case for fda-approved-vs-cleared-skincare. CAUTION ON MARKETING
+    STATUS, do not assert either way without a primary source: an openFDA drug/ndc
+    query on brand_name ESKATA returned ''No matches found!'' on 2026-12-08, which
+    is consistent with the product having been withdrawn but is a single indexed query
+    and not proof of absence. Check DailyMed and the Drugs@FDA record. The condition
+    hub already owns the efficacy-versus-adverse-event argument, so link it rather
+    than restating.'

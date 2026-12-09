@@ -1571,7 +1571,40 @@
     \ 4 (hydroquinone, tranexamic-acid, post-inflammatory-hyperpigmentation, rosacea,\
     \ all appearing in genuine treatment or differential prose), seborrhoeic-keratosis\
     \ 2 real of 3 reported, tween-and-teen-skincare 5 and oily-skin 4 from the earlier\
-    \ count."
+    \ count. PROGRESS 2026-12-08: post-inflammatory-erythema CLOSED, 4 gaps to 0,\
+    \ and seborrhoeic-keratosis CLOSED to its one known false positive. Eight links\
+    \ added across the two hubs, every match read in its own sentence first.\n\npost-inflammatory-erythema,\
+    \ all four as the previous note predicted: hydroquinone and tranexamic-acid in\
+    \ the clause pointing at the pigmented counterpart's stronger evidence base; post-inflammatory-hyperpigmentation\
+    \ at the sentence that draws the actual distinction (\"PIE is a vascular mark,\
+    \ not a pigment mark\"), which is the single most useful link on that page because\
+    \ telling the two apart is what the page is for; and rosacea at the clause saying\
+    \ azelaic acid's anti-redness evidence comes from rosacea. Azelaic acid was left\
+    \ plain because the page already links it elsewhere.\n\nseborrhoeic-keratosis:\
+    \ squamous-cell-carcinoma in the Leser-Trelat paragraph and melanoma at \"the\
+    \ hard case is seborrhoeic-keratosis-like melanoma\". CARE NEEDED THERE, recorded\
+    \ for anyone re-running this: the word melanoma also appears on that page as the\
+    \ journal name *Melanoma Research*, so a global replace would have linked a journal\
+    \ title. I anchored on the unique surrounding phrase and checked afterwards that\
+    \ \"*Melanoma Research*\" was untouched.\n\nA SEVENTH CONSIDERATION, and it is\
+    \ an improvement rather than a false-positive class: INCLUDE ALIASES IN THE DETECTOR'S\
+    \ NAME INDEX. The previous passes indexed page NAMES. Indexing names plus aliases\
+    \ found two GENUINE gaps on seborrhoeic-keratosis that earlier runs missed, both\
+    \ in one sentence: \"[Salicylic acid](...), whose over-the-counter indications\
+    \ cover warts and corns, not these\", where warts matched the warts page and corns\
+    \ matched an alias of calluses-and-corns. Both were linked, because a negative\
+    \ or contrastive mention is exactly the case the pityriasis-versicolor tick established\
+    \ as worth linking (the terbinafine-does-not-work example). This interacts with\
+    \ the ingredient alias-backfill row: as aliases get added there, this detector\
+    \ will find more real gaps here, so the two rows feed each other and the total\
+    \ gap count may rise even as hubs are closed.\n\nTHE hyperpigmentation MATCH ON\
+    \ seborrhoeic-keratosis IS NOW CONFIRMED TWICE AS A FALSE POSITIVE, by the 2026-12-07\
+    \ read and independently today. It is the word inside an adverse-event rate list\
+    \ (\"39% hyperpigmentation, 24% vesicles, 19% hypopigmentation\") describing a\
+    \ treatment's side effects, not a reference to the condition. DO NOT RE-EXAMINE\
+    \ IT; the page is complete at one reported match and that match should be read\
+    \ as closed rather than pending.\n\nSTILL OPEN, from the earlier counts and each\
+    \ needing its sentences read: tween-and-teen-skincare 5 and oily-skin 4."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition

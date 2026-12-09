@@ -5347,3 +5347,20 @@
     palmitoyl-pentapeptide-4-matrixyl, vitamin-d-topical), and treat the five umbrella
     pages as a schema question for the user, since whether category pages should carry
     a tier at all is a schema decision and not a tick''s call.'
+- name: Hydrogen peroxide (topical, including the 40% prescription strength)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: seborrhoeic-keratosis
+  source: 'Grounded in data/conditions/seborrhoeic-keratosis.md, which discusses a
+    40% hydrogen peroxide topical solution approved under NDA 209305 for raised seborrhoeic
+    keratoses. sk find returns no match for ''hydrogen peroxide'' on 2026-12-08, so
+    the active behind that approval has no ingredient page. WHY IT IS WORTH ONE: the
+    concentration gap is the whole story and is the kind of thing this site exists
+    to separate. Household antiseptic hydrogen peroxide is 3%, the dermatological
+    product is 40%, and they are not interchangeable in either effect or hazard; a
+    reader who meets ''40% hydrogen peroxide'' without that framing may reasonably
+    reach for the brown bottle. Set a tier: from whatever the rubric actually argues,
+    and note that the adverse-event profile on the condition hub is severe (99% erythema,
+    97% stinging) which should temper any benefit grade. Do not restate the ESKATA
+    trial, which the condition hub owns and the product row will cover.'

@@ -58,7 +58,7 @@ videos:
 
 ---
 
-Post-inflammatory erythema (PIE) is the flat pink or red mark left behind after an acne lesion or other skin inflammation heals. DermNet describes it as "more common in lighter skin" and explains it is "thought to relate to microvascular changes and epidermal thinning of the skin during wound healing."[^dermnet] That is the key distinction from its counterpart, post-inflammatory hyperpigmentation (PIH): PIE is a vascular mark (dilated or damaged capillaries showing through thin skin), not a pigment mark, and creams built to block melanin are aimed at the wrong target.
+Post-inflammatory erythema (PIE) is the flat pink or red mark left behind after an acne lesion or other skin inflammation heals. DermNet describes it as "more common in lighter skin" and explains it is "thought to relate to microvascular changes and epidermal thinning of the skin during wound healing."[^dermnet] That is the key distinction from its counterpart, [[post-inflammatory-hyperpigmentation|post-inflammatory hyperpigmentation]] (PIH): PIE is a vascular mark (dilated or damaged capillaries showing through thin skin), not a pigment mark, and creams built to block melanin are aimed at the wrong target.
 
 ## How to know you have this
 
@@ -70,7 +70,7 @@ The redness comes from the wound-healing response itself: inflamed acne damages 
 
 ## What actually works
 
-Left alone, PIE usually fades on its own as the vessels normalize and the epidermis thickens back up, typically over a period of months.[^dermnet][^lopez] The most useful thing a topical routine can do is protect that natural fading process and stop new marks from forming: daily [[sunscreen-uv-filters|sunscreen]], since UV exposure worsens and prolongs post-inflammatory redness, and active treatment of ongoing [[acne]] so new lesions stop creating new marks. Beyond that, [[azelaic-acid]] has genuine anti-inflammatory and anti-redness evidence from rosacea, and [[retinoids]] have some support for post-acne marks generally by speeding turnover, though the published evidence for both leans more toward PIH than PIE specifically.[^lopez] [[niacinamide]] is a gentler adjunct with the weakest evidence of the group. None of these close down a dilated vessel; that is what makes persistent PIE, after conservative treatment has been given months, a candidate for vascular laser referral rather than another cream.
+Left alone, PIE usually fades on its own as the vessels normalize and the epidermis thickens back up, typically over a period of months.[^dermnet][^lopez] The most useful thing a topical routine can do is protect that natural fading process and stop new marks from forming: daily [[sunscreen-uv-filters|sunscreen]], since UV exposure worsens and prolongs post-inflammatory redness, and active treatment of ongoing [[acne]] so new lesions stop creating new marks. Beyond that, [[azelaic-acid]] has genuine anti-inflammatory and anti-redness evidence from [[rosacea]], and [[retinoids]] have some support for post-acne marks generally by speeding turnover, though the published evidence for both leans more toward PIH than PIE specifically.[^lopez] [[niacinamide]] is a gentler adjunct with the weakest evidence of the group. None of these close down a dilated vessel; that is what makes persistent PIE, after conservative treatment has been given months, a candidate for vascular laser referral rather than another cream.
 
 ## The Evidence
 
@@ -78,7 +78,7 @@ DermNet's acne scarring topic page is the anchor for the clinical definition and
 
 ## See Also
 
-For the pigmented counterpart and its stronger topical evidence base (hydroquinone, azelaic acid, tranexamic acid), see [[hyperpigmentation]]. For how PIE fits alongside PIH and true atrophic scarring as the three things "acne scars" actually covers, see [[acne-scars]]. For the acne that causes new marks, see [[acne]].
+For the pigmented counterpart and its stronger topical evidence base ([[hydroquinone]], azelaic acid, [[tranexamic-acid|tranexamic acid]]), see [[hyperpigmentation]]. For how PIE fits alongside PIH and true atrophic scarring as the three things "acne scars" actually covers, see [[acne-scars]]. For the acne that causes new marks, see [[acne]].
 
 **Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. PIE itself is a benign cosmetic mark that usually fades on its own, but a red spot that is new, growing, changing, or that you are not certain is a post-acne mark should be looked at by a board-certified dermatologist rather than assumed. The in-office treatment that actually targets the dilated vessels behind persistent PIE is a vascular laser (such as pulsed-dye), a procedure that requires a clinician and falls outside this page's topical scope; it is named here so readers know it exists. Nothing here should be used to delay appropriate medical care.
 
