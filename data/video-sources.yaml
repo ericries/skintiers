@@ -256,7 +256,7 @@
   tier: HIGH
   channel: https://www.youtube.com/@DrAlexisStephens/videos
   product_recs: restricted
-  conflict: Recurring paid partnerships (Dermatica affiliate code "DRALEXIS" on multiple videos, La Roche-Posay branded partner content, SkinBetter Scie [TAIL LOST to a capped write, not recovered]). Verified 2026-11-09 from her own video descriptions. Product links across the back catalog route through shop-links.co, a ShopMy affiliate shortener, with 9 to 11 such links per video on the three sampled. Her standing disclaimer states "I am a brand partner of Urbanskinrx" and "some items may have been received through PR", and she recommends Urban Skin Rx on camera without stating that partnership. Treat every product-naming video as affiliate-monetized. Only product-free explainers are eligible.
+  conflict: "Heavily monetized. Verified 2026-11-09, re-verified 2026-12-09 from her own video descriptions: Dermatica affiliate code DRALEXIS, a stated La Roche-Posay partnership, and videos stated as sponsored by Necessaire, Qure and Sleep & Glow; 4 of her 6 most recent carry an explicit sponsor or partner line. Product links route through shop-links.co, a ShopMy shortener. Her standing disclaimer says she is a brand partner of Urbanskinrx and that some items may have come through PR. ONLY product-free explainers are eligible. One further brand name was lost to a capped write in 2026-11 and was NOT recovered on re-read; do not guess it."
   last_pulled: '2026-11-30'
 - name: "Dr. Mamina Turegano"
   creator_slug: mamina-turegano
@@ -323,7 +323,7 @@
   tier: HIGH
   channel: https://www.youtube.com/@dr.jennyliu/videos
   product_recs: restricted
-  conflict: Runs an Amazon affiliate storefront (amazon.com/shop/derm.talk) and recurring disclosed paid brand partnerships (Shiseido, SkinCeutic [TAIL LOST to a capped write, not recovered]). Verified 2026-11-09 across her back catalogue, slice 46 to 60. Her descriptions carry go.shopmy.us links on the named products even in EDUCATIONAL videos, seven of them in her Cleansing Oils 101 explainer, under the standing line "product links may be affiliate links". The usual educational carve-out therefore does NOT apply to her, because a format explainer that routes seven products through a storefront is a monetized pick list, and nothing in slice 46 to 60 was cardable. Her slice also contains an Anti-Aging routine built on Shiseido Vital Perfection, a brand named in her own partnership list.
+  conflict: "Pervasive affiliate monetization; a paid-partnership relationship is NOT currently corroborated. Re-verified 2026-12-09 across her 6 most recent descriptions: 36 go.shopmy affiliate links and NO sponsorship or partnership line in any of them, under the standing line \"product links may be affiliate links\". Shiseido and SkinCeuticals appear only as affiliate-linked products, so the truncated 2026-11-09 brand-partnership list is unconfirmed and its lost names were not recovered; do not restate it. Affiliate links appear in EDUCATIONAL videos too, so the educational carve-out does not apply to her."
   last_pulled: '2026-10-26'
 - name: Dr. Justine Kluk
   creator_slug: justine-kluk

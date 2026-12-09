@@ -1039,7 +1039,7 @@
 - name: REPAIR the two truncated roster conflict fields (jenny-liu and alexis-stephens)
   type: person
   priority: 4
-  status: pending
+  status: done
   discovered_from: jenny-liu
   source: 'FOUND 2026-12-02 while linking the jenny-liu person page. Two conflict
     fields in data/video-sources.yaml were cut off mid-word by a capped write and

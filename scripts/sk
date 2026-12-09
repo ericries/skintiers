@@ -554,9 +554,17 @@ def cmd_roster_set(args):
         updates.append(("name", json.dumps(args.name)))
     if getattr(args, "credential", None) is not None:
         updates.append(("credential", json.dumps(args.credential)))
+    # conflict is the sponsorship/monetization note the video crons gate on. It is
+    # long free text and in the live file it is the ONE field that has been wrapped
+    # across physical lines, so replacing it has to clear the continuation lines
+    # too (see the multi-line branch below). Added 2026-12-09: two conflict fields
+    # had been truncated mid-word by a capped write and the prescribed repair route
+    # was this helper, which could not set the field at all.
+    if getattr(args, "conflict", None) is not None:
+        updates.append(("conflict", json.dumps(args.conflict)))
     if not updates:
         print("nothing to update (pass --last-pulled, --backfill-cursor, "
-              "--name and/or --credential)")
+              "--name, --credential and/or --conflict)")
         return 1
     for field, value in updates:
         if field == "name":
@@ -582,6 +590,22 @@ def cmd_roster_set(args):
             end += 1
             continue
         indent = lines[idx][:len(lines[idx]) - len(lines[idx].lstrip())]
+        # A plain/quoted scalar may WRAP: its continuation lines are indented
+        # deeper than the key and carry no `key:` of their own. Overwriting only
+        # the first line would leave them behind, which either breaks the parse or
+        # silently glues the old tail onto the new value. Drop them.
+        drop = idx + 1
+        while drop < end:
+            nxt = lines[drop]
+            if not nxt.strip():
+                break
+            nxt_indent = len(nxt) - len(nxt.lstrip())
+            if nxt_indent <= len(indent) or nxt.lstrip().startswith("- "):
+                break
+            drop += 1
+        if drop > idx + 1:
+            del lines[idx + 1:drop]
+            end -= (drop - idx - 1)
         lines[idx] = f"{indent}{field}: {value}"
     new_text = "\n".join(lines)
     try:
@@ -597,7 +621,9 @@ def cmd_roster_set(args):
             or (getattr(args, "name", None) is not None
                 and entry.get("name") != args.name) \
             or (getattr(args, "credential", None) is not None
-                and entry.get("credential") != args.credential):
+                and entry.get("credential") != args.credential) \
+            or (getattr(args, "conflict", None) is not None
+                and entry.get("conflict") != args.conflict):
         print("ERROR: values did not round-trip; roster left unchanged")
         return 1
     path.write_text(new_text)
@@ -870,6 +896,8 @@ def main(argv=None):
                       help="creator display name (fills a blank roster entry)")
     p_rs.add_argument("--credential", default=None,
                       help="honest, sourced credential string used on video cards")
+    p_rs.add_argument("--conflict",
+                      help="sponsorship/monetization note the video crons gate on")
     p_rs.set_defaults(func=cmd_roster_set)
     p_log = sub.add_parser("log")
     p_log.add_argument("message")

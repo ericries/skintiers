@@ -80,3 +80,31 @@ def test_roster_set_missing_slug_errors(tmp_path, monkeypatch):
     assert sk.cmd_roster_set(args) == 1
     # file unchanged
     assert (tmp_path / "video-sources.yaml").read_text() == _ROSTER
+
+
+def test_roster_set_conflict_replaces_a_multiline_field(tmp_path, monkeypatch):
+    """Rewriting `conflict:` must REPLACE a wrapped value, not just its first line.
+
+    Added 2026-12-09. Two roster conflict fields were truncated mid-word by a
+    capped write and the repair row prescribed `sk roster-set`, which had no
+    --conflict flag at all, so the only route was hand-editing the YAML -- the
+    exact thing the playbook forbids because a long multi-line `conflict:` field
+    is what defeats line-search edits. The fixture's conflict wraps across three
+    physical lines, so an implementation that overwrote only the first would leave
+    two orphaned continuation lines and either break the parse or silently append
+    them to the new value.
+    """
+    monkeypatch.setattr(sklib, "DATA_DIR", tmp_path)
+    _write(tmp_path)
+    sk = _load_sk()
+    new = 'Affiliate storefront only: no sponsorship line found. Colons: and "quotes" must survive.'
+    args = types.SimpleNamespace(slug="ella", last_pulled=None, backfill_cursor=None,
+                                 conflict=new)
+    assert sk.cmd_roster_set(args) == 0
+    text = (tmp_path / "video-sources.yaml").read_text()
+    r = {c["creator_slug"]: c for c in yaml.safe_load(text)}
+    assert r["ella"]["conflict"] == new                   # value replaced exactly
+    assert "fixed-window search cannot reach" not in text  # old wrapped tail is GONE
+    assert r["ella"]["last_pulled"] == "2026-08-14"       # siblings in the entry intact
+    assert r["flag"]["backfill_cursor"] == 15             # other entry untouched
+    assert text.startswith("# Vetted creator roster")     # comment header preserved
