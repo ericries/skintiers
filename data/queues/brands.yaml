@@ -1025,7 +1025,42 @@
     \ So it is not a link fix, it is the same double defect as perry-romanowski (an\
     \ 801-word biography with no links, trimmed to 147 words on 2026-12-08). Expect\
     \ to delete sourced prose, and keep whatever establishes that the brand is physician-dispensed\
-    \ and Allergan-owned, since that is what a reader needs to weight it."
+    \ and Allergan-owned, since that is what a reader needs to weight it. PROGRESS\
+    \ 2026-12-10: skinmedica and currentbody done, 21 to 19 by my measurement.\n\n\
+    skinmedica was the double defect flagged on 2026-12-09: 648 words of prose (Origin,\
+    \ Ownership and\nhistory, Positioning, with acquisition terms and employee counts)\
+    \ linking ONE product. Now 167\nwords linking all four, with the brand's \"Pioneer\
+    \ of regenerative skincare\" and growth-factor\npatent claims attributed to the\
+    \ brand rather than stated. Five footnotes dropped along with the\nprose they\
+    \ supported; the three quotes kept are the ones their own footnotes already record\
+    \ as\nverified.\n\ncurrentbody needed a CORRECTION, not just links, and the staleness\
+    \ was mine. It read \"The one\nCurrentBody device covered here\", which stopped\
+    \ being true when I published the MK-110D mask\nearlier today. Fixing it made\
+    \ the page's own argument stronger: three devices covered, cleared by\nTHREE different\
+    \ applicants (El Global Trade for the RF, Shenzhen Kaiyan for the Series 2 mask,\
+    \ The\nBeauty Tech Group for the MK-110D). That is a sharper version of \"the\
+    \ name on the box is not the\nname on the FDA file\" than the single-device version\
+    \ was. 178 words, within the 180 limit, after\nthree rounds of trimming.\n\nTHE\
+    \ COUNT IN THIS ROW'S TITLE CANNOT BE TRUSTED IN EITHER DIRECTION, and here is\
+    \ why. Both the\nrow's 28 and my 21 are computed by grouping products under a\
+    \ brand page via the product's `brand:`\nfrontmatter field. MEASURED TODAY: 44\
+    \ published product pages carry NO brand field at all. Those\nproducts are invisible\
+    \ to any brand roll-up, so every count of this kind UNDERSTATES the real gap.\n\
+    It bit me inside this tick: skinmedica-retinol-complex-1-0 has brand: None, so\
+    \ my detector reported\nskinmedica as 3 of 3 unlinked while the page visibly linked\
+    \ that very product, and I nearly recorded\na dead-link bug that did not exist.\n\
+    The field is also inconsistent in FORM where it does exist: skinmedica-tns-advanced-serum\
+    \ carries\nbrand: skinmedica (the slug) while others carry the display name, so\
+    \ a matcher has to try both.\nQueued separately as a data fix. Until it is done,\
+    \ judge this row by WHICH brands are clean, not by\nthe number.\n\nRATE NOT BACKLOG,\
+    \ same as the video-card counts: publishing a product opens a gap on its brand\
+    \ page.\ncurrentbody became unlinked today because of my own product page, not\
+    \ because anyone regressed.\n\nNEXT, by unlinked count from today's measurement:\
+    \ neutrogena 4 of 9 unlinked at only 38 words (the\nbiggest discovery gap on the\
+    \ site and the cheapest fix, since the page needs links rather than\ncuts), then\
+    \ paulas-choice 2 of 11, vanicream 2 of 5, the-inkey-list 2 of 4, youth-to-the-people\n\
+    2 of 3 at 533 words (another over-limit essay), thayers 2 of 3, murad 2 of 3,\
+    \ skinceuticals 2 of 2\nat 499 words."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

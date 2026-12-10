@@ -8121,3 +8121,26 @@
     and deserves its own sentence. Source cached at research-cache/web/a3303066f7051a0e.md.
     Note the state of play across that table now: Beauty of Joseon carries its CR
     figures, Innisfree now does, Round Lab''s Korean page does not.'
+- name: '44 published product pages carry no brand: field, and the ones that do disagree
+    on its form'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'MEASURED 2026-12-10 while working the brand-linking row, which this breaks.
+    Every brand-to-product roll-up here groups products by the product page''s brand:
+    frontmatter field, so a product without one is invisible to it: the brand-linking
+    count understates the real gap, and brand pages cannot be checked for completeness.
+    The 44 include beauty-of-joseon-relief-sun-rice-probiotics-spf50, skinmedica-retinol-complex-1-0,
+    differin-adapalene-0-1-gel, cosrx-advanced-snail-96-mucin-power-essence and innisfree-intensive-long-lasting-sunscreen-ex
+    (which I published today, having omitted brand: to match the Beauty of Joseon
+    page''s convention, so the inconsistency is self-propagating). CONCRETE HARM OBSERVED:
+    skinmedica-retinol-complex-1-0 has brand: None, so a detector reported the skinmedica
+    brand page as 3 of 3 unlinked while it visibly linked that product, and I nearly
+    filed a dead-link bug that did not exist. SECOND DEFECT: where the field exists
+    its form varies, skinmedica-tns-advanced-serum carrying brand: skinmedica (the
+    slug) against others carrying the display name, so a matcher must try both. The
+    fix is mechanical for most pages (the brand is in the slug and the name) but each
+    one should be set from the page''s own content, not inferred from the slug alone,
+    since a slug prefix is not proof of brand. Consider whether lint should require
+    brand: on product pages once backfilled.'

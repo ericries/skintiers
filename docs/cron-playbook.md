@@ -900,8 +900,13 @@ video-backfill lane attempted one fetch at **78.5 hours** since the last YouTube
 success, the longest quiet interval yet measured, and it returned HTTP 429.
 
 The refusal tally, in hours since the previous success: 23.1, 27.8, 30.5, 43.8, 51.8,
-54.5, 63.8, 69.8, 78.5, against ONE success at 29.5. The refusals now bracket that
-single success on both sides, shorter and longer, so no threshold separates them.
+54.5, 63.8, 69.8, 78.5, **99.8**, against ONE success at 29.5. The refusals now bracket
+that single success on both sides, shorter and longer, so no threshold separates them.
+
+The 99.8-hour refusal was added on 2026-12-10 and is worth its own line: more than four
+days of silence on this lane, a fresh calendar day, a different creator and a different
+video, and the first caption call still returned 429. Whatever governs this endpoint, it
+is not time since the last success. Stop treating a long quiet period as credit.
 Waiting longer does not earn a fetch, and the "over 24 hours" clause is not an
 entitlement. Rank candidates fully, spend at most one attempt per firing, and treat a
 success as a windfall. The mechanism remains unknown; do not write a new one down on
