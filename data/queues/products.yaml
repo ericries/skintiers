@@ -8038,3 +8038,16 @@
     the finding rather than acting. The brand page currently links only the older
     one and says why. A 2026-11-03 row already flagged this and was closed as done
     without settling it, which is how both pages came to exist.'
+- name: Illumask La Lumiere (discontinued OTC LED acne mask)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Named as the device in Nestor 2016 (n=105, manufacturer-sponsored), per
+    Grimes 2025 Table 1 read 2026-12-09. The site covers Omnilux and LightStim devices
+    but sk find returns no Illumask page, so the one consumer mask with a 105-patient
+    trial behind it is uncovered. CHECK FIRST whether it is still sold: it may be
+    discontinued, in which case the honest page is a short historical entry explaining
+    that the most-trialled OTC mask is no longer buyable, and that is worth saying
+    rather than padding. Do not assert a current price or availability without a live
+    brand or retailer source.'

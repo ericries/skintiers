@@ -1475,7 +1475,7 @@
 - name: 'Verify the LED irradiance discrepancy: published 30 mW/cm2 measured at 18.5'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: home-led-light-therapy
   source: 'FOUND 2026-11-30 inside a video this site REJECTED as a brand segment,
     which is why the claim is queued rather than carded. Dermatologist Dr Abigail
@@ -1489,7 +1489,110 @@
     itself (a published paper or an independent lab report) and cite that, or leave
     the claim out. She also gives 2 to 20 J/cm2 as the useful window and 630-660nm
     red, 830-850nm near infrared, which should be checked against the existing page
-    rather than assumed'
+    rather than assumed WORKED 2026-12-09, and the claim this row asks about is NOT
+    VERIFIED, so it stays out of the site.
+
+
+    The row required the outside measurement itself, not the video. One search returned
+    almost
+
+    entirely vendor material (mitoredlight, ulike, evenskyn, draxe), none of which
+    is citable here,
+
+    and the one peer-reviewed result does not contain the claim.
+
+
+    A NUMBER COLLISION THAT WOULD HAVE FOOLED A GREP, which is the main thing worth
+    recording: the
+
+    peer-reviewed paper found (Grimes 2025, PLoS One e0332995) DOES contain "18.5",
+    and it is not an
+
+    irradiance. It is the share of included studies addressing wrinkle reduction,
+    5 of 27. Anyone
+
+    re-running this search and string-matching for 18.5 will appear to confirm the
+    claim in a source
+
+    that says nothing of the kind. The page footnote now states that absence and its
+    scope explicitly
+
+    for the same reason.
+
+
+    So the 30 mW/cm2 versus 18.5 mW/cm2 discrepancy remains unsourced. It may well
+    be true; it is
+
+    simply not establishable from anything found here, and a claim that specific needs
+    the measurement
+
+    itself. Leaving it out, per when-in-doubt-leave-it-out.
+
+
+    THE ROW''S OTHER TWO ASKS, answered:
+
+    The "2 to 20 J/cm2 useful window" cannot be confirmed or refuted from this paper,
+    and the
+
+    distinction matters. Grimes reports the range trials USED, 0.1 to 126 J/cm2, which
+    is a different
+
+    claim from a window in which light is useful. The page therefore says nothing
+    about a useful
+
+    window. The 630-660nm red and 830-850nm near-infrared figures are likewise not
+    addressed: the
+
+    paper''s central wavelengths run 405 to 660nm, so it covers the red end and nothing
+    above 660nm.
+
+
+    WHAT SHIPPED INSTEAD, because the search turned up something better than the claim
+    it was looking
+
+    for. goals/led-dose-j-per-cm2-and-wavelength gained a section grounded in Grimes
+    2025: the primary
+
+    trials DO print fluences, spanning three orders of magnitude, and not one of the
+    27 "reported any
+
+    dose or fluence validation nor technical information on the LED specifications
+    like FWHM". That
+
+    strengthens the page''s existing argument from the other end of the evidence chain,
+    since the page
+
+    had only been able to show that retail devices withhold the numbers. Source cached
+    at
+
+    research-cache/web/2e7975ee057f35bc.md because the domain classifies unknown.
+    5 quoted spans and
+
+    9 figures string-matched against that cached text, zero failures.
+
+
+    Cross-fed four rows from the paper''s Table 1: Grimes itself as a study page (its
+    per-trial
+
+    dosimetry table is the data the device pages lack), Liu 2014 at the 126 J/cm2
+    high extreme, Nestor
+
+    2016 as the largest and most-cited consumer-mask trial (manufacturer-sponsored
+    and unblinded, both
+
+    of which must be stated), and the Illumask mask itself, which is the one OTC device
+    with a
+
+    105-patient trial behind it and has no page here.
+
+
+    RESOLVING this row rather than leaving it pending: its specific question has been
+    answered as far
+
+    as it can be from available sources, and the answer is that the claim is not supportable.
+    Anyone
+
+    who later finds the actual lab measurement should add it then.'
 - name: 'High-frequency ultrasound in skincare claims: what ''measured'' actually
     means'
   type: goal

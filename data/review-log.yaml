@@ -18959,3 +18959,27 @@ micali-2021-cradle-cap-gel-cream-pmid-33934474:
     of 11, which is recorded on the tooling row so nobody closes them in bulk. Cross-fed the reconcile
     fix and noted on the dependent list row that its dependency is now cleared, including that its own
     text already claimed three data points existed when one did not.'
+led-dose-j-per-cm2-and-wavelength:
+  last_reviewed: '2026-12-09'
+  score: 9
+  verdict: publish
+  note: 'GOAL tick, main-loop self-verification, no subagent (standing instruction). The queue row asked
+    to verify a claim that one mask''s published 30 mW/cm2 irradiance was measured at 18.5 by an outside
+    researcher, explicitly forbidding citing the video it came from. THAT CLAIM IS NOT VERIFIED AND IS
+    LEFT OUT. One search returned mostly vendor blogs (mitoredlight, ulike, evenskyn, draxe), none citable,
+    and the single peer-reviewed hit does not contain it. A NUMBER COLLISION WORTH RECORDING: that paper
+    does contain "18.5", but it is the share of included studies on wrinkle reduction (5 of 27), not an
+    irradiance, so a grep for the figure would have appeared to confirm the claim. The footnote states
+    this absence and its scope so nobody re-runs the same grep and draws the opposite conclusion.
+    WHAT WAS SHIPPED INSTEAD is a better source for the same page: Grimes DR, PLoS One 20(10) e0332995
+    (2025-10-01), a review of 27 LED-only dermatology trials, read in full from the publisher PDF in DCU''s
+    DORAS repository and cached (research-cache/web/2e7975ee057f35bc.md) because the domain classifies
+    unknown. It strengthens the page''s central claim from the other end of the evidence chain: the trials
+    DO print fluences, spanning 0.1 to 126 J/cm2, and not one of the 27 reported any dose or fluence
+    validation. 5 quoted spans and 9 figures string-matched against the cached text, zero failures.
+    ONE DEFECT I INTRODUCED AND CAUGHT: I had written my own phrase "matches the studies" in scare quotes,
+    which the quote checker flagged as an unsourced quoted span. It read as a quotation from the paper
+    and was not one; rewritten without quotation marks. DELIBERATELY NOT ASSERTED: the video''s 2 to 20
+    J/cm2 "useful window" and its 630-660nm / 830-850nm figures, which the row also asked about. The
+    paper gives the range trials USED (0.1 to 126 J/cm2, 405 to 660nm central), which is not the same
+    claim as a useful window, so it can neither confirm nor refute it and the page says nothing about it.'

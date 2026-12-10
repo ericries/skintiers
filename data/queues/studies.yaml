@@ -2849,3 +2849,48 @@
     that oral isotretinoin is the ONE intervention that durably lowers sebum production.
     A 1980 paper needs its design and n checked before the 90% figure is leaned on
     further; the hub pairs it with King 1982 and Cowley 1990, which also lack pages.
+- name: 'Grimes 2025: methodological review of 27 LED dermatology trials (PLoS One
+    e0332995)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Primary, open access, read in full and CACHED at research-cache/web/2e7975ee057f35bc.md
+    on 2026-12-09, and already cited on goals/led-dose-j-per-cm2-and-wavelength. Worth
+    its own study page because it is agent-facing infrastructure for every LED page
+    here: it establishes that across 27 LED-only trials the stated fluences span 0.1
+    to 126 J/cm2 (''a difference of over three-orders of magnitude''), that NOT ONE
+    reported dose or fluence validation, that 10 of 27 were manufacturer-sponsored
+    and 3 more run by practices selling the therapy, and that only 9 of 27 had both
+    a non-light control and blinded assessment. Table 1 carries per-trial device,
+    wavelength, fluence and derived equivalent-solar-exposure figures, which is the
+    dosimetry table the device pages keep lacking. DOI 10.1371/journal.pone.0332995.'
+- name: 'Liu 2014: three phototherapy methods for acne vulgaris (Omnilux revive/blue,
+    126 J/cm2)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in Grimes 2025 Table 1, read 2026-12-09 (cached, see the Grimes
+    row): Liu 2014, n=50, Omnilux revive/blue, red 633nm (FWHM 12) at 126.0 J/cm2
+    and blue 414nm (FWHM 10) at 48.0 J/cm2, which Grimes derives as equivalent to
+    19.4 and 10.3 hours of solar exposure. This is the HIGH extreme of the entire
+    0.1 to 126 J/cm2 range, so it anchors one end of the dose question and the site
+    already covers the Omnilux brand. Grimes classes it NNLC, meaning it compared
+    light modalities to each other with no non-light control, which must be stated
+    on any page built from it. Full citation at Grimes reference 13 (Liu L-H, Fan
+    X, An Y-X, Zhang J, Wang C-M, Yang R-Y).'
+- name: 'Nestor 2016: combined 445nm and 630nm over-the-counter LED mask for acne
+    (Illumask)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in Grimes 2025 Table 1, read 2026-12-09 (cached): Nestor 2016,
+    n=105, the largest trial in that review, device ''Illumask La Lumiere'', red 630nm
+    (FWHM 14) at 17.9 J/cm2 and blue 445nm (FWHM 20) at 10.4 J/cm2. Grimes marks it
+    manufacturer-sponsored AND unblinded, which is exactly why it belongs on a page
+    that can say so plainly: it is the most-cited consumer-mask acne result and it
+    carries both limitations. Also the one trial here on a true over-the-counter mask
+    rather than clinic equipment. Full citation at Grimes reference 11 (Nestor MS,
+    Swenson N, Macri A, Manway M, Paparone P).'
