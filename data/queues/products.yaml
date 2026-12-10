@@ -7231,7 +7231,7 @@
 - name: Innisfree Intensive Long Lasting Sunscreen EX SPF 50+
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: sunscreens-by-what-the-maker-discloses-about-spf-testing
   source: Appears in the same cached Consumer Reports table with an average tested
     SPF of 48 against a 50+ label, scoring 5 and 5, the best match to label in that
@@ -7246,7 +7246,18 @@
   source: 'The third leg of the Consumer Reports US-versus-Korean finding, cached
     2026-11-17: its table records Daily UV Defense SPF 36 at UVA 5, UVB 2, average
     tested SPF 16, against the Korean Intensive Long Lasting Sunscreen EX at 5, 5
-    and 48. Same pattern as Day Dew. Neither Innisfree product has a page here'
+    and 48. Same pattern as Day Dew. Neither Innisfree product has a page here FIGURES
+    NOW VERIFIED AND THE SOURCE IS CACHED, 2026-12-10. The earlier row said to verify
+    against the cached Consumer Reports source; there was no cache entry, so that
+    instruction could not be followed. The article is now fetched in full and cached
+    at research-cache/web/a3303066f7051a0e.md. Its table gives this US formula UVA
+    5 of 5, UVB 2 of 5, average tested SPF 16 against an SPF 36 label, the widest
+    label-to-measurement gap among the six sunscreens tested. Its Korean counterpart
+    is PUBLISHED at innisfree-intensive-long-lasting-sunscreen-ex (UVA 5, UVB 5, tested
+    48 against 50+), which carries the test''s limits and CR''s sensory finding, so
+    this page should link out rather than re-explain either. The open question worth
+    the page: which filters the US formula uses instead. Read the figures by column
+    position, not by quotation; the table flattens into a run of numbers when extracted.'
 - name: eos Shea Better Body Lotion
   type: product
   priority: 5
@@ -8083,3 +8094,30 @@
     Note the awkward cases on purpose: a BB cream is tinted by definition but may
     not be sold as a sunscreen, and a glow or shimmer finish is not a tint. Do not
     resolve this by guessing from product names.'
+- name: Round Lab Birch Juice Moisturizing Sunscreen SPF 50+ (Korean) and its US UVLock
+    sibling
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'The third brand pair in the same cached Consumer Reports comparison (research-cache/web/a3303066f7051a0e.md,
+    verified 2026-12-10). CR''s table: the Korean Birch Juice Moisturizing Sunscreen
+    SPF 50+ PA++++ scored UVA 5, UVB 5, average tested SPF 46; the US Birch Juice
+    Mild Up Sunscreen UVLock SPF 50+ Broad Spectrum scored UVA 3, UVB 2, average tested
+    SPF 16. Note the US one is the only product in the whole table to score 3 rather
+    than 5 on UVA, which is worth a sentence of its own. sk find returns no Round
+    Lab page, so both halves are uncovered and the brand completes the site''s coverage
+    of that CR table. CORRECTING MY OWN ROW, same day I wrote it. It claimed ''sk
+    find returns no Round Lab page, so both halves are uncovered''. That was an absence
+    asserted from a brand-name search and it is FALSE for the Korean half: products/round-lab-birch-juice-moisturizing-sun-spf-50
+    is published, and the brand page links it. The Round Lab brand page exists too,
+    which the queue dedup caught when I tried to add it. So the work is NOT two new
+    pages. It is: (1) add the cached Consumer Reports figures to the EXISTING Korean
+    page, which carries none of them (checked by string search: zero occurrences of
+    Consumer Reports or any tested-SPF figure), namely UVA 5 of 5, UVB 5 of 5, average
+    tested SPF 46 against a 50+ label; and (2) write the US sibling, Birch Juice Mild
+    Up Sunscreen UVLock SPF 50+ Broad Spectrum, which IS genuinely uncovered and scored
+    UVA 3, UVB 2, average tested SPF 16. The UVA 3 is the only 3 in the whole CR table
+    and deserves its own sentence. Source cached at research-cache/web/a3303066f7051a0e.md.
+    Note the state of play across that table now: Beauty of Joseon carries its CR
+    figures, Innisfree now does, Round Lab''s Korean page does not.'

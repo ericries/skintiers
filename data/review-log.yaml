@@ -19062,3 +19062,36 @@ tinted-sunscreens-the-uv-camera-check-cannot-verify:
     text and none was added on that basis.
     No tier_list, following the convention of the other disclosure-style lists here: the page ranks
     nothing by quality and tier labels would imply a judgement it does not make.'
+innisfree-intensive-long-lasting-sunscreen-ex:
+  last_reviewed: '2026-12-10'
+  score: 9
+  verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction), force-published
+    at assurance sonnet. 17 quoted spans, all string-matched against the cached source, zero unsourced.
+    THE ROW TOLD ME TO VERIFY AGAINST A CACHED SOURCE THAT DID NOT EXIST. It said "Verify both rows
+    against the cached source before drafting", but source_cache had no entry for the Consumer Reports
+    article, and the Beauty of Joseon page that homes those figures cites it from a 2026-07-28 read
+    without a cache. So the Innisfree numbers existed nowhere in the repo except the queue row itself.
+    Fetched the article live (HTTP 200, 18k chars of text), CACHED it at
+    research-cache/web/a3303066f7051a0e.md, and verified both rows: Korean Intensive Long Lasting EX
+    UVA 5, UVB 5, average tested SPF 48 against 50+; US Daily UV Defense UVA 5, UVB 2, tested 16
+    against 36. The row was right on both counts. That cache now also serves the three other rows
+    built on the same table.
+    TABLE FIGURES REPORTED, NOT QUOTED, per the column-flattening rule: the CR table extracts as a
+    single run of numbers, so no contiguous string pairs a label with its value. Read by position and
+    stated as such in the footnote.
+    A CASE-SENSITIVITY MISS OF MINE, worth recording because it is the second today: my first quote
+    check reported the key sentence "All three Korean formulas provided better protection than their
+    U.S. counterparts" as ABSENT from the cache, which would have implied the Beauty of Joseon page
+    had cited something unverifiable. It was present with a capital A. A failed case-sensitive search
+    is not evidence of absence, and I nearly used it to doubt an existing page.
+    THE AGGREGATOR GATE FIRED AND WAS RIGHT. I first footnoted INCIDecoder for the INCI, and sk verify
+    rejected it as an aggregator cited as evidence, even though 15 existing product pages do footnote
+    it. Rewrote so the composition provenance sits in prose with the aggregator caveat stated, and the
+    only incidecoder URL left on the page is the images: source_url, which is the sanctioned use.
+    WHAT THE PAGE DECLINES TO CLAIM: that this is the best sunscreen covered here. CR tested six
+    products, reported an average tested SPF without per-replicate figures, and ran no statistical
+    comparison, which the Evidence section says plainly. It also carries the finding that cuts against
+    the product, CR''s blind panel finding all six "initially felt greasy and left a white cast",
+    attributed to the group rather than this formula.
+    Price not recorded and not guessed; no Apify call made.'
