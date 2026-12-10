@@ -2894,3 +2894,18 @@
     carries both limitations. Also the one trial here on a true over-the-counter mask
     rather than clinic equipment. Full citation at Grimes reference 11 (Nestor MS,
     Swenson N, Macri A, Manway M, Paparone P).'
+- name: 'Goldberg & Russell 2006: blue and red LED for acne'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Cited BY BRAND on the CurrentBody Series 3 retail page (cached 2026-12-10,
+    research-cache/web/e86842fd5089ba2b.md) as the authority for ''Appearance of spots
+    reduced by 40%'' attached to its blue 415nm wavelength. It is the only named,
+    checkable citation among that page''s six per-wavelength claims; the other five
+    credit ''SGS, 2024'' or ''Independent Testing, 2026'' with no author or journal.
+    Worth a page precisely because a 2006 third-party paper is being used to support
+    a 2026 device: resolve the actual paper and its PMID, then record what it measured,
+    in whom, and whether 40% is its figure or a derived one. Do NOT assume ''spots''
+    means pigmentation; in UK usage it commonly means acne lesions, and the claim
+    sits under the blue acne wavelength.'

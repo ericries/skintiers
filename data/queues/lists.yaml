@@ -2239,3 +2239,22 @@
     is the strongest candidate since it is the one NuFACE clearance whose indication
     names a wrinkle. Keep the existing tier_list structure; this is a curation task,
     not a rewrite.'
+- name: Add MK-110D to the photobiological-standard list, and account for a THIRD
+    standard
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in products/currentbody-skin-led-multi-light-therapy-mask, published
+    2026-12-10 from K260715 read in full. That filing names IEC 62471:2006, so the
+    device belongs on the IEC 62471 rung of lists/home-led-devices-by-photobiological-standard
+    and the counts (nine devices) need incrementing. THE INTERESTING PART IS A FRAMING
+    GAP, not the row: the list''s lede says ''Two standards do this job, and either
+    counts'', naming IEC 62471 and IEC 60601-2-57. K260715 names IEC 62471:2006 AND
+    IEC 60601-2-83, which is neither of that pair''s second member. CHECKED, so the
+    list is not currently wrong: its claim that one filing names BOTH standards refers
+    to 62471 plus 60601-2-57 (theraface-mask, K230293) and that remains true. But
+    a two-standard framing cannot describe a filing that uses a third, so the lede
+    needs widening rather than the row just being appended. Read 60601-2-83''s title
+    from a filing that names it, never from a standards body, per that page''s own
+    [^iec] footnote rule.'

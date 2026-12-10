@@ -18983,3 +18983,48 @@ led-dose-j-per-cm2-and-wavelength:
     J/cm2 "useful window" and its 630-660nm / 830-850nm figures, which the row also asked about. The
     paper gives the range trials USED (0.1 to 126 J/cm2, 405 to 660nm central), which is not the same
     claim as a useful window, so it can neither confirm nor refute it and the page says nothing about it.'
+currentbody-skin-led-multi-light-therapy-mask:
+  last_reviewed: '2026-12-10'
+  score: 9
+  verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction),
+    force-published at assurance sonnet. Built from K260715 read in full as a 10-page
+    PDF from accessdata.fda.gov (pdf26, the submission-year convention), the openFDA
+    510(k) record, and the brand''s US retail page fetched and CACHED (research-cache/web/e86842fd5089ba2b.md)
+    because the domain classifies unknown. 26 quoted spans verified: 8 against the FDA
+    PDF text, 15 against the cached brand page, 3 against the openFDA JSON (decision_description,
+    advisory_committee_description, statement_or_summary). Zero unsourced quotes. The
+    three openFDA ones first showed as FAILURES because my checker only held two of the
+    three sources, which is a checker gap and not a page defect; closed by verifying them
+    as exact field values.
+    THE PAGE''S FINDING is that this file is unusually generous with numbers and unusually
+    frank that none of them were tested on people: it publishes an irradiance for every
+    wavelength in every mode plus a 10-minute treatment time, so the dose is computable,
+    while stating "Clinical performance testing was not needed for this 510(k)". The J/cm2
+    table is CALCULATED here from those inputs and says so; the per-mode sums are flagged as
+    this page''s inference because the file never says a mode''s LEDs run simultaneously.
+    THE SHARPEST CONTRAST, and it is documented on both sides: the clearance gives green
+    532nm no therapeutic purpose, calling Mode 4 "provided for user comfort and relaxation
+    purposes only", while the brand page attaches "Appearance of pigmentation reduced by 4.1%
+    in 8 weeks (with 100% of participants showing a reduction)" to that same wavelength. Both
+    can be true, which the page says rather than alleging a contradiction; it also notes the
+    100% describes direction, not magnitude, and that 4.1 is the smallest figure on that page.
+    ALSO FOUND: Mode 1 is a muscle, joint and circulation indication rather than a skin one,
+    and it rides on a tertiary predicate that is a body PANEL (Lumaflex, K260129), not a mask.
+    Fitzpatrick I to IV only, which the brand page does not carry.
+    IRRADIANCE REPORTED, NOT QUOTED, per the column-interleave rule learned on the TheraFace
+    and NuFACE pages: a six-column comparison table yields no contiguous label-plus-value
+    string, so the figures were read by column position and the footnote states that.
+    A SEARCH-SYNTHESIS TRAP CAUGHT: the web search summary asserted 566 LEDs and 5 modes. The
+    page itself says 750 LEDs and 4 modes, matching the filing''s four. Nothing from the search
+    summary was used; every brand figure comes from the cached page text.
+    PRICE: $569.99 and up, from the cached page. No Apify call was made and none was needed.
+    DELIBERATELY NOT ASSERTED: that the retail "Series 3" page IS model MK-110D. The string
+    MK-110D does not occur on it (string-checked), so the page says the identification rests on
+    matching six wavelengths, four modes and ten-minute sessions. Also not asserted: any
+    corporate relationship between The Beauty Tech Group Ltd and CurrentBody.Com Ltd, since
+    these filings do not state one, and that is the same unsupported-negative class as the
+    "unrelated firms" error of 2026-12-08.
+    VERIFIED ABSENCES, each by string search of the cached page text: no occurrence of mW/cm2
+    or J/cm2 on the brand page, so the brand publishes no irradiance or dose while its own FDA
+    file does.'

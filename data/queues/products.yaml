@@ -7203,7 +7203,7 @@
 - name: CurrentBody Skin LED Multi Light Therapy Mask (MK-110D)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: currentbody-skin-led-light-therapy-mask-series-2
   source: K260715, product code OHS, applicant The Beauty Tech Group Ltd, per openFDA
     queried 2026-11-17. The NEWEST CurrentBody mask and the only one from this applicant,
@@ -8051,3 +8051,18 @@
     that the most-trialled OTC mask is no longer buyable, and that is worth saying
     rather than padding. Do not assert a current price or availability without a live
     brand or retailer source.'
+- name: Lumaflex Panel (ZLD-05 / ZLD-05A / ZLD-05APro), K260129
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Named as the TERTIARY predicate of K260715 (CurrentBody MK-110D), read
+    in full 2026-12-10, referenced specifically to support that mask''s ILY therapeutic
+    heating indication (minor muscle and joint pain, arthritis, muscle spasm, circulation).
+    sk find returns no Lumaflex page. Worth covering because it is the device a FACE
+    MASK''s pain claim is built on while being a body panel, and K260715''s comparison
+    table prints its irradiance per mode (ZLD-05: Mode 1 4.2, Mode 2 30, Mode 3 65
+    mW/cm2; ZLD-05A and ZLD-05APro differ), so the dose arithmetic is available from
+    that table alone. Note the table renders one value as ''65mmW/cm2'', an apparent
+    typo in the FDA document; do not propagate it without checking the Lumaflex filing
+    itself.'

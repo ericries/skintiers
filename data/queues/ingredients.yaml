@@ -5439,3 +5439,17 @@
     starch'' misses. Low priority and genuinely optional: the honest page may be that
     it absorbs surface oil with no controlled sebum data, which is what the hub already
     says in one clause. Skip rather than pad if there is nothing beyond that.'
+- name: IEC 60601-2-83 (home light therapy equipment) as a third photobiological standard
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'NOT an ingredient in the cosmetic sense; filed here only because the site
+    has no better type for a standards concept and the ingredient lane is where device-adjacent
+    reference material has landed before. Grounded in K260715 (read 2026-12-10), which
+    names IEC 60601-2-83 alongside IEC 62471:2006. The site''s lists/home-led-devices-by-photobiological-standard
+    currently frames optical-safety disclosure as a two-standard question (62471 or
+    60601-2-57); a third standard appearing in a 2026 filing suggests the framing
+    should be re-derived from the filings rather than fixed. If the user would rather
+    this not become a page, resolve the row: the real work is the list-lede fix queued
+    alongside it, and this is a note so the standard is not forgotten.'
