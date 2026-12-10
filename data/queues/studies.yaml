@@ -2909,3 +2909,22 @@
     in whom, and whether 40% is its figure or a derived one. Do NOT assume ''spots''
     means pigmentation; in UK usage it commonly means acne lesions, and the claim
     sits under the blue acne wavelength.'
+- name: Read Horsham 2021 in FULL to settle the tinted-product ambiguity
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in lists/tinted-sunscreens-the-uv-camera-check-cannot-verify,
+    published 2026-12-10, whose central claim rests on one grammatically ambiguous
+    abstract sentence: ''it was observed that UV photography could not identify the
+    areas missed for all tinted products''. That can mean the camera failed on EVERY
+    tinted product or failed on some while the authors declined to generalise, and
+    the two readings differ in how strong the list''s advice can be. The existing
+    study page states plainly that only the PubMed abstract was read. JMIR Dermatology
+    is OPEN ACCESS and the article is PMCID PMC10501517, so the full text is freely
+    retrievable without a paywall or an Apify call: read the Methods for how many
+    tinted products were tested and the Results for what each showed, then update
+    BOTH the study page and the list, and remove the ambiguity note from the list
+    if the full text settles it. Also look for the coverage-decay figures (18%, 29%,
+    2 hours, 6 hours) that the study page records as absent from the abstract; if
+    they appear in the full text, that resolves a second open question.'

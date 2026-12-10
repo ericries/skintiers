@@ -19027,3 +19027,38 @@ currentbody-skin-led-multi-light-therapy-mask:
     VERIFIED ABSENCES, each by string search of the cached page text: no occurrence of mW/cm2
     or J/cm2 on the brand page, so the brand publishes no irradiance or dose while its own FDA
     file does.'
+tinted-sunscreens-the-uv-camera-check-cannot-verify:
+  last_reviewed: '2026-12-10'
+  score: 8
+  verdict: publish
+  note: 'LIST tick, main-loop self-verification, no subagent (standing instruction), force-published
+    at assurance sonnet. 8 quoted spans checked against the study page that already verified them
+    verbatim against the PubMed abstract; zero unsourced after one fix.
+    TWO ROWS AHEAD OF THIS ONE WERE CHECKED AND NOT BUILT, which is why this row was taken. The
+    queue head, the alphabetical-INCI list, is blocked on missing data and says so; I re-verified
+    the blocker rather than trusting it, and it holds: zero of 485 product pages carry any
+    INCI-shaped frontmatter field and no structured INCI is stored anywhere. The second row, a
+    narrowband-UVB versus red-light contrast, is already DONE by the page that owns the topic:
+    goals/phototherapy-atopic-dermatitis opens with "This is not a red light mask" and names the
+    technology difference in its lede, so an eighth LED list would have duplicated it. Resolved
+    that row instead of writing it.
+    THE FINDING THE PAGE ADDS, beyond listing five products: the single sentence the whole list
+    rests on is grammatically AMBIGUOUS. "could not identify the areas missed for all tinted
+    products" can mean the camera failed on every tinted product or failed on some while the
+    authors declined to generalise. Only the full article could settle it and this site has read
+    the abstract. Both readings support the same advice, which the page says, and neither supports
+    the stronger claim that tint makes a sunscreen worse, which the page explicitly declines.
+    THE HYBRIDS ARE THE REAL ANALYTICAL CONTENT: two of the five tinted products carry chemical
+    filters alongside mineral ones, and the paper''s positive conclusion is specifically about
+    "lotions with chemical filters" while its limitation is about tinted products. Nothing in the
+    abstract resolves a product that is both, so the page treats the check as unreliable on them
+    rather than assuming the chemical filters rescue it.
+    A DEFECT I INTRODUCED AND CAUGHT: I re-quoted the limitation sentence a second time with a
+    capitalised first letter, so a quotation mark surrounded text that was not verbatim. Caught by
+    my own quote checker and lowercased to match the source.
+    SCOPE STATED ON THE PAGE RATHER THAN ASSUMED: six covered products name a tint in their title;
+    five are sunscreens and the sixth is a tinted prescription acne cream with no SPF, excluded on
+    those grounds and named so the exclusion is visible. Fourteen more mention tint only in body
+    text and none was added on that basis.
+    No tier_list, following the convention of the other disclosure-style lists here: the page ranks
+    nothing by quality and tier labels would imply a judgement it does not make.'

@@ -1603,11 +1603,19 @@
     my first detector grabbed the longest quoted string on each page and flagged all
     nine as non-alphabetical, which was the detector reading prose fragments with
     commas, not the pages being wrong. Filter candidates to INCI-shaped strings before
-    trusting any result.'
+    trusting any result. BLOCKER RE-VERIFIED 2026-12-10, so nobody re-derives it:
+    still blocked, and the measurement is sharper than before. Checked programmatically,
+    ZERO of 485 product pages carry any INCI-shaped or ingredient-shaped frontmatter
+    field, so there is no structured INCI anywhere to sweep. The source cache now
+    holds 633 web pages and only 8 so much as mention incidecoder, none of them as
+    stored INCI, which is consistent with this row''s note that source_cache.py skips
+    incidecoder as a re-fetchable domain. The dependency has not moved since 2026-11-19.
+    Do not spend another tick re-measuring this; the row is correctly pending and
+    correctly unbuildable until the structured-INCI field exists.'
 - name: Tinted sunscreens, and what a UV camera cannot tell you about them
   type: list
   priority: 6
-  status: pending
+  status: done
   discovered_from: horsham-2021-uv-photography-sunscreen-coverage-pmid-37632801
   source: Grounded in PMID 37632801, which reports that UV photography could not identify
     missed areas for all tinted products. The site covers several tinted and mineral
@@ -1617,13 +1625,52 @@
 - name: Narrowband UVB versus home red light, what the two technologies actually are
   type: list
   priority: 5
-  status: pending
+  status: done
   discovered_from: phototherapy-atopic-dermatitis
   source: 'The confusion the phototherapy page exists to correct, and the site now
     has pages on both sides: phototherapy-atopic-dermatitis, home-led-light-therapy,
     led-dose-j-per-cm2-and-wavelength, home-led-devices-by-photobiological-standard
     and blue-light-eye-safety-home-devices. A list contrasting wavelength, setting,
-    regulation and evidence would be curatorial over pages that already exist'
+    regulation and evidence would be curatorial over pages that already exist RESOLVED
+    2026-12-10 as ALREADY DONE by the page that owns the topic, not as work completed
+    here.
+
+
+    goals/phototherapy-atopic-dermatitis opens with exactly the contrast this row
+    asks for: "This is
+
+    not a red light mask. Phototherapy uses ultraviolet, most often narrowband UVB;
+    the consumer
+
+    devices at [[home-led-light-therapy]] use visible red and blue light and are a
+    different
+
+    technology for different claims. Conflating them is the single commonest error
+    about this
+
+    treatment." It also links [[led-dose-j-per-cm2-and-wavelength]] in its See Also.
+
+
+    So the confusion is addressed in the lede of the page a reader arrives at, which
+    is where it does
+
+    the most good. A separate list would have been the EIGHTH LED-adjacent list here
+    (counted:
+
+    home-led-devices-by-photobiological-standard, home-led-devices-by-what-the-file-publishes,
+
+    home-led-devices-for-body-acne, led-colours-for-acne-by-evidence, minimal-evidence-led-acne-routine,
+
+    plus the two non-LED ones in that directory), and the standing lesson is to extend
+    the page that
+
+    already owns a topic rather than create a near-duplicate hub.
+
+
+    If anyone revisits this, the gap to look for is not the contrast itself but whether
+    the LED pages
+
+    link BACK to the phototherapy page as clearly as it links to them.'
 - name: Products whose website key-ingredient list names something the INCI does not
     contain
   type: list

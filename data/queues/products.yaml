@@ -8066,3 +8066,20 @@
     that table alone. Note the table renders one value as ''65mmW/cm2'', an apparent
     typo in the FDA document; do not propagate it without checking the Lumaflex filing
     itself.'
+- name: Establish which covered sunscreens are actually tinted
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in lists/tinted-sunscreens-the-uv-camera-check-cannot-verify,
+    which lists only the five products whose own TITLE names a tint. Measured 2026-12-10:
+    fourteen further published product pages mention tint somewhere in their body
+    text, among them tower-28-sos-faceguard-spf-30, supergoop-glowscreen-spf-40, naked-sundays-clear-glow-sun-stick,
+    prequel-sun-barrier-mineral-sunscreen, skin1004-madagascar-centella-air-fit-suncream
+    and purito-cica-clearing-bb-cream. A passing mention does not establish a tint,
+    so none was added. The bounded task is to read each page''s own ingredient or
+    claims section and decide: does it contain iron oxides or another colourant, and
+    does the brand describe it as tinted? Then add the genuine ones to that list.
+    Note the awkward cases on purpose: a BB cream is tinted by definition but may
+    not be sold as a sunscreen, and a glow or shimmer finish is not a tint. Do not
+    resolve this by guessing from product names.'
