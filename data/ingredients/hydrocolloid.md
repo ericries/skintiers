@@ -1,4 +1,7 @@
 ---
+aliases:
+- Pimple patch
+- Acne patch
 analyzed: '2026-09-26'
 assurance: sonnet
 name: Hydrocolloid

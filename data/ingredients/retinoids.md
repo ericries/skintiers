@@ -1,4 +1,7 @@
 ---
+aliases:
+- Vitamin A derivatives
+- Topical vitamin A
 analyzed: '2026-07-27'
 assurance: opus
 videos:

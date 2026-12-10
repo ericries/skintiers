@@ -5084,7 +5084,59 @@
     \ carried a tier (good, mid or weak), so none needed one added.\n\nMETHOD UNCHANGED\
     \ AND IT KEEPS WORKING: insert the aliases block as literal lines after the opening\
     \ delimiter. 26 insertions, 0 deletions across 11 files. Do NOT use frontmatter.dump,\
-    \ which reordered keys and reflowed video cards when tried this morning."
+    \ which reordered keys and reflowed video cards when tried this morning. PROGRESS\
+    \ 2026-12-10: 8 pages done, 12 aliases added. Count re-measured before and after,\
+    \ and the\nrow's title is now well out of date in the GOOD direction: it says\
+    \ 190 of 237 carry none, and the\ntrue figure was already 142 of 237 before this\
+    \ tick (so 48 pages had been done since 2026-11-27,\nmore than the 5 the last\
+    \ progress note recorded). It is 134 of 237 now.\n\nADDED, each taken from the\
+    \ page's own sourced prose, with the supporting words:\nretinol gets Vitamin A\
+    \ alcohol (the page: \"Retinol is the alcohol form of vitamin A\").\nretinoids\
+    \ gets Vitamin A derivatives and Topical vitamin A (the page: \"Retinoids are\
+    \ the family of\nvitamin A derivatives used on skin\").\npeptides gets Cosmetic\
+    \ peptides (the page's own opening words).\necamsule gets Mexoryl SX and Mexoryl\
+    \ (the page: \"sold as Mexoryl SX\"), which is the name almost\neveryone actually\
+    \ uses for it.\ncapryloyl-salicylic-acid-lha gets Beta-lipohydroxy acid and C8-LHA\
+    \ (the page: \"better known as\nbeta-lipohydroxy acid (LHA) or C8-LHA\").\ntetrahexyldecyl-ascorbate\
+    \ gets THDC, the abbreviation used inside a quoted passage from its own\ncited\
+    \ Swindell paper.\nselenium-sulfide gets Selenium disulfide, the form its own\
+    \ cited 2026 trial sentence uses.\nhydrocolloid gets Pimple patch and Acne patch\
+    \ (the page: \"the adhesive sticker known as a pimple\npatch or acne patch\"),\
+    \ which is high value because no transcript says hydrocolloid.\n\nVERIFIED: all\
+    \ 12 resolve at 92 to the intended page, and the controls hold with retinol, retinoids,\n\
+    tretinoin, retinaldehyde, peptides, copper-peptides, ecamsule, hydrocolloid and\
+    \ selenium-sulfide all\nstill resolving to themselves at 100. Nothing was mis-pointed.\n\
+    \nA DETECTOR CAUTION, because I built one and it produced false aliases alongside\
+    \ the real ones. A\nregex for \"also known as / sold as / INCI name / abbreviated\"\
+    \ over the alias-less pages returned 33\ncandidates, and several were the sentence\
+    \ talking about something ELSE: doxycycline \"also called\nstratum corneum tryptic\
+    \ enzyme\" (that is an enzyme named later in the sentence, not the drug),\npreservatives\
+    \ \"known as a well-evidenced exfoliant for acne\", ivermectin \"known as an oral\n\
+    antiparasitic\", bakuchiol \"sold as a gentler alternative to retinol\". Each\
+    \ would have been a false\nclaim about what a substance is called. Read every\
+    \ candidate in its own sentence; the regex finds\nthe shape, not the fact.\n\n\
+    DELIBERATELY NOT ADDED, so nobody re-litigates them:\nceramides. Its prose names\
+    \ ceramide 1 and ceramide 3, which are SPECIES, not synonyms for the\nfamily.\
+    \ Aliasing a species to the umbrella page would be a naming mis-claim even though\
+    \ it would\nhelp resolution, and the page offers no actual synonym.\nhydroquinone.\
+    \ No synonym anywhere in its prose; HQ, quinol and benzene-1,4-diol are all absent,\n\
+    checked by string search. Inventing one is exactly what this row forbids.\nretinoids\
+    \ and peptides also surfaced \"Granactive Retinoid\" and \"Matrixyl\", both trade\
+    \ names for\nspecific members, not names for the family. Skipped for the same\
+    \ reason as ceramides.\nluliconazole and methyl-estradiol-propanoate-mep already\
+    \ carry their trade name or abbreviation\ninside the page NAME, so an alias adds\
+    \ nothing.\n\nONE SIDE EFFECT WORTH KNOWING: bare \"vitamin A\" now resolves to\
+    \ retinol at 80, where before it\nresolved to the A313 product at 80. Both are\
+    \ weak matches rather than authoritative ones. I did NOT\nadd bare \"Vitamin A\"\
+    \ to retinoids, which would make it a 92: vitamin A is the parent compound and\n\
+    retinoids are its derivatives, so the equivalence is loose, and oral vitamin A\
+    \ is out of scope here,\nso a supplement query should not land confidently on\
+    \ a topical page. Left as a weak match\ndeliberately; a later tick can decide\
+    \ with these facts.\n\nA TOOL NOTE: two verification greps failed with ugrep \"\
+    exceeds complexity limits\" on a wide context\nwindow, which looks exactly like\
+    \ the term being absent. Both terms were present and were found with\npython instead.\
+    \ A failed search is not evidence of absence, including when the search tool itself\n\
+    is what failed."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -5453,3 +5505,33 @@
     should be re-derived from the filings rather than fixed. If the user would rather
     this not become a page, resolve the row: the real work is the list-lede fix queued
     alongside it, and this is a note so the standard is not forgotten.'
+- name: Ceramide species pages, or a resolution-only alias field
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'A SCHEMA QUESTION surfaced 2026-12-10 by the alias backfill, not a page
+    request. ingredients/ceramides names ceramide 1 and ceramide 3 in its prose, and
+    products commonly declare Ceramide NP, Ceramide AP and Ceramide EOP by INCI. None
+    of those is a synonym for the family, so they cannot go in aliases: without making
+    a false naming claim, and the site has no per-species ceramide pages for them
+    to point at. Two honest options, and this is the user''s call rather than a tick''s:
+    either create short species pages (probably thin, since the evidence lives at
+    the family level), or add a separate resolution-only field distinct from aliases,
+    which would also serve the same problem on peptides (Matrixyl) and retinoids (Granactive
+    Retinoid). Do NOT solve it by stuffing species names into aliases.'
+- name: Hydroquinone has no synonym on its page; establish its chemical names from
+    a primary source
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Found 2026-12-10 during alias backfill: ingredients/hydroquinone (tier:
+    good, 289 transcript mentions, one of the most-discussed alias-less pages) contains
+    NO synonym at all. Checked by string search: HQ, quinol, benzene-1,4-diol and
+    1,4-dihydroxybenzene are all absent from its prose, so nothing could be added
+    without inventing it, which this lane forbids. The fix is a one-source lookup
+    rather than a rewrite: the page already cites DailyMed and FDA material for Tri-Luma,
+    and an SPL or the FDA monograph record will give the established chemical name.
+    Add only what that source states, then the alias can be sourced like every other
+    one.'

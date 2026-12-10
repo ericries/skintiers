@@ -1,4 +1,7 @@
 ---
+aliases:
+- Mexoryl SX
+- Mexoryl
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Terephthalylidene Dicamphor Sulfonic Acid (Ecamsule)
