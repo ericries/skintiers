@@ -273,7 +273,7 @@
   tier: HIGH
   channel: https://www.tiktok.com/@ranellamd
   product_recs: restricted
-  conflict: null
+  conflict: "Co-founded Atolla, a customised-serum subscription brand, and sat on its board guiding ingredient selection; Function of Beauty announced its acquisition of Atolla in August 2021 (sourced on the person page from BeautyMatter and PR Newswire). A PAST affiliation, not a current own-brand line, and no current brand tie is established either way, so treat it as a commercial history to weigh on product commentary rather than an own-brand promo rule. Already product_recs: restricted; this records WHY, which was previously blank."
   last_pulled: '2026-11-04'
 - name: Fatima Fahs
   creator_slug: fatima-fahs

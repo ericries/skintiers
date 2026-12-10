@@ -1074,7 +1074,95 @@
     already describes); do NOT invent ''topics they cover'' from a job title, which
     would be an unverified claim about a living person. ALSO CHECK THE SOURCE CACHE
     while you are in there: that page carried a verbatim quote absent from the cache
-    whose live URL now 403s, and it had to be cut.'
+    whose live URL now 403s, and it had to be cut. PROGRESS 2026-12-10: ranella-hirsch
+    done, 16 to 15. Premise re-measured before starting and
+
+    the row''s figure was exactly right: 16 published person pages linked nothing
+    in prose.
+
+
+    It was the worst case at 506 words, 3.4 times the 150-word person limit, and the
+    same double
+
+    defect as perry-romanowski: a biography essay that pointed at nothing. Now 128
+    words with two
+
+    links, to [[skin-barrier-strengthening]] and [[skin-barrier-repair]], which are
+    the pages
+
+    carrying her two carded videos, so the page finally does the job the type exists
+    for.
+
+
+    WHAT CAME OUT RATHER THAN IN. Cutting 506 words to 128 meant dropping society
+    fellowships,
+
+    editorial boards, and two aggregator-sourced characterisations (an Allure "Expert
+    Derm" tag
+
+    reached via her own practice site, and a Glam listicle''s description of her Instagram
+    plus a
+
+    quote from it). Those are claims about a living person resting on weak sources,
+    so the lean
+
+    rewrite improved accuracy as well as length. The four surviving footnotes are
+    the federal NPI
+
+    registry, Doximity, BeautyMatter and PR Newswire, and I CONFIRMED all three non-primary
+    ones
+
+    are genuinely in the source cache rather than trusting the footnotes'' own "cached"
+    labels; the
+
+    one verbatim quote, "a leading dermatologist", is present in the cached PR Newswire
+    text.
+
+
+    A CROSS-SYSTEM GAP THE PAGE EXPOSED, worth repeating on the remaining 15: the
+    roster had
+
+    conflict: null for her while her page documented co-founding Atolla and its 2021
+    acquisition by
+
+    Function of Beauty. A HIGH-tier creator was marked product_recs: restricted with
+    no record of
+
+    why. Now set, worded as a PAST affiliation because no current brand tie is established
+    either
+
+    way. So when working a person page, check the roster entry against what the page
+    knows.
+
+
+    MEASURED, so the next tick does not have to guess the size of that gap: only TWO
+    other roster
+
+    entries have a blank conflict while their person page mentions a commercial tie,
+    michelle-wong
+
+    (co-founder) and dustin-portela (founder of). Queued separately. Note the detector
+    matched a
+
+    WORD, not an established tie: either page may be naming somebody else''s company,
+    so read the
+
+    sentence before writing a conflict.
+
+
+    NEXT WORST, with word counts, so nobody re-measures: shereene-idriss 369, joyce-park
+    121,
+
+    marisa-plescia 105, ron-robinson 102, renee-rouleau 79, whitney-bowe 64, heather-d-rogers
+    64,
+
+    muneeb-shah 58, javon-ford 56, cassandra-bankson 51, adam-friedman 48. Only the
+    first two are
+
+    over the 150-word limit; the rest are already lean and need links rather than
+    cuts, which is a
+
+    much smaller job than this one was.'
 - name: 'valerie-george: SCC Vice President-Elect office missing, and an employer
     discrepancy to resolve'
   type: person
@@ -1114,3 +1202,19 @@
     inbound content link. Do not manufacture mentions; if a person genuinely connects
     to nothing the site covers, that is worth recording rather than papering over,
     and may mean the page should not exist.'
+- name: Two roster entries have a blank conflict while their person page names a commercial
+    tie
+  type: person
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'MEASURED 2026-12-10 while fixing ranella-hirsch, whose roster conflict
+    was null although her page documented co-founding Atolla. Scanned every roster
+    entry with no conflict against its person page for founder/own-brand/chief-medical/acquisition
+    wording: exactly TWO remain, michelle-wong (co-founder) and dustin-portela (founder
+    of). READ THE SENTENCE FIRST, because the detector matched a word and not an established
+    tie; a page can name somebody else''s company, and Michelle Wong is a cosmetic
+    chemist whose page may be describing a venture she writes about rather than owns.
+    If the tie is real and sourced on the page, record it with sk roster-set --conflict
+    and word it as present or past accordingly; if it is not, leave the roster blank
+    and say so here so nobody re-checks it. Small and bounded: two entries.'

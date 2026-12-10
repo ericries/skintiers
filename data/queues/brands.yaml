@@ -1111,3 +1111,16 @@
     page cannot roll it up. That is a one-line frontmatter fix and should be done
     before anyone rewrites the brand page. Keep any brand-page work to the lean standard:
     its job is to link the products, not to narrate the company.'
+- name: Atolla (customised-serum subscription brand, acquired 2021)
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Surfaced by people/ranella-hirsch, which documents her co-founding it and
+    Function of Beauty''s August 2021 acquisition (BeautyMatter and PR Newswire, both
+    cached). CHECK WHETHER IT STILL EXISTS BEFORE WRITING ANYTHING: the acquisition
+    is five years old and the site has no Atolla product pages, so a brand page may
+    have nothing to link to, which is the one job the brand type has. If the brand
+    is defunct or absorbed, resolve this row saying so rather than writing a history
+    essay, since brand pages here are discovery aids and not company profiles. Only
+    worth a page if it still sells products this site would cover.'
