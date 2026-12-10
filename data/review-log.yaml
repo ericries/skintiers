@@ -14816,28 +14816,51 @@ tinea-cruris-jock-itch:
   score: 9
   verdict: publish
 led-dose-j-per-cm2-and-wavelength:
-  last_reviewed: '2026-10-23'
+  last_reviewed: '2026-12-09'
   note: 'GOAL fill tick. Duplication checked first: home-led-light-therapy owns the EFFICACY question
     and, verified by string search, contains no occurrence of J/cm2, mW/cm2, joule, irradiance, fluence
-    or dose anywhere. So the dose/specification question was a genuine gap, not a rewrite. The page teaches
-    one unit conversion (J/cm2 = mW/cm2 x seconds / 1000) and works it on the only clearance in the site
-    device coverage that publishes the inputs, K172662: 67.7 mW/cm2 at 3 minutes gives about 12.2 J/cm2,
-    and the three predecessors at 62.07, 70.16 and 61.59 mW/cm2 give 11.2, 12.6 and 11.1. Arithmetic re-run
-    in python before publish and matches to 2dp. Labelled explicitly as CALCULATED here, with the footnote
-    stating the filing prints the inputs and not the dose, so no manufacturer is credited with a J/cm2
-    claim it never made. The payoff finding: those four devices span 24 to 415 cm2, a seventeen-fold area
-    spread, yet land within about 1.5 J/cm2 of each other, so a large panel is not a stronger panel. Also
-    documents numbers that LOOK like specs and are not: FOREO "<5mW" is power per emitter and cannot be
-    converted, and one Lux page carries only a customer guessing "maybe at least 50mW/cm2". CAUGHT AND
-    FIXED a real citation error pre-publish: the dpl-spotlite footnote initially carried K133823/pdf13,
-    which is the NuFACE Mini clearance, not the Spotlite one. Pulled the correct URL from the source page
-    (K183118/pdf18) and then HTTP-checked all three accessdata URLs, all 200 with a browser UA. No tier_list:
-    the page ranks nothing by evidence and best/good/mid/weak labels would imply a quality ranking it
-    does not make. Linked from home-led-light-therapy. Zero Apify spend. lint/style clean; verify warns
-    only on the revivelighttherapy domain, which is cached on the page that owns that finding. Main-loop
-    self-verification stood in for the Opus critic subagent (standing instruction not to spawn agents);
-    assurance sonnet.'
-  score: 8
+    or dose anywhere. So the dose/specification question was a genuine gap, not a rewrite. The page
+    teaches one unit conversion (J/cm2 = mW/cm2 x seconds / 1000) and works it on the only clearance
+    in the site device coverage that publishes the inputs, K172662: 67.7 mW/cm2 at 3 minutes gives
+    about 12.2 J/cm2, and the three predecessors at 62.07, 70.16 and 61.59 mW/cm2 give 11.2, 12.6
+    and 11.1. Arithmetic re-run in python before publish and matches to 2dp. Labelled explicitly as
+    CALCULATED here, with the footnote stating the filing prints the inputs and not the dose, so no
+    manufacturer is credited with a J/cm2 claim it never made. The payoff finding: those four devices
+    span 24 to 415 cm2, a seventeen-fold area spread, yet land within about 1.5 J/cm2 of each other,
+    so a large panel is not a stronger panel. Also documents numbers that LOOK like specs and are
+    not: FOREO "<5mW" is power per emitter and cannot be converted, and one Lux page carries only
+    a customer guessing "maybe at least 50mW/cm2". CAUGHT AND FIXED a real citation error pre-publish:
+    the dpl-spotlite footnote initially carried K133823/pdf13, which is the NuFACE Mini clearance,
+    not the Spotlite one. Pulled the correct URL from the source page (K183118/pdf18) and then HTTP-checked
+    all three accessdata URLs, all 200 with a browser UA. No tier_list: the page ranks nothing by
+    evidence and best/good/mid/weak labels would imply a quality ranking it does not make. Linked
+    from home-led-light-therapy. Zero Apify spend. lint/style clean; verify warns only on the revivelighttherapy
+    domain, which is cached on the page that owns that finding. Main-loop self-verification stood
+    in for the Opus critic subagent (standing instruction not to spawn agents); assurance sonnet.
+
+
+    SECOND REVIEW 2026-12-09: GOAL tick, main-loop self-verification, no subagent (standing instruction).
+    The queue row asked to verify a claim that one mask''s published 30 mW/cm2 irradiance was measured
+    at 18.5 by an outside researcher, explicitly forbidding citing the video it came from. THAT CLAIM
+    IS NOT VERIFIED AND IS LEFT OUT. One search returned mostly vendor blogs (mitoredlight, ulike,
+    evenskyn, draxe), none citable, and the single peer-reviewed hit does not contain it. A NUMBER
+    COLLISION WORTH RECORDING: that paper does contain "18.5", but it is the share of included studies
+    on wrinkle reduction (5 of 27), not an irradiance, so a grep for the figure would have appeared
+    to confirm the claim. The footnote states this absence and its scope so nobody re-runs the same
+    grep and draws the opposite conclusion. WHAT WAS SHIPPED INSTEAD is a better source for the same
+    page: Grimes DR, PLoS One 20(10) e0332995 (2025-10-01), a review of 27 LED-only dermatology trials,
+    read in full from the publisher PDF in DCU''s DORAS repository and cached (research-cache/web/2e7975ee057f35bc.md)
+    because the domain classifies unknown. It strengthens the page''s central claim from the other
+    end of the evidence chain: the trials DO print fluences, spanning 0.1 to 126 J/cm2, and not one
+    of the 27 reported any dose or fluence validation. 5 quoted spans and 9 figures string-matched
+    against the cached text, zero failures. ONE DEFECT I INTRODUCED AND CAUGHT: I had written my own
+    phrase "matches the studies" in scare quotes, which the quote checker flagged as an unsourced
+    quoted span. It read as a quotation from the paper and was not one; rewritten without quotation
+    marks. DELIBERATELY NOT ASSERTED: the video''s 2 to 20 J/cm2 "useful window" and its 630-660nm
+    / 830-850nm figures, which the row also asked about. The paper gives the range trials USED (0.1
+    to 126 J/cm2, 405 to 660nm central), which is not the same claim as a useful window, so it can
+    neither confirm nor refute it and the page says nothing about it.'
+  score: 9
   verdict: publish
 lee-2026-microsubcision-ha-vs-co2-pinhole-atrophic-acne-scars:
   last_reviewed: '2026-10-24'
@@ -18959,30 +18982,6 @@ micali-2021-cradle-cap-gel-cream-pmid-33934474:
     of 11, which is recorded on the tooling row so nobody closes them in bulk. Cross-fed the reconcile
     fix and noted on the dependent list row that its dependency is now cleared, including that its own
     text already claimed three data points existed when one did not.'
-led-dose-j-per-cm2-and-wavelength:
-  last_reviewed: '2026-12-09'
-  score: 9
-  verdict: publish
-  note: 'GOAL tick, main-loop self-verification, no subagent (standing instruction). The queue row asked
-    to verify a claim that one mask''s published 30 mW/cm2 irradiance was measured at 18.5 by an outside
-    researcher, explicitly forbidding citing the video it came from. THAT CLAIM IS NOT VERIFIED AND IS
-    LEFT OUT. One search returned mostly vendor blogs (mitoredlight, ulike, evenskyn, draxe), none citable,
-    and the single peer-reviewed hit does not contain it. A NUMBER COLLISION WORTH RECORDING: that paper
-    does contain "18.5", but it is the share of included studies on wrinkle reduction (5 of 27), not an
-    irradiance, so a grep for the figure would have appeared to confirm the claim. The footnote states
-    this absence and its scope so nobody re-runs the same grep and draws the opposite conclusion.
-    WHAT WAS SHIPPED INSTEAD is a better source for the same page: Grimes DR, PLoS One 20(10) e0332995
-    (2025-10-01), a review of 27 LED-only dermatology trials, read in full from the publisher PDF in DCU''s
-    DORAS repository and cached (research-cache/web/2e7975ee057f35bc.md) because the domain classifies
-    unknown. It strengthens the page''s central claim from the other end of the evidence chain: the trials
-    DO print fluences, spanning 0.1 to 126 J/cm2, and not one of the 27 reported any dose or fluence
-    validation. 5 quoted spans and 9 figures string-matched against the cached text, zero failures.
-    ONE DEFECT I INTRODUCED AND CAUGHT: I had written my own phrase "matches the studies" in scare quotes,
-    which the quote checker flagged as an unsourced quoted span. It read as a quotation from the paper
-    and was not one; rewritten without quotation marks. DELIBERATELY NOT ASSERTED: the video''s 2 to 20
-    J/cm2 "useful window" and its 630-660nm / 830-850nm figures, which the row also asked about. The
-    paper gives the range trials USED (0.1 to 126 J/cm2, 405 to 660nm central), which is not the same
-    claim as a useful window, so it can neither confirm nor refute it and the page says nothing about it.'
 currentbody-skin-led-multi-light-therapy-mask:
   last_reviewed: '2026-12-10'
   score: 9

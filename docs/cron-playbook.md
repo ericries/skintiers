@@ -927,3 +927,33 @@ declined to advance past it. It was preserved again today for the same reason, a
 the cursor stays at 60. Advancing would have retired a 210k-view match for an
 uncovered page twice over, with nowhere to park it, because `video_scan.py` appends
 new uploads only and cannot take a back-catalog id.
+
+## I broke CI by hand-appending to review-log.yaml, and the helper existed (2026-12-10)
+
+A GOAL tick appended a review-log entry for `led-dose-j-per-cm2-and-wavelength` with a
+shell heredoc. That page had been reviewed before, so the file ended up with the slug
+as a **duplicate top-level key**, and YAML silently keeps only the last one. CI failed
+on `tests/test_review_log_no_duplicate_keys.py`, which exists for exactly this.
+
+**My own check looked fine and was measuring the wrong thing.** After appending I ran
+`yaml.safe_load` and printed the entry count, which printed 1296 and parsed without
+error. Parsing successfully is not the same as losing nothing: there were 1297 keys and
+1296 survived. The test compares `len(yaml.safe_load(text))` against the number of
+top-level keys, and that comparison is the one worth copying. This is the same
+wrong-layer family as lint-versus-render and roster-versus-running-cron.
+
+**Use `sk add-review`.** It serialises with `yaml.safe_dump` so escaping is never
+hand-built, and for a slug that is already present it splices the entry **in place**
+instead of appending a second one. Its own docstring records that hand-built strings
+have corrupted this file before. The standing rule against hand-editing queue YAML
+covers `data/review-log.yaml` as well; I simply did not reach for the tool.
+
+**One nuance the helper does not cover.** Replacing in place discards the previous
+review's note. When a page is genuinely re-reviewed and the earlier note still records
+something true, as the LED dose page's October arithmetic check did, merge the two
+notes under one key rather than letting either disappear. That is what the fix here did:
+both reviews now live in one entry, the October working of K172662 and the December
+Grimes finding, with the second marked `SECOND REVIEW <date>`.
+
+**Verify before pushing, not after:** compare top-level key count against parsed count.
+It is one command and it would have caught this before the run went red.
