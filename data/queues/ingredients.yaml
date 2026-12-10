@@ -5414,3 +5414,28 @@
     argues and do not assume its AHA membership implies AHA-level evidence. hydroxycaprylic
     and hydroxycapric acid also have no pages but are rare enough that they are probably
     not worth one each.'
+- name: Spironolactone (oral and topical)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in conditions/oily-skin, which names oral spironolactone as one
+    of only a few interventions that touch real sebum output and again in its medical
+    disclaimer as a prescription drug used off-label. The site has NO spironolactone
+    ingredient page; sk find returns only studies/ghanem-2025-spironolactone-acne-meta-analysis,
+    so the hub cannot link the active it names. Note the oral/topical distinction
+    is the whole question for a skincare site: the evidence the hub cites is oral,
+    and topical spironolactone is a separate and much thinner case. Do not merge them
+    into one grade.'
+- name: Starch and mineral powders as sebum absorbers
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in conditions/oily-skin, which lists sebum-absorbing powders (silica,
+    starch, and no-sebum mineral powders) and says finely milled silica and starch
+    soak up surface oil while doing nothing to production. silica and kaolin both
+    have pages and are now linked from that bullet; starch has none, so sk find ''tapioca
+    starch'' misses. Low priority and genuinely optional: the honest page may be that
+    it absorbs surface oil with no controlled sebum data, which is what the hub already
+    says in one clause. Skip rather than pad if there is nothing beyond that.'

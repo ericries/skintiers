@@ -2825,3 +2825,27 @@
     no inbound content link'' is a linking task on an existing page. So match by PMID,
     then require that the row NAME be about that study rather than merely mentioning
     it.'
+- name: 'Detudom 2023: 5% EGCG vs 2% L-carnitine vs both for seborrhea (n=90)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Load-bearing citation on conditions/oily-skin with no study page: cited
+    for the claim that creams containing 5% EGCG, 2% L-carnitine, or both cut sebum
+    from baseline significantly (P<0.01) in 90 randomized people with seborrhea, with
+    EGCG outperforming L-carnitine. It is the ONLY controlled sebum data the hub has
+    for any botanical, so it carries the green-tea and L-carnitine rungs by itself.
+    Verify the comparator: the hub''s own wording is reduction FROM BASELINE in all
+    arms, which is not the same as beating a vehicle control, and that distinction
+    decides the grade.'
+- name: 'Landthaler 1980: sebaceous gland size after 12 weeks of 13-cis-retinoic acid'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: Load-bearing citation on conditions/oily-skin with no study page, quoted
+    there as a marked decrease of size of sebaceous glands of up to 90% measured by
+    histology and planimetry. It is the primary support for the hub's bottom line
+    that oral isotretinoin is the ONE intervention that durably lowers sebum production.
+    A 1980 paper needs its design and n checked before the 90% figure is leaned on
+    further; the hub pairs it with King 1982 and Cowley 1990, which also lack pages.

@@ -1604,7 +1604,52 @@
     \ treatment's side effects, not a reference to the condition. DO NOT RE-EXAMINE\
     \ IT; the page is complete at one reported match and that match should be read\
     \ as closed rather than pending.\n\nSTILL OPEN, from the earlier counts and each\
-    \ needing its sentences read: tween-and-teen-skincare 5 and oily-skin 4."
+    \ needing its sentences read: tween-and-teen-skincare 5 and oily-skin 4. PROGRESS\
+    \ 2026-12-09: oily-skin worked. Five genuine links added (isotretinoin at the\n\
+    paragraph that discusses it, tazarotene at the 42%/24-week pore result, silica\
+    \ and\nkaolin in the surface-absorbers list, houttuynia-cordata at the heartleaf\
+    \ bullet),\nthen two more after the detector improved (green-tea-egcg and l-carnitine\
+    \ at the\nbullet describing the Detudom trial of exactly those two actives). Lint,\
+    \ style and\nverify clean; the five render as real anchors to pages that exist\
+    \ in _site, checked\nagainst the build rather than the source.\n\nTHE DETECTOR\
+    \ IS NOW A SCRIPT, so no future tick re-derives it by hand:\nscripts/hub_link_gaps.py\
+    \ with tests/test_hub_link_gaps.py (12 tests). It implements\nall six known exclusions\
+    \ and, importantly, the match-surface/full-body shape this\nrow warns about, with\
+    \ the inflation bug pinned by a test.\n\nTHE HEADLINE FIGURE IS NOT PURELY A CEILING.\
+    \ This row has said since 2026-12-04 that\nthe number is a ceiling built on a\
+    \ substring match. That is half right. The detector\nalso UNDER-reports, through\
+    \ two structural blind spots found on the page being worked:\n1. A SHORT ALIAS\
+    \ BELOW THE LENGTH FLOOR. green-tea-egcg carries the alias \"EGCG\",\n   four\
+    \ characters, excluded by a five-character minimum, while the page discussed a\n\
+    \   5% EGCG trial. A real gap, invisible.\n2. A NAME WITH A TRAILING PARENTHETICAL.\
+    \ \"L-Carnitine (topical)\" never appears in\n   prose, which writes \"2% L-carnitine\"\
+    , so the raw name cannot match. Also real,\n   also invisible. Both are now linked\
+    \ and both exclusions are fixed and tested.\n\nTHERE IS NO SINGLE \"THE\" COUNT;\
+    \ IT IS A PROPERTY OF THE MATCHER, and anyone quoting a\nnumber should say which.\
+    \ Name-only matching gives 101 gaps across 53 hubs. Adding\naliases, stripped\
+    \ parentheticals and case-sensitive acronyms gives 281 across 97.\nPrecision falls\
+    \ as recall rises, measured on this one page: name-only produced 6\ncandidates\
+    \ of which 5 were genuine (83%), and the alias-only additions produced 8\ncandidates\
+    \ of which 2 were genuine (25%). So the fuller matcher is worth running, but\n\
+    roughly three in four of its extra hits are noise and it cannot be applied blind.\n\
+    \nTWO NEW FALSE-POSITIVE CLASSES, bringing the list to eight:\n7. ALIAS MATCHING\
+    \ A DIFFERENT MOLECULE, and this one is worse than class 5 because it\n   is not\
+    \ merely unhelpful, it is false. tretinoin's alias \"Retinoic acid\" matched\n\
+    \   \"13-cis-retinoic acid\", which IS isotretinoin, not tretinoin (all-trans-retinoic\n\
+    \   acid). A fixer that trusted the match would plant a factual error on the page.\n\
+    8. AMBIGUOUS STUDY ALIAS. \"Draelos 2006\" is an alias of TWO different study\
+    \ pages\n   (the Cetaphil/rosacea one and the niacinamide/sebum one) and appears\
+    \ in a bold\n   prose heading rather than a footnote, so the citation exclusion\
+    \ does not catch it.\n   There is no single correct target, so it cannot be linked\
+    \ at all.\n\nDELIBERATELY LEFT UNLINKED on oily-skin, each read in its sentence:\
+    \ sunscreen-uv-filters\nand rosacea as passing mentions in clauses that are about\
+    \ something else;\nsun-damage-photoaging, where the sentence already links out\
+    \ to retinoids for the\nbroader case; the 13-cis-retinoic acid trap above; and\
+    \ both Draelos 2006 studies.\nSix candidates remain on the page by the fuller\
+    \ matcher and all six are these.\n\nWORST REMAINING on the fuller matcher (read\
+    \ every match, precision is about 1 in 4 on\nthe alias-only hits): anti-aging\
+    \ 13, rosacea-erythematotelangiectatic 10,\neven-skin-tone 8, sun-damage-photoaging\
+    \ 7, rosacea-papulopustular 7,\nhyperpigmentation 7, tween-and-teen-skincare 6."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
