@@ -46,7 +46,7 @@ type: condition
 updated: '2026-12-05'
 videos:
 - creator: Dr. Lindsey Zubritsky (DermGuru)
-  creator_slug: null
+  creator_slug: lindsey-zubritsky
   credential: Board-certified dermatologist
   duration: 37
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.

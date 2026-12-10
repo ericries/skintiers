@@ -45,7 +45,7 @@ videos:
   note: "Verified from the video's transcript (yt-dlp, read in full); no sponsorship."
 - title: "Azelaic Acid"
   creator: 'Dr. Alexis Stephens'
-  creator_slug: 
+  creator_slug: alexis-stephens
   credential: 'Board-certified dermatologist'
   platform: YouTube
   url: https://www.youtube.com/watch?v=t_w1BTQI7T0

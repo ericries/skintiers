@@ -891,3 +891,39 @@ transparency that renders green, so composite onto white.
 A brand `og:image` for StrataXRT arrived at 5,204,436 bytes and 9500x4350 pixels, which
 is 147x the 35KB mean of the 400-odd images already in `static/images`. Resample to
 roughly 700px wide before committing.
+
+## Time since the last YouTube caption success does not predict the next one (2026-12-09)
+
+The video lanes carry a rule that reads: under about 24 hours since the last success
+the lane is throttled, over 24 hours "you hold the day's single fetch". Today the
+video-backfill lane attempted one fetch at **78.5 hours** since the last YouTube
+success, the longest quiet interval yet measured, and it returned HTTP 429.
+
+The refusal tally, in hours since the previous success: 23.1, 27.8, 30.5, 43.8, 51.8,
+54.5, 63.8, 69.8, 78.5, against ONE success at 29.5. The refusals now bracket that
+single success on both sides, shorter and longer, so no threshold separates them.
+Waiting longer does not earn a fetch, and the "over 24 hours" clause is not an
+entitlement. Rank candidates fully, spend at most one attempt per firing, and treat a
+success as a windfall. The mechanism remains unknown; do not write a new one down on
+the strength of these points, which is the same error that got the 24-hour rule
+retracted twice already.
+
+### The platform-split check earned its keep today, concretely
+
+The same prompts tell you to read the newest mtime in `research-cache/transcripts` as
+"the last success". That directory now mixes both platforms. Today its newest file was
+a TikTok transcript fetched 1.6 hours earlier by the TikTok lane, so read literally
+the check reported the YouTube lane as throttled with hours to go. Split by id shape,
+the real YouTube figure was 78.5 hours. The split does not fix the broken prediction
+above, only which number you are predicting from.
+
+### Blocked is not empty, and the distinction saved a find for the second time
+
+The cursor rule says advance on a judged-empty slice, never on one that was ranked and
+then blocked. Dr. Alexis Stephens' slice 61-75 contained `OLIVE OIL SKINCARE?`
+(eJqoHQi6JqA, 210k views) matching `ingredients/olive-oil`, which carries **zero**
+video cards. That candidate was already preserved once, by the 2026-12-05 tick that
+declined to advance past it. It was preserved again today for the same reason, and
+the cursor stays at 60. Advancing would have retired a 210k-view match for an
+uncovered page twice over, with nowhere to park it, because `video_scan.py` appends
+new uploads only and cannot take a back-catalog id.

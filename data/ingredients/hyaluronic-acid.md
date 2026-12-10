@@ -22,7 +22,7 @@ videos:
   note: "Verified from the video's transcript (yt-dlp, read in full); no sponsorship, and the video explicitly says so."
 - title: "Are Collagen Masks Worth The Hype?! Dermatologist Explains"
   creator: 'Dr Aamna Adel'
-  creator_slug: 
+  creator_slug: aamna-adel
   credential: 'Consultant dermatologist'
   platform: YouTube
   url: https://www.youtube.com/watch?v=k09F-ZHctGg

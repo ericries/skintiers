@@ -143,6 +143,21 @@ def check_profile(metadata, content):
             f"assurance: opus is only valid for critic-backed types {CRITIC_TYPES}; "
             f"a '{metadata.get('type')}' page has no Opus critic (use 'sonnet')"
         )
+    # A card whose creator_slug is empty or null is NOT a cosmetic defect: build.py
+    # groups cards onto creator feeds by that slug, so the card renders on its page
+    # and silently vanishes from the creator's feed. Four such cards sat in the tree
+    # until 2026-12-09, all four naming creators who were on the roster all along.
+    for i, card in enumerate(metadata.get("videos") or []):
+        if not isinstance(card, dict):
+            errors.append(f"videos[{i}] is not a card mapping")
+            continue
+        if not card.get("creator_slug"):
+            who = card.get("creator") or "unknown creator"
+            errors.append(
+                f"videos[{i}] ({who}) has an empty creator_slug, so the card cannot "
+                f"be grouped onto that creator's feed and disappears from it"
+            )
+
     if metadata.get("type") == "list":
         kind = metadata.get("kind")
         if not kind:
