@@ -907,6 +907,22 @@ The 99.8-hour refusal was added on 2026-12-10 and is worth its own line: more th
 days of silence on this lane, a fresh calendar day, a different creator and a different
 video, and the first caption call still returned 429. Whatever governs this endpoint, it
 is not time since the last success. Stop treating a long quiet period as credit.
+
+### A same-video controlled pair, which is how the 24-hour rule was built, now refutes it
+
+2026-12-11: video `UbbdMbhvoQM` refused at 99.8 hours since the last success and refused
+again about 18 hours later at 118.0 hours. Same video, same creator, same machine, two
+calendar days, nothing cached in between. The 24-hour rule was established on exactly this
+evidence shape, one video refused at 23.1 hours and fetched at 29.5, so a same-video pair
+that refuses at both ends is the strongest available evidence against it. Eleven refusals
+now span 23.1 to 118.0 hours against a single success at 29.5.
+
+WHAT TO DO, and it is unchanged in practice: one attempt per firing at most, expect
+refusal, treat a success as a windfall, never pass --ignore-cooldown, never mark a 429'd
+video transcript-less, and never advance last_pulled or a backfill cursor for a transcript
+you did not read. DO NOT write down a new mechanism. Two separate retractions have already
+come from doing that, and the honest position is that the period, if there is one, is not
+measurable from this host with the data available.
 Waiting longer does not earn a fetch, and the "over 24 hours" clause is not an
 entitlement. Rank candidates fully, spend at most one attempt per firing, and treat a
 success as a windfall. The mechanism remains unknown; do not write a new one down on
