@@ -7241,7 +7241,7 @@
 - name: Innisfree Daily UV Defense SPF 36 (US formula)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: beauty-of-joseon-day-dew-sunscreen-spf-50
   source: 'The third leg of the Consumer Reports US-versus-Korean finding, cached
     2026-11-17: its table records Daily UV Defense SPF 36 at UVA 5, UVB 2, average
@@ -8144,3 +8144,32 @@
     one should be set from the page''s own content, not inferred from the slug alone,
     since a slug prefix is not proof of brand. Consider whether lint should require
     brand: on product pages once backfilled.'
+- name: 'Correct the Round Lab row: its US formula has the largest label shortfall
+    in the CR table'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'COMPUTED 2026-12-11 from the cached Consumer Reports table (research-cache/web/a3303066f7051a0e.md)
+    while writing innisfree-daily-uv-defense-spf-36, and it corrects an emphasis error
+    I introduced in the Round Lab row yesterday. That row calls the US UVLock product
+    notable for its UVA score of 3, the only 3 in the table, which is true. The sharper
+    fact is that it has the LARGEST label-to-measurement shortfall of all six products:
+    50+ labelled against an average tested SPF of 16, a 34-point drop, ahead of the
+    US Beauty of Joseon product at 31 and the US Innisfree product at 20. When that
+    page is written, lead with the shortfall and keep the UVA 3 as the secondary point.
+    Also note for whoever writes it: the Korean Round Lab product is PUBLISHED at
+    round-lab-birch-juice-moisturizing-sun-spf-50 and carries none of these CR figures,
+    so the pair needs one new page plus one update, not two new pages.'
+- name: Price for both Innisfree sunscreen pages
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Both innisfree-intensive-long-lasting-sunscreen-ex and innisfree-daily-uv-defense-spf-36
+    ship with no price, stated plainly on each. The US Daily UV Defense is a US-market
+    product sold through US retail, so a price should be obtainable from the brand''s
+    own US site without an Apify call, unlike the Korean import. Bounded: one fetch
+    per product, brand site first, and if it returns a JavaScript shell say so and
+    leave the field out rather than using a marketplace listing. Do not use the Korean
+    formula''s import pricing for either.'

@@ -19095,3 +19095,33 @@ innisfree-intensive-long-lasting-sunscreen-ex:
     the product, CR''s blind panel finding all six "initially felt greasy and left a white cast",
     attributed to the group rather than this formula.
     Price not recorded and not guessed; no Apify call made.'
+innisfree-daily-uv-defense-spf-36:
+  last_reviewed: '2026-12-11'
+  score: 9
+  verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction), force-published
+    at assurance sonnet. Built from the already-cached Consumer Reports article
+    (research-cache/web/a3303066f7051a0e.md, re-read today) plus the declared INCI from INCIDecoder.
+    2 quoted spans, both string-matched against the cached text, zero unsourced.
+    I CAUGHT AND CORRECTED A FALSE SUPERLATIVE OF MY OWN, which had been sitting in the queue row
+    since 2026-12-10 and which I copied into the draft in three places: that this formula showed "the
+    widest label-to-measurement gap of the six sunscreens tested". It does not. Computed from CR''s
+    own table: by shortfall against a product''s OWN label this one is only THIRD of six at 20 points
+    (36 to 16), behind the US Round Lab product at 34 (50+ to 16) and the US Beauty of Joseon product
+    at 31 (50 to 19). What IS widest is a different comparison, the distance between a brand''s two
+    formulas, where Innisfree leads at 32 points (48 against 16) ahead of Round Lab 30 and Beauty of
+    Joseon 17. All three instances rewritten, and the footnote now states which comparison is meant,
+    gives both rankings, and records that the earlier draft and the queue row were wrong. Second
+    false superlative caught in two ticks; both were phrases I wrote as framing and then checked.
+    THE PAGE''S SUBSTANCE is the filter contrast, which the two INCI lists make concrete: this US
+    formula declares homosalate, ethylhexyl salicylate and butyl methoxydibenzoylmethane (avobenzone),
+    while the Korean sibling declares 12% nano zinc oxide and nano titanium dioxide plus bemotrizinol,
+    ethylhexyl triazone and diethylamino hydroxybenzoyl hexyl benzoate. That the UVB score is the
+    weaker half (2 of 5) while UVA matches at 5 of 5 is consistent with that filter set, and the page
+    labels that reading as its own inference rather than something CR measured or attributed.
+    NO CONCENTRATIONS STATED: unlike the Korean listing, the US INCI carries no percentages, so none
+    are given. Price not recorded and not guessed; no Apify call made. The aggregator is used only for
+    composition and the photograph, with the footnote carrying no incidecoder URL, per the gate that
+    fired on the Korean page yesterday.
+    A LINT FAILURE OF MY OWN MAKING, fixed: my correction inserted an unescaped apostrophe into a
+    single-quoted YAML scalar and broke the frontmatter. Caught by lint, escaped, re-parsed.'
