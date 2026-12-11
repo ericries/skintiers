@@ -1,4 +1,6 @@
 ---
+aliases:
+- Doxycycline
 analyzed: '2026-08-30'
 assurance: opus
 name: Doxycycline (oral, sub-antimicrobial 40mg, Oracea)

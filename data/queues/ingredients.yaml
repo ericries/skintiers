@@ -5136,7 +5136,37 @@
     exceeds complexity limits\" on a wide context\nwindow, which looks exactly like\
     \ the term being absent. Both terms were present and were found with\npython instead.\
     \ A failed search is not evidence of absence, including when the search tool itself\n\
-    is what failed."
+    is what failed. PROGRESS 2026-12-11 (second batch today): 7 more pages, 134 to\
+    \ 127 without aliases. A DIFFERENT AND SAFER METHOD than the prose-regex used\
+    \ this morning, worth reusing: take alias-less pages whose NAME carries a trailing\
+    \ parenthetical qualifier and add the stripped base name. 42 pages are in that\
+    \ shape, and the base is a genuine alternate form rather than an invented synonym,\
+    \ so no source reading is needed. BUT MOST OF THE 42 ARE NOT WORTH DOING, which\
+    \ is the finding: for pages whose slug already equals the base (abrocitinib, brimonidine,\
+    \ calcipotriene, crisaborole, cysteamine, metronidazole, pimecrolimus, upadacitinib,\
+    \ urea) the bare name ALREADY resolves at 100 via the slug, so an alias adds nothing.\
+    \ Check resolution BEFORE adding; I did, and it cut the batch from 17 candidates\
+    \ to 7. DONE, each verified at 92 afterwards with controls: clindamycin-topical\
+    \ gets Clindamycin, doxycycline-oral-subantimicrobial gets Doxycycline, erythromycin-topical\
+    \ gets Erythromycin, minocycline-topical-oral gets Minocycline, gluconolactone-pha\
+    \ gets Gluconolactone. TWO OF THE SEVEN FIXED ACTUAL MIS-RESOLUTIONS, which is\
+    \ the real win: bare 'Tacrolimus' was landing on the PRODUCT page protopic-tacrolimus-ointment\
+    \ at 80 rather than the ingredient, and 'Ascorbic acid' was landing on 3-o-ethyl-ascorbic-acid\
+    \ at 80, a different molecule. Both now resolve to the right ingredient at 92.\
+    \ CONTROLS CONFIRMED UNBROKEN: 'Protopic' still resolves to the product at 80,\
+    \ '3-O-ethyl ascorbic acid' still to its own page at 95, and bare 'vitamin C'\
+    \ still to the vitamin-c umbrella at 90 rather than being stolen by ascorbic-acid-vitamin-c.\
+    \ CAUTIONS FOR THE REST OF THE 42: ascorbic-acid-vitamin-c is named 'Ascorbic\
+    \ acid (vitamin C)' where the parenthetical is a SYNONYM not a qualifier, so stripping\
+    \ would have suggested aliasing 'Vitamin C' and colliding with the vitamin-c umbrella\
+    \ page; iscotrizinol is named with the INCI name first and the common name in\
+    \ the parenthetical, the reverse shape, so stripping gives the wrong target; ivermectin-topical\
+    \ strips to 'Topical ivermectin' when the useful alias is 'Ivermectin'; probiotics\
+    \ strips to 'Probiotics for skin' when the useful alias is 'Probiotics'. The trade\
+    \ names sitting in several parentheticals (Cibinqo, Eucrisa, Soolantra, Luzu,\
+    \ Rinvoq, Oracea, Protopic) are valuable aliases but each needs a product-page\
+    \ collision check first, as Protopic demonstrates, so they are left for a later\
+    \ batch."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -5535,3 +5565,38 @@
     and an SPL or the FDA monograph record will give the established chemical name.
     Add only what that source states, then the alias can be sourced like every other
     one.'
+- name: Trade-name aliases for drug ingredient pages, after a product-page collision
+    check each
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in the alias backfill on 2026-12-11. Seven ingredient page names
+    carry a trade name in their parenthetical: Cibinqo (abrocitinib), Eucrisa (crisaborole),
+    Soolantra (ivermectin-topical), Luzu (luliconazole), Rinvoq (upadacitinib), Oracea
+    (doxycycline-oral-subantimicrobial) and Protopic (tacrolimus-topical). Each currently
+    resolves at only 80, so an alias would lift it to 92 and these are the names people
+    actually say. THE CHECK THAT MUST COME FIRST, demonstrated by Protopic: a product
+    page protopic-tacrolimus-ointment exists, and a trade name should resolve to the
+    PRODUCT page where one exists, not the ingredient. So for each name run sk find
+    and only add the alias to the ingredient if no product page claims it. Do not
+    batch them blind. Bounded: at most seven pages, no source fetching needed since
+    the trade names are already in the page names.'
+- name: Four ingredient page names whose parenthetical is a synonym, not a qualifier
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: Found 2026-12-11 while alias-backfilling by stripping trailing parentheticals,
+    which works for qualifiers and MISLEADS for these four. ascorbic-acid-vitamin-c
+    is 'Ascorbic acid (vitamin C)', where the parenthetical is a synonym and stripping
+    would suggest aliasing 'Vitamin C', colliding with the separate vitamin-c umbrella
+    page. iscotrizinol is 'Diethylhexyl butamido triazone (Iscotrizinol)', INCI name
+    first and common name in the parenthetical, the reverse of the usual shape. ivermectin-topical
+    is 'Topical ivermectin (Soolantra)', so stripping yields 'Topical ivermectin'
+    when the useful alias is 'Ivermectin'. probiotics is 'Probiotics for skin (topical
+    and ingested)', yielding 'Probiotics for skin' when the useful alias is 'Probiotics'.
+    The bounded task is to add the RIGHT alias for each of these four by hand (Ivermectin,
+    Probiotics, and for the other two confirm nothing is needed since their leading
+    names already match), not to re-run a stripper. Mechanically generating aliases
+    from page names will keep producing these four errors.

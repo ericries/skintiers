@@ -1,4 +1,6 @@
 ---
+aliases:
+- Clindamycin
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Clindamycin (topical, for acne)

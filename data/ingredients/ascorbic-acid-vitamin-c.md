@@ -1,4 +1,6 @@
 ---
+aliases:
+- Ascorbic acid
 analyzed: '2026-07-28'
 assurance: opus
 videos:

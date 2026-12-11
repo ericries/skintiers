@@ -1,4 +1,6 @@
 ---
+aliases:
+- Tacrolimus
 analyzed: '2026-08-08'
 assurance: opus
 name: Tacrolimus (topical calcineurin inhibitor, Protopic)

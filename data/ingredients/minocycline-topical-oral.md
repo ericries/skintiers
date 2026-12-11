@@ -1,4 +1,6 @@
 ---
+aliases:
+- Minocycline
 analyzed: '2026-08-08'
 assurance: opus
 name: Minocycline (topical foam and oral)
