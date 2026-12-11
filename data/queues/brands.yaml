@@ -1060,7 +1060,25 @@
     \ site and the cheapest fix, since the page needs links rather than\ncuts), then\
     \ paulas-choice 2 of 11, vanicream 2 of 5, the-inkey-list 2 of 4, youth-to-the-people\n\
     2 of 3 at 533 words (another over-limit essay), thayers 2 of 3, murad 2 of 3,\
-    \ skinceuticals 2 of 2\nat 499 words."
+    \ skinceuticals 2 of 2\nat 499 words. PROGRESS 2026-12-11: neutrogena done, 19\
+    \ to 18. It was the biggest single discovery gap on the site, 4 of 9 products\
+    \ unlinked on a 38-word page, and the cheapest kind of fix since the page needed\
+    \ links rather than cuts. Now 70 words with all nine linked. THE LIST IS NOW GROUPED,\
+    \ which is worth copying for any brand whose range crosses regulatory categories:\
+    \ face and sun care, then medicated scalp, then the device. The grouping is not\
+    \ decoration, it is the regulatory split, and I VERIFIED IT FROM THE PRODUCT PAGES\
+    \ rather than assuming: the T/Gel page records solubilized coal tar extract equivalent\
+    \ to coal tar 0.5% as a recognized OTC active, the T/Sal page records an OTC salicylic\
+    \ acid monograph drug at 3%, and the light therapy mask page records 510(k) clearance\
+    \ K180847 from June 2018. So the scalp line really is where the brand's OTC drug\
+    \ products sit, and the mask is a cleared device rather than an approved drug,\
+    \ which is why it sits on its own. REMINDER FOR THIS ROW: both its headline 28\
+    \ and my counts are computed from the product pages' brand: frontmatter field,\
+    \ and 44 published product pages carry none, so the number understates the real\
+    \ gap. Judge progress by which brands are clean. NEXT, from today's measurement:\
+    \ paulas-choice 2 of 11, vanicream 2 of 5, the-inkey-list 2 of 4, youth-to-the-people\
+    \ 2 of 3 at 533 words (an over-limit essay like skinmedica was), thayers 2 of\
+    \ 3, murad 2 of 3, skinceuticals 2 of 2 at 499 words (also over limit)."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3
