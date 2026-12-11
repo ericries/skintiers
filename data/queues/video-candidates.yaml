@@ -10662,7 +10662,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-10-06'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: choosing a paint colour for her office; not skincare content
 - id: _nf5ycLaOpI
   title: 'undupeable products that can''t be replaced #dermatologist #undupeable'
   creator: Dr Aamna Adel
@@ -11281,7 +11282,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-10-08'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: general listen-to-your-skin advice; no single existing page is its subject
 - id: '7694268886903983374'
   title: Seems like everything is hydrating and I’m not mad at that! @BIOSSANC...
   creator: Ella (@your.estie.ella)
@@ -12137,7 +12139,8 @@
   conflict: null
   posted: '2026-10-12'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'full caption carries @odacite body oil with a purchase directive plus #skincaresubscriptionbox for her own Dermy Doc Box; truncated title read as pure education'
 - id: '7696268395909500181'
   title: which one? I think I am once again 2 different shades for face and neck
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -12178,7 +12181,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-10-12'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: pico laser personal footage; sk find returns no pico laser page, only a weak match to a different laser technology
 - id: '7695621079636741382'
   title: Can’t tell what’s angrier, me or my skin Why do you think some brands...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -12407,7 +12411,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-10-12'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: product pick (azulene) from a creator with an Amazon affiliate storefront; picks treated as effectively paid
 - id: '7695449315606678798'
   title: This is why you read the ingredient list…because is 2 steps in 1 prod...
   creator: Kristin Leite (kristingl)

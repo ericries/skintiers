@@ -12,6 +12,18 @@ slug: reading-a-brands-clinical-claim
 status: published
 type: goal
 updated: '2026-12-05'
+videos:
+- title: Do not trust all the marketing you see
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7693894746208537869
+  posted: '2026-10-07'
+  related: [dark-circles, skin-barrier-repair, enlarged-pores]
+  thesis: Licensed esthetician Ella, who is not a dermatologist or cosmetic chemist, reads the small print under skincare marketing claims and shows what each wording leaves out. A claim resting on immediate improvement, she argues, says nothing about the state of the skin beforehand, so almost any moisturiser would improve smoothness on skin that was already dehydrated; and a figure like 93 percent of users saying their eyes look brighter never states how much brighter, which sets a buyer up for disappointment. She contrasts those with a claim she considers properly specified, one giving the size of the effect, the time it took and the number of subjects, and asks why brands do not supply that detail as standard.
+  note: Verified from the clip's own TikTok subtitles (manual track, read in full, 162s). Sponsorship scan of the transcript AND the full untruncated caption returned zero hits for sponsor, ad, paid partnership, gifted, code, affiliate, link in bio or ShopMy; the caption carries only topic hashtags and no brand tag. She works through specific brands' claim wording, critically in one case and approvingly in another where the disclosure was fuller, but the brands are deliberately not named in the thesis because the transferable content is how to read the claim rather than a verdict on any product, and because this site does not relay a creator's product verdicts. Two brand mentions in 162 seconds, one each, with no superlative vendor language, so the brand-segment read passes as well as the marker scan.
+
 ---
 
 Most skincare studies are real. That is the problem: real and uncontrolled, real and run by the seller, or real and impossible to find. **Bottom line:** three questions separate a claim you can weigh from one you cannot, and none of them requires understanding the science.
