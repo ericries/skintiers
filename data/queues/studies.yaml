@@ -2268,7 +2268,7 @@
 - name: 'Kashetsky 2024: PIH treatment outcomes systematic review (PMID 37843491)'
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: post-inflammatory-hyperpigmentation
   source: 'The spine of [[post-inflammatory-hyperpigmentation]], shipped 2026-11-12,
     and it has no study page while two hubs now lean on it. Kashetsky N, Feschuk A,
@@ -2281,7 +2281,84 @@
     TO CARRY OVER, do not smooth them: the abstract prints the SAME 18.1 percent and
     56/309 for both complete and poor-to-no response in the laser group, and the denominators
     sum to 859 against 877 stated. KEY LIMITATION the authors give themselves: most
-    included cases were acne-associated.'
+    included cases were acne-associated. RESOLVED 2026-12-11 as ALREADY SERVED, not
+    as a page written. The row''s literal premise is true,
+
+    there is no study page for PMID 37843491, but its PURPOSE is already met and a
+    study page would
+
+    duplicate an existing one number for number.
+
+
+    conditions/post-inflammatory-hyperpigmentation carries the whole review: 41 studies,
+    877 patients,
+
+    PRISMA, and every response figure (complete 18.1 / 5.4 / 2.4, partial 84.9 / 72.4
+    / 61.2 / 33.3,
+
+    poor-to-no 66.7 / 22.2 / 18.1 / 12.7), the 2.6% n=8/309 worsening, the adverse
+    events in 10 patients
+
+    all on topicals, and the full citation with DOI. Checked by string search, not
+    by reading impression.
+
+
+    IT ALSO ALREADY CARRIES THE TWO ODDITIES, correctly and more carefully than I
+    expected: it records
+
+    the duplicated 18.1% and n=56/309 appearing for BOTH complete response and poor-to-no
+    response
+
+    "as published without inferring which is correct", and it records that the four
+    denominators (309,
+
+    369, 166, 15) sum to 859 rather than the stated 877, "which the abstract does
+    not explain".
+
+
+    ONE THING I CAN ADD, and it is arithmetic rather than a new source, so it is queued
+    as a condition
+
+    edit rather than done here: the laser and energy-based arm''s four categories
+    sum EXACTLY to their
+
+    denominator, 56 complete + 189 partial + 56 poor-to-no + 8 worsened = 309. That
+    means the duplicated
+
+    56 is internally consistent and cannot be a simple transcription slip, because
+    changing either 56
+
+    would stop the arm adding up. The condition page''s open question can therefore
+    be narrowed from
+
+    "one of these is probably wrong" to "both are needed for the arm to total, so
+    if there is an error it
+
+    is upstream of the arithmetic". The other three arms also sum exactly (369, 166,
+    15), so the 18-patient
+
+    gap sits between the arm totals and the headline 877 rather than inside any arm.
+
+
+    WHAT A STUDY PAGE WOULD STILL ADD, so the user can overrule this if they want
+    one: the PICOS framing,
+
+    the fact that results are presented descriptively with no meta-analysis or pooled
+    effect size, the
+
+    University of British Columbia affiliation, and a machine-readable home for the
+    routine builder rather
+
+    than prose on a 1137-word condition hub. None of that is a number a reader needs,
+    which is why I judged
+
+    the duplication the bigger cost. If study pages are meant to be the routine builder''s
+    data layer
+
+    regardless of prose coverage, that is a schema decision and it should be made
+    once for all such cases
+
+    rather than per row.'
 - name: 'Jones 2021: CAM for acne, atopic dermatitis and psoriasis (PMID 34409356)'
   type: study
   priority: 5
@@ -2928,3 +3005,21 @@
     if the full text settles it. Also look for the coverage-decay figures (18%, 29%,
     2 hours, 6 hours) that the study page records as absent from the abstract; if
     they appear in the full text, that resolves a second open question.'
+- name: Should study pages exist for reviews a condition hub already covers number
+    for number?
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'A SCHEMA QUESTION raised 2026-12-11 by the Kashetsky row, which was resolved
+    as already-served rather than built. The study type is described as agent-facing
+    infrastructure for routine analysis, which argues for a page per study regardless
+    of prose coverage; the standing writing rule says never re-explain what another
+    page already owns, which argues against. For Kashetsky the condition hub carried
+    every figure, both data oddities and the full citation, so a study page would
+    have duplicated it entirely and I judged duplication the bigger cost. That judgement
+    should not be re-made row by row. The user''s call: either study pages are the
+    routine builder''s data layer and get written even when duplicative (in which
+    case say so and the Kashetsky row can be reopened), or they are for studies whose
+    detail does not fit a hub (in which case this resolution is the pattern and other
+    rows should be checked the same way before drafting).'

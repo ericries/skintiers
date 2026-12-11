@@ -1710,3 +1710,21 @@
     risk of developing high-grade ARD, particularly in treatment sites with irregular
     anatomical contours, such as head and neck cancers''. Keep the hub tight and prefer
     a tier_list; do not restate the silicone mechanism, which belongs to silicone-gel-and-sheeting-for-scars.'
+- name: Narrow the Kashetsky duplicate-56 question with arithmetic already done
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'VERIFIED ARITHMETIC 2026-12-11, grounded in conditions/post-inflammatory-hyperpigmentation,
+    which currently records the duplicated 18.1% n=56/309 for both complete and poor-to-no
+    response ''as published without inferring which is correct''. That caution can
+    be narrowed without any new source: the laser and energy-based arm''s four categories
+    sum EXACTLY to their denominator, 56 + 189 + 56 + 8 = 309, so both 56s are required
+    for the arm to total and the duplicate cannot be a simple transcription slip.
+    The other three arms also sum exactly (topicals 20+267+82=369, combination 4+141+21=166,
+    peels 5+10=15), which places the 18-patient gap between the summed arms (859)
+    and the headline 877 rather than inside any arm. BOUNDED EDIT: one or two sentences
+    on the existing page, no new footnote needed since the figures are already cited
+    there. Do NOT claim the review is wrong; the honest statement is that the arithmetic
+    is internally consistent, so if there is an error it is upstream of it. Also do
+    not restate figures the page already has.'
