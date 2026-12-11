@@ -1649,7 +1649,30 @@
     \ matcher and all six are these.\n\nWORST REMAINING on the fuller matcher (read\
     \ every match, precision is about 1 in 4 on\nthe alias-only hits): anti-aging\
     \ 13, rosacea-erythematotelangiectatic 10,\neven-skin-tone 8, sun-damage-photoaging\
-    \ 7, rosacea-papulopustular 7,\nhyperpigmentation 7, tween-and-teen-skincare 6."
+    \ 7, rosacea-papulopustular 7,\nhyperpigmentation 7, tween-and-teen-skincare 6.\
+    \ PROGRESS 2026-12-11: rosacea-erythematotelangiectatic closed from 9 gaps to\
+    \ 3, and the 3 remaining are deliberate. Six links added, each read in its sentence\
+    \ first: mirvaso-brimonidine-gel at 'FDA-approved (as Mirvaso)', rhofade-oxymetazoline-1-cream\
+    \ at 'FDA-approved (as Rhofade)', oxymetazoline-topical at the generic 'brimonidine\
+    \ and oxymetazoline' clause (the brand mentions take the PRODUCT pages, the generic\
+    \ mention takes the INGREDIENT page, which is the distinction worth copying),\
+    \ doxycycline-oral-subantimicrobial and isotretinoin at the sentence naming the\
+    \ out-of-scope oral prescriptions, and the fowler-2013 study page inside the citation\
+    \ parenthetical. TWO CLASS-5 FALSE POSITIVES LEFT ALONE, both the dangerous kind:\
+    \ collagen-topical matched 'UV degrades dermal collagen and elastin', which is\
+    \ the reader's own dermis and not a collagen cream, and peptides matched 'rosacea-type\
+    \ peptides', the cathelicidin example this row already documents. A third, capsaicin,\
+    \ is a passing mention inside a TRP-channel mechanism aside and adds nothing.\
+    \ ONE LINK THE DETECTOR CORRECTLY DID NOT FLAG: brimonidine, because the page\
+    \ already links it; the asymmetry where the generic brimonidine was linked but\
+    \ generic oxymetazoline was not is exactly the kind of gap this row exists to\
+    \ close. ON THE FOWLER DECISION, since it is a judgement a later tick may need:\
+    \ only Fowler 2013 has a page, so the parenthetical '(Fowler 2012, Fowler 2013,\
+    \ FDA label)' now links one of three items. I judged that normal practice rather\
+    \ than misleading, since the site genuinely covers that one trial. NEXT WORST\
+    \ CONDITIONS, recomputed today: sun-damage-photoaging 7 (and note it is a CONDITION,\
+    \ not a goal, which I guessed wrong before checking), rosacea-papulopustular 7,\
+    \ hyperpigmentation 7, milia 6, enlarged-pores 6."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition

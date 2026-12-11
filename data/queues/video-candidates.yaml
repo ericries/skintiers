@@ -12638,7 +12638,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-10-13'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: no English transcript; full caption is a two-brand sunscreen first-impressions review (@Ultra Violette vs @Naked Sundays) that the truncated title hid
 - id: '7696125913586568462'
   title: 'Simple Skincare Saves Skin #azelaicacid #retinoid #acneproneskin #sim...'
   creator: Ella (@your.estie.ella)
@@ -14425,7 +14426,8 @@
   conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
   posted: '2026-10-25'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: glass-skin clip tagging two brands (@Geek & Gorgeous, @IUNIK); strict reading pending the brand-tag POLICY ruling
 - id: '7700641345098009869'
   title: 'The toner pad list, curated by a beauty product developer: @House of ...'
   creator: Kristin Leite (kristingl)
@@ -15174,7 +15176,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-10-30'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: Halloween costume clip, not skincare content
 - id: wzSDHKKc3dY
   title: Expensive Skincare I’d Pay For—and Where I’d Save
   creator: Dr. Daniel Sugai
@@ -15383,7 +15386,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-10-30'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: shopping-advice clip (#sephorasale); no single existing page is its subject
 - id: 5Fzgkxd8OAg
   title: My Hair Loss Story (What ACTUALLY Fixed It, 10 Years Later) | Dermatologist Adel
   creator: Dr Aamna Adel
@@ -16066,7 +16070,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-11-03'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: multi-topic clip (pore strip, sulfur mask, lash extensions); not single-topic
 - id: '7703644085680147725'
   title: A rug, curtains, and a big comfy chair are top priorities at the mome...
   creator: Ella (@your.estie.ella)
@@ -16204,7 +16209,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-11-04'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: gift-set roundup tagging three brands; gifting/promo pattern
 - id: '7704697546383396127'
   title: The truth is, most people need more hydration as the seasons change. ...
   creator: Dr. Aegean Chan
