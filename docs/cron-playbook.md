@@ -1003,3 +1003,57 @@ needs chaptered timestamps, which is a different job.
 **So the fallback is not a path to a card right now, and checking it costs nothing.** Run
 the cross-reference anyway on a blocked day, because it is free and it is the only way the
 answer changes, but expect this result until a scan adds longer-form rows.
+
+### An until-loop that tests the wrong thing (2026-12-12)
+
+Waiting for CI to settle, I wrote:
+
+    until .venv/bin/python scripts/ci_status.py 2>&1 | grep -qv "in flight"; do sleep 20; done
+
+`grep -qv PATTERN` succeeds when **any line** lacks the pattern, and
+`ci_status.py` prints two lines when a run is in flight:
+
+    NOT SHIPPED YET: HEAD f692738a has a run still in flight (in_progress). ...
+      CI GREEN: last completed run succeeded (2026-12-12T19:19, 49015357511)
+
+The second line never contains "in flight", so the condition was true on the
+first iteration and the loop exited immediately — reporting a settled CI
+while the run was still going, and reporting it with the GREEN line that
+belongs to an EARLIER commit, which is the exact confusion `ci_status.py`
+prints its first line to prevent.
+
+The correct form negates the whole command, not the lines:
+
+    until ! .venv/bin/python scripts/ci_status.py 2>&1 | grep -q "in flight"; do sleep 20; done
+
+Same family as the rotted-superlative fixes in the commit that triggered
+this wait: the check measured a different layer than the question. `grep -v`
+inside a loop condition is a standing smell — it answers "is some line
+unlike this?" when the question is "is the output unlike this?".
+
+**And the corrected loop was still wrong.** Both loops — flawed and fixed —
+ended up reporting on a DIFFERENT commit than the one being waited for:
+
+    NOT SHIPPED YET: no run exists for HEAD a502cab7.
+
+`ci_status.py` keys on whatever `HEAD` is when it runs, and I committed the
+playbook note while the wait was running. A LOCAL COMMIT is enough to move
+it; I had held back the push specifically to avoid a moving HEAD, which
+shows the push was never the thing that moved it. So the fixed loop exited
+too, not because the run settled but because "in flight" was replaced by
+"no run exists" for a commit that had never been pushed. Two different
+exits, both reading as success, neither having observed the run.
+
+A wait for a specific commit must name that commit, not HEAD:
+
+    SHA=f692738a
+    until [ -n "$(gh run list --limit 15 --json headSha,status,conclusion \
+      -q "[.[]|select(.headSha|startswith(\"$SHA\"))|select(.status==\"completed\")|.conclusion][0]")" ]
+    do sleep 30; done
+
+The run was in fact still `in_progress` 20 minutes after the push, so the
+patience was warranted and both loops would have lied about it. Note the
+shape: fixing the grep made the loop correct about lines-versus-output and
+left it wrong about WHICH COMMIT it was asking about. One wrong-layer bug
+masked a second one underneath it, and the first fix did not reveal the
+second — querying the SHA directly did.
