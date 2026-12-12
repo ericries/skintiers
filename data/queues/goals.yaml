@@ -1814,3 +1814,19 @@
     pages on each, read why they link, and decide whether the hub belongs in their
     See Also at all. Do NOT mass-remove links; this is a read-and-judge task, and
     a navigation link can be perfectly appropriate even when it is not a ranking signal.'
+- name: Does an AHA mask's contact time change what the ingredient evidence supports?
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'A GENUINE GAP surfaced by products/dr-idriss-major-fade-flash-mask, which
+    is a 15% glycolic plus 3% lactic acid mask rinsed off after ten minutes. The site''s
+    ingredient evidence for alpha-hydroxy acids, on glycolic-acid and lactic-acid,
+    and for tranexamic-acid, rests on leave-on or in-office use. Neither maps cleanly
+    onto brief contact followed by rinsing, and the product page had to say so rather
+    than lean on either. goals/exfoliation covers strength and frequency but, checked
+    today, not contact time. The bounded task is a section on that existing page rather
+    than a new hub: what the rinse-off versus leave-on distinction does to an acid''s
+    effective dose, and whether any trial compares them directly. Do NOT assert that
+    short contact is ineffective; the honest finding may be that nobody has tested
+    it, which is itself the answer a reader needs before paying mask prices.'

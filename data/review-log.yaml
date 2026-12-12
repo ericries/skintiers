@@ -19125,3 +19125,35 @@ innisfree-daily-uv-defense-spf-36:
     fired on the Korean page yesterday.
     A LINT FAILURE OF MY OWN MAKING, fixed: my correction inserted an unescaped apostrophe into a
     single-quoted YAML scalar and broke the frontmatter. Caught by lint, escaped, re-parsed.'
+dr-idriss-major-fade-flash-mask:
+  last_reviewed: '2026-12-11'
+  score: 9
+  verdict: publish
+  note: 'PRODUCT tick, main-loop self-verification, no subagent (standing instruction), force-published
+    at assurance sonnet. Brand page fetched and CACHED (research-cache/web/9a1d0719aadb9ff3.md); 10
+    quoted spans string-matched against that cached text, zero failures.
+    THE PAGE''S FINDING IS IN THE ASTERISK. Every quantified claim on the product page is footnoted
+    "Based on an independent clinical and consumer perception study of 29 subjects after 8 weeks using
+    the Major Fade Solution System", and the Solution System is a separate $165 bundle listed on the
+    same page, against $48 for this mask. A study of three products used together cannot support a
+    claim about one of them alone, which is the most useful thing a buyer can know here and is stated
+    in the lede rather than buried.
+    VERIFIED ABSENCES, each by string search of the cached text: no pH anywhere, no control-arm
+    description, and no name for the "Award Winning" claim. The pH absence is the load-bearing one,
+    because at a stated 15% glycolic acid the pH decides how much acid is active, and sodium hydroxide
+    in the list shows the formula is at least partly neutralised.
+    DELIBERATELY NOT ASSERTED: availability. The flattened page text puts a "Sold Out" label beside
+    several products in a bestsellers carousel, including this one, in a position that cannot be
+    attributed to a specific product, so the footnote says so and makes no claim either way. Also not
+    asserted: that incidecoder lacks this product. Four slug guesses missed and a failed guess is not
+    evidence of absence, which the image_unresolvable note records in those words.
+    THE CONFLICT IS DISCLOSED ON THE PAGE, not just in the footnote: this is dermatologist Shereene
+    Idriss''s own line, linked to her person page, with the point made that this is not a mark against
+    the formula but means her commentary on it is not independent. That person page was rewritten
+    yesterday and already records the affiliation, so the two agree.
+    GRADES split cosmetic only, with no health claim anywhere: exfoliation graded modest/mixed because
+    the AHA class evidence is real while nothing isolates this formula, and discoloration graded
+    unknown/none because the tranexamic acid literature is on leave-on formulas rather than ten minutes
+    and a rinse.
+    ONE GATE FIX: sk verify flagged an uncited statistic where the pH paragraph reused the 15% figure
+    illustratively; citation added rather than the figure dropped.'

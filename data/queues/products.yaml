@@ -7277,7 +7277,7 @@
 - name: Dr. Idriss Major Fade Flash Mask
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: skin-type
   source: 'Named and explained in Ella (@your.estie.ella) TikTok 7692797526822358286,
     2026-10-03: a glycolic acid mask she uses one to two times a week for evening
@@ -8173,3 +8173,22 @@
     per product, brand site first, and if it returns a JavaScript shell say so and
     leave the field out rather than using a marketplace listing. Do not use the Korean
     formula''s import pricing for either.'
+- name: Dr. Idriss Major Fade Solution System (the $165 bundle the brand's study actually
+    tested)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in products/dr-idriss-major-fade-flash-mask, published 2026-12-11
+    from the brand page cached at research-cache/web/9a1d0719aadb9ff3.md. Every quantified
+    claim across the Major Fade line is footnoted to ''an independent clinical and
+    consumer perception study of 29 subjects after 8 weeks using the Major Fade Solution
+    System'', so the SYSTEM is the only thing the brand''s own evidence describes.
+    It is listed at $165 against $48 for the mask alone, and the same page lists its
+    components: Active Seal $58, Hyper Serum $68, Active Seal Refill $54. A page on
+    the system is where that study can be assessed on its own terms rather than discounted
+    on each component page. WHAT TO ESTABLISH FIRST: whether the study is published
+    or retrievable anywhere, since the brand page gives no author, journal, registration
+    or control-arm description, and whether ''independent'' is substantiated. If it
+    cannot be retrieved, the honest page says the only evidence for this line is an
+    unpublished 29-subject study on the bundle, which is itself worth writing.'
