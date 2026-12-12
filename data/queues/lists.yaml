@@ -2290,7 +2290,7 @@
     standard
   type: list
   priority: 5
-  status: pending
+  status: done
   discovered_from: null
   source: 'Grounded in products/currentbody-skin-led-multi-light-therapy-mask, published
     2026-12-10 from K260715 read in full. That filing names IEC 62471:2006, so the
@@ -2304,4 +2304,42 @@
     a two-standard framing cannot describe a filing that uses a third, so the lede
     needs widening rather than the row just being appended. Read 60601-2-83''s title
     from a filing that names it, never from a standards body, per that page''s own
-    [^iec] footnote rule.'
+    [^iec] footnote rule. Done. Lede widened to THREE standards (62471, 60601-2-57,
+    60601-2-83) using the filing''s own rationale: 2-83 adds home-use requirements
+    (IP rating, skin detection, lay-user labelling) that 2-57 does not address. MK-110D
+    added to Rung 1 as its own category, since its pair (62471 + 2-83) differs from
+    theraface-mask''s (62471 + 2-57); the "one of the nine names BOTH standards" line
+    became "two of the ten name TWO standards each, and not the same pair".
+
+    THREE COUNT/SUPERLATIVE ERRORS FOUND AND FIXED while checking rather than incrementing:
+    (1) the headline said "eighteen cleared light devices" while the rungs already
+    held 20 - stale by two before I touched it, now twenty-one and verified against
+    a per-rung recount (10+1+10; two further devices appear only as prose asides in
+    the discussion and are correctly outside the count). (2) Rung 2 called K212947
+    (2022) "the most recent file on this page" - already false against K230293 (2023),
+    and worse with a 2026 filing added; superlative dropped. (3) theraface-mask was
+    called "the most completely documented optical safety position of any device on
+    this page" - K260715 publishes irradiance and dose too, so that is at best a tie;
+    claim reduced to what its file actually publishes.
+
+    LESSON, same family as the two false superlatives caught earlier this week: incrementing
+    a count without recomputing it would have shipped "nineteen" on a page holding
+    21. Framing phrases (most recent, most complete, no other filing here does) rot
+    silently every time the page gains a row, and nothing in lint checks them.
+
+    Follow-on queued separately: the three clearances K260715 names as having cited
+    60601-2-83 (K251042, K241857, K242796), devices unidentified.'
+- name: Three 510(k)s cited as using IEC 60601-2-83 (K251042, K241857, K242796)
+  type: list
+  priority: 3
+  status: pending
+  discovered_from: home-led-devices-by-photobiological-standard
+  source: 'K260715''s 510(k) summary states that "recent cleared home-use LED masks
+    (K251042, K241857, K242796) have successfully cited IEC 60601-2-83." None of the
+    three was retrieved, so WHICH DEVICES THEY ARE IS UNKNOWN - do not guess from
+    the K-numbers. Pull each summary from accessdata (pdf<YY> by SUBMISSION year:
+    K25xxxx -> pdf25, K24xxxx -> pdf24; needs a browser user-agent) or openFDA device/510k.json?search=k_number:"K251042",
+    identify the device and holder, and if it is a home LED mask, queue it as a product
+    and add it to Rung 1 of home-led-devices-by-photobiological-standard, which now
+    carries a THREE-standard lede. Each also tests whether the 60601-2-83 shift is
+    a pattern or one filing''s choice.'
