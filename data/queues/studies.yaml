@@ -2380,7 +2380,7 @@
 - name: 'Almatroud 2025: beef tallow claims on social media (PMID 41312576)'
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: beef-tallow
   source: 'The social-media evidence paper now anchoring [[beef-tallow]], and the
     first study page this site would have about the INFORMATION ENVIRONMENT rather
@@ -2394,7 +2394,84 @@
     this page can report what the abstract cannot: how many posts were sampled, which
     platforms contributed what, and how financial bias was operationalised. Do not
     write it from the abstract alone; that is the one thing the ingredient page already
-    does.'
+    does. RESOLVED 2026-12-12 as ALREADY SERVED, and this is the SECOND consecutive
+    study row to resolve this
+
+    way, which matters more than either row.
+
+
+    ingredients/beef-tallow already owns this paper completely. Its [^social] footnote
+    carries the full
+
+    citation (PMID 41312576, PMCID PMC12661468, doi 10.1111/jocd.70544, J Cosmet Dermatol
+    2025
+
+    Dec;24(12):e70544), all SEVEN verbatim quotations from the abstract, the authors''
+    own
+
+    conflict-of-interest statement, and the body cites it in four places. The page''s
+    tier is weak.
+
+
+    IT ALSO ALREADY RECORDS THE LIMITATION I INDEPENDENTLY IDENTIFIED, in better words
+    than I would have
+
+    used: "Only the PubMed abstract was accessed, so the sampling frame, the number
+    of posts analysed and
+
+    how financial bias was operationalised were not read, and no figure for any of
+    those is given here."
+
+    That is the central fact about this paper: its abstract reports only directional
+    findings, prevalent,
+
+    the majority, most, with NO post count, no platform breakdown and no percentages.
+    A study page whose
+
+    job is structured numbers has no numbers to carry.
+
+
+    WHY THIS IS NOW A PATTERN AND NOT A COINCIDENCE. Yesterday''s row, Kashetsky 2024,
+    resolved the same
+
+    way: the condition hub carried every figure, both data oddities and the full citation.
+    Today''s row is
+
+    the same shape with the opposite data profile, a paper with no figures at all,
+    and the hub still owns
+
+    it fully. So the duplication is not caused by rich data or thin data; it is caused
+    by the ingest order.
+
+    PubMed ingest queues a PMID, a hub tick then cites that paper properly while writing
+    the hub, and the
+
+    study row arrives afterwards with nothing left to add.
+
+
+    THE SCHEMA QUESTION IS NOW LOAD-BEARING. It is queued as "Should study pages exist
+    for reviews a
+
+    condition hub already covers number for number?" and it needs answering once rather
+    than per row,
+
+    because on current evidence most study rows will resolve this way. Two readings,
+    both defensible:
+
+    either study pages are the routine builder''s machine-readable data layer and
+    get written even when a
+
+    hub already carries the prose, in which case both resolved rows should be reopened
+    and the lane should
+
+    stop checking for duplication; or they are for papers whose detail does not fit
+    a hub, in which case
+
+    the ingest should check hub coverage BEFORE queueing a PMID, and these rows should
+    never have existed.
+
+    Choosing the second would also make PubMed ingest cheaper, since it would queue
+    fewer rows.'
 - name: 'Remy 2025: Microcoring systematic review, 8 studies / 112 patients (PMID
     40116370)'
   type: study
@@ -3023,3 +3100,25 @@
     case say so and the Kashetsky row can be reopened), or they are for studies whose
     detail does not fit a hub (in which case this resolution is the pattern and other
     rows should be checked the same way before drafting).'
+- name: ingest_pubmed.py has no retry and crashes on a network timeout; it has now
+    failed two days running
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'OBSERVED 2026-12-11 and again 2026-12-12: the PubMed ingest cron died both
+    times with TimeoutError: The read operation timed out, from ssl.read, leaving
+    data/queues/studies.yaml untouched. THE ENDPOINT IS FINE. Minutes after the second
+    failure a plain curl of efetch for PMID 41312576 returned 22,177 bytes on the
+    FIRST attempt, so this is not NCBI being down; it is the script being fragile.
+    CAUSE, located: scripts/ingest_pubmed.py line 90 is a bare urlopen(req, timeout=30)
+    with no try/except and no retry anywhere in the file. A single slow response kills
+    the run. BOUNDED FIX: wrap the fetch in a retry (two or three attempts with a
+    short backoff), raise the timeout above 30 seconds, and on final failure print
+    a clear one-line message and exit non-zero rather than dumping a traceback. WHY
+    THE MESSAGE MATTERS AS MUCH AS THE RETRY: the traceback''s tail reads like ordinary
+    output, and a tick that only tails the log could mistake a crash for an empty
+    result and report ''no new studies'' when nothing was searched. That is the same
+    class as the bot-block-is-not-data rule. This lane is the study queue''s only
+    producer, so while it fails the study queue starves silently. Add a test that
+    the failure path exits non-zero.'
