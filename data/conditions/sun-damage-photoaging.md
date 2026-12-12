@@ -42,7 +42,7 @@ tier_list:
     tier: moderate
   title: Sun damage and photoaging treatments by evidence
 type: condition
-updated: '2026-08-30'
+updated: '2026-12-11'
 videos:
 - title: 'Dermatologist explains Solar Purpura (Purple Bruising on the Arms): How can you PREVENT & TREAT IT?'
   creator: Dr. Scott Walter
@@ -142,7 +142,7 @@ Photoaging is the skin change caused by cumulative ultraviolet (UV) exposure, la
 
 Photoaging concentrates on chronically sun-exposed sites: face, ears, neck, forearms, and the backs of hands.[^elastosis] DermNet describes the affected skin as appearing "dry, thick, and yellow, with bumps, wrinkles, or furrowing," sometimes resembling lemon skin, with comedones or a cobblestoned texture and uneven pigmentation.[^elastosis] It typically does not present until the fourth decade of life, but cumulative UV exposure, not age itself, is the driving risk factor, and lighter Fitzpatrick skin types show the changes more readily.[^elastosis]
 
-Persistent rough, scaly, or crusted spots on sun-exposed skin are a different and more serious problem: actinic keratosis, "a precancerous scaly spot found on sun-damaged skin" and an early form of squamous cell carcinoma.[^ak] Anyone with a rough spot that does not resolve, or any lesion that is new, changing, bleeding, or non-healing, needs a dermatologist for evaluation rather than a skincare routine. This page covers cosmetic photoaging; it is not medical guidance for diagnosing or treating skin cancer or its precursors.
+Persistent rough, scaly, or crusted spots on sun-exposed skin are a different and more serious problem: [[actinic-keratosis]], "a precancerous scaly spot found on sun-damaged skin" and an early form of [[squamous-cell-carcinoma|squamous cell carcinoma]].[^ak] Anyone with a rough spot that does not resolve, or any lesion that is new, changing, bleeding, or non-healing, needs a dermatologist for evaluation rather than a skincare routine. This page covers cosmetic photoaging; it is not medical guidance for diagnosing or treating skin cancer or its precursors.
 
 ## What is happening in the skin
 
@@ -150,9 +150,9 @@ Ultraviolet radiation breaks down collagen and elastin fibers in the dermis; the
 
 ## What actually works
 
-Prevention is the highest-value intervention: daily broad-spectrum sunscreen ([[sunscreen-uv-filters]]) measurably slows the appearance of new photoaging, and DermNet's own treatment discussion for solar elastosis leads with sun protection and smoking cessation before any cosmetic option.[^elastosis] For repairing texture and fine lines on skin that is already photoaged, [[retinoids]], specifically prescription [[tretinoin]], has the deepest trial base. [[ascorbic-acid-vitamin-c]] and [[glycolic-acid]] have real but more modest evidence for surface texture and tone. The mottled brown pigment of photoaging (solar lentigines) is its own evidence question, covered on [[hyperpigmentation]]. DermNet also lists topical retinoids, imiquimod, tacrolimus, and estrogen among treatments explored for solar elastosis specifically, "although these have variable efficacy reported."[^elastosis] This page and [[anti-aging]] cover related ground; [[anti-aging]] is the broader goal hub for aging skin generally, while this page is specifically about UV-driven damage.
+Prevention is the highest-value intervention: daily broad-spectrum sunscreen ([[sunscreen-uv-filters]]) measurably slows the appearance of new photoaging, and DermNet's own treatment discussion for solar elastosis leads with sun protection and smoking cessation before any cosmetic option.[^elastosis] For repairing texture and fine lines on skin that is already photoaged, [[retinoids]], specifically prescription [[tretinoin]], has the deepest trial base. [[ascorbic-acid-vitamin-c]] and [[glycolic-acid]] have real but more modest evidence for surface texture and tone. The mottled brown pigment of photoaging (solar lentigines) is its own evidence question, covered on [[hyperpigmentation]]. DermNet also lists topical retinoids, [[imiquimod]], [[tacrolimus-topical|tacrolimus]], and estrogen among treatments explored for solar elastosis specifically, "although these have variable efficacy reported."[^elastosis] This page and [[anti-aging]] cover related ground; [[anti-aging]] is the broader goal hub for aging skin generally, while this page is specifically about UV-driven damage.
 
-Procedures that address deeper elastosis and wrinkling, such as laser resurfacing, chemical peels, dermal fillers, and botulinum toxin, are listed by DermNet as cosmetic options for solar elastosis but sit outside topical skincare and outside this site's current scope.[^elastosis]
+Procedures that address deeper elastosis and wrinkling, such as laser resurfacing, chemical peels, dermal fillers, and botulinum toxin, are listed by DermNet as cosmetic options for solar elastosis.[^elastosis] They sit outside topical skincare, which is this page's subject, but no longer outside the site: [[fractional-co2-laser-resurfacing]] and [[erbium-yag-fractional-laser-resurfacing]] have their own pages. The chemical-peel and dermal-filler pages here cover acne scarring rather than elastosis, and botulinum toxin has no page of its own.
 
 ## What's overhyped
 

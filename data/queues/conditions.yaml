@@ -1672,7 +1672,30 @@
     \ than misleading, since the site genuinely covers that one trial. NEXT WORST\
     \ CONDITIONS, recomputed today: sun-damage-photoaging 7 (and note it is a CONDITION,\
     \ not a goal, which I guessed wrong before checking), rosacea-papulopustular 7,\
-    \ hyperpigmentation 7, milia 6, enlarged-pores 6."
+    \ hyperpigmentation 7, milia 6, enlarged-pores 6. PROGRESS 2026-12-11 (second\
+    \ condition hub today): sun-damage-photoaging closed from 7 gaps to 1, and the\
+    \ remaining one is the collagen-topical class-5 trap again, 'UV radiation breaks\
+    \ down collagen and elastin fibers in the dermis', which is the reader's own dermis\
+    \ and not a collagen cream. That is now the SECOND hub where collagen-topical\
+    \ appeared as a false positive for the same reason, after rosacea-erythematotelangiectatic\
+    \ yesterday, so expect it on any hub discussing UV damage and do not relink it.\
+    \ FIVE LINKS ADDED: imiquimod and tacrolimus-topical at the sentence listing DermNet's\
+    \ explored elastosis treatments, actinic-keratosis and squamous-cell-carcinoma\
+    \ at the precancer warning (the quoted DermNet definition between them was left\
+    \ byte-identical), and fractional-co2-laser-resurfacing plus erbium-yag-fractional-laser-resurfacing\
+    \ in the procedures sentence. A JUDGEMENT ON AMBIGUOUS TARGETS, since the detector\
+    \ flagged both: 'squamous cell carcinoma' matched BOTH keratinocyte-carcinoma\
+    \ (via its alias) and the dedicated squamous-cell-carcinoma page. I linked the\
+    \ SPECIFIC page, not the umbrella, because the sentence names SCC specifically;\
+    \ the same rule should apply wherever an umbrella and a specific page both match.\
+    \ THE REAL FIND WAS NOT A MISSING LINK: the procedures sentence asserted those\
+    \ treatments 'sit outside topical skincare and outside this site's current scope',\
+    \ which is false now that two laser pages exist. Rewritten to say they sit outside\
+    \ topical skincare, which is the page's subject, but no longer outside the site,\
+    \ and to state honestly that the chemical-peel and dermal-filler pages here cover\
+    \ acne scarring rather than elastosis and that botulinum toxin has no page. Queued\
+    \ separately as its own sweep: 15 published pages carry a self-referential absence\
+    \ or scope claim and 2 of 5 sampled are already false."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
@@ -1728,3 +1751,29 @@
     there. Do NOT claim the review is wrong; the honest statement is that the arithmetic
     is internally consistent, so if there is an error it is upstream of it. Also do
     not restate figures the page already has.'
+- name: 'Self-referential absence claims go stale as the site grows: 15 pages carry
+    one, 2 of 5 sampled already false'
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'MEASURED 2026-12-11, and this is a NEW VARIANT of the recurring unsupported-absence
+    error class: a claim that was TRUE when written and became FALSE as the site grew.
+    Found while fixing conditions/sun-damage-photoaging, which stated that laser resurfacing,
+    peels, fillers and botulinum toxin ''sit outside topical skincare and outside
+    this site''s current scope'' when goals/fractional-co2-laser-resurfacing and goals/erbium-yag-fractional-laser-resurfacing
+    both exist. A regex for self-referential scope and absence phrasing (''outside
+    this site''s scope'', ''no page here'', ''not covered on this site'') finds 15
+    such claims across 15 published pages. SPOT-CHECKED FIVE WITH sk find AND TWO
+    ARE ALREADY FALSE: brands/krave-beauty says its Oat So Simple Water Cream ''is
+    the one with no page here yet'' while kravebeauty-oat-so-simple-water-cream resolves
+    at 92, and conditions/chronic-spontaneous-urticaria says omalizumab ''has no page
+    on this site'' while the ingredient page resolves at 100. Still true in the sample:
+    desonide, potassium hydroxide, tamanu oil. THE BOUNDED TASK: resolve every named
+    entity in those 15 claims with sk find, fix the ones that are now false (either
+    link the page or drop the clause), and leave the rest. Also note goals/neck-chest-decolletage-care
+    carries the same stale scope wording about in-office lasers as sun-damage-photoaging
+    did. THE DURABLE FIX IS A LINT CHECK, worth considering once the 15 are cleared:
+    a page should not assert that a named entity has no page when sk find resolves
+    that name above the 80 floor. That would stop this class recurring rather than
+    re-sweeping it every few months.'
