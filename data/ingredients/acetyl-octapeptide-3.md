@@ -1,4 +1,7 @@
 ---
+aliases:
+- Acetyl Octapeptide-3
+- SNAP-8
 analyzed: '2026-08-30'
 assurance: opus
 name: Acetyl Octapeptide-3 (SNAP-8)

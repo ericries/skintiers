@@ -1,4 +1,8 @@
 ---
+aliases:
+- Palmitoyl Pentapeptide-4
+- Matrixyl
+- pal-KTTKS
 analyzed: '2026-08-17'
 assurance: sonnet
 name: Palmitoyl Pentapeptide-4 (Matrixyl, pal-KTTKS)

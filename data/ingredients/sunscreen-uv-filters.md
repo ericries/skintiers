@@ -1,4 +1,7 @@
 ---
+aliases:
+- Sunscreen
+- UV filters
 analyzed: '2026-10-25'
 assurance: opus
 name: Sunscreen (UV filters)

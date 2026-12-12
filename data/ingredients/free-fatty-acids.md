@@ -1,4 +1,6 @@
 ---
+aliases:
+- Free fatty acids
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Free fatty acids (skin barrier lipids)

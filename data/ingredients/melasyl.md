@@ -1,4 +1,7 @@
 ---
+aliases:
+- Melasyl
+- 2-mercaptonicotinoyl glycine
 analyzed: '2026-08-10'
 assurance: sonnet
 name: Melasyl (2-mercaptonicotinoyl glycine)

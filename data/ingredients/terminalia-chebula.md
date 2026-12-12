@@ -1,4 +1,7 @@
 ---
+aliases:
+- Terminalia chebula fruit extract
+- Haritaki
 analyzed: '2026-09-30'
 assurance: sonnet
 name: Terminalia chebula (Haritaki) fruit extract

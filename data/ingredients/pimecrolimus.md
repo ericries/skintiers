@@ -1,4 +1,6 @@
 ---
+aliases:
+- Pimecrolimus
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Pimecrolimus (topical calcineurin inhibitor, Elidel)

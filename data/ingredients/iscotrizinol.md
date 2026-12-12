@@ -1,4 +1,7 @@
 ---
+aliases:
+- Diethylhexyl butamido triazone
+- Iscotrizinol
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Diethylhexyl butamido triazone (Iscotrizinol)

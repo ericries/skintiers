@@ -1967,10 +1967,13 @@
 - name: Lipohydroxy acid (LHA)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: la-roche-posay-effaclar-bpo
   source: La Roche-Posay's signature exfoliant across the Effaclar line and a salicylic
     acid derivative; no page here
+  resolved_reason: 'auto-reconciled: the ingredient page ''capryloyl-salicylic-acid-lha''
+    is the single best match for ''Lipohydroxy acid (LHA)'' at find_entities score
+    >= 80 (queue_reconcile)'
 - name: Ciclosporin (cyclosporine) for atopic dermatitis
   type: ingredient
   priority: 5
@@ -2031,12 +2034,14 @@
 - name: Vitamin D (oral, skin and sun-exposure context)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: tran-2025-sun-d-sunscreen-vitamin-d
   source: 'Tran 2025 Sun-D RCT (PMID 40927943) found routine SPF 50+ lowers 25(OH)D
     vs discretionary use and says regular users may need supplementation. NOTE: oral/non-topical,
     so it belongs to the deferred non-topical phase (see anti-aging scope policy),
     not the current topical catalog.'
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Vitamin
+    D (oral, skin and sun-exposure context)'' (queue_reconcile)'
 - name: Ruxolitinib cream (Opzelura, topical selective JAK1/JAK2 inhibitor)
   type: ingredient
   priority: 5
@@ -3419,11 +3424,13 @@
 - name: Gluconolactone (polyhydroxy acid)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: smoothing-skin-texture
   source: Named as the large-molecule, surface-acting end of the AHA/PHA size ladder
     in Doctorly's skin-texture video carded on smoothing-skin-texture (Z85zRD5mCTE);
     the site grades glycolic, lactic and mandelic acid but has no PHA page
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Gluconolactone
+    (polyhydroxy acid)'' (queue_reconcile)'
 - name: Flavor / flavourant (lip balm fragrance)
   type: ingredient
   priority: 5
@@ -3442,11 +3449,13 @@
 - name: Tacrolimus (topical, 0.1% ointment)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: mehta-2025-topical-tofacitinib-vs-tacrolimus-vitiligo
   source: 'The established topical calcineurin inhibitor comparator in this trial
     (PMID 40758816) and a mainstay for vitiligo and atopic dermatitis; no page here.
     Primary sources: DailyMed SPL and openFDA drugsfda'
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Tacrolimus
+    (topical, 0.1% ointment)'' (queue_reconcile)'
 - name: Tofacitinib (topical, 2% ointment)
   type: ingredient
   priority: 5
@@ -5166,7 +5175,19 @@
     \ names sitting in several parentheticals (Cibinqo, Eucrisa, Soolantra, Luzu,\
     \ Rinvoq, Oracea, Protopic) are valuable aliases but each needs a product-page\
     \ collision check first, as Protopic demonstrates, so they are left for a later\
-    \ batch."
+    \ batch. PROGRESS 2026-12-12: the original row said 190 of 237; it was 127 when\
+    \ measured, and is 87 after this pass. The 40 pages done here were the mechanically\
+    \ safe subset - their own `name:` field declared a second form, e.g. \"Calcipotriene\
+    \ (Calcipotriol)\" - so the alias was EXTRACTED from the page, never generated.\
+    \ The remaining 87 have no on-page synonym and are exactly the unsafe case the\
+    \ original row warned about: a chemical or common-name synonym has to come from\
+    \ a source, not from inference. DO NOT bulk-fill them. The right lane is opportunistic:\
+    \ when a tick touches one of those pages for another reason and a source states\
+    \ a synonym, add it then. REJECTED CLASS, worth not rediscovering: a parenthetical\
+    \ that is a DESCRIPTOR rather than a name (\"Delivery Systems\", \"skin barrier\
+    \ lipids\", \"forms and derivatives\", \"topical and ingested\", \"AHA\" as a\
+    \ class) is NOT an alias; \"Delivery Systems\" already resolves at 80 via the\
+    \ name, so excluding it cost nothing."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -5600,3 +5621,18 @@
     Probiotics, and for the other two confirm nothing is needed since their leading
     names already match), not to re-run a stripper. Mechanically generating aliases
     from page names will keep producing these four errors.
+- name: 'Six aliased ingredient pages still lack a tier: field'
+  type: ingredient
+  priority: 3
+  status: pending
+  discovered_from: palmitoyl-pentapeptide-4-matrixyl
+  source: 'FOUND 2026-12-12 during the alias backfill. Six of the forty pages touched
+    carry no top-level evidence `tier:` (best/good/mid/weak), so entity_tier cannot
+    group them and the routine builder cannot see their grade: ergothioneine, feverfew-extract,
+    palmitoyl-pentapeptide-4-matrixyl, probiotics, sunscreen-uv-filters, vitamin-d-topical.
+    Each must be set from the page''s OWN existing rubric verdict - read the rubric
+    and match it, never infer a tier from the ingredient''s reputation. Two look like
+    judgment calls rather than reads: sunscreen-uv-filters is a class page covering
+    filters of very different evidence strength, and probiotics spans topical and
+    ingested, so a single tier may be the wrong shape for either - check whether the
+    rubric actually reaches one verdict before forcing one.'

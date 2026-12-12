@@ -1,4 +1,7 @@
 ---
+aliases:
+- Topical ivermectin
+- Ivermectin
 analyzed: '2026-08-03'
 assurance: sonnet
 name: Topical ivermectin (Soolantra)

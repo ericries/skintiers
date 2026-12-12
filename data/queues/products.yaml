@@ -8314,3 +8314,23 @@
     cleanser format with no page here; if it cannot be resolved, resolve this row
     saying so rather than guessing. Do not cite the clip as evidence the product works;
     it is one person''s first impression.'
+- name: Trade-name aliases on Rx product pages so brand queries outrank the ingredient
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: ivermectin-topical
+  source: 'FOUND 2026-12-12 while backfilling ingredient aliases. A trade name denotes
+    the FINISHED PRODUCT, but these ingredient pages carry the trade name inside their
+    own `name:` field - "Topical ivermectin (Soolantra)", "Abrocitinib (Cibinqo)"
+    - so a brand-name query scores 80 on the INGREDIENT by normalisation and 80 on
+    the product, and the ingredient wins the tie. An agent resolving a product name
+    gets the ingredient page and can attach a card or review to the wrong page type.
+    VERIFIED: Soolantra and Cibinqo both resolve to the ingredient; Luzu resolves
+    to the product because luzu-luliconazole-1-cream already carries it as an exact
+    alias at 92, which is the shape to copy. FIX: add the trade name as an alias on
+    the PRODUCT page (soolantra-ivermectin-1-cream, cibinqo-abrocitinib-tablets, eucrisa-crisaborole-2-ointment,
+    rhofade-oxymetazoline-1-cream, rinvoq-upadacitinib-tablets) so it scores 92 and
+    outranks the ingredient. This tie is PRE-EXISTING, not introduced by the alias
+    backfill: the ingredient names have always contained the parentheticals. I deliberately
+    did NOT add trade names as ingredient aliases for this reason, and removed seven
+    I had briefly added.'

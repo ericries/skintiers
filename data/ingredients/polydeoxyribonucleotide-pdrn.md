@@ -1,4 +1,7 @@
 ---
+aliases:
+- Polydeoxyribonucleotide
+- PDRN
 analyzed: '2026-08-15'
 assurance: sonnet
 name: Polydeoxyribonucleotide (PDRN)

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Brimonidine
 analyzed: '2026-08-06'
 assurance: sonnet
 name: Brimonidine (topical)

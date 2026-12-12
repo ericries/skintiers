@@ -1,4 +1,7 @@
 ---
+aliases:
+- Magnesium ascorbyl phosphate
+- MAP
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Magnesium ascorbyl phosphate (MAP)

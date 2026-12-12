@@ -1,4 +1,6 @@
 ---
+aliases:
+- Vitamin D
 analyzed: '2026-08-08'
 assurance: opus
 name: Vitamin D (topical and skin synthesis)

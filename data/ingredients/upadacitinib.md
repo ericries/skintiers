@@ -1,4 +1,6 @@
 ---
+aliases:
+- Upadacitinib
 analyzed: '2026-10-02'
 assurance: sonnet
 name: Upadacitinib (Rinvoq)

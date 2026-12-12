@@ -1,4 +1,6 @@
 ---
+aliases:
+- Crisaborole
 analyzed: '2026-08-08'
 assurance: opus
 name: Crisaborole (topical PDE4 inhibitor, Eucrisa)

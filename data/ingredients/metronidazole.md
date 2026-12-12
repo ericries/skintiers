@@ -1,4 +1,6 @@
 ---
+aliases:
+- Metronidazole
 analyzed: '2026-08-05'
 assurance: sonnet
 name: Metronidazole (topical)

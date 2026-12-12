@@ -1,4 +1,6 @@
 ---
+aliases:
+- Luliconazole
 analyzed: '2026-11-05'
 assurance: sonnet
 name: Luliconazole (Luzu)

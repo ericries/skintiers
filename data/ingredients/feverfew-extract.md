@@ -1,4 +1,7 @@
 ---
+aliases:
+- Feverfew extract
+- Chrysanthemum parthenium
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Feverfew (Chrysanthemum parthenium) extract

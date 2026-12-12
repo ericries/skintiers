@@ -1,4 +1,6 @@
 ---
+aliases:
+- Encapsulated retinol
 analyzed: '2026-08-30'
 assurance: opus
 name: Encapsulated Retinol (Delivery Systems)

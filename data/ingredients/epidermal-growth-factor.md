@@ -1,4 +1,7 @@
 ---
+aliases:
+- Epidermal growth factor
+- EGF
 analyzed: '2026-08-08'
 assurance: opus
 name: Epidermal growth factor (EGF) in topical skincare

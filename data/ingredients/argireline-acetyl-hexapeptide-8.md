@@ -1,4 +1,7 @@
 ---
+aliases:
+- Argireline
+- Acetyl hexapeptide-8
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Argireline (acetyl hexapeptide-8)

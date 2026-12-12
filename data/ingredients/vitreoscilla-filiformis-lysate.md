@@ -1,4 +1,6 @@
 ---
+aliases:
+- Vitreoscilla filiformis lysate
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Vitreoscilla filiformis lysate (postbiotic)

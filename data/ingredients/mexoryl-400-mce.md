@@ -1,4 +1,7 @@
 ---
+aliases:
+- Mexoryl 400
+- MCE
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Mexoryl 400 (MCE)

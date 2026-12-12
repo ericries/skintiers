@@ -1,4 +1,7 @@
 ---
+aliases:
+- Sodium ascorbyl phosphate
+- SAP
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Sodium ascorbyl phosphate (SAP)

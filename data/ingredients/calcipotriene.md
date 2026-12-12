@@ -1,4 +1,7 @@
 ---
+aliases:
+- Calcipotriene
+- Calcipotriol
 analyzed: '2026-08-30'
 assurance: opus
 name: Calcipotriene (Calcipotriol)

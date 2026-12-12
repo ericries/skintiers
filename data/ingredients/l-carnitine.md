@@ -1,4 +1,6 @@
 ---
+aliases:
+- L-Carnitine
 analyzed: '2026-09-24'
 assurance: opus
 name: L-Carnitine (topical)

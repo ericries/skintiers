@@ -1,4 +1,7 @@
 ---
+aliases:
+- Ergothioneine
+- L-ergothioneine
 analyzed: '2026-08-18'
 assurance: sonnet
 name: Ergothioneine (L-ergothioneine)

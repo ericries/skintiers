@@ -1,4 +1,7 @@
 ---
+aliases:
+- Allium Cepa Extract
+- Onion bulb extract
 analyzed: '2026-08-30'
 assurance: opus
 name: Allium Cepa (Onion Bulb) Extract

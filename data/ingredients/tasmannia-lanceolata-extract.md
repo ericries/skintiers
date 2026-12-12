@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tasmannia lanceolata extract
+- Tasmanian pepperberry
 analyzed: '2026-08-21'
 name: Tasmannia lanceolata (Tasmanian pepperberry) extract
 slug: tasmannia-lanceolata-extract

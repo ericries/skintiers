@@ -1,4 +1,6 @@
 ---
+aliases:
+- Urea
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Urea (humectant and keratolytic)

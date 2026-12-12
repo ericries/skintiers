@@ -1,4 +1,6 @@
 ---
+aliases:
+- Abrocitinib
 analyzed: '2026-10-03'
 assurance: sonnet
 name: Abrocitinib (Cibinqo)
