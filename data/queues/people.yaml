@@ -1236,3 +1236,23 @@
     If the tie is real and sourced on the page, record it with sk roster-set --conflict
     and word it as present or past accordingly; if it is not, leave the roster blank
     and say so here so nobody re-checks it. Small and bounded: two entries.'
+- name: Dormant TikTok creators still consume rotation ticks
+  type: person
+  priority: 3
+  status: pending
+  discovered_from: onyeka-obioha-lolagne
+  source: 'FOUND 2026-12-12 during a TikTok rotation pull. Dr. Onyeka Obioha''s TikTok
+    channel (@dr.obioha) has published nothing since 2024-02-26, verified from yt-dlp''s
+    upload_date for her newest upload (7339766161955048750) and matching the posted
+    date already stored on the card carried by ingredients/retinoids. That is nearly
+    three years dormant, yet she remains in the active TikTok rotation, so roster_next.py
+    hands her out as the oldest-last_pulled creator and the tick is spent re-listing
+    a frozen back catalogue. Of her 10 clips over 25 seconds, 4 are already carded
+    (retinoids x2, tretinoin, acne, seborrheic-dermatitis, moisturizing, dry-skin),
+    and the uncarded remainder are either picks from a product_recs=restricted creator
+    or land on saturated pages (retinoids 22 cards, diet-and-skin 6). So the channel
+    is effectively exhausted, not merely quiet. DECISION NEEDED, NOT TAKEN: muting
+    or retiring a roster creator is the user''s call, so she is left active. The cheap
+    mechanical fix is for the weekly channel-health check to flag a creator whose
+    newest upload is older than some threshold, which would catch this class rather
+    than this instance.'

@@ -4473,7 +4473,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-14'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: caption begins 'ad |' - explicit paid disclosure
 - id: fK4IefGP0yM
   title: '#skincare #skincareroutine #skincaretips #melasma #hyperpigmentation  #dermatologist'
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -4762,7 +4763,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-15'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: mecca haul; creator is product_recs=restricted, prefer educational
 - id: '7685911411767266573'
   title: My 40s have taught me a lot about ambition, motherhood, success, rest...
   creator: Dr. Ife Rodney (@driferodney)
@@ -5500,7 +5502,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-17'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: wishlist roundup tagging 7 brands incl retailer @Ulta; picks treated as effectively paid
 - id: BXYJGlbUAho
   title: WHICH VIRAL HACK WORKS BEST? Dermatologist Reacts | Dr Adel
   creator: Dr Aamna Adel
@@ -5979,7 +5982,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-20'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: makeup blush comparison, not skincare; no matching page
 - id: '7687072595275123989'
   title: '@SEPHORA AUS + NZ sale shop! products mentioned: @Natasha Denona luxe...'
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -6102,7 +6106,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-18'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: Olive Young haul; creator runs Amazon affiliate storefront, picks effectively paid
 - id: '7687313288627064095'
   title: In need of a new profile picture, but I can’t decide! 😅 Help me out b...
   creator: ''
@@ -6255,7 +6260,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-20'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: product roundup tagging 7 brands incl @target; picks treated as effectively paid
 - id: '7687306650457361678'
   title: Replying to @psalm_151_te different exfoliants treat different concer...
   creator: Ella (@your.estie.ella)
