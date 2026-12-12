@@ -8371,3 +8371,18 @@
     Bias the order toward pages whose trade name currently resolves to an INGREDIENT
     page, since those actively mis-route an agent resolving a product name; the rest
     is findability only.'
+- name: Phloretin CF does not link the phloretin ingredient page
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: skinceuticals
+  source: FOUND 2026-12-12 while writing the lean skinceuticals brand roll-up. The
+    product page skinceuticals-phloretin-cf links ascorbic-acid-vitamin-c, ferulic-acid
+    and vitamin-c but NOT [[phloretin]], although the ingredient page exists (sk find
+    "phloretin" scores 100) and phloretin is the ingredient the product is named after.
+    I deliberately left phloretin out of the brand page's actives sentence rather
+    than assert a composition the product page does not state. Check the product's
+    own declared INCI with `sk inci` before adding the link, since the omission might
+    be a real formulation detail rather than a missing link; if the INCI does list
+    it, add the wikilink and check the reverse direction too (whether ingredients/phloretin
+    lists this product).

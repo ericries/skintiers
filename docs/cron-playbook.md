@@ -1080,3 +1080,38 @@ between some ticks and longer than the gap between others, so this will
 recur. Same shape as the wait-loop bugs above: the reassuring signal
 (`cancelled`, "superseded") was measured at a different layer than the
 question (did this content reach the site?).
+
+### Caption tally extended to 147.8 hours (2026-12-12)
+
+Refused again, on the cleanest candidate available (Dustin Portela,
+`conflict=None`, HIGH tier, 835s, educational FDA-recall explainer):
+
+    147.8h since the last YouTube caption success -> HTTP 429
+
+The tally of refusals now reads 23.1, ..., 118.0, 147.8 hours against a
+single success at 29.5h. Any reading in which the allowance refills on a
+roughly 24-hour period is dead; six days of waiting does not buy a fetch.
+The mechanism remains UNKNOWN and is deliberately not replaced with a new
+one, per the standing rule that two points are not a mechanism.
+
+TWO MEASUREMENT NOTES, both the wrong-layer shape:
+
+1. The newest file in research-cache/transcripts was 8.0 hours old and
+   looked like a recent success. It is a TIKTOK id (7687967336615120142);
+   TikTok is a different lane and unaffected. Filter to 11-character
+   YouTube ids before reading an age off that directory, or the throttle
+   check measures the wrong platform:
+
+       [f for f in glob('research-cache/transcripts/*.txt')
+          if re.fullmatch(r'[A-Za-z0-9_-]{11}', basename(f)[:-4])]
+
+2. Metadata still works while captions refuse: this attempt returned the
+   title, duration and the real title ("The FDA Just Found Mercury in
+   These Dark Spot Creams"), which differs from the scan queue's stored
+   title. So a successful metadata call is not evidence the caption
+   budget is open.
+
+The candidate was NOT resolved in the scan queue and the creator's
+last_pulled was NOT advanced: a throttle is not a rejection, and recording
+a pull that never happened would push Portela to the back of the rotation
+for work not done.

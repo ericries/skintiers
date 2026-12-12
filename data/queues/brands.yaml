@@ -1078,7 +1078,19 @@
     \ gap. Judge progress by which brands are clean. NEXT, from today's measurement:\
     \ paulas-choice 2 of 11, vanicream 2 of 5, the-inkey-list 2 of 4, youth-to-the-people\
     \ 2 of 3 at 533 words (an over-limit essay like skinmedica was), thayers 2 of\
-    \ 3, murad 2 of 3, skinceuticals 2 of 2 at 499 words (also over limit)."
+    \ 3, murad 2 of 3, skinceuticals 2 of 2 at 499 words (also over limit). PROGRESS\
+    \ 2026-12-12: premise re-measured as 22 brand pages, not 28 (six fixed since the\
+    \ row was written); now 21 after skinceuticals, which was the worst ratio at 3\
+    \ of 4 products unlinked and also 499 words of founding-history and positioning\
+    \ essay against the type's 180-word limit, so it was rewritten lean (177 words)\
+    \ in the same pass. MEASUREMENT NOTE: count a link as present if it is EITHER\
+    \ a [[wikilink]] OR a markdown link whose href contains the slug - a wikilink-only\
+    \ check is the same wrong-layer gap scripts/hub_link_gaps.py exists to avoid.\
+    \ Both methods agreed at 22 here, but that is luck, not a reason to skip it. Remaining\
+    \ worst: beauty-of-joseon 3/8, medik8 3/5, thayers 2/3, murad 2/3, paulas-choice\
+    \ 2/13, cetaphil 2/8, the-inkey-list 2/4, youth-to-the-people 2/3, cosrx 2/10.\
+    \ The 44 products with no `brand:` field still make a field-only match undercount,\
+    \ so match on brand: field OR the product name starting with the brand name."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3
