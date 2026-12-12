@@ -1613,7 +1613,7 @@
     difference'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: neck-chest-decolletage-care
   source: 'GROUNDED 2026-11-30 after a second tier_list candidate was rejected for
     the same structural reason in one day. site_health offers candidates purely on
@@ -1636,7 +1636,75 @@
     Worth checking before building: how many of the currently-offered candidates across
     every hub would that filter remove? If it is most of them, this lane has been
     spending its ticks on navigation links rather than real gaps, which would also
-    explain why so many hubs show a large count of linking-but-unranked pages'
+    explain why so many hubs show a large count of linking-but-unranked pages DONE
+    2026-12-11, with the measurement the row asked for first.
+
+
+    THE ANSWER TO THE ROW''S QUESTION: of the 845 candidates the hub-behind check
+    would currently offer
+
+    across every tier_list hub, 317 (37%) mention the hub ONLY inside a See Also section.
+    Not "most of
+
+    them", so the lane has not been purely spending ticks on navigation, but 37% is
+    a large enough
+
+    fraction to be worth excluding. 528 candidates survive as genuine body-prose links.
+    Most-affected
+
+    hubs: anti-aging 59, acne 36, home-use-skincare-devices-by-evidence 27, fda-approved-vs-cleared-skincare
+
+    26, atopic-dermatitis 15.
+
+
+    IMPLEMENTED as the row specified: a new outside_see_also() helper in scripts/site_health.py
+    strips
+
+    every See Also section before the inbound-link test, and check_hub_behind now
+    asks whether the hub
+
+    is linked from BODY PROSE rather than from anywhere on the page. Five tests in
+
+    tests/test_site_health_see_also.py, written before the code and failing first.
+
+
+    THE ONE SUBTLETY WORTH KNOWING, which a naive implementation gets wrong: the stripping
+    must stop at
+
+    the NEXT HEADING. See Also is usually the second-to-last section, so a regex that
+    strips to end-of-file
+
+    also eats Sources, and a hub cited in a footnote would stop counting. There is
+    a test for exactly
+
+    that case.
+
+    Verified afterwards that site_health still returns a task for goal, condition,
+    list and ingredient,
+
+    and that the goal lane''s surviving candidate (licochalcone-a for facial-redness-relief)
+    is a real
+
+    body-prose link rather than a navigation one.
+
+
+    A SEPARATE BUG FOUND WHILE MEASURING, queued on its own row because it is condition-type
+    data:
+
+    conditions/melasma has a tier_list_reviewed list whose entries are DICTS carrying
+    explanatory notes
+
+    rather than plain slug strings. The code tests `cs in reviewed` against a set
+    of slugs, so a dict
+
+    entry can never match and those deliberate exclusions silently do not stick; the
+    rejected candidates
+
+    come back every cycle. My measurement crashed on it, which is how it surfaced.
+    site_health itself
+
+    does not crash because it returns on the FIRST hub with candidates and never reaches
+    melasma.'
 - name: Count the substances EU 2023/1545 adds to the declarable fragrance-allergen
     list
   type: goal
@@ -1730,3 +1798,19 @@
     fda-approved-vs-cleared-skincare, which does the same calibration job for approved
     versus cleared. Source the definitions from FDA''s own 510(k) guidance, not from
     a secondary explainer, and keep it tight.'
+- name: 'anti-aging and acne hubs: 95 of their inbound links are See Also navigation'
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'MEASURED 2026-12-11 when the See-Also filter went into site_health. The
+    filter now suppresses these, so they will no longer be offered as tier_list candidates,
+    but the raw figures say something about the two hubs themselves: anti-aging had
+    59 candidates linking it ONLY from a See Also list and acne 36, out of 317 such
+    links site-wide. That is a third of the total concentrated in two hubs. Worth
+    a look at whether those two are being used as a catch-all navigation target by
+    pages with no real relationship to them, which would make their See Also lists
+    noise for readers as well as for the tooling. Bounded: sample ten of the linking
+    pages on each, read why they link, and decide whether the hub belongs in their
+    See Also at all. Do NOT mass-remove links; this is a read-and-judge task, and
+    a navigation link can be perfectly appropriate even when it is not a ranking signal.'

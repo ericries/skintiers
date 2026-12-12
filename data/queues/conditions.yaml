@@ -1777,3 +1777,49 @@
     a page should not assert that a named entity has no page when sk find resolves
     that name above the 80 floor. That would stop this class recurring rather than
     re-sweeping it every few months.'
+- name: conditions/melasma tier_list_reviewed holds dicts, so its exclusions silently
+    do not stick
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'FOUND 2026-12-11 while measuring the See-Also filter for site_health; my
+    measurement script crashed on it, which is how it surfaced. conditions/melasma
+    carries a tier_list_reviewed list whose entries are DICTS with explanatory ''note''
+    keys rather than plain slug strings. site_health''s check_hub_behind tests  against
+    a set of slugs, so a dict entry can never match: every candidate someone deliberately
+    reviewed and excluded from the melasma tier_list is still being offered every
+    cycle, and the notes explaining why are invisible to the code. site_health itself
+    does not crash because it returns on the FIRST hub with candidates and never reaches
+    melasma, so this has been silent. THE FIX IS DATA, NOT CODE, and it must not lose
+    the notes: convert each entry to its slug string in tier_list_reviewed, and move
+    the reasoning into the hub''s prose or a comment if it is worth keeping, since
+    those notes record real judgement about why a candidate was rejected. CHECK THE
+    OTHER HUBS at the same time: I only scanned conditions, goals and lists for non-string
+    entries and melasma was the only hit, so this is one page, not a class. Consider
+    whether lint should reject a non-string tier_list_reviewed entry, which would
+    have caught it at write time. CORRECTION to this row''s own text, 2026-12-11.
+    One sentence above lost a phrase: it reads "the code
+
+    tests  against a set of slugs" with a gap. The missing code was written in backticks
+    inside a
+
+    shell-quoted argument, so the shell executed it as a command substitution and
+    inserted its empty
+
+    output. The sentence should read: site_health''s check_hub_behind tests membership
+    of the candidate
+
+    slug in the set built from tier_list_reviewed, so a dict entry can never match.
+
+
+    METHOD NOTE for anyone writing queue text: use sk queue-note --text-file, never
+    --text with
+
+    backticks in the string. The helper exists precisely because hand-quoted YAML
+    and shell strings
+
+    corrupt queue rows, and this is a new way to do it that the escaping guard does
+    not cover, because
+
+    the damage happens in the shell before sk ever sees the text.'

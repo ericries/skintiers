@@ -80,6 +80,28 @@ def wikilinks(text):
     return set(re.findall(r"\[\[([a-z0-9-]+)", text))
 
 
+def outside_see_also(raw):
+    """`raw` with every See Also section removed, up to the next heading.
+
+    A See Also link is NAVIGATION, not a claim that the linking page belongs in
+    the linked hub's ranking, and an inbound link alone cannot tell the two
+    apart. Two tier_list candidates were rejected for exactly this on 2026-11-30,
+    one of them linking the hub precisely to say it covers a different problem.
+    MEASURED 2026-12-11 before building this: of 845 candidates the hub-behind
+    check would offer across every tier_list hub, 317 (37%) mentioned the hub
+    ONLY inside a See Also section. anti-aging alone contributed 59, acne 36.
+    The stripping must stop at the next heading, or everything below See Also,
+    including Sources, is lost with it.
+    """
+    out, i = [], 0
+    for m in re.finditer(r"^##+\s*See Also\s*$", raw, flags=re.M | re.I):
+        out.append(raw[i:m.start()])
+        nxt = re.search(r"^##+\s", raw[m.end():], flags=re.M)
+        i = m.end() + (nxt.start() if nxt else len(raw) - m.end())
+    out.append(raw[i:])
+    return "".join(out)
+
+
 def newest_as_of(raw):
     dates = re.findall(r"as_of:\s*['\"]?(\d{4}-\d{2}-\d{2})", raw)
     return max(dates) if dates else None
@@ -154,7 +176,9 @@ def check_hub_behind(hub_type, hub_dir):
             cs = slug_of(cfm, cf)
             if cs in have or cs in reviewed:
                 continue
-            if hs in wikilinks(craw):  # the candidate links to this hub
+            # The link must be in BODY PROSE, not a See Also list: see
+            # outside_see_also for why, and for the 37% of candidates this drops.
+            if hs in wikilinks(outside_see_also(craw)):
                 missing.append(cs)
         if missing:
             return (
