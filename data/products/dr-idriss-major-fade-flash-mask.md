@@ -27,7 +27,6 @@ grades:
 image_unresolvable: Not attempted beyond the brand page, which serves its product
   photography through a JavaScript gallery; four incidecoder slug guesses missed,
   which is not evidence that listing is absent.
-images: []
 key_actives:
 - glycolic-acid
 - lactic-acid
