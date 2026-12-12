@@ -1,4 +1,9 @@
 ---
+aliases:
+- Cibinqo
+- Cibinqo tablets
+- Cibinqo abrocitinib
+- Abrocitinib tablets
 analyzed: '2026-11-05'
 assurance: sonnet
 brand: Pfizer

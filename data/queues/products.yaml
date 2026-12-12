@@ -8317,7 +8317,7 @@
 - name: Trade-name aliases on Rx product pages so brand queries outrank the ingredient
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: ivermectin-topical
   source: 'FOUND 2026-12-12 while backfilling ingredient aliases. A trade name denotes
     the FINISHED PRODUCT, but these ingredient pages carry the trade name inside their
@@ -8333,4 +8333,41 @@
     outranks the ingredient. This tie is PRE-EXISTING, not introduced by the alias
     backfill: the ingredient names have always contained the parentheticals. I deliberately
     did NOT add trade names as ingredient aliases for this reason, and removed seven
-    I had briefly added.'
+    I had briefly added. Done 2026-12-12. Premise re-verified and sharpened before
+    acting: 4 of the 5 named pages resolved to the INGREDIENT (Soolantra, Cibinqo,
+    Rhofade, Rinvoq); Eucrisa happened to win its 80-80 tie, and elidel-pimecrolimus-cream
+    had the same no-alias defect but won by tie-ordering, so it was fixed too - six
+    pages, 24 aliases, all extracted from each page''s own `name:` field (trade name,
+    generic, strength, form), shape copied from luzu-luliconazole-1-cream.
+
+    VERIFIED BOTH DIRECTIONS, which is the part that matters: trade name now resolves
+    to the PRODUCT at 92 for all six; the generic still resolves to the INGREDIENT
+    (Abrocitinib/Pimecrolimus/Crisaborole/Upadacitinib 100, Ivermectin/Oxymetazoline
+    92); and generic-plus-strength-plus-form resolves to the product ("Ivermectin
+    1% cream" -> soolantra-ivermectin-1-cream at 92). Fixing one direction without
+    checking the other was the obvious way to make this worse.'
+- name: Aliases for the 61 product pages whose own name declares a second form
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: soolantra-ivermectin-1-cream
+  source: 'MEASURED 2026-12-12: 365 of 488 published product pages carry no aliases;
+    61 of those have a parenthetical in their own `name:` field, which is the same
+    mechanically safe class just cleared for six Rx pages - the trade name, generic,
+    strength and form are all declared on the page, so the alias is EXTRACTED, never
+    generated. Examples: aczone-dapsone-7-5-gel, aklief-trifarotene-0-005-cream, cabtreo-clindamycin-adapalene-benzoyl-peroxide-gel,
+    duobrii-halobetasol-tazarotene-lotion.
+
+    TWO TRAPS, both hit while scoping this. (1) Not every parenthetical is a name:
+    "Aveeno Skin Relief Moisturizing Lotion (Fragrance-Free)" and "CeraVe ... (the
+    hybrid one, not the mineral one)" are DESCRIPTORS, and adding them as aliases
+    would pollute find scoring. Judge name-versus-description per page. (2) Multi-active
+    titles need splitting on / and the strength and form stripped, but do NOT then
+    trust a slug comparison to decide whether an ingredient page exists: that produced
+    96 apparent missing actives, and the two most plausible ("pyrithione zinc", "clindamycin
+    phosphate") were both FALSE NEGATIVES of the matcher - the pages are zinc-pyrithione
+    and clindamycin-topical. Resolve with `sk find`, never by slug construction.
+
+    Bias the order toward pages whose trade name currently resolves to an INGREDIENT
+    page, since those actively mis-route an agent resolving a product name; the rest
+    is findability only.'

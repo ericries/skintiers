@@ -1,4 +1,9 @@
 ---
+aliases:
+- Rinvoq
+- Rinvoq tablets
+- Rinvoq upadacitinib
+- Upadacitinib extended-release tablets
 analyzed: '2026-11-04'
 assurance: sonnet
 brand: AbbVie

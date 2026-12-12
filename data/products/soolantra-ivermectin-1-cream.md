@@ -1,4 +1,9 @@
 ---
+aliases:
+- Soolantra
+- Soolantra cream
+- Soolantra ivermectin
+- Ivermectin 1% cream
 analyzed: '2026-08-05'
 assurance: sonnet
 brand: Galderma

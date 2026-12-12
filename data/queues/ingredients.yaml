@@ -5636,3 +5636,18 @@
     filters of very different evidence strength, and probiotics spans topical and
     ingested, so a single tier may be the wrong shape for either - check whether the
     rubric actually reaches one verdict before forcing one.'
+- name: Salt-form aliases for topical actives (clindamycin phosphate and kin)
+  type: ingredient
+  priority: 3
+  status: pending
+  discovered_from: clindamycin-topical
+  source: 'FOUND 2026-12-12. "clindamycin phosphate" - the USP/label name of the active
+    in several products already on the site (acanya, cabtreo, onexton, benzaclin)
+    - resolves to a PRODUCT page at 80 rather than to the ingredient page clindamycin-topical,
+    whose name is "Clindamycin (topical, for acne)". Bare "clindamycin" resolves to
+    the ingredient correctly at 92, so the gap is specifically the salt form. Add
+    "Clindamycin phosphate" as an alias on clindamycin-topical. Grounded: the salt
+    name appears in those product titles verbatim. Check the same shape for other
+    salt-form actives (benzoyl peroxide is already fine; halobetasol propionate and
+    oxymetazoline hydrochloride are the likely next two) - but resolve each with `sk
+    find` first, since slug-construction checks produce false negatives here.'

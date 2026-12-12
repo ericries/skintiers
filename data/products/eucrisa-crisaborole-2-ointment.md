@@ -1,4 +1,9 @@
 ---
+aliases:
+- Eucrisa
+- Eucrisa ointment
+- Eucrisa crisaborole
+- Crisaborole 2% ointment
 analyzed: '2026-09-12'
 assurance: opus
 brand: Pfizer

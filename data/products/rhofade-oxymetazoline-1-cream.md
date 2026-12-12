@@ -1,4 +1,9 @@
 ---
+aliases:
+- Rhofade
+- Rhofade cream
+- Rhofade oxymetazoline
+- Oxymetazoline hydrochloride 1% cream
 analyzed: '2026-09-13'
 brand: Mayne Pharma
 category: Treatments

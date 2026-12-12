@@ -1,4 +1,9 @@
 ---
+aliases:
+- Elidel
+- Elidel cream
+- Elidel pimecrolimus
+- Pimecrolimus 1% cream
 analyzed: '2026-08-30'
 assurance: opus
 brand: Novartis
