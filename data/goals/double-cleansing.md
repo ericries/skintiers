@@ -17,6 +17,16 @@ videos:
   related: [how-often-to-wash-your-face, oily-skin, acne, moisturizing]
   thesis: Licensed esthetician Ella walks through an evening double cleanse in real time and frames it as beneficial rather than obligatory, arguing the oil or balm step is best thought of as a makeup remover because a cleanser alone is not always strong enough to lift makeup. She says people with oily or acne-prone skin can use an oil cleanser or balm, that one bad experience does not rule out the whole category because they are not all alike, and that what matters is finding one that rinses away cleanly plus a second water-based cleanser strong enough to leave no film. Her practical steps are to wash your hands first, apply the balm to dry skin, then add a little water and work it in until it turns milky, which is the emulsifying step that lets everything lift away, and her test for any cleanser is that skin should feel clean and comfortable afterwards rather than tight, red or coated.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Testing a cleansing oil that comes as a spray mist
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7687967336615120142
+  posted: '2026-09-21'
+  related: [blackheads-clogged-pores, best-cleansers-for-oily-acne-prone-skin]
+  thesis: 'Licensed esthetician Ella, who is not a dermatologist or cosmetic chemist, tries a cleansing oil sold as a spray mist rather than as a balm or a bottled oil, used as the first step of a double cleanse. She describes it as a dry, very light oil rather than the thick balm some people prefer, says it lifted a fair amount of makeup and that her skin felt good afterwards, and raises two practical problems: the spray travels past the face onto the hairline, and it felt oddly dry going on despite being a liquid. Her verdict is six out of ten, and she says she would use it again while declining to call it the best oil cleanser she has used.'
+  note: 'Verified from the clip''s own TikTok subtitles (manual track, read in full, 236s). Sponsorship scan of the transcript AND the full untruncated caption returned zero hits for sponsor, ad, paid partnership, gifted, code, affiliate, link in bio, ShopMy, or any sent-to-me phrasing; the caption carries topic hashtags only and no brand tag. The brand-segment read passes decisively rather than narrowly: one mention of the product''s brand in 236 seconds, two of the retailer as context, and no superlative vendor language anywhere. Her assessment is mildly unfavourable, scoring it six out of ten and explicitly refusing the best-ever framing. THE BRAND IS DELIBERATELY NOT NAMED HERE: the subtitle track renders it once, as a word this page cannot independently confirm is the correct spelling of a real brand, and the rule is to resolve a garbled brand or drop it rather than guess. The product is queued separately so the name can be established from a retailer first.'
 
 ---
 

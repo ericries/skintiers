@@ -7327,7 +7327,111 @@
   source: 'Named in Ella''s TikTok 7692797526822358286: she specifically steers acne-prone
     users to the 1% rather than the well-known 2% BHA, calling it more of a gel. VERIFY
     THE EXACT PRODUCT NAME against Paula''s Choice before drafting, since the site
-    currently has only the 2% BODY treatment. @Paula''s Choice tagged'
+    currently has only the 2% BODY treatment. @Paula''s Choice tagged RESEARCH BANKED
+    2026-12-12, NOT DRAFTED, because the row''s own instruction is to verify the exact
+
+    product name first and the one thing I could not establish is whether the composition
+    I found is
+
+    current.
+
+
+    THE ROW''S PREMISE IS PARTLY STALE. It says "the site currently has only the 2%
+    BODY treatment".
+
+    sk find returns TWO existing pages: paulas-choice-weightless-body-treatment-2-bha
+    AND
+
+    paulas-choice-skin-perfecting-2-bha-liquid-exfoliant, the face liquid. So a 1%
+    page would be the
+
+    third SKU in that family, not the second.
+
+
+    THE NAME, resolved from free sources as the fetching order allows: five retailers
+    (Sephora P522586,
+
+    Dermstore, Cult Beauty, LookFantastic, skinsort) all call it "Skin Perfecting
+    1% BHA Gentle
+
+    Exfoliating Gel Toner". The brand''s own Australian site serves a page TITLED
+    that at a URL whose
+
+    path reads calm-1pct-bha-sensitive-skin-exfoliant, which is strong evidence the
+    product was renamed
+
+    from "Calm 1% BHA Sensitive Skin Exfoliant".
+
+
+    WHY MY FIRST THREE LOOKUPS MISSED, worth knowing for any renamed product: incidecoder
+    carries it
+
+    under the FORMER name, at slug paulas-choice-1-bha-sensitive-skin-exfoliant, titled
+    "Paula''s Choice
+
+    1% BHA Sensitive Skin Exfoliant". Guessing slugs from the current name cannot
+    find it. The general
+
+    lesson is that a renamed product hides from name-based lookup, and the fix is
+    to resolve the name
+
+    history from retailers first.
+
+
+    THE INCI I HOLD, 26 ingredients under the FORMER name: Water, Methylpropanediol,
+    Dicaprylyl
+
+    Carbonate, C15-19 Alkane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate
+    Copolymer, Salicylic
+
+    Acid, Propanediol, Inulin, Caprylyl Glycol, Allantoin, Tocopherol, Sodium Hydroxide,
+
+    Ethylhexylglycerin, Hexylene Glycol, Sorbitan Isostearate, Alpha Glucan Oligosaccharide,
+    Glycerin,
+
+    Laminaria Digitata Extract, Albatrellus Confluens Mushroom Extract, Glycine Soja
+    Oil, Opuntia
+
+    Ficus-Indica Stem Extract, Galactoarabinan, Citric Acid, Schizophyllan, Maltodextrin,
+    Phenoxyethanol.
+
+    Salicylic acid sits sixth; sodium hydroxide is present, so the formula is at least
+    partly neutralised
+
+    and no pH is given. A front photo URL is available from the same listing.
+
+
+    WHAT STOPPED ME PUBLISHING, and it is one question: a rename can accompany a reformulation,
+    and I
+
+    cannot show that this ingredient list belongs to the product now on sale. Publishing
+    it as the
+
+    current composition would be an unverified claim about what is in a product people
+    buy.
+
+
+    WHAT THE NEXT TICK NEEDS, in order: (1) the brand''s own current product page,
+    for the name, price
+
+    and claims. My guessed URL https://www.paulaschoice.com/skin-perfecting-1pct-bha-gel-exfoliant/2010.html
+
+    returned HTTP 404 with a 274KB body that extracts to 16 characters, a JavaScript
+    shell, so it is not
+
+    data and the product id was wrong. The 2% face page cites a real URL of the form
+
+    /skin-perfecting-2pct-bha-liquid-exfoliant/201.html, so the pattern is /<name>/<id>.html
+    and the id
+
+    must be found rather than guessed. (2) If the brand site stays unreadable, a major
+    retailer listing
+
+    gives name, price and usually the current INCI, which would settle the continuity
+    question directly.
+
+    DO NOT spend an Apify call merely to confirm the name; the prompt forbids exactly
+    that.'
 - name: Dupilumab (Dupixent) for topical steroid withdrawal
   type: product
   priority: 3
@@ -8192,3 +8296,21 @@
     or control-arm description, and whether ''independent'' is substantiated. If it
     cannot be retrieved, the honest page says the only evidence for this line is an
     unpublished 29-subject study on the bundle, which is itself worth writing.'
+- name: A cleansing-oil spray mist sold in Target's beauty section (brand name needs
+    resolving)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: 'Grounded in Ella''s TikTok 7687967336615120142 (2026-09-21, 236s), carded
+    on goals/double-cleansing on 2026-12-12. She tries a cleansing oil sold as a SPRAY
+    MIST rather than a balm or bottled oil, from a brand she says is new to Target''s
+    redone beauty section, and scores it six out of ten. The format itself is the
+    interesting part: a dry, very light oil applied by spray, which she notes travels
+    onto the hairline. RESOLVE THE BRAND NAME FIRST, from a retailer rather than the
+    subtitles: the manual caption track renders it once as what reads like Mixik,
+    and this site does not assert a brand name it cannot confirm, so the card deliberately
+    omits it. If the name resolves and the product is real, it is a genuinely novel
+    cleanser format with no page here; if it cannot be resolved, resolve this row
+    saying so rather than guessing. Do not cite the clip as evidence the product works;
+    it is one person''s first impression.'

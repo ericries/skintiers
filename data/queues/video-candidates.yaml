@@ -6946,7 +6946,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-22'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: caption is a 'check out the...' pointer with no single topic
 - id: '7688336026816761102'
   title: I’ve been waiting almost a month to share this and I’m so excited for...
   creator: Ella (@your.estie.ella)
@@ -8074,7 +8075,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-09-27'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: morning routine clip naming multiple products; creator has managed brand partnerships and product_recs restricted
 - id: rb2ykliYxO8
   title: Can Vanicream Moisturizer Alone Help Glow Up Your Skin?
   creator: Dr. Daniel Sugai
@@ -8307,7 +8309,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-26'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: azelaic acid plus vitamin C layering; both target pages saturated (azelaic-acid 28 cards, hyperpigmentation 27)
 - id: '7689864225870581006'
   title: I was just filming at Ulta when the sweet lady asked my opinion for d...
   creator: Ella (@your.estie.ella)
