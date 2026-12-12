@@ -978,3 +978,28 @@ Grimes finding, with the second marked `SECOND REVIEW <date>`.
 
 **Verify before pushing, not after:** compare top-level key count against parsed count.
 It is one command and it would have caught this before the run went red.
+
+## The cached-transcript fallback is exhausted, re-measured (2026-12-11)
+
+The video lanes carry a note from 2026-11-30 saying the cached-transcript fallback held
+nothing cardable, and predicting it would stay that way until the next scan added rows.
+Re-measured today against the full pending queue rather than its top 8, and against a
+cache that has since grown past 1,830 files: **19 of the 401 pending YouTube candidates
+have a transcript already on disk, and not one is cardable.**
+
+The composition is the same as it was 11 days ago:
+
+- 13 are Shorts, 8 to 52 seconds, so the 90-second floor excludes them.
+- 1 is 82 seconds, also under the floor.
+- 5 are Eco Well E-Summit recordings of 29,305 to 31,325 seconds, roughly 8.5 hours each.
+
+**The five summits were the real problem and are now resolved out of the queue.** They
+pass every `--min-duration` floor by four orders of magnitude, so each ranked listing put
+them near the top where they cost assessment every time, while being multi-speaker
+conference recordings that cannot carry a single thesis. Marked skipped with that reason
+so they stop coming back. If individual talks inside them are ever worth carding, that
+needs chaptered timestamps, which is a different job.
+
+**So the fallback is not a path to a card right now, and checking it costs nothing.** Run
+the cross-reference anyway on a blocked day, because it is free and it is the only way the
+answer changes, but expect this result until a scan adds longer-form rows.

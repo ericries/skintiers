@@ -2501,8 +2501,9 @@
   conflict: Runs a paid cosmetics-industry consulting/science-communication practice (BeautySciComm, e-summits, mentorship cohorts) and is Patreon-suppo
   posted: ''
   feed_rank: 7
-  status: pending
+  status: skipped
   duration: 30460
+  skip_reason: Eco Well E-Summit recording, 8+ hours and multi-speaker; passes every duration floor but is not a single-topic clip and cannot carry one thesis
 - id: jGuSCupmvQI
   title: The Science in Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2515,8 +2516,9 @@
   conflict: Runs a paid cosmetics-industry consulting/science-communication practice (BeautySciComm, e-summits, mentorship cohorts) and is Patreon-suppo
   posted: ''
   feed_rank: 8
-  status: pending
+  status: skipped
   duration: 31325
+  skip_reason: Eco Well E-Summit recording, 8+ hours and multi-speaker; passes every duration floor but is not a single-topic clip and cannot carry one thesis
 - id: FB6UXGbZs7A
   title: The Truth in Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2529,8 +2531,9 @@
   conflict: Runs a paid cosmetics-industry consulting/science-communication practice (BeautySciComm, e-summits, mentorship cohorts) and is Patreon-suppo
   posted: ''
   feed_rank: 9
-  status: pending
+  status: skipped
   duration: 30235
+  skip_reason: Eco Well E-Summit recording, 8+ hours and multi-speaker; passes every duration floor but is not a single-topic clip and cannot carry one thesis
 - id: HFqKfqUOo98
   title: The Beauty Claims E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2543,8 +2546,9 @@
   conflict: Runs a paid cosmetics-industry consulting/science-communication practice (BeautySciComm, e-summits, mentorship cohorts) and is Patreon-suppo
   posted: ''
   feed_rank: 10
-  status: pending
+  status: skipped
   duration: 29915
+  skip_reason: Eco Well E-Summit recording, 8+ hours and multi-speaker; passes every duration floor but is not a single-topic clip and cannot carry one thesis
 - id: BNO5pVJ3A6w
   title: The Sustainable Beauty E-Summit
   creator: Jen Novakovich (The Eco Well)
@@ -2557,8 +2561,9 @@
   conflict: Runs a paid cosmetics-industry consulting/science-communication practice (BeautySciComm, e-summits, mentorship cohorts) and is Patreon-suppo
   posted: ''
   feed_rank: 11
-  status: pending
+  status: skipped
   duration: 29305
+  skip_reason: Eco Well E-Summit recording, 8+ hours and multi-speaker; passes every duration floor but is not a single-topic clip and cannot carry one thesis
 - id: bkJKjI8dE0o
   title: Is the anti-plastic movement harming science literacy???
   creator: Jen Novakovich (The Eco Well)
