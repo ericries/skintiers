@@ -1057,3 +1057,26 @@ shape: fixing the grep made the loop correct about lines-versus-output and
 left it wrong about WHICH COMMIT it was asking about. One wrong-layer bug
 masked a second one underneath it, and the first fix did not reveal the
 second — querying the SHA directly did.
+
+### A `cancelled` run is only safe when the newer commit is a superset (2026-12-12)
+
+Back-to-back ticks pushed 20 minutes apart: the INGREDIENT push (f141f97)
+was still running when the PRODUCT push (f794bd4) landed, and f141f97's run
+came back `cancelled`. The cron prompts already say a cancellation is not a
+failure because a newer run supersedes it, and here that was true - but only
+because of a condition nothing had checked:
+
+    git merge-base --is-ancestor f141f97 f794bd4
+
+f141f97 WAS an ancestor, so the green run on f794bd4 deployed both commits
+and nothing was lost. Run that check before accepting a cancellation. If the
+two commits had diverged - a rebase, a force-push, two sessions pushing -
+the cancelled run's content would simply never have deployed, while both
+pushes still looked successful and the status output still read `cancelled`,
+which everything treats as benign.
+
+The deploy window is roughly 20 minutes, which is shorter than the gap
+between some ticks and longer than the gap between others, so this will
+recur. Same shape as the wait-loop bugs above: the reassuring signal
+(`cancelled`, "superseded") was measured at a different layer than the
+question (did this content reach the site?).
