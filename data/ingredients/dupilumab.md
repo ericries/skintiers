@@ -1,7 +1,6 @@
 ---
 aliases:
 - Dupilumab
-- Dupixent
 - anti-IL-4R alpha biologic
 - IL-4 receptor alpha antagonist
 - BLA 761055

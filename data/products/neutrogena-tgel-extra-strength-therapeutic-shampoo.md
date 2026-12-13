@@ -1,4 +1,7 @@
 ---
+aliases:
+- Neutrogena T/Gel Extra Strength Therapeutic Shampoo
+- coal tar 1%
 analyzed: '2026-08-30'
 assurance: opus
 brand: Neutrogena

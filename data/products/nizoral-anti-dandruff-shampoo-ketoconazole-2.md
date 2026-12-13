@@ -1,4 +1,6 @@
 ---
+aliases:
+- Nizoral ketoconazole 2%
 analyzed: '2026-08-30'
 assurance: opus
 brand: Nizoral

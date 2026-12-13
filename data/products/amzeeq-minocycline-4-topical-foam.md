@@ -1,4 +1,7 @@
 ---
+aliases:
+- Amzeeq
+- minocycline 4% topical foam
 analyzed: '2026-09-12'
 assurance: opus
 brand: Journey Medical Corporation

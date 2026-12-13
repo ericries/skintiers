@@ -1,4 +1,7 @@
 ---
+aliases:
+- Cabtreo
+- clindamycin phosphate 1.2% / adapalene 0.15% / benzoyl peroxide 3.1% gel
 analyzed: '2026-09-13'
 assurance: opus
 brand: Bausch Health (Ortho Dermatologics)

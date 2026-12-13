@@ -1,4 +1,7 @@
 ---
+aliases:
+- Vanicream Z-Bar
+- pyrithione zinc
 analyzed: '2026-08-24'
 assurance: opus
 brand: Vanicream

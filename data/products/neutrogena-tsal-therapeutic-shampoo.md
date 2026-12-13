@@ -1,4 +1,7 @@
 ---
+aliases:
+- Neutrogena T/Sal Therapeutic Shampoo
+- salicylic acid 3%
 analyzed: '2026-09-13'
 brand: Neutrogena
 category: Treatments

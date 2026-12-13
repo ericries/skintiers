@@ -1,4 +1,7 @@
 ---
+aliases:
+- Mirvaso
+- brimonidine 0.33% gel
 analyzed: '2026-08-08'
 assurance: opus
 brand: Galderma

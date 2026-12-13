@@ -1,4 +1,6 @@
 ---
+aliases:
+- MG217 Psoriasis Medicated Conditioning Shampoo
 analyzed: '2026-09-03'
 assurance: opus
 brand: MG217

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Finacea
+- Azelaic Acid 15% Gel
 analyzed: '2026-08-30'
 assurance: opus
 brand: LEO Pharma (Intendis/Bayer at approval)

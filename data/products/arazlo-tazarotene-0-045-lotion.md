@@ -1,4 +1,7 @@
 ---
+aliases:
+- Arazlo
+- tazarotene 0.045% lotion
 analyzed: '2026-09-07'
 assurance: opus
 category: Retinoids

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Twyneo
+- tretinoin 0.1% / benzoyl peroxide 3% cream
 analyzed: '2026-08-16'
 assurance: sonnet
 brand: Galderma

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Zoryve foam
 analyzed: '2026-08-30'
 assurance: opus
 brand: Zoryve (Arcutis Biotherapeutics)

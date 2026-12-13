@@ -1,4 +1,7 @@
 ---
+aliases:
+- Head & Shoulders Classic Clean Anti-Dandruff Shampoo
+- pyrithione zinc 1%
 analyzed: '2026-09-13'
 brand: Head & Shoulders
 category: Treatments

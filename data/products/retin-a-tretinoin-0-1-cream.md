@@ -1,4 +1,7 @@
 ---
+aliases:
+- Retin-A
+- Tretinoin 0.1% Cream
 analyzed: '2026-08-30'
 assurance: opus
 brand: Bausch Health (Ortho Dermatologics)

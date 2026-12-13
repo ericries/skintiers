@@ -1,4 +1,7 @@
 ---
+aliases:
+- Epiduo Forte
+- adapalene 0.3% / benzoyl peroxide 2.5%
 analyzed: '2026-08-16'
 assurance: sonnet
 brand: Galderma

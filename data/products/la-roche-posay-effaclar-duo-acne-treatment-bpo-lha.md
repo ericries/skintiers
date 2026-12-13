@@ -1,4 +1,7 @@
 ---
+aliases:
+- La Roche-Posay Effaclar Duo Acne Treatment
+- benzoyl peroxide 5.5% with LHA
 analyzed: '2026-10-07'
 assurance: sonnet
 brand: La Roche-Posay

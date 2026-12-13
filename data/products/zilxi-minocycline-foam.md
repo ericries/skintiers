@@ -1,4 +1,7 @@
 ---
+aliases:
+- Zilxi
+- Minocycline 1.5% Topical Foam
 analyzed: '2026-08-30'
 assurance: opus
 brand: Journey Medical Corporation

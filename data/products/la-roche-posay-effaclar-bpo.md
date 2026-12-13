@@ -1,4 +1,7 @@
 ---
+aliases:
+- La Roche-Posay Effaclar BPO
+- benzoyl peroxide 5.5%
 analyzed: '2026-10-07'
 assurance: sonnet
 brand: La Roche-Posay

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tazorac
+- tazarotene gel and cream, 0.05% and 0.1%
 analyzed: '2026-09-07'
 assurance: opus
 category: Retinoids

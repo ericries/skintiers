@@ -1,4 +1,6 @@
 ---
+aliases:
+- Head & Shoulders Clinical Strength Dandruff Defense Sensitive Scalp
 analyzed: '2026-08-30'
 assurance: opus
 brand: Head & Shoulders

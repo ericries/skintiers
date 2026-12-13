@@ -1,4 +1,7 @@
 ---
+aliases:
+- Protopic
+- Tacrolimus Ointment
 analyzed: '2026-08-30'
 assurance: opus
 brand: Astellas Pharma

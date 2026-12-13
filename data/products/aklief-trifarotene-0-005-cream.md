@@ -1,4 +1,7 @@
 ---
+aliases:
+- Aklief
+- Trifarotene 0.005% Cream
 analyzed: '2026-08-16'
 assurance: sonnet
 brand: Galderma

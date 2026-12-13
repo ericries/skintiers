@@ -8349,7 +8349,7 @@
 - name: Aliases for the 61 product pages whose own name declares a second form
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: soolantra-ivermectin-1-cream
   source: 'MEASURED 2026-12-12: 365 of 488 published product pages carry no aliases;
     61 of those have a parenthetical in their own `name:` field, which is the same
@@ -8370,7 +8370,26 @@
 
     Bias the order toward pages whose trade name currently resolves to an INGREDIENT
     page, since those actively mis-route an agent resolving a product name; the rest
-    is findability only.'
+    is findability only. Done 2026-12-12. Count re-verified at 61 before acting, unchanged
+    from this morning. 55 pages aliased, 6 skipped as descriptor parentheticals (queued
+    separately for a short-form alias instead). Every alias was EXTRACTED from the
+    page''s own `name:` field: the full lead trade name plus the parenthetical contents
+    when that reads as a name.
+
+    THE GUARD THAT MATTERED was uniqueness, not extraction. Aliasing the FULL lead
+    rather than a shortened first word kept "Differin Gel" and "Differin Gel 0.3%"
+    distinct, and four pages sharing a lead (Nizoral x2, Zoryve x2) took strength-
+    and form-qualified aliases instead: "Nizoral ketoconazole 1%", "Nizoral ketoconazole
+    2%", "Zoryve cream", "Zoryve foam". A Counter of every name and alias in use refused
+    any proposal already taken.
+
+    VERIFIED BOTH DIRECTIONS: the three pages whose trade name had been resolving
+    to an INGREDIENT now resolve to the product (Dupixent, Oracea, Protopic, all 92),
+    the qualified forms resolve unambiguously, and the generics still resolve to their
+    ingredient pages (tretinoin, adapalene, tazarotene, clascoterone at 100; dapsone
+    at 92). Dupixent needed one extra step: the dupilumab ingredient page held "Dupixent"
+    as an alias, so the trade name belonged to the product by the same rule applied
+    this morning to seven other ingredient pages.'
 - name: Phloretin CF does not link the phloretin ingredient page
   type: product
   priority: 3
@@ -8386,3 +8405,42 @@
     be a real formulation detail rather than a missing link; if the INCI does list
     it, add the wikilink and check the reverse direction too (whether ingredients/phloretin
     lists this product).
+- name: Short-form aliases for the six descriptor-parenthetical product pages
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: neutrogena-hydro-boost-gel-cream-fragrance-free
+  source: 'FOUND 2026-12-12. Six product pages were skipped by the alias pass because
+    their parenthetical is a DESCRIPTOR rather than a second name: aveeno-skin-relief-moisturizing-lotion
+    (Fragrance-Free), neutrogena-hydro-boost-gel-cream-fragrance-free (fragrance-free),
+    la-roche-posay-anthelios-mineral-tinted-spf-50 (Tinted shade), palmers-cocoa-butter-skin-therapy-oil
+    (Rosehip), prequel-gleanser-glycerin-cleanser (Glycerin Cleanser), emepelle-serum-mep
+    (MEP Technology). Refusing the descriptor as an alias was right. But a DIFFERENT
+    alias is legitimate for most of them and was not added: the product name with
+    the parenthetical REMOVED, which is what a person actually types ("Neutrogena
+    Hydro Boost Gel-Cream", "Prequel Gleanser", "Emepelle Serum"). Each needs a uniqueness
+    check first, since the shortened form is likelier to collide than the full name:
+    the Head & Shoulders, Nizoral, Zoryve, Differin and Neutrogena T/Gel families
+    each have two pages, and a shortened alias is exactly how an ambiguous alias shared
+    by two pages gets created. Do NOT shorten past the point of uniqueness.'
+- name: Lint should reject an alias claimed by two pages
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: dupixent-dupilumab-injection
+  source: 'FOUND 2026-12-12 while aliasing 55 product pages. Nothing in lint stops
+    two pages from claiming the same alias, and an ambiguous alias is worse than none:
+    sk find returns one of them at 92 and the reader or agent cannot tell it picked
+    arbitrarily. hub_link_gaps.py already documents this as its false-positive class
+    8 ("Draelos 2006" is an alias of two separate study pages), so the defect class
+    is known and recorded in one place while being unenforced everywhere else. ADD
+    A LINT CHECK: no alias may be claimed by more than one page, and no alias may
+    equal another page''s name. This tick avoided creating four such collisions only
+    because the applying script carried its own ad-hoc guard (a Counter of every name
+    and alias already in use, refusing any proposal already taken), which is the check
+    that belongs in lint rather than in one script. NOTE THE ORDERING TRAP that guard
+    produced: it correctly refused "Dupixent" for the product page because the dupilumab
+    INGREDIENT page still held that alias, and when the ingredient''s copy was removed
+    a moment later the product was left with no alias at all, so "Dupixent" resolved
+    to the ingredient at 80. A collision guard makes the second of two edits silently
+    incomplete; re-verify resolution after any such pair.'

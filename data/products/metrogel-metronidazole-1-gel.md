@@ -1,4 +1,7 @@
 ---
+aliases:
+- MetroGel
+- metronidazole 1% gel
 analyzed: '2026-08-08'
 assurance: opus
 brand: Galderma

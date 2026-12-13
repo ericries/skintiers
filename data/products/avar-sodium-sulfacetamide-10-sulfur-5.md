@@ -1,4 +1,7 @@
 ---
+aliases:
+- Avar-e Green
+- sodium sulfacetamide 10% / sulfur 5% Tinted Cream
 analyzed: '2026-09-14'
 brand: Mission Pharmacal Company
 category: Treatments

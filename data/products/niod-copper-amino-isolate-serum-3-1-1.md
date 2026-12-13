@@ -1,4 +1,7 @@
 ---
+aliases:
+- NIOD Copper Amino Isolate Serum 3 1:1
+- CAIS3
 analyzed: '2026-08-15'
 assurance: sonnet
 brand: NIOD

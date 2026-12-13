@@ -1,4 +1,7 @@
 ---
+aliases:
+- Altreno
+- tretinoin 0.05% lotion
 analyzed: '2026-08-11'
 assurance: sonnet
 brand: Ortho Dermatologics / Bausch Health

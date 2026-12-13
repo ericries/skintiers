@@ -1,4 +1,7 @@
 ---
+aliases:
+- Aczone
+- dapsone 7.5% topical gel
 analyzed: '2026-09-13'
 brand: Almirall, LLC (formerly Allergan)
 category: Treatments

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Zoryve cream
 analyzed: '2026-08-27'
 assurance: opus
 brand: Zoryve (Arcutis Biotherapeutics)

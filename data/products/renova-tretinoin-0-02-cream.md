@@ -1,4 +1,7 @@
 ---
+aliases:
+- Renova
+- tretinoin 0.02% emollient cream
 analyzed: '2026-08-08'
 assurance: sonnet
 brand: Bausch Health

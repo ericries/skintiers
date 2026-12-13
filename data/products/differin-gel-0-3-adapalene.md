@@ -1,4 +1,6 @@
 ---
+aliases:
+- Differin Gel 0.3%
 analyzed: '2026-08-08'
 assurance: sonnet
 brand: Galderma

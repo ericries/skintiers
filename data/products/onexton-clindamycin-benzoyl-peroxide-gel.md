@@ -1,4 +1,7 @@
 ---
+aliases:
+- Onexton
+- clindamycin phosphate 1.2% / benzoyl peroxide 3.75% gel
 analyzed: '2026-09-13'
 brand: Ortho Dermatologics (Bausch Health US, LLC)
 category: Treatments

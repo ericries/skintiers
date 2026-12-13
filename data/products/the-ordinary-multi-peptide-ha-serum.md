@@ -1,4 +1,7 @@
 ---
+aliases:
+- The Ordinary Multi-Peptide + HA Serum
+- Buffet
 analyzed: '2026-07-28'
 assurance: opus
 brand: The Ordinary

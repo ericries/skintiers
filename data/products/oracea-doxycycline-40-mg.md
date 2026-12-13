@@ -1,4 +1,7 @@
 ---
+aliases:
+- Oracea
+- Doxycycline 40 mg Modified-Release Capsules
 analyzed: '2026-08-30'
 assurance: opus
 brand: Galderma

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Loprox
+- Ciclopirox 1% Shampoo
 analyzed: '2026-08-30'
 assurance: opus
 brand: Bausch Health (Loprox brand discontinued; sold generically)

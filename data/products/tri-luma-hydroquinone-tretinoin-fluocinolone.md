@@ -1,4 +1,7 @@
 ---
+aliases:
+- Tri-Luma Cream
+- Fluocinolone Acetonide 0.01% / Hydroquinone 4% / Tretinoin 0.05%
 analyzed: '2026-09-05'
 assurance: opus
 brand: Galderma

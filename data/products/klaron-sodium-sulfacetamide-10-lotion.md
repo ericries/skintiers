@@ -1,4 +1,7 @@
 ---
+aliases:
+- Klaron
+- sodium sulfacetamide 10% lotion
 analyzed: '2026-09-13'
 brand: Bausch Health US, LLC
 category: Treatments

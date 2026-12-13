@@ -1,4 +1,7 @@
 ---
+aliases:
+- Plexion
+- sodium sulfacetamide 9.8% / sulfur 4.8% Cleanser
 analyzed: '2026-09-14'
 brand: Cintex Services, LLC
 category: Treatments

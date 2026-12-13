@@ -1,4 +1,7 @@
 ---
+aliases:
+- Emrosi
+- Minocycline Hydrochloride Extended-Release Capsules, 40 mg
 analyzed: '2026-08-30'
 assurance: opus
 brand: Journey Medical Corporation

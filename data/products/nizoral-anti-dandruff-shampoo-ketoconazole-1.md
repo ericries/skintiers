@@ -1,4 +1,6 @@
 ---
+aliases:
+- Nizoral ketoconazole 1%
 analyzed: '2026-08-18'
 brand: Nizoral
 category: Treatments

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Winlevi
+- clascoterone 1% cream
 analyzed: '2026-08-16'
 assurance: sonnet
 brand: Sun Pharmaceutical Industries

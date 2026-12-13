@@ -1,4 +1,7 @@
 ---
+aliases:
+- Enstilar
+- Calcipotriene and Betamethasone Dipropionate Foam
 analyzed: '2026-08-30'
 assurance: opus
 brand: LEO Pharma

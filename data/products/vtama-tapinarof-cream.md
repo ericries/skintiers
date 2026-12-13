@@ -1,4 +1,7 @@
 ---
+aliases:
+- Vtama
+- Tapinarof Cream 1%
 analyzed: '2026-08-30'
 assurance: opus
 brand: Organon

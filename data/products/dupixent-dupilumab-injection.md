@@ -1,4 +1,7 @@
 ---
+aliases:
+- Dupixent
+- Dupilumab Injection
 analyzed: '2026-11-05'
 assurance: sonnet
 brand: Regeneron

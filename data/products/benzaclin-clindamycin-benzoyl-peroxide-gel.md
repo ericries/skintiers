@@ -1,4 +1,7 @@
 ---
+aliases:
+- BenzaClin
+- clindamycin 1% / benzoyl peroxide 5% gel
 analyzed: '2026-09-12'
 assurance: opus
 brand: Dermik Laboratories (sanofi-aventis U.S. LLC)

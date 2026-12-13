@@ -1,4 +1,7 @@
 ---
+aliases:
+- Duobrii
+- halobetasol propionate 0.01% / tazarotene 0.045% lotion
 analyzed: '2026-09-13'
 assurance: opus
 brand: Bausch Health / Ortho Dermatologics

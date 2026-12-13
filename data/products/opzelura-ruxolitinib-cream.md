@@ -1,4 +1,7 @@
 ---
+aliases:
+- Opzelura
+- Ruxolitinib 1.5% Cream
 analyzed: '2026-08-30'
 assurance: opus
 brand: Incyte

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Epsolay
+- Benzoyl Peroxide 5% Cream
 analyzed: '2026-08-30'
 assurance: opus
 brand: Galderma

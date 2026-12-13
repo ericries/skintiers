@@ -1,4 +1,7 @@
 ---
+aliases:
+- Differin Gel
+- adapalene 0.1%
 analyzed: '2026-07-28'
 assurance: opus
 category: Retinoids

@@ -1,4 +1,7 @@
 ---
+aliases:
+- Selsun Blue Itchy Dry Scalp
+- pyrithione zinc Shampoo
 analyzed: '2026-08-21'
 brand: Selsun Blue
 category: Treatments

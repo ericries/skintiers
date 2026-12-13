@@ -1,4 +1,7 @@
 ---
+aliases:
+- Synalar
+- fluocinolone acetonide 0.025% cream and ointment, 0.01% topical solution
 analyzed: '2026-09-13'
 assurance: opus
 brand: Medimetriks Pharmaceuticals, Inc.

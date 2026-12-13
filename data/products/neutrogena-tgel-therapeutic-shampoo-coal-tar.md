@@ -1,4 +1,6 @@
 ---
+aliases:
+- Neutrogena T/Gel Therapeutic Shampoo
 analyzed: '2026-08-23'
 assurance: opus
 brand: Neutrogena

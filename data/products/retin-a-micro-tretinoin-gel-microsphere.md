@@ -1,4 +1,7 @@
 ---
+aliases:
+- Retin-A Micro
+- tretinoin gel microsphere
 analyzed: '2026-08-08'
 assurance: sonnet
 brand: Bausch Health
