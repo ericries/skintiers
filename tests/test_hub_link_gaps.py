@@ -89,3 +89,37 @@ def test_hyphen_joined_qualifier_is_not_a_match():
     assert re.search(hlg.pattern_for("Retinoic acid"), surface, re.I) is None
     assert re.search(hlg.pattern_for("Retinoic acid"),
                      "topical retinoic acid works", re.I) is not None
+
+
+def test_frontmatter_only_link_is_not_a_gap(tmp_path):
+    """Class 10: a hub may link a page ONLY in frontmatter, and the renderer
+    turns tier_list slugs, key_actives and a video card's related: into real
+    links. Measured 2026-12-13: testing post.content alone called 5 of
+    anti-aging's 14 gaps unlinked when the built page links all five."""
+    raw = (
+        "---\n"
+        "slug: some-hub\n"
+        "status: published\n"
+        "tier_list:\n"
+        "- slug: niacinamide\n"
+        "  effect: notable\n"
+        "videos:\n"
+        "- creator: Someone\n"
+        "  related: [azelaic-acid]\n"
+        "key_actives:\n"
+        "- phloretin\n"
+        "---\n\n"
+        "Niacinamide and azelaic acid and phloretin are discussed in prose here.\n"
+    )
+    for slug in ("niacinamide", "azelaic-acid", "phloretin"):
+        assert hlg.already_links(raw, slug), (
+            f"{slug} is linked via frontmatter and must not be reported as a gap"
+        )
+
+
+def test_prose_mention_with_no_link_anywhere_is_still_a_gap():
+    raw = (
+        "---\nslug: some-hub\nstatus: published\n---\n\n"
+        "Tretinoin is named in prose and linked nowhere, in frontmatter or body.\n"
+    )
+    assert not hlg.already_links(raw, "tretinoin")

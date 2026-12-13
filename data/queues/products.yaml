@@ -8393,18 +8393,32 @@
 - name: Phloretin CF does not link the phloretin ingredient page
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: skinceuticals
-  source: FOUND 2026-12-12 while writing the lean skinceuticals brand roll-up. The
+  source: 'FOUND 2026-12-12 while writing the lean skinceuticals brand roll-up. The
     product page skinceuticals-phloretin-cf links ascorbic-acid-vitamin-c, ferulic-acid
     and vitamin-c but NOT [[phloretin]], although the ingredient page exists (sk find
     "phloretin" scores 100) and phloretin is the ingredient the product is named after.
-    I deliberately left phloretin out of the brand page's actives sentence rather
-    than assert a composition the product page does not state. Check the product's
+    I deliberately left phloretin out of the brand page''s actives sentence rather
+    than assert a composition the product page does not state. Check the product''s
     own declared INCI with `sk inci` before adding the link, since the omission might
     be a real formulation detail rather than a missing link; if the INCI does list
     it, add the wikilink and check the reverse direction too (whether ingredients/phloretin
-    lists this product).
+    lists this product). RESOLVED 2026-12-13 as a FALSE PREMISE, and the row was mine.
+    skinceuticals-phloretin-cf DOES link the phloretin ingredient page: its key_actives:
+    frontmatter field lists phloretin, and the built page carries two href="phloretin.html"
+    links. I wrote the row after grepping body [[wikilinks]] only, which is the source-versus-render
+    gap this project has recorded before.
+
+    THE ROW WAS WRONG BUT IT PAID FOR ITSELF: checking it found the same defect in
+    scripts/hub_link_gaps.py, whose already_links() tested post.content and so reported
+    any hub that links a page only through frontmatter (a tier_list entry, a video
+    card''s related:, key_actives:) as an unlinked gap. Fixed to test field VALUES
+    parsed from the frontmatter, with two tests. anti-aging drops from 14 gaps to
+    11.
+
+    So the 265-gap figure in the condition queue row is overstated by this class on
+    top of the alias-precision caveat already noted there.'
 - name: Short-form aliases for the six descriptor-parenthetical product pages
   type: product
   priority: 4

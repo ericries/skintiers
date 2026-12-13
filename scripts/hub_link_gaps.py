@@ -58,6 +58,7 @@ import pathlib
 import re
 import sys
 
+import yaml
 import frontmatter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -115,14 +116,65 @@ def match_surface(body):
     return s
 
 
-def already_links(body, slug):
-    """Tested against the FULL body, never the stripped surface."""
-    if f"[[{slug}" in body:
+def already_links(raw, slug, fm_slugs=None):
+    """Tested against the FULL RAW FILE, frontmatter included, never the surface.
+
+    Class 10 (measured 2026-12-13): a hub often links a page ONLY through
+    frontmatter, via a tier_list entry or a video card's related: list, and the
+    renderer turns those into real links. Testing post.content alone put
+    anti-aging at 14 gaps where 3 are linked in frontmatter, so the real rate is
+    3 of 14 (21%) on the high-precision name-only matcher. The same mistake
+    outside this script recorded skinceuticals-phloretin-cf as not linking
+    phloretin when its key_actives: field links it twice in the render.
+
+    FIRST MEASUREMENT OF THIS WAS ITSELF WRONG and said 5 of 14 (36%): it
+    substring-matched the frontmatter TEXT, which also hits a slug appearing
+    inside a prose field such as a video card's thesis or a note. The exact
+    check below compares field VALUES, which is the question being asked.
+    """
+    if f"[[{slug}" in raw:
         return True
-    for m in re.finditer(r"\]\(([^)]*)\)", body):
+    for m in re.finditer(r"\]\(([^)]*)\)", raw):
         if slug in m.group(1):
             return True
-    return False
+    # Any frontmatter field whose VALUE is exactly this slug: a tier_list entry's
+    # slug:, a key_actives: item, a video card's related: list. Parsed rather than
+    # matched, because the shapes differ ("- slug: x", "related: [x, y]", "- x")
+    # and a regex covering one silently misses the others.
+    # None means "work it out from raw". An empty-set default would make any
+    # caller who forgets the argument silently under-report, which is the same
+    # class of bug this whole function was just fixed for.
+    if fm_slugs is None:
+        fm_slugs = frontmatter_slugs(raw)
+    return slug in fm_slugs
+
+
+def frontmatter_slugs(raw):
+    """Every string VALUE in the frontmatter, computed ONCE per file.
+
+    The parse is per FILE; the membership test is per target. Hoisting it is
+    right on principle, but do NOT credit it with fixing the 2026-12-13 timeout:
+    a re-measurement was killed at the 30 minute ceiling that day, and a single
+    hub then took 7m29s wall clock on 4.21s of user CPU at 0% cpu, so that run
+    was starved by a machine at load 70, not by this function. Measure the
+    machine before blaming the code.
+    """
+    if not raw.startswith("---"):
+        return frozenset()
+    try:
+        fm = yaml.safe_load(raw.split("---", 2)[1]) or {}
+    except Exception:
+        return frozenset()
+    out, stack = set(), [fm]
+    while stack:
+        node = stack.pop()
+        if isinstance(node, dict):
+            stack.extend(node.values())
+        elif isinstance(node, (list, tuple)):
+            stack.extend(node)
+        elif isinstance(node, str):
+            out.add(node.strip())
+    return frozenset(out)
 
 
 def load_targets():
@@ -178,6 +230,8 @@ def gaps_for(path, targets):
     post = frontmatter.load(path)
     if post.get("status") != "published":
         return None, []
+    raw = pathlib.Path(path).read_text()
+    fm_slugs = frontmatter_slugs(raw)
     body = body_of(post)
     surface = match_surface(body)
     me = post.get("slug")
@@ -186,7 +240,7 @@ def gaps_for(path, targets):
     for slug, name, cs in targets:
         if slug == me or slug in seen:
             continue
-        if already_links(body, slug):
+        if already_links(raw, slug, fm_slugs):
             continue
         if re.search(pattern_for(name), surface, 0 if cs else re.I):
             seen.add(slug)
