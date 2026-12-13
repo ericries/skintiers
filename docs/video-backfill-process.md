@@ -857,6 +857,11 @@ and the only one whose target page has no video at all, so the two ranking
 rules agree for once. `aJ_AM5O5mjg` (full body skin exam) was checked and is
 LOW at 17,708, below the 30k floor.
 
+ATTEMPTED AND REFUSED once already: the video-pull tick two hours after this
+section was written aimed its single attempt at the olive-oil video and got a
+429 at 153.9 hours. The row is still the right first target; it has simply
+been tried and is not a missing transcript.
+
 STILL REQUIRED when the fetch lands, because none of it is done yet: the
 transcript, the sponsorship scan, and reading the hit in context. This
 creator is `product_recs: restricted` and heavily monetized (Dermatica

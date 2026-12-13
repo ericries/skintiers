@@ -1115,3 +1115,17 @@ The candidate was NOT resolved in the scan queue and the creator's
 last_pulled was NOT advanced: a throttle is not a rejection, and recording
 a pull that never happened would push Portela to the back of the rotation
 for work not done.
+
+**Second refusal the same day, 153.9h (2026-12-12).** Two attempts six hours
+apart, on different videos, both 429: 147.8h on Portela's FDA-recall
+explainer and 153.9h on the parked 210k-view olive-oil video. The tally of
+refusals now reads 23.1, ..., 118.0, 147.8, 153.9 hours against one success
+at 29.5h, so the lane has produced nothing for more than six days across
+roughly a dozen attempts.
+
+Worth stating because the cron prompts still imply otherwise: the lesson text
+describes "six attempts at a resource that refills once [a day]". There is no
+evidence in the record that it is refilling AT ALL at present. Do not infer a
+new period from that either; the mechanism is unknown and two points were
+never a mechanism. What the record supports is only this: a fetch may fail at
+any elapsed time so far observed, and an empty tick is the expected outcome.
