@@ -831,3 +831,43 @@ that wants to match cards by id must parse the url rather than read a field.
 A `--prune` flag that loads the queue, prunes and writes without touching the
 network would close the loop cheaply, but the loop is currently costing
 almost nothing, so it is recorded rather than built.
+
+## PARKED, RANKED SLICE: Dr. Alexis Stephens, cursor 60, rows 61-75
+
+Re-ranked 2026-12-12 while the caption lane was refusing (429 at 147.8 hours
+since the last success, measured an hour before this tick). The cursor stays
+at **60**: this slice is BLOCKED, not judged-empty, so advancing it would
+retire four vetted candidates. The 2026-12-05 tick left it for the same
+reason and that was correct.
+
+The 2026-12-05 note said there is nowhere to park a vetted back-catalogue
+find, because video_scan.py appends new uploads only. This section is that
+place. A later tick that holds a caption fetch should go straight to the top
+row and spend nothing on re-listing or re-ranking.
+
+| Views | Id | Title | Target page | Cards on it |
+|------:|----|-------|-------------|------------:|
+| 210,718 | `eJqoHQi6JqA` | OLIVE OIL SKINCARE? | `ingredients/olive-oil` | **0** |
+| 101,073 | `7UPUMcbgFPc` | Your Period Vs Your Skin | `conditions/hormonal-acne` | 3 |
+| 83,808 | `lsPvAXQbwWY` | WHY YOUR DARK SPOT IS NOT IMPROVING | `conditions/hyperpigmentation` | 27, saturated |
+| 68,017 | `YEHDt2VCWxU` | FUNGAL ACNE vs NORMAL ACNE | `conditions/fungal-acne` | 2 |
+
+Take the olive-oil video first: it is both the highest-viewed in the slice
+and the only one whose target page has no video at all, so the two ranking
+rules agree for once. `aJ_AM5O5mjg` (full body skin exam) was checked and is
+LOW at 17,708, below the 30k floor.
+
+STILL REQUIRED when the fetch lands, because none of it is done yet: the
+transcript, the sponsorship scan, and reading the hit in context. This
+creator is `product_recs: restricted` and heavily monetized (Dermatica
+affiliate code, a stated La Roche-Posay partnership, shop-links.co
+shortener, a standing PR disclaimer), so ONLY product-free explainers are
+eligible and a plug inside an otherwise educational video must stay out of
+the thesis. Ranking a candidate is not vetting it.
+
+Excluded from the slice by title on the restricted rule: "BEST Moisturizers
+for Hyperpigmentation", "BEST CREAM FOR HYPERPIGMENTATION?", "Guide For
+Hyperpigmentation with Good Molecules" (brand-named), and the Jada Pinkett
+routine reaction. Excluded as vague listicles: the 10-tips and fall-routine
+uploads. None of the fifteen rows was already carded, and none has a cached
+transcript, so no card is possible from this slice without the network.
