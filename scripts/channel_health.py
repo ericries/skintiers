@@ -26,6 +26,7 @@ import argparse
 import concurrent.futures
 import os
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -103,9 +104,63 @@ def probe(entries, timeout, workers, cookies_browser=None):
     return broken
 
 
+
+def newest_dated_upload_on_record(roster_slugs):
+    """Newest upload date ON RECORD per creator, from data already on disk.
+
+    Sources: every carded video's posted: date across data/, plus any
+    video-candidates row carrying one. No network calls.
+
+    READ THE NAME LITERALLY. This is NOT a dormancy measure, and it was built
+    as one before being measured on 2026-12-13: of 1,419 candidate rows, 554
+    carry a usable posted date and ALL 554 ARE TIKTOK. No YouTube candidate row
+    carries one. So for a YouTube creator this reduces to "newest video we
+    CARDED", which the caption bottleneck governs rather than the creator: with
+    the lane managing roughly one card a week, an active channel looks silent.
+    muneeb-shah (@dermdoctor) proved it, showing 2025-02-11 while unbroken and
+    pulled 2026-09-12.
+
+    So a flag here means "we hold no recent dated upload", which is a prompt to
+    check the channel and nothing more. Making it a real dormancy signal needs
+    video_scan.py to record posted: for YouTube rows, which is queued.
+    """
+    import glob
+    import yaml as _yaml
+    newest = {}
+    def note(slug, posted):
+        if not slug or not posted:
+            return
+        s = str(posted).strip()
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", s):
+            return
+        if slug not in newest or s > newest[slug]:
+            newest[slug] = s
+    for f in glob.glob("data/*/*.md"):
+        raw = pathlib.Path(f).read_text()
+        if "videos:" not in raw:
+            continue
+        try:
+            fm = _yaml.safe_load(raw.split("---", 2)[1]) or {}
+        except Exception:
+            continue
+        for card in (fm.get("videos") or []):
+            if isinstance(card, dict):
+                note(card.get("creator_slug"), card.get("posted"))
+    qf = pathlib.Path("data/queues/video-candidates.yaml")
+    if qf.exists():
+        try:
+            for row in (_yaml.safe_load(qf.read_text()) or []):
+                if isinstance(row, dict):
+                    note(row.get("creator_slug"), row.get("posted"))
+        except Exception:
+            pass
+    return {s: newest.get(s) for s in roster_slugs}
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--timeout", type=int, default=40)
+    ap.add_argument("--dormant-days", type=int, default=365,
+                    help="flag creators with no DATED upload on record newer than this")
     ap.add_argument("--tiktok-cookies", default="chrome",
                     help="browser to read cookies from for TikTok checks")
     ap.add_argument("--skip-tiktok", action="store_true",
@@ -130,6 +185,23 @@ def main(argv=None):
 
     if not yt_broken and not tk_broken:
         print("all checked channels resolve.")
+
+    # Dormancy, from data already on disk. A resolving channel can still be dead.
+    import datetime as _dt
+    cutoff = (_dt.date.today() - _dt.timedelta(days=args.dormant_days)).isoformat()
+    slugs = [e["creator_slug"] for e in (youtube + (tiktok if not args.skip_tiktok else []))]
+    newest = newest_dated_upload_on_record(slugs)
+    stale = sorted(((s, d) for s, d in newest.items() if d and d < cutoff), key=lambda x: x[1])
+    unknown = sorted(s for s, d in newest.items() if not d)
+    if stale:
+        print(f"\n{len(stale)} creator(s) with no DATED upload on record since {cutoff}.")
+        print("  NOT a dormancy list: no YouTube candidate row carries a posted date,")
+        print("  so for YouTube creators this tracks carding recency, not publication.")
+        for s, d in stale:
+            print(f"  - {s}: newest detected upload {d}")
+    if unknown:
+        print(f"\n{len(unknown)} creator(s) with NO detected upload date at all "
+              f"(never scanned, or never carded): {', '.join(unknown)}")
         return 0
 
     if yt_broken:

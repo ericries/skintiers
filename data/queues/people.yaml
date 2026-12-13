@@ -1239,7 +1239,7 @@
 - name: Dormant TikTok creators still consume rotation ticks
   type: person
   priority: 3
-  status: pending
+  status: done
   discovered_from: onyeka-obioha-lolagne
   source: 'FOUND 2026-12-12 during a TikTok rotation pull. Dr. Onyeka Obioha''s TikTok
     channel (@dr.obioha) has published nothing since 2024-02-26, verified from yt-dlp''s
@@ -1255,4 +1255,44 @@
     or retiring a roster creator is the user''s call, so she is left active. The cheap
     mechanical fix is for the weekly channel-health check to flag a creator whose
     newest upload is older than some threshold, which would catch this class rather
-    than this instance.'
+    than this instance. Done 2026-12-13 for the half that is mine to do. The mechanical
+    detector is built: channel_health.py gained newest_dated_upload_on_record() plus
+    a --dormant-days flag, computed from data already on disk with no network calls.
+
+    BUT MEASURING IT KILLED ITS STATED PURPOSE, which is the finding. It flags 10
+    of 66 roster creators as having no dated upload in a year, including neal-schultz
+    at 2014-10-24 and stephen-alain-ko at 2020-02-22, but also muneeb-shah (@dermdoctor)
+    at 2025-02-11, who is unbroken and was pulled 2026-09-12. Cause: no YouTube candidate
+    row carries a posted date (554 dated rows out of 1,419, every one TikTok), so
+    for YouTube creators the function reduces to "newest video we carded", which the
+    caption bottleneck governs rather than the creator. It is therefore NOT a dormancy
+    signal and is named and documented as such instead of being shipped as one. The
+    real prerequisite is queued separately.
+
+    THE DECISION REMAINS THE USER''S AND IS UNTAKEN: onyeka-obioha-lolagne stays active
+    in the rotation, as do the other nine. Nothing was muted, retired or reordered.'
+- name: 'video_scan records posted: for TikTok but never for YouTube'
+  type: person
+  priority: 2
+  status: pending
+  discovered_from: onyeka-obioha-lolagne
+  source: 'MEASURED 2026-12-13: of 1,419 rows in data/queues/video-candidates.yaml,
+    554 carry a usable YYYY-MM-DD posted date and ALL 554 ARE TIKTOK. Not one YouTube
+    row carries one. video_scan.py evidently records the upload date for TikTok and
+    not for YouTube.
+
+    WHY IT MATTERS BEYOND TIDINESS. (1) The video-pull cron is told to work the queue
+    FRESHEST-FIRST, and for YouTube there is no date to sort by, so whatever ordering
+    it gets is not freshness. (2) It makes a dormancy check impossible from local
+    data: channel_health.py''s newest_dated_upload_on_record() falls back to carded
+    dates for YouTube creators, so with the caption lane managing about one card a
+    week an active channel reads as silent. muneeb-shah (@dermdoctor) showed newest
+    2025-02-11 while unbroken and pulled 2026-09-12. The function has been renamed
+    and documented to say it is NOT a dormancy signal, rather than shipping a flag
+    that would mislabel active creators.
+
+    FIX: have the YouTube branch of --scan capture %(upload_date)s alongside id/title/duration
+    and write it to posted:, the same field the TikTok branch already fills. Check
+    whether the flat-playlist call already returns it before adding a per-video call,
+    since a second call per upload would be expensive at roster scale. Then re-run
+    the dormancy check, which only becomes meaningful once this lands.'
