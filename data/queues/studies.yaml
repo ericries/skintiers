@@ -3125,7 +3125,7 @@
 - name: Moret 2013 TOPICOP scale development and validation (PMID 24146878)
   type: study
   priority: 3
-  status: pending
+  status: done
   discovered_from: steroid-phobia-and-adherence
   source: 'GROUNDED 2026-12-12 in goals/steroid-phobia-and-adherence. The TOPICOP
     scale (Moret 2013, PMID 24146878) is the measuring instrument the whole steroid-phobia
