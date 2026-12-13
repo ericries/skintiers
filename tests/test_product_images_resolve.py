@@ -62,9 +62,13 @@ def test_every_image_is_referenced_by_its_built_page():
     assert not bad, "images declared in source but absent from the render:\n" + "\n".join(bad)
 
 
-# Five photos predate the attribution convention (was seven; two were resolved on
-# 2026-11-30 by REPLACING the file with a freshly fetched incidecoder photo whose
-# origin is known, rather than by guessing where the original came from) and their provenance is not
+# THREE photos predate the attribution convention, down from seven: two were
+# resolved in 0747a76 and two more in 99050bf, both by REPLACING the file with a
+# freshly fetched incidecoder photo whose origin is known, rather than by guessing
+# where the original came from. (This comment read "Five" until 2026-12-12, having
+# been updated for the first pair and not the second, so it disagreed with the set
+# directly beneath it. Derive the count from the set, not from this sentence.)
+# Their provenance is not
 # recoverable: the commits that added them record no source, and inventing one
 # would be a fabricated factual claim about where an image came from, which is
 # worse than an acknowledged gap. They are listed so the rule binds every NEW
