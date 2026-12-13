@@ -2332,7 +2332,7 @@
 - name: Three 510(k)s cited as using IEC 60601-2-83 (K251042, K241857, K242796)
   type: list
   priority: 3
-  status: pending
+  status: done
   discovered_from: home-led-devices-by-photobiological-standard
   source: 'K260715''s 510(k) summary states that "recent cleared home-use LED masks
     (K251042, K241857, K242796) have successfully cited IEC 60601-2-83." None of the
@@ -2342,4 +2342,29 @@
     identify the device and holder, and if it is a home LED mask, queue it as a product
     and add it to Rung 1 of home-led-devices-by-photobiological-standard, which now
     carries a THREE-standard lede. Each also tests whether the 60601-2-83 shift is
-    a pattern or one filing''s choice.'
+    a pattern or one filing''s choice. Done 2026-12-13, and K260715''s claim HOLDS
+    for all three. Identified from the openFDA 510(k) endpoint, then each summary
+    PDF read directly from accessdata: K251042 is Light Therapy System (M500, L6),
+    Guangzhou Ahead Intelligent Technology, decided 2025-06-06, naming IEC 62471:2006
+    and IEC 60601-2-83; K241857 is LED Light Therapy Device (KFB290/291/265/293),
+    Dongguan Boyuan Intelligent Technology, decided 2024-10-11, naming both IEC 60601-2-57
+    and IEC 60601-2-83; K242796 is CryoGlow (FW3XXXX), SharkNinja Operating LLC, decided
+    2024-11-27.
+
+    K242796 NEARLY READ AS A REFUTATION and is the useful part of this row. Its narrative
+    standards list, for "Product Safety and EMC performance", gives 60601-1, 60601-1-2,
+    60601-1-11 and 62471:2006 with NO particular standard, so a grep of that list
+    concludes the device cites neither 2-83 nor 2-57. The claim is carried by the
+    comparison table, which the filing itself points to. Read by column position,
+    the subject-device column gives IEC 62471 then IEC 60601-2-83 while the predicate
+    column gives IEC 62471 then IEC 60601-2-57. I came within one grep of recording
+    an unsupported ABSENCE, which is the error class this project keeps relearning;
+    the rule that saved it is the documented one about multi-column 510(k) tables
+    interleaving under layout-preserving extraction.
+
+    The list page''s footnote no longer says the three "were not retrieved": it now
+    carries the identifications, the standards, and the column-position caveat. Shark
+    CryoGlow is queued as a product, being a real consumer device; the other two are
+    white-label manufacturer filings with model numbers rather than consumer brands
+    and were deliberately NOT queued. No rung rows were added, because the rungs link
+    product pages and only CryoGlow could ever have one.'

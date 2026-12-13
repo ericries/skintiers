@@ -8458,3 +8458,25 @@
     a moment later the product was left with no alias at all, so "Dupixent" resolved
     to the ingredient at 80. A collision guard makes the second of two edits silently
     incomplete; re-verify resolution after any such pair.'
+- name: Shark CryoGlow (SharkNinja LED light therapy device, K242796)
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: home-led-devices-by-photobiological-standard
+  source: 'GROUNDED 2026-12-13 in K242796, read in full from accessdata (pdf24). SharkNinja
+    Operating, LLC, device name "CryoGlow (FW3XXXX)", product code OHS, decision date
+    2024-11-27, clearance type Traditional; identity confirmed independently from
+    the openFDA 510(k) endpoint. It is a consumer LED light-therapy device with a
+    cooling element, and the summary names three treatment modes, "Skin Sustain",
+    "Better Aging" and "Skin Clearing", with bench testing of peak wavelength and
+    power density per mode against the predicate. WORTH A PAGE because it belongs
+    on lists/home-led-devices-by-photobiological-standard: its comparison table claims
+    IEC 60601-2-83 compliance for the subject device where the predicate column cites
+    IEC 60601-2-57, making it one of only a handful of filings on the newer home-use
+    particular standard. CAUTION WHEN DRAFTING: the narrative standards list covers
+    "Product Safety and EMC performance" only and names IEC 62471:2006 with no particular
+    standard, so the 2-83 claim must be read off the comparison table BY COLUMN POSITION
+    and reported rather than quoted, as that table interleaves under extraction. The
+    other two clearances K260715 cites (K251042 Guangzhou Ahead, K241857 Dongguan
+    Boyuan) are white-label manufacturer filings with model numbers rather than consumer
+    brands, and are NOT queued as products.'
