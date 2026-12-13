@@ -26,6 +26,15 @@ own sentence before a link is added:
      study pages, in a bold prose heading rather than a footnote, so the citation
      exclusion misses it and there is no single correct target. NOT catchable here.
 
+ 9. THE SAME WORD IN ANOTHER FIELD'S SENSE - rosacea-papulopustular names "cathelicidin
+     peptides" and "rosacea-type cathelicidin peptides", which are innate-immune
+     antimicrobial peptides, not the cosmetic signal peptides of ingredients/peptides.
+     Linking them would send a reader to the wrong referent entirely. Observed
+     2026-12-12; NOT fixed here, because a guard broad enough to catch it (a qualifier
+     word before the name) would also suppress genuine hits like "topical minocycline",
+     and the compound phrases cannot be enumerated in advance. Judge this one by reading
+     the sentence, which is what --hub prints it for.
+
 RECALL AND PRECISION TRADE OFF, so any count should say which matcher produced it.
 Measured 2026-12-09: name-only matching gives 101 gaps over 53 hubs; adding aliases,
 stripped parentheticals and case-sensitive acronyms gives 275 over 97. On oily-skin

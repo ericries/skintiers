@@ -1695,7 +1695,27 @@
     \ and to state honestly that the chemical-peel and dermal-filler pages here cover\
     \ acne scarring rather than elastosis and that botulinum toxin has no page. Queued\
     \ separately as its own sweep: 15 published pages carry a self-referential absence\
-    \ or scope claim and 2 of 5 sampled are already false."
+    \ or scope claim and 2 of 5 sampled are already false. PROGRESS 2026-12-12 and\
+    \ the row's count was badly stale: it says 33 hubs, the detector now reports 265\
+    \ gaps across 97 hubs. That is NOT an explosion, and in particular it is not caused\
+    \ by the 89 aliases added to ingredient and product pages earlier today: the detector's\
+    \ own docstring records a 2026-12-09 measurement of 275 gaps over 97 hubs with\
+    \ the alias-inclusive matcher versus 101 over 53 name-only, so the number has\
+    \ been in this range for days and has fallen slightly as hubs were fixed. REPLACE\
+    \ THE ROW'S COUNT WITH THE MATCHER THAT PRODUCED IT, since the two differ by 2.7x.\n\
+    PRECISION, which decides what to work: the docstring's measurement on oily-skin\
+    \ was 5 genuine of 6 for name-only hits (83%) and 2 genuine of 8 for alias-only\
+    \ additions (25%). So work the name-only hits and read the alias-only ones sceptically;\
+    \ a run of 265 is mostly the low-precision tail.\nrosacea-papulopustular done:\
+    \ 7 gaps to 1, six links added (Oracea to the product page, Zilxi, topical minocycline,\
+    \ oxymetazoline, glycerin, and \"Low-dose isotretinoin\" to microdosing-isotretinoin,\
+    \ whose own name is \"Microdosing Isotretinoin (Low-Dose Accutane)\" so the referent\
+    \ is right). The 7th was REJECTED as a false positive and is now documented in\
+    \ the script as class 9: \"cathelicidin peptides\" are innate-immune antimicrobial\
+    \ peptides, not the cosmetic signal peptides of ingredients/peptides. brimonidine\
+    \ was correctly NOT flagged, being already linked once.\nWorst remaining: anti-aging\
+    \ 14, even-skin-tone 8, hyperpigmentation 7, tween-and-teen-skincare 6, milia\
+    \ 6, enlarged-pores 6. The first two are goals, so they belong to the GOAL tick."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
@@ -1823,3 +1843,23 @@
     not cover, because
 
     the damage happens in the shell before sk ever sees the text.'
+- name: hub_link_gaps needs a --names-only flag for the high-precision matcher
+  type: condition
+  priority: 3
+  status: pending
+  discovered_from: rosacea-papulopustular
+  source: 'FOUND 2026-12-12. hub_link_gaps.py matches page names AND aliases, and
+    its own docstring measures the precision split: name-only hits ran 5 genuine of
+    6 (83%) on oily-skin while alias-only additions ran 2 genuine of 8 (25%). The
+    script has no flag to select the matcher, so every run prints the 265-gap alias-inclusive
+    list whose tail is mostly noise, and a tick either works the noise or re-derives
+    the distinction by hand. ADD `--names-only` (and print which matcher produced
+    the count in the summary line, since the two differ by 2.7x and a bare number
+    has already gone stale in a queue row). This is a precision flag, not a correctness
+    fix: the alias hits are not wrong to compute, they are wrong to work first.
+
+    While there, FP class 9 was just documented in the docstring but NOT guarded:
+    "cathelicidin peptides" matches ingredients/peptides although it means innate-immune
+    antimicrobial peptides. A guard broad enough to catch it would suppress genuine
+    compound hits like "topical minocycline", so leave it to the reader and keep --hub
+    printing the sentence.'
