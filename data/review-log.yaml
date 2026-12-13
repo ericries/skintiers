@@ -19157,3 +19157,8 @@ dr-idriss-major-fade-flash-mask:
     and a rinse.
     ONE GATE FIX: sk verify flagged an uncited statistic where the pH paragraph reused the 15% figure
     illustratively; citation added rather than the figure dropped.'
+steroid-phobia-and-adherence:
+  last_reviewed: '2026-12-12'
+  score: 8
+  verdict: publish
+  note: Main-loop self-verification, no subagent critic. All 16 quotes and figures re-checked against the PubMed XML fetched this tick. Four apparent FAILs on PMID 31099401 were a U+2009 thin space around the plus-minus sign, not wrong numbers, and passed once whitespace was normalised; the check measured bytes when the question was about values. Author names were read from the XML rather than written from memory (Moret L, Anthoine E, Aubert-Wastiaux H; Stalder JF, Aubert H, Anthoine E; Choi E, Chandran NS, Tan C; Lambrechts L, Gilissen L, Morren MA). Choi 2026 is deliberately NOT cited for anything quantitative, per the queue row that raised this page. The Kamsiah Zemlok Delphi abstract returned a title only, so its findings are NOT restated here and the site's own study page owns them. The page states explicitly that none of its sources links a high TOPICOP score to a worse disease outcome, because none of them does.

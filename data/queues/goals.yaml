@@ -1047,7 +1047,7 @@
 - name: Steroid phobia (fear of topical corticosteroids) and treatment adherence
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: choi-2026-topical-corticosteroid-withdrawal-systematic-review-pmid-42170112
   source: 'Choi 2026 frames its own motivation around steroid phobia spreading on
     social media and ''potentially influenced their treatment adherence'', but measures

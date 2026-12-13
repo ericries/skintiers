@@ -3122,3 +3122,36 @@
     class as the bot-block-is-not-data rule. This lane is the study queue''s only
     producer, so while it fails the study queue starves silently. Add a test that
     the failure path exits non-zero.'
+- name: Moret 2013 TOPICOP scale development and validation (PMID 24146878)
+  type: study
+  priority: 3
+  status: pending
+  discovered_from: steroid-phobia-and-adherence
+  source: 'GROUNDED 2026-12-12 in goals/steroid-phobia-and-adherence. The TOPICOP
+    scale (Moret 2013, PMID 24146878) is the measuring instrument the whole steroid-phobia
+    literature runs on, and three of the four sources on that page report scores from
+    it, but the site has no page for the scale itself. A study page would give the
+    other pages something to link for the instrument rather than re-describing its
+    three domains (knowledge and beliefs, fears, behaviour) each time. Compact and
+    structured per the study type: what it measured, the 208 outpatients and parents
+    across five French centres, the focus-group derivation, the three-domain structure,
+    and the one limitation that matters downstream, which is that a score is not an
+    outcome. Do NOT restate the general steroid-phobia story; goals/steroid-phobia-and-adherence
+    owns it.'
+- name: Lambrechts 2019 corticophobia among healthcare professionals (PMID 31099401)
+  type: study
+  priority: 3
+  status: pending
+  discovered_from: steroid-phobia-and-adherence
+  source: "GROUNDED 2026-12-12 in goals/steroid-phobia-and-adherence. Lambrechts,\
+    \ Gilissen and Morren (Acta Derm Venereol 2019, PMID 31099401) adapted TOPICOP\
+    \ for clinicians and found corticophobia strongest in the professionals closest\
+    \ to dispensing: pharmacists 48.5 plus or minus 13.9 percent, general practitioners\
+    \ 46.0 plus or minus 13.5, paediatricians 39.7 plus or minus 14.5, dermatologists\
+    \ 32.3 plus or minus 12.1, with a significant difference between the four groups\
+    \ (p < 0.05). Verified against the PubMed abstract this tick. That is the most\
+    \ load-bearing single finding on the new goal page and it deserves its own study\
+    \ page so the figures live where they can be checked. NOTE WHEN WRITING IT: the\
+    \ abstract separates the numbers from the plus-minus sign with a U+2009 thin space,\
+    \ so a literal string match for \"41.9 \xB1 14.9%\" fails although the figure\
+    \ is correct; normalise whitespace before verifying."
