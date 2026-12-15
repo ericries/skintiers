@@ -663,11 +663,31 @@
 - name: Oral JAK inhibitors for atopic dermatitis, compared
   type: list
   priority: 5
-  status: pending
+  status: done
   discovered_from: irvine-2025-upadacitinib-atopic-dermatitis-140-weeks
-  source: upadacitinib and abrocitinib both have ingredient pages and both are approved
+  source: 'upadacitinib and abrocitinib both have ingredient pages and both are approved
     for moderate-to-severe AD, but nothing on the site ranks them against each other
-    or against topical options
+    or against topical options Done 2026-12-15, with the row''s premise corrected.
+    The row said "oral JAK inhibitors for atopic dermatitis, compared", implying the
+    three the site covers. Only TWO are graded here for atopic dermatitis: abrocitinib
+    and upadacitinib, both `good`. Baricitinib is the same class and the same oral
+    route but its one dermatology indication on this site is SEVERE ALOPECIA AREATA,
+    and its own page says upadacitinib and abrocitinib are the JAK inhibitors "graded
+    here for atopic dermatitis rather than hair". It is named in the list purely so
+    its absence is not read as an oversight, and whether it is approved for AD outside
+    the United States is deliberately not asserted, because this site does not establish
+    it. Delgocitinib is excluded as topical.
+
+    THE LIST ASSERTS NOTHING OF ITS OWN. Every claim is a claim about what this site
+    grades and where, each checkable by reading the linked page, and the Sources section
+    says so instead of manufacturing external citations for a curatorial page. It
+    also declines to rank abrocitinib against upadacitinib: both sit at the same grade,
+    there is no head-to-head trial on the site, and splitting a tier the evidence
+    does not split is the false precision a tier list exists to prevent. The tier_list
+    maps the entity grades faithfully (best -> top, good -> strong).
+
+    Queued: Olumiant and Anzupgo as product pages, since both trade names currently
+    resolve to ingredient pages with nothing behind them.'
 - name: Essential oils in skincare, by evidence
   type: list
   priority: 5
@@ -1611,7 +1631,19 @@
     stored INCI, which is consistent with this row''s note that source_cache.py skips
     incidecoder as a re-fetchable domain. The dependency has not moved since 2026-11-19.
     Do not spend another tick re-measuring this; the row is correctly pending and
-    correctly unbuildable until the structured-INCI field exists.'
+    correctly unbuildable until the structured-INCI field exists. BLOCKER RE-VERIFIED
+    A THIRD TIME 2026-12-15: 0 of 488 product pages carry any INCI- or ingredient-shaped
+    frontmatter field, measured by scanning every page''s keys, so there is still
+    no structured INCI to sweep. Unchanged since the 2026-11-19 and 2026-12-10 checks.
+
+    NOTE FOR WHOEVER SEES THIS ROW NEXT, because the cost is now the problem rather
+    than the blocker: at priority 4 this row HEADS the list queue ahead of 72 pending
+    priority-5 rows, so every LIST firing spends tokens rediscovering a block that
+    has held for a month. It should be demoted below the actionable rows or parked
+    until the structured-INCI field exists; `sk` has no command to change an existing
+    row''s priority, so that is a queue edit or a tooling addition rather than something
+    a fill tick can do. Three verifications is enough: do not re-measure a fourth
+    time, just skip to the next actionable row.'
 - name: Tinted sunscreens, and what a UV camera cannot tell you about them
   type: list
   priority: 6

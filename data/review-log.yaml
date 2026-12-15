@@ -19178,3 +19178,8 @@ lambrechts-2019-corticophobia-healthcare-professionals-pmid-31099401:
     THE JUDGEMENT CALL: the authors attribute the phobia to "insufficient knowledge of topical corticosteroids" and recommend "re-education of healthcare providers". Knowledge was not assessed by this design, so the page states that as their inference and separates it from the measured claim. That is the one thing a downstream reader would otherwise carry away as a finding.
 
     Country and recruitment are not in the abstract and are deliberately not inferred from the authors'' affiliations.'
+oral-jak-inhibitors-for-atopic-dermatitis:
+  last_reviewed: '2026-12-16'
+  score: 8
+  verdict: publish
+  note: 'Main-loop self-check, no subagent. This is a curatorial list that makes no factual claim of its own: every statement is about what the site grades and where. Verified by reading the tier: field of all five linked ingredient pages (dupilumab best; abrocitinib, upadacitinib, baricitinib, delgocitinib good) and confirming the tier_list maps them faithfully to the list vocabulary (best -> top, good -> strong), the same mapping retinoids-by-potency-ranked uses. The baricitinib exclusion was verified by grepping its page, which states its one dermatology indication is severe alopecia areata and names upadacitinib and abrocitinib as the ones "graded here for atopic dermatitis rather than hair". No external source is cited because none is needed and inventing one for a curatorial page would be worse than none.'

@@ -8480,3 +8480,16 @@
     other two clearances K260715 cites (K251042 Guangzhou Ahead, K241857 Dongguan
     Boyuan) are white-label manufacturer filings with model numbers rather than consumer
     brands, and are NOT queued as products.'
+- name: Anzupgo (delgocitinib cream)
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: oral-jak-inhibitors-for-atopic-dermatitis
+  source: GROUNDED 2026-12-15 in lists/oral-jak-inhibitors-for-atopic-dermatitis and
+    ingredients/delgocitinib. Anzupgo is the trade name of delgocitinib, which this
+    site grades `good` and describes as TOPICAL, so it is the one JAK inhibitor here
+    that is not a systemic drug. "Anzupgo" resolves to the ingredient page at 92 via
+    an alias with no product page behind it, the same gap as Olumiant. Draft from
+    DailyMed/openFDA primaries and check the marketing category before writing any
+    approval wording. When it exists, move the trade-name alias to the product page
+    and re-verify that "delgocitinib" still returns the ingredient.
