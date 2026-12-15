@@ -19169,3 +19169,12 @@ moret-2013-topicop-scale-validation-pmid-24146878:
   note: 'Main-loop self-verification, no subagent critic. All 11 verbatim quotes and every figure checked against the PubMed structured abstract cached locally from 2026-12-12 (/tmp/pm.xml), normalising the (c) glyph and thin spaces before matching; 11 of 11 verified. Authors read from the XML, not from memory. No effect size is claimed because a validation study has none, and the page says so rather than manufacturing one. The key limitation is stated as the thing a downstream reader would otherwise assume: the scale measures worries and beliefs, not behaviour or disease outcome, and this study measures neither.
 
     WRITING THIS PAGE CAUGHT A LIVE ERROR ON ITS PARENT. goals/steroid-phobia-and-adherence said TOPICOP "scores three domains separately: knowledge and beliefs, fears, and behaviour" in a position that read as attributed to Moret. Moret validates TWO dimensions, worries and beliefs, 12 items. The three subscores come from the Singapore survey. The goal page is corrected in the same commit and the discrepancy is recorded on this page so nobody re-derives it.'
+lambrechts-2019-corticophobia-healthcare-professionals-pmid-31099401:
+  last_reviewed: '2026-12-16'
+  score: 8
+  verdict: publish
+  note: 'Main-loop self-verification, no subagent critic. All 7 verbatim quotes checked against the PubMed abstract cached 2026-12-13, normalising the U+2009 thin spaces the abstract uses around each plus-minus sign; 7 of 7 verified. The 16.2-point pharmacist-to-dermatologist gradient is labelled on the page as arithmetic on two reported means rather than a figure the paper states. The absence of a sample size was CONFIRMED by regex over the abstract, not assumed, and the page says n is unknown from this source rather than guessing or omitting the question.
+
+    THE JUDGEMENT CALL: the authors attribute the phobia to "insufficient knowledge of topical corticosteroids" and recommend "re-education of healthcare providers". Knowledge was not assessed by this design, so the page states that as their inference and separates it from the measured claim. That is the one thing a downstream reader would otherwise carry away as a finding.
+
+    Country and recruitment are not in the abstract and are deliberately not inferred from the authors'' affiliations.'
