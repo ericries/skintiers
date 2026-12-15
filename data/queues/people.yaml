@@ -1274,7 +1274,7 @@
 - name: 'video_scan records posted: for TikTok but never for YouTube'
   type: person
   priority: 2
-  status: pending
+  status: done
   discovered_from: onyeka-obioha-lolagne
   source: 'MEASURED 2026-12-13: of 1,419 rows in data/queues/video-candidates.yaml,
     554 carry a usable YYYY-MM-DD posted date and ALL 554 ARE TIKTOK. Not one YouTube
@@ -1295,4 +1295,28 @@
     and write it to posted:, the same field the TikTok branch already fills. Check
     whether the flat-playlist call already returns it before adding a per-video call,
     since a second call per upload would be expensive at roster scale. Then re-run
-    the dormancy check, which only becomes meaningful once this lands.'
+    the dormancy check, which only becomes meaningful once this lands. RESOLVED 2026-12-15
+    as a FALSE PREMISE, and the row was mine. video_scan.py does NOT skip the upload
+    date for YouTube: line 157 asks yt-dlp for "%(id)s\t%(upload_date)s\t%(title)s\t%(duration)s"
+    on BOTH platforms and line 205 maps it to posted: through fmt_date. The field
+    is empty for YouTube because YOUTUBE''S FLAT-PLAYLIST EXTRACTOR RETURNS "NA",
+    verified directly: three rows from @DrDrayzday came back as id, NA, duration.
+    TikTok''s extractor returns a real date, which is the whole of the difference.
+    So there is nothing to fix in the script, and the "fix" the row proposed (capture
+    %(upload_date)s alongside id/title/duration) is already what it does.
+
+    THE SECOND CLAIM WAS ALSO WRONG. The row said the video-pull cron is told to work
+    the queue freshest-first while having no date to sort YouTube rows by, so its
+    ordering "is not freshness". It is: video_scan.py tags every row with _feed_rank
+    (0 = newest on that channel) and the pending list sorts on feed_rank ASCENDING
+    with posted only as a stable tie-break. The script''s own docstring says so in
+    as many words, "so the queue can be drained freshest-first even though flat-playlist
+    carries no upload date". I filed a priority-2 defect against behaviour the code
+    documents and implements.
+
+    WHAT SURVIVES, which is only the original observation: a dormancy check cannot
+    be built from local data for YouTube creators, because dating their uploads needs
+    a per-video metadata call, one per upload per sweep at roster scale. channel_health.py''s
+    newest_dated_upload_on_record() is already named and documented as NOT a dormancy
+    signal, and its docstring and report line are corrected in the same commit to
+    say YouTube returns NA rather than implying video_scan omits the field.'

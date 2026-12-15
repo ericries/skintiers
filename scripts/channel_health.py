@@ -121,8 +121,20 @@ def newest_dated_upload_on_record(roster_slugs):
     pulled 2026-09-12.
 
     So a flag here means "we hold no recent dated upload", which is a prompt to
-    check the channel and nothing more. Making it a real dormancy signal needs
-    video_scan.py to record posted: for YouTube rows, which is queued.
+    check the channel and nothing more.
+
+    WHY THE OBVIOUS FIX DOES NOT EXIST (established 2026-12-15, correcting what
+    this docstring said before). It is NOT that video_scan.py skips the field for
+    YouTube: it asks yt-dlp for %(upload_date)s identically on both platforms and
+    maps it to posted:. YouTube's FLAT-PLAYLIST EXTRACTOR RETURNS "NA" for it,
+    verified directly against a channel, while TikTok's returns a real date. So
+    the only way to date a YouTube candidate is a per-video metadata call, which
+    at roster scale is a call per upload on every sweep.
+    That is also why video_scan.py tags each row with _feed_rank (0 = newest on
+    that channel) and the pending list sorts on feed_rank ascending with posted
+    only as a tie-break: freshest-first ordering for YouTube is ALREADY handled
+    and does not depend on a date. An earlier queue row of mine claimed it was
+    broken; it is not.
     """
     import glob
     import yaml as _yaml
@@ -195,7 +207,7 @@ def main(argv=None):
     unknown = sorted(s for s, d in newest.items() if not d)
     if stale:
         print(f"\n{len(stale)} creator(s) with no DATED upload on record since {cutoff}.")
-        print("  NOT a dormancy list: no YouTube candidate row carries a posted date,")
+        print("  NOT a dormancy list: YouTube flat-playlist returns NA for upload_date,")
         print("  so for YouTube creators this tracks carding recency, not publication.")
         for s, d in stale:
             print(f"  - {s}: newest detected upload {d}")
