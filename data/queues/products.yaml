@@ -8440,7 +8440,7 @@
 - name: Lint should reject an alias claimed by two pages
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: dupixent-dupilumab-injection
   source: 'FOUND 2026-12-12 while aliasing 55 product pages. Nothing in lint stops
     two pages from claiming the same alias, and an ambiguous alias is worse than none:
@@ -8457,7 +8457,35 @@
     INGREDIENT page still held that alias, and when the ingredient''s copy was removed
     a moment later the product was left with no alias at all, so "Dupixent" resolved
     to the ingredient at 80. A collision guard makes the second of two edits silently
-    incomplete; re-verify resolution after any such pair.'
+    incomplete; re-verify resolution after any such pair. Done 2026-12-15. tests/test_alias_uniqueness.py
+    adds the three checks the row asked for: no alias claimed by two pages, no NAME
+    shared by two pages, no alias equal to a different page''s name. Each compares
+    against a baseline measured today, so the suite FAILS on anything new while the
+    existing cases are triaged, and a fourth test fails if a recorded collision disappears,
+    so the lists cannot go stale the way the images allowlist did.
+
+    THE SWEEP FOUND MORE THAN THE ROW EXPECTED: 28 aliases claimed by 2+ pages, 3
+    NAMES shared by 2 pages, 3 aliases that are another page''s name. They fall into
+    four classes and only one is a simple mistake, which is why nothing was bulk-fixed:
+
+    (a) AUTHOR-YEAR STUDY ALIASES, inherently ambiguous: ''wang 2026'' is three real
+    papers, ''zhang 2026'' two, likewise draelos 2006, kircik 2025, queille roussel
+    2026, shah 2026. This is exactly hub_link_gaps.py''s documented false-positive
+    class 8. No winner can be picked; the fix is to stop using bare author-year as
+    an alias, which is a convention change.
+
+    (b) TRADE NAME ON BOTH INGREDIENT AND PRODUCT (jublia, mentax, tinactin, lotrimin
+    ultra, tripollar): the 2026-12-12 case exactly, QUEUED rather than rushed, because
+    each needs both directions re-verified.
+
+    (c) TOPIC HUB AND DEVICE SHARING A NAME OR CLEARANCE NUMBER (nuface, dpl, rf microneedling,
+    k141868, k232424, den150005): defensible, since the hub does cover that clearance,
+    but the query is still ambiguous.
+
+    (d) THREE PAIRS OF PRODUCT PAGES SHARING AN IDENTICAL NAME, plus ''muneeb shah''
+    being an alias of `doctorly` and the name of `muneeb-shah`. That is what duplicate
+    pages look like and it is the USER''S CALL, so it is queued at priority 2 and
+    nothing was touched.'
 - name: Shark CryoGlow (SharkNinja LED light therapy device, K242796)
   type: product
   priority: 3
@@ -8493,3 +8521,32 @@
     DailyMed/openFDA primaries and check the marketing category before writing any
     approval wording. When it exists, move the trade-name alias to the product page
     and re-verify that "delgocitinib" still returns the ingredient.
+- name: Three product-page pairs share an identical name, plus a duplicate person
+    page
+  type: product
+  priority: 2
+  status: pending
+  discovered_from: paulas-choice-skin-perfecting-2-bha
+  source: "FOUND 2026-12-15 by the new tests/test_alias_uniqueness.py. THREE PAIRS\
+    \ OF PUBLISHED PRODUCT PAGES SHARE AN IDENTICAL `name:` field, which is what a\
+    \ duplicate page looks like:\n  la-roche-posay-toleriane AND la-roche-posay-toleriane-double-repair-face-moisturizer,\
+    \ both named \"La Roche-Posay Toleriane Double Repair Face Moisturizer\"\n  paulas-choice-skin-perfecting-2-bha\
+    \ AND paulas-choice-skin-perfecting-2-bha-liquid-exfoliant, both named \"Paula's\
+    \ Choice Skin Perfecting 2% BHA Liquid Exfoliant\"\n  paulas-choice-skin-perfecting-8-aha-gel\
+    \ AND paulas-choice-skin-perfecting-8-aha-gel-exfoliant, both named \"Paula's\
+    \ Choice Skin Perfecting 8% AHA Gel Exfoliant\"\nIn each pair the shorter slug\
+    \ looks like an earlier page and the longer one a later re-creation under a fuller\
+    \ name, but that is an inference from the slugs and has NOT been checked against\
+    \ the file contents or git history. DO THAT FIRST: compare the two files, see\
+    \ which carries the better sourcing, images, price and video cards, and check\
+    \ which one other pages link.\nMERGING, RENAMING OR DELETING A PUBLISHED PAGE\
+    \ IS THE USER'S CALL, so nothing was touched. Both members of each pair are live,\
+    \ both are reachable, and `sk find` on the shared name returns one of the two\
+    \ arbitrarily. Note that the 2026-12-12 alias work made this worse in one case\
+    \ without creating it: paulas-choice-skin-perfecting-2-bha-liquid-exfoliant was\
+    \ one of the pages I verified as existing when checking \"Paula's Choice 1% BHA\"\
+    , and I did not notice the sibling.\nALSO SURFACED BY THE SAME TEST, same decision\
+    \ class: 'muneeb shah' is an alias of the person page `doctorly` and simultaneously\
+    \ the name of a separate person page `muneeb-shah`. Two pages for one person,\
+    \ or a channel page and a person page that need distinguishing; either way it\
+    \ is a merge-or-distinguish decision, not a lint fix."

@@ -5651,3 +5651,27 @@
     salt-form actives (benzoyl peroxide is already fine; halobetasol propionate and
     oxymetazoline hydrochloride are the likely next two) - but resolve each with `sk
     find` first, since slug-construction checks produce false negatives here.'
+- name: Five trade names claimed by both an ingredient and its product page
+  type: ingredient
+  priority: 3
+  status: pending
+  discovered_from: tolnaftate
+  source: 'FOUND 2026-12-15 by tests/test_alias_uniqueness.py. Five trade names are
+    claimed by BOTH an ingredient page and its product page, which is mechanically
+    the same defect fixed for seven drugs on 2026-12-12 (a trade name denotes the
+    finished product): ''jublia'' on efinaconazole and jublia-efinaconazole-10-topical-solution;
+    ''mentax'' on butenafine and mentax-butenafine-1-cream; ''tinactin'' on tolnaftate
+    and tinactin-antifungal-cream; ''lotrimin ultra'' on butenafine, lotrimin-ultra-athletes-foot-cream
+    AND lotrimin-ultra-butenafine-1-cream (THREE pages, so that one also needs the
+    two Lotrimin product pages checked for duplication); ''tripollar'' on pollogen
+    and pollogen-stop-u-tripollar.
+
+    THE FIX, per 2026-12-12: remove the trade name from the INGREDIENT page so the
+    product wins the query, then RE-VERIFY BOTH DIRECTIONS, because the generic must
+    still resolve to the ingredient afterwards. Watch the ordering trap recorded that
+    day: a collision guard makes the second of two linked edits silently incomplete,
+    so check resolution after the pair rather than after the first edit.
+
+    Then shrink SHARED_ALIASES in tests/test_alias_uniqueness.py, which has a test
+    that fails if a recorded collision no longer exists, so a stale entry cannot be
+    left behind.'
