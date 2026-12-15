@@ -1129,3 +1129,44 @@ evidence in the record that it is refilling AT ALL at present. Do not infer a
 new period from that either; the mechanism is unknown and two points were
 never a mechanism. What the record supports is only this: a fetch may fail at
 any elapsed time so far observed, and an empty tick is the expected outcome.
+
+### A red CI that is neither the tests nor the code (2026-12-13/15)
+
+`fede4a9` came back `failure` with a green local suite (502 passed). The log
+end explains it:
+
+    Current status: deployment_queued   (x11)
+    ##[error]Deployment failed, try again later.
+
+That is `actions/deploy-pages@v4` giving up on a GitHub Pages deployment.
+`pytest` and `build.py` were never implicated. So before treating a red run
+as a content problem, read WHICH STEP failed: a Pages transient looks
+identical to a broken build in `ci_status.py`'s one-line output.
+
+TWO THINGS THAT MADE IT HARDER TO SEE, both worth checking first:
+
+1. Local load was 101 to 137 and `gh` itself failed with a TCP read timeout
+   to api.github.com. Several diagnostics stalled past the 600s foreground
+   limit. Measure the machine AND the network before concluding anything.
+2. How bad a red deploy is depends entirely on what the commit carried.
+   `git show --stat` said this one touched only scripts/channel_health.py and
+   a queue file, and `curl -s -o /dev/null -w "%{http_code}"` on the newest
+   page returned 200, so the catalog was already live from the previous green
+   run. A red CI on a tooling commit is not a content outage, and saying so
+   requires checking rather than assuming.
+
+**CORRECTION TO AN EARLIER NOTE IN THIS FILE: `gh run rerun <id> --failed`
+WORKS on this repo.** It was recorded as unusable. Re-running the failed job
+flipped the run from `completed failure` back to `in_progress` and it then
+concluded `success`, with no new commit and no force-push. The run keeps its
+ORIGINAL createdAt, so do not read an unchanged timestamp as the rerun having
+been refused; read `status`. The old note would have sent the next session to
+push an empty commit to force a fresh run, which is strictly worse.
+
+Note the shape of the command that fooled me into doubting it:
+
+    gh run rerun <id> --failed 2>&1 | head -5 || echo "RERUN_FAILED"; echo "=== exit $?"
+
+`$?` there is the status of the `echo`, not of `gh`, and `head` swallows a
+silent success into empty output. The command could not answer the question
+it was written to ask. Query the run list afterwards instead.
