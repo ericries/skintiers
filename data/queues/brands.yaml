@@ -1090,7 +1090,21 @@
     \ worst: beauty-of-joseon 3/8, medik8 3/5, thayers 2/3, murad 2/3, paulas-choice\
     \ 2/13, cetaphil 2/8, the-inkey-list 2/4, youth-to-the-people 2/3, cosrx 2/10.\
     \ The 44 products with no `brand:` field still make a field-only match undercount,\
-    \ so match on brand: field OR the product name starting with the brand name."
+    \ so match on brand: field OR the product name starting with the brand name. PROGRESS\
+    \ 2026-12-15: premise re-measured at 21 brand pages (the row says 28; it was 22\
+    \ before skinceuticals on 2026-12-12), now 20 after medik8, which gained its three\
+    \ missing products: crystal-retinal-6, crystal-retinal-10 and liquid-peptides.\
+    \ Body 73 to 109 words, well inside the 180 limit.\nDO NOT \"FIX\" paulas-choice\
+    \ FROM THIS LIST. Its two reported-unlinked products are paulas-choice-skin-perfecting-8-aha-gel-exfoliant\
+    \ and paulas-choice-skin-perfecting-2-bha-liquid-exfoliant, which are exactly\
+    \ the DUPLICATE-NAME pages queued at priority 2 on 2026-12-15: the brand page\
+    \ already links the other member of each pair (the shorter slug). Adding links\
+    \ to the duplicates would entrench the duplication. Resolve the duplicate-page\
+    \ decision first, then this entry resolves itself. The same caution applies to\
+    \ any brand whose \"unlinked\" products turn out to be a second copy of something\
+    \ already linked, so check that before adding a link.\nRemaining worst: beauty-of-joseon\
+    \ 3/8, thayers 2/3, murad 2/3, cetaphil 2/8, the-inkey-list 2/4, youth-to-the-people\
+    \ 2/3, cosrx 2/10."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

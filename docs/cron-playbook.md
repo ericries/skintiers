@@ -1170,3 +1170,13 @@ Note the shape of the command that fooled me into doubting it:
 `$?` there is the status of the `echo`, not of `gh`, and `head` swallows a
 silent success into empty output. The command could not answer the question
 it was written to ask. Query the run list afterwards instead.
+
+**Caption tally: 220.6 hours (2026-12-15).** One attempt, refused, on the
+parked olive-oil candidate. The marker file said the last refusal was 66.7
+hours earlier, so no sibling firing had spent an attempt, and the last
+YOUTUBE success (11-character ids only) was 220.6 hours back. That is a new
+maximum by a wide margin: TWELVE refusals against one success, and the lane
+has now produced nothing for over nine days. Nothing here changes the
+standing practice, which is one attempt per day at most and an empty tick as
+the expected outcome; it is recorded only so the tally stays in one place and
+nobody re-derives the shape from scratch.
