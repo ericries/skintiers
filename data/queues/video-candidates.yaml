@@ -355,7 +355,8 @@
   conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
   posted: '2026-09-10'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 8s clip; scanned duration was None so it slipped the 25s floor
 - id: '7683354590414146829'
   title: IS THIS THE WORST TIME OR THE BEST TIME? I completely forgot how unhi...
   creator: Dr. Aegean Chan

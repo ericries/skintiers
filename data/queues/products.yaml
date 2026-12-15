@@ -8550,3 +8550,58 @@
     \ the name of a separate person page `muneeb-shah`. Two pages for one person,\
     \ or a channel page and a person page that need distinguishing; either way it\
     \ is a merge-or-distinguish decision, not a lint fix."
+- name: Cocokind Milky Soft Face and Body Cleanser
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: hormonal-acne
+  source: 'Named in Ella (@your.estie.ella) TikTok 7684648081773710606, ''Skincare
+    especially acne is not one size fits all'', 162s, manual captions read in full
+    and carded on hormonal-acne 2026-12-15. She names it as a step in a hormonal-acne
+    routine for combination skin. VERIFY THE EXACT PRODUCT NAME before drafting: the
+    captions garble some brands, and a sunscreen she praised in the same clip was
+    DROPPED rather than queued because its brand rendered as ''survey'' and could
+    not be resolved. Clip was non-sponsored: no #ad, code, link-in-bio, storefront
+    or euphemism in transcript or caption, five brand @-tags but no retailer tag.'
+- name: Byoma Redness Relief Toner
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: hormonal-acne
+  source: 'Named in Ella (@your.estie.ella) TikTok 7684648081773710606, ''Skincare
+    especially acne is not one size fits all'', 162s, manual captions read in full
+    and carded on hormonal-acne 2026-12-15. She names it as a step in a hormonal-acne
+    routine for combination skin. VERIFY THE EXACT PRODUCT NAME before drafting: the
+    captions garble some brands, and a sunscreen she praised in the same clip was
+    DROPPED rather than queued because its brand rendered as ''survey'' and could
+    not be resolved. Clip was non-sponsored: no #ad, code, link-in-bio, storefront
+    or euphemism in transcript or caption, five brand @-tags but no retailer tag.'
+- name: Remedy Skin Copper Peptide Serum
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: hormonal-acne
+  source: 'Named in Ella (@your.estie.ella) TikTok 7684648081773710606, ''Skincare
+    especially acne is not one size fits all'', 162s, manual captions read in full
+    and carded on hormonal-acne 2026-12-15. She names it as a step in a hormonal-acne
+    routine for combination skin. VERIFY THE EXACT PRODUCT NAME before drafting: the
+    captions garble some brands, and a sunscreen she praised in the same clip was
+    DROPPED rather than queued because its brand rendered as ''survey'' and could
+    not be resolved. Clip was non-sponsored: no #ad, code, link-in-bio, storefront
+    or euphemism in transcript or caption, five brand @-tags but no retailer tag.'
+- name: Anua azelaic serum grades azelaic acid 'minimal' where the ingredient page
+    says 'notable'
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: anua-azelaic-acid-serum
+  source: 'SURFACED 2026-12-15 by sk lint while carding a video on that page, not
+    by looking for it. The product page grades key_active azelaic-acid as ''minimal''
+    for ''Facial redness / papulopustular rosacea'' while ingredients/azelaic-acid
+    grades ''Rosacea (papulopustular, the red-bumps type)'' as ''notable''. The linter
+    calls this a directional disagreement worth a human check and notes a use-specific
+    divergence can be legitimate, for instance a lower concentration than the studied
+    dose. CHECK THE CONCENTRATION FIRST: if the Anua serum is below the dose the ingredient
+    page''s rubric rests on, ''minimal'' may be right and the ingredient page should
+    say so; if it matches, one of the two grades is wrong. Do not resolve by making
+    them agree without establishing which is correct.'

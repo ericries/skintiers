@@ -74,6 +74,16 @@ videos:
   related: [acne, retinoids, adapalene, tretinoin, anti-aging-perimenopause]
   thesis: 'Dermatologist Dr. Sam Ellis explains why adult-onset acne tends to appear as women approach menopause, usually in the late thirties or early forties: estrogen falls, so the relative level of testosterone rises, and testosterone drives the acne process, while the drop in estrogen also weakens the skin barrier. She notes that the term hormonal acne is loose, since in her framing most acne is hormonal, and that this kind most often shows up on the lower face and jawline, either cyclically or chronically. Her first-line suggestion is a topical retinoid, and she estimates that around 25 percent of women in their forties and 15 percent in their fifties and beyond are affected, a figure she gives as an estimate rather than a cited statistic.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Skincare, especially acne, is not one size fits all
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7684648081773710606
+  posted: '2026-09-12'
+  related: [copper-peptides, acne, adapalene, azelaic-acid, benzoyl-peroxide]
+  thesis: 'Licensed esthetician Ella builds a step-by-step routine for hormonal acne on combination skin, filmed in a shop aisle, naming a product for each step: a Cocokind milky cleanser, Byoma''s redness relief toner, a Remedy Skin copper peptide serum, then one of two Purito moisturizers chosen by whether the skin runs oily and reactive or dry and dehydrated, sunscreen in the morning, and at night either 0.1 percent adapalene for clogged pores or Epiduo for inflammatory acne. She recommends the copper peptide serum for post-acne healing and brightening, which this site grades weak on evidence, so that is her recommendation rather than an endorsement here. Her closing guidance is to start the benzoyl peroxide combination two to three nights a week and build up slowly, and that consistency matters more than the exact order of steps.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

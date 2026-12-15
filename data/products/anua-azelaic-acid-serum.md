@@ -46,6 +46,17 @@ videos:
     not personally noticed a difference, and still recommends it.
   title: Anua Azelaic Acid REFORMULATED? Controversy Explained | Derm Q&A
   url: https://www.youtube.com/watch?v=1b7nGYAIktw
+- title: Skincare, especially acne, is not one size fits all
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7684648081773710606
+  posted: '2026-09-12'
+  related: [copper-peptides, acne, adapalene, azelaic-acid, benzoyl-peroxide]
+  thesis: 'Licensed esthetician Ella builds a step-by-step routine for hormonal acne on combination skin, filmed in a shop aisle, naming a product for each step: a Cocokind milky cleanser, Byoma''s redness relief toner, a Remedy Skin copper peptide serum, then one of two Purito moisturizers chosen by whether the skin runs oily and reactive or dry and dehydrated, sunscreen in the morning, and at night either 0.1 percent adapalene for clogged pores or Epiduo for inflammatory acne. She recommends the copper peptide serum for post-acne healing and brightening, which this site grades weak on evidence, so that is her recommendation rather than an endorsement here. Her closing guidance is to start the benzoyl peroxide combination two to three nights a week and build up slowly, and that consistency matters more than the exact order of steps.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum is a lightweight, green-tinted Korean serum (30ml) that lists azelaic acid as its second ingredient at a labeled 10%, in a base of centella (cica), panthenol, niacinamide, hyaluronic acid, and ceramide NP.[^1][^2]

@@ -75,6 +75,16 @@ videos:
   related: [adapalene, benzoyl-peroxide, azelaic-acid, salicylic-acid, sulfur]
   thesis: 'Board-certified dermatologist Dr. Dustin Portela builds a six-step over-the-counter acne routine around Epiduo, the adapalene 0.1% and benzoyl peroxide 2.5% gel that he says has just become available without a prescription for the first time, and he describes the pairing as addressing clogged pores, acne-causing bacteria and inflammation together. His main practical warning is to start every second or third night rather than nightly, because the people he sees begin with daily use, get irritated and quit, and to expect benzoyl peroxide to bleach fabric. For the morning he offers three alternatives depending on the skin: The Ordinary Azelaic Acid 10% Suspension for redness and post-acne dark marks, a sulfur spot treatment for occasional localized breakouts, and CeraVe Acne Control Gel at 2% salicylic acid for oily or congested skin, finishing with EltaMD UV Clear'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Skincare, especially acne, is not one size fits all
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7684648081773710606
+  posted: '2026-09-12'
+  related: [copper-peptides, acne, adapalene, azelaic-acid, benzoyl-peroxide]
+  thesis: 'Licensed esthetician Ella builds a step-by-step routine for hormonal acne on combination skin, filmed in a shop aisle, naming a product for each step: a Cocokind milky cleanser, Byoma''s redness relief toner, a Remedy Skin copper peptide serum, then one of two Purito moisturizers chosen by whether the skin runs oily and reactive or dry and dehydrated, sunscreen in the morning, and at night either 0.1 percent adapalene for clogged pores or Epiduo for inflammatory acne. She recommends the copper peptide serum for post-acne healing and brightening, which this site grades weak on evidence, so that is her recommendation rather than an endorsement here. Her closing guidance is to start the benzoyl peroxide combination two to three nights a week and build up slowly, and that consistency matters more than the exact order of steps.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
