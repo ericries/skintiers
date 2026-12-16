@@ -12,6 +12,18 @@ slug: cherry-angioma
 status: published
 type: condition
 updated: '2026-11-16'
+videos:
+- title: Those red freckles might not be what you think
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  platform: TikTok
+  url: https://www.tiktok.com/@drfatimafahs/video/7683532935349210382
+  posted: '2026-09-09'
+  related: []
+  thesis: Dermatologist Dr Fatima Fahs explains that the small red spots people call red freckles are actually cherry angiomas, and that they have nothing to do with sun exposure. She says they are often acquired genetically, so someone whose family members get them will tend to accumulate more over time, and that they are benign and harmless, with most people simply keeping them. For anyone who wants one removed for cosmetic reasons, she describes a vascular laser that targets the blood vessel in the skin so the lesion flattens.
+  note: 'Verified from the clip''s own captions (source: manual), read in full, 38 seconds confirmed from yt-dlp rather than trusted from the queue row, whose duration field was empty. Sponsorship scan of transcript and full caption found no sponsor, ad, code, affiliate, storefront or bio callout, and NO product or brand is named anywhere in the clip. The creator''s roster conflict is her own curated product box promoted with link-in-bio callouts, which applies to her product picks; this clip contains none, so the conflict does not bite here.'
+
 ---
 
 A small, bright red, slightly raised spot made of clustered blood vessels. They arrive with age, they are harmless, and there is no cream that removes them. **Bottom line:** the useful decisions here are whether it is actually a cherry angioma, and whether you care enough to have it removed by a procedure.

@@ -1881,3 +1881,20 @@
     antimicrobial peptides. A guard broad enough to catch it would suppress genuine
     compound hits like "topical minocycline", so leave it to the reader and keep --hub
     printing the sentence.'
+- name: Dermatosis papulosa nigra (DPN)
+  type: condition
+  priority: 3
+  status: pending
+  discovered_from: cherry-angioma
+  source: 'GROUNDED 2026-12-16: a TikTok clip by Dr Ife Rodney (roster creator, dermatologist)
+    is titled ''Have you noticed these "age spots" (DPNs) and wondering what your
+    opt[ions are]'', and the site has NO page for it: sk find returns nothing for
+    ''dermatosis papulosa nigra'' or ''DPN''. The clip was NOT carded for exactly
+    that reason, since the rule is to skip rather than create a page from a video
+    tick. DPN is a common benign lesion, markedly more common in darker skin, and
+    the site already covers the lesions it is confused with (conditions/seborrhoeic-keratosis
+    and conditions/cherry-angioma, the latter now carrying a card on the same confusion).
+    WHEN WRITING IT: the clip is a lead, not a source; build from primary dermatology
+    references and keep removal options separate from the benign-reassurance part,
+    which is the same split cherry-angioma uses. Once the page exists, that clip becomes
+    cardable.'
