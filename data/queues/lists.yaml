@@ -2400,3 +2400,28 @@
     white-label manufacturer filings with model numbers rather than consumer brands
     and were deliberately NOT queued. No rung rows were added, because the rungs link
     product pages and only CryoGlow could ever have one.'
+- name: Sunscreens by the gap between label SPF and an independent measurement
+  type: list
+  priority: 3
+  status: pending
+  discovered_from: reading-a-brands-clinical-claim
+  source: 'GROUNDED 2026-12-15 in goals/reading-a-brands-clinical-claim (new seal
+    section) and in product pages that already carry the figures. The site holds several
+    sunscreens where an INDEPENDENT measurement sits below the label, each sourced
+    on its own page: beauty-of-joseon-day-dew-sunscreen-spf-50 at an average tested
+    SPF of 19 against a label of 50 (Consumer Reports, UVB 2 of 5), innisfree-intensive-long-lasting-sunscreen-ex
+    tested 48 against 50+, innisfree-daily-uv-defense-spf-36 tested 16 against 36,
+    and a Round Lab US sibling with the largest shortfall recorded here at 34 points.
+    A list ordered by the SIZE OF THE GAP would be unusually concrete and is purely
+    curatorial over pages that already exist.
+
+    BUILD IT CAREFULLY. (1) Take every figure from the product page that cites it,
+    never from memory, and keep each page''s own source; the Round Lab figure in particular
+    was recorded in a queue note and should be re-read off its page before it is used.
+    (2) A gap is not fraud and the list must not imply it: tested SPF varies by lab
+    and protocol, and the honest framing is "label versus one independent measurement",
+    not "the brand lied". (3) The Skin Cancer Foundation seal is relevant context
+    for the Day Dew row and the seal section now explains why a seal and a low measurement
+    are consistent, so link it rather than re-explaining. (4) Check first whether
+    lists/tinted-sunscreens-the-uv-camera-check-cannot-verify already covers part
+    of this ground, since extending the page that owns a topic beats a near-duplicate.'

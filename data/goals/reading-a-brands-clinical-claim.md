@@ -11,7 +11,7 @@ name: 'Reading a Brand''s Clinical Claim: Sample Size, Control Arm, and Whether 
 slug: reading-a-brands-clinical-claim
 status: published
 type: goal
-updated: '2026-12-05'
+updated: '2026-12-15'
 videos:
 - title: Do not trust all the marketing you see
   creator: Ella (@your.estie.ella)
@@ -80,6 +80,18 @@ These are claims about how a product was tested, not about what is in it. The si
 
 **What none of this establishes.** That these claims are false, or that products carrying them perform worse. The point is narrower: the phrases describe a process without reporting its result, so they cannot be compared between two products. Ask the three questions above of the study, not of the phrase.
 
+## A third-party seal is an application, not an independent test
+
+The three questions above are aimed at a study. A SEAL is a different object: a badge awarded by a programme, and the thing to ask of it is who tested what, and who was allowed to apply.
+
+Take the most prominent one in sun care. The Skin Cancer Foundation states that to earn its Seal of Recommendation, "Companies submit an online application that includes results from scientific tests that substantiate the sun protection and safety claims of their product(s)", and that its Photobiology Committee "reviews each submission to confirm that every product meets our requirements and, if so, the product earns the Seal of Recommendation."[^seal]
+
+**The thresholds are real and specific**, which is the part worth respecting. A Daily Use sunscreen needs a "Minimum SPF of 30 and substantiation of any water-resistance claims", a "Minimum critical wavelength (UVA) 373 nm", and "Passing phototoxicity and HRIPT tests". An Active Use sunscreen needs a "Minimum SPF of 50 and proof of water-resistance for 40 or 80 minutes" against the same UVA and safety bars.[^seal]
+
+**Two things follow that a badge on a bottle does not say.** The data are the manufacturer's: the Foundation reviews a submission rather than testing the product itself. And eligibility is restricted to paying members, since "Members of The Skin Cancer Foundation's Corporate Council who manufacture or market sun protection products are eligible to earn the Seal of Recommendation", with "an annual Corporate Council membership fee of $15,000."[^seal] So a seal means a member company submitted data meeting those bars and a committee of volunteer dermatologists accepted it. A non-member's sunscreen cannot carry the seal however well it performs, which is why its ABSENCE tells you nothing at all.
+
+**A worked case on this site.** [[beauty-of-joseon-day-dew-sunscreen-spf-50]] carries the badge reading "EFFECTIVE SUN PROTECTION" while Consumer Reports' lab put its average tested SPF at 19 against a label of 50. This page does NOT claim the seal was improperly awarded, and nothing here establishes that: the submitted data are not published, and a seal resting on a manufacturer's own testing is entirely consistent with a later independent measurement disagreeing with it. That is the point rather than an aside. The seal records that a submission cleared a bar, not that an independent party has since measured the product in your hand.
+
 ## See Also
 
 - [[spotting-a-fabricated-clinical-claim]] for claims that were invented outright
@@ -87,6 +99,8 @@ These are claims about how a product was tested, not about what is in it. The si
 - [[label-words-alcohol-free-fragrance-free-hypoallergenic]] for the single words
 
 ## Sources
+
+[^seal]: The Skin Cancer Foundation, "Seal of Recommendation" (programme page, accessed and cached 2026-12-15). Quoted verbatim: "Companies submit an online application that includes results from scientific tests that substantiate the sun protection and safety claims of their product(s)"; the Photobiology Committee "reviews each submission to confirm that every product meets our requirements and, if so, the product earns the Seal of Recommendation"; Daily Use requires "Minimum SPF of 30 and substantiation of any water-resistance claims", "Minimum critical wavelength (UVA) 373 nm" and "Passing phototoxicity and HRIPT tests"; Active Use requires "Minimum SPF of 50 and proof of water-resistance for 40 or 80 minutes"; and under Program Eligibility, "Members of The Skin Cancer Foundation's Corporate Council who manufacture or market sun protection products are eligible to earn the Seal of Recommendation", with "an annual Corporate Council membership fee of $15,000". https://www.skincancer.org/skin-cancer-prevention/seal-of-recommendation/ (accessed 2026-12-15)
 
 [^krave]: The quoted phrase "an independent clinical study on 20 participants" is reproduced from [[kravebeauty-great-barrier-relief]], where it is recorded as the brand's own wording and was verified against the brand's copy when that page was researched. This page did not re-fetch it. Every other case discussed here is likewise carried on the page linked beside it, with its sources verified there: the company affiliations on the Jeon and Gopaul study pages, the trial design and disclosure wording on the Strataderm page, and the design and funder on the Hughes page. Nothing on this page introduces a new primary source, by design; it is a method page over material this site has already checked. https://kravebeauty.com (as cited on that page)
 

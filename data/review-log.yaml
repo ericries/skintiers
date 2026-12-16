@@ -18354,29 +18354,14 @@ geraniol:
   reviewer: main-loop
   verdict: publish
 reading-a-brands-clinical-claim:
-  last_reviewed: '2026-12-05'
-  score: 9
+  last_reviewed: '2026-12-16'
+  score: 8
   verdict: publish
-  note: 'GOAL tick, main-loop self-verification, no subagent (standing instruction), published with --force
-    at assurance sonnet. PREMISE CHECK CHANGED THE WORK: the row asked for a new phrase-level hub covering
-    clinically proven, dermatologist tested and non-comedogenic, but reading-a-brands-clinical-claim already
-    carried a section on "clinically proven", so a new page would have split that topic. Extended the
-    owning page instead, per the prefer-extending instruction, rewriting its section as "Three phrases
-    that describe testing without defining it". Page went 828 to 1697 words. Two sources, both primary,
-    no Apify, no cache needed since fda.gov and pubmed both classify primary. All 8 new quotes verified
-    verbatim programmatically against the fetched FDA page and the PubMed XML, zero failures. SOURCED
-    AN UNSOURCED CLAIM OF OURS: the old section asserted that "clinically proven" has no agreed definition
-    with no citation; FDA''s Cosmetics Labeling Claims page now grounds it, including that FDA keeps no
-    approved-claims list, that the only binding standard is truthful and not misleading, that claims beyond
-    what the law permits are expected to appear, and that FTC rather than FDA governs advertising. NON-COMEDOGENIC
-    checked out as the row suspected: PMID 26094640, a 2016 Clinical Trial with 66 subjects, records the
-    rabbit ear model as useful early-stage but notes that "a number of studies pointed out its disadvantage
-    that it overreacts to comedogenic materials", and recommends both back and direct-face testing. ABSENCE
-    DELIBERATELY NARROWED rather than overstated: FDA''s claims resource set covers ten topics and neither
-    phrase is among them, and the footnote says exactly that while explicitly declining to claim FDA has
-    never addressed the terms anywhere, noting that no search of guidance, warning letters or the Federal
-    Register was run. Also kept out of the prose: any suggestion that products carrying these claims perform
-    worse, which the sources do not support.'
+  note: 'Main-loop self-check, no subagent. All EIGHT verbatim quotes from the Skin Cancer Foundation programme page were verified against the LOCAL CACHE (research-cache/web/69cdfa34869b6410.md, 15,100 bytes) rather than only the live page, which is the order the playbook requires for a non-primary domain. The Day Dew figures (average tested SPF 19 against a label of 50, UVB 2 of 5, Consumer Reports) and the badge wording "EFFECTIVE SUN PROTECTION" were read off that product''s own page, which carries their sources and a provenance note saying the badge text was transcribed from the image rather than the HTML.
+
+    THE ROW ASKED FOR ONE RESTRAINT AND IT IS HONOURED EXPLICITLY ON THE PAGE: it does not claim the seal was improperly awarded. The submitted data are not published, and a seal resting on a manufacturer''s own testing is consistent with a later independent measurement disagreeing. The page says that in those terms instead of leaving the juxtaposition to insinuate it.
+
+    THREE FETCHES WERE WASTED FIRST: skincancer.org returns a 213KB custom 404 body for three plausible URL guesses, which looks like a successful download. Per the standing rule a bare HTTP-error body is not data, so the URL was resolved by one domain-restricted search rather than more guessing.'
 prequel-retinal-renew:
   assurance: sonnet
   notes: 'Built from the brand''s cached products.json export plus a live fetch of the product page for
