@@ -8658,4 +8658,37 @@
     that the brand is lying, and DO NOT write that no testing exists; look for a published
     study first and say plainly if none is found. The retailer wording was read from
     a search result summary, so RE-READ IT FROM THE LISTING ITSELF before quoting
-    any of it, and cache the listing.'
+    any of it, and cache the listing. INVESTIGATED 2026-12-16 AND DELIBERATELY NOT
+    WRITTEN TO THE PAGE. What was found, all of it usable later:
+
+    1. THE BRAND DOES REFERENCE A SPECIFIC STUDY, which the earlier search summary
+    omitted. The retail listing''s Better Aging feature carries an asterisk reading
+    "*Results from 12-week clinical study", and the summary paragraph reads "Shark
+    CryoGlow is the only MedSpa-inspired under-eye cooling+LED anti-aging & skin clearing
+    mask to combine clinically-tested iQLED Technology & InstaChill Cold Technology",
+    followed by "Developed with dermatologists, backed by clinical testing, and FDA-cleared."
+    So this is not an unbacked claim; it is a claim pointing at a study.
+
+    2. THAT STUDY IS NOT PUBLISHED ANYWHERE INDEXED. PubMed returns 0 for CryoGlow.
+    It returns 3 for "iQLED" and 7 for "SharkNinja", and EVERY ONE WAS INSPECTED:
+    the iQLED hits are semiconductor papers on INVERTED QUANTUM DOT light-emitting
+    diodes, an abbreviation collision with the brand''s trademark, and the SharkNinja
+    hits are unrelated work on diabetes, air quality, droplets and melanoma AI. A
+    later tick searching "iQLED" will get three hits that look like device studies
+    and are not.
+
+    3. WHY NOTHING WAS ADDED TO THE PAGE: the only readable source for the brand''s
+    wording is a RETAILER listing, and this project never cites aggregators or retailers
+    in a footnote; source_cache.py refused to cache ulta.com for exactly that reason,
+    printing "re-fetchable or non-citable domain". The brand''s own site returns 403
+    to two URLs, a bot-block, which is not data. So the quote cannot be sourced to
+    the manufacturer, and putting an uncitable verbatim marketing claim on a product
+    page to make a point about unsourced marketing claims would be self-defeating.
+
+    TO FINISH THIS: read the claim from SharkNinja''s or Shark Beauty''s own site
+    when it is reachable (try a different user agent or a later date, ONE attempt),
+    cache that, and then add to Common Marketing Claims that the brand cites a 12-week
+    clinical study, that the 510(k) contains no clinical data, and that no such study
+    is indexed in PubMed. Say that an unpublished internal study may exist; do NOT
+    write that the testing does not exist, which is not established. The superlative
+    "the only ... to combine" is a vendor claim this site does not assess.'

@@ -1214,3 +1214,30 @@ commit, so the thing tested is the thing shipped:
     SHA=$(git rev-parse --short=8 HEAD) && pytest tests/ -q && git push origin $SHA:main && <wait for SHA>
 
 Pushing an explicit ref also stops a later commit riding along unnoticed.
+
+### A marketing claim whose only readable source is a retailer cannot be cited (2026-12-16)
+
+Working the Shark CryoGlow claim row: the brand markets the device as
+"backed by clinical testing" and footnotes a "12-week clinical study", while
+its 510(k) contains no clinical data at all. That contrast is exactly what a
+Common Marketing Claims section is for, and it still could not be written.
+
+The brand's own site returned 403 with a ~5KB body to both URLs tried, a
+bot-block, which the standing rule says is not data. The only readable copy
+of the wording was a RETAILER listing, and `source_cache.py put` refused it:
+"skip (re-fetchable or non-citable domain, not cached)". That refusal is the
+project's rule working, since retailers and aggregators are never footnote
+sources here.
+
+So the options were to cite a source the project forbids, or to assert a
+verbatim marketing quote with no citation at all. Both are worse than
+waiting, and the second is self-defeating: putting an unsourced quote on a
+page in order to criticise unsourced marketing claims. The findings went to
+the queue row instead, with the exact strings for whoever can read the
+brand's own site later.
+
+WORTH KNOWING SEPARATELY, because it will fool a future search: PubMed
+returns three hits for "iQLED", the brand's trademarked term, and all three
+are about INVERTED QUANTUM DOT light-emitting diodes. "SharkNinja" returns
+seven, all unrelated. A hit count is not a finding; every one of those ten
+had to be read to establish that no study of this device is indexed.
