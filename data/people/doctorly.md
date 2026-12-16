@@ -1,11 +1,8 @@
 ---
 aliases:
 - Doctorly
-- Dr. Muneeb Shah
-- Muneeb Shah
 - Dr. Luke Maxfield
 - Luke Maxfield
-- dermdoctor
 analyzed: '2026-10-31'
 assurance: sonnet
 expertise: Dermatologists

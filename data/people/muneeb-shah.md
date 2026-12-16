@@ -1,4 +1,7 @@
 ---
+aliases:
+- DermDoctor
+- dermdoctor
 analyzed: '2026-08-09'
 assurance: sonnet
 expertise: Dermatologists

@@ -8549,7 +8549,33 @@
     \ class: 'muneeb shah' is an alias of the person page `doctorly` and simultaneously\
     \ the name of a separate person page `muneeb-shah`. Two pages for one person,\
     \ or a channel page and a person page that need distinguishing; either way it\
-    \ is a merge-or-distinguish decision, not a lint fix."
+    \ is a merge-or-distinguish decision, not a lint fix. INVESTIGATED 2026-12-15,\
+    \ decision still the user's. The row asked to compare each pair before judging\
+    \ which is the keeper; here is the evidence, measured rather than inferred from\
+    \ slug shape. In ALL THREE product pairs the SHORTER slug is the older, fuller,\
+    \ better-sourced page and the longer slug is a later thinner copy:\n  la-roche-posay-toleriane\
+    \ (added 2026-07-27, 907 words, 3 footnotes, 20 INBOUND LINKS) vs la-roche-posay-toleriane-double-repair-face-moisturizer\
+    \ (added 2026-08-04, 747 words, ZERO footnotes, 1 inbound).\n  paulas-choice-skin-perfecting-2-bha\
+    \ (2026-07-28, 847 words, 3 footnotes, 2 images, a price, 1 video card, 9 inbound)\
+    \ vs ...-liquid-exfoliant (2026-09-24, 619 words, 2 footnotes, 1 image, 2 inbound).\n\
+    \  paulas-choice-skin-perfecting-8-aha-gel (2026-08-04, 1073 words, 2 footnotes,\
+    \ 7 inbound) vs ...-gel-exfoliant (2026-09-25, 753 words, 1 footnote, 1 inbound).\n\
+    So in each case the keeper is the shorter slug and the later page is the one to\
+    \ retire, which is the opposite of what the longer, more \"complete\" name suggests.\
+    \ RECOMMENDATION, not an action: redirect or delete the three longer-slug pages\
+    \ and move any fact they carry that the keeper lacks. Check each later page for\
+    \ content the older one does not have before retiring it; the 8% AHA pair in particular\
+    \ differs by 320 words.\nTHE FOURTH CASE WAS NOT A DUPLICATE AND IS NOW FIXED.\
+    \ `doctorly` is a page about the TWO-HOST CHANNEL, opening \"Muneeb Shah and Luke\
+    \ Maxfield post dermatology explainers together as Doctorly\", while `muneeb-shah`\
+    \ is the individual. Legitimately distinct entities, so nothing was merged. The\
+    \ defect was only that the channel page claimed 'Muneeb Shah' and 'Dr. Muneeb\
+    \ Shah' as aliases, colliding with the person page's name, and also claimed 'dermdoctor'\
+    \ although the person's own page cites the AOA calling HIM \"DermDoctor\". All\
+    \ three were moved to the person page by the same rule that moved seven trade\
+    \ names to their product pages, and resolution was re-verified in both directions:\
+    \ \"Muneeb Shah\" and \"dermdoctor\" now return muneeb-shah, \"Doctorly\" and\
+    \ \"Luke Maxfield\" still return doctorly."
 - name: Cocokind Milky Soft Face and Body Cleanser
   type: product
   priority: 4

@@ -77,7 +77,6 @@ SHARED_NAMES = {
 # person case is not obviously defensible and is reported.
 ALIAS_IS_ANOTHER_PAGE_NAME = {
     'basal cell carcinoma': ['basal-cell-carcinoma'],
-    'muneeb shah': ['muneeb-shah'],
     'squamous cell carcinoma': ['squamous-cell-carcinoma'],
 }
 
@@ -143,6 +142,14 @@ def test_recorded_collisions_still_exist():
     alias_owners, name_owners = _owners()
     stale = [a for a, o in SHARED_ALIASES.items() if sorted(alias_owners.get(a, [])) != o]
     stale += [n for n, o in SHARED_NAMES.items() if sorted(name_owners.get(n, [])) != o]
+    # This third dict was omitted when the test was written on 2026-12-15, so a fixed
+    # entry would have rotted here unnoticed: exactly how the image allowlist went
+    # stale. 'muneeb shah' was removed the same day the omission was found.
+    for a, o in ALIAS_IS_ANOTHER_PAGE_NAME.items():
+        owners = alias_owners.get(a, set())
+        names = name_owners.get(a, set())
+        if sorted(names) != o or not names or (owners & names) or not owners:
+            stale.append(a)
     assert not stale, (
         "these recorded collisions no longer match reality, so remove them:\n"
         + "\n".join(f"  {s!r}" for s in stale)

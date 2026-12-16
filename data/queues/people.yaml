@@ -1320,3 +1320,24 @@
     newest_dated_upload_on_record() is already named and documented as NOT a dormancy
     signal, and its docstring and report line are corrected in the same commit to
     say YouTube returns NA rather than implying video_scan omits the field.'
+- name: Two pages state Muneeb Shah's board certification with different confidence
+  type: person
+  priority: 3
+  status: pending
+  discovered_from: muneeb-shah
+  source: 'FOUND 2026-12-15 while separating the doctorly channel page from the muneeb-shah
+    person page. THE TWO PAGES DESCRIBE THE SAME PERSON''S CREDENTIAL WITH DIFFERENT
+    CONFIDENCE, which matters because it is a claim about a living person. people/muneeb-shah
+    states he "is a board-certified dermatologist", sourced to an American Osteopathic
+    Association profile. people/doctorly, covering him and Luke Maxfield, is careful
+    in the other direction: it reports both appear in the federal NPI registry with
+    a primary specialty of Dermatology and then says board certification is NOT established
+    by that registry.
+
+    BOTH CAN BE TRUE, since the AOA profile is a different source from NPI, and the
+    doctorly page is only declining to infer certification from NPI. But the site
+    should not state a credential with two different confidences on two pages. RESOLVE
+    BY READING THE AOA SOURCE the person page cites and either standing the claim
+    up explicitly there, or softening it to what the source supports. Do NOT soften
+    it merely because the other page is cautious, and do NOT strengthen the doctorly
+    page from the person page: check the primary.'
