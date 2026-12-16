@@ -1180,3 +1180,37 @@ has now produced nothing for over nine days. Nothing here changes the
 standing practice, which is one attempt per day at most and an empty tick as
 the expected outcome; it is recorded only so the tally stays in one place and
 nobody re-derives the shape from scratch.
+
+### The background test-then-push job can ship a commit it never tested (2026-12-16)
+
+The pattern used on every tick is one backgrounded command:
+
+    pytest tests/ -q && git push && SHA=$(git rev-parse --short=8 HEAD) && <wait for SHA>
+
+`git rev-parse HEAD` runs AFTER pytest, which takes about four minutes. If a
+later commit is made during that window, as happens whenever the next tick is
+serviced while the previous one tests, then:
+
+- the push ships BOTH commits,
+- `$SHA` is the LATER commit, so the wait verifies that one,
+- and the earlier commit is never independently verified, while the later
+  commit was pushed by a job whose test run predates it.
+
+Observed today: the images commit d59a38c launched the job; the job's test
+run passed on that tree; by push time HEAD was 841d1c1 (the TikTok card), so
+the job pushed both and reported "pushed 841d1c1a". d59a38c was never
+verified on its own. Harmless here, because d59a38c is an ancestor of
+841d1c1 and that run went green, and because a later job did test 841d1c1.
+
+WHY IT IS STILL WRONG: the job's green pytest is evidence about the tree at
+LAUNCH, and its push covers the tree at PUSH. Those differ, so a commit can
+reach origin carrying a passing-tests claim that was measured on different
+content. The same wrong-layer shape as everything else in this file: the
+check and the question are about different objects.
+
+THE FIX IS ONE LINE. Capture the SHA BEFORE the tests and push that exact
+commit, so the thing tested is the thing shipped:
+
+    SHA=$(git rev-parse --short=8 HEAD) && pytest tests/ -q && git push origin $SHA:main && <wait for SHA>
+
+Pushing an explicit ref also stops a later commit riding along unnoticed.
