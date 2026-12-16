@@ -1715,7 +1715,25 @@
     \ peptides, not the cosmetic signal peptides of ingredients/peptides. brimonidine\
     \ was correctly NOT flagged, being already linked once.\nWorst remaining: anti-aging\
     \ 14, even-skin-tone 8, hyperpigmentation 7, tween-and-teen-skincare 6, milia\
-    \ 6, enlarged-pores 6. The first two are goals, so they belong to the GOAL tick."
+    \ 6, enlarged-pores 6. The first two are goals, so they belong to the GOAL tick.\
+    \ PROGRESS 2026-12-15, and the count has a NEW BASIS. The row says 33 hubs. With\
+    \ the alias-inclusive matcher it read 265 gaps over 97 hubs on 2026-12-12; after\
+    \ scripts/hub_link_gaps.py was fixed on 2026-12-13 to see links carried in FRONTMATTER\
+    \ (tier_list entries, key_actives, a video card's related:), it reads 228 over\
+    \ 95. That fix removed 37 false positives, so any count recorded before 2026-12-13\
+    \ is inflated by that class on top of the alias-precision caveat.\nmilia done\
+    \ this tick: 6 gaps to 0. All six were genuine and all were in prose that already\
+    \ cited the facts: hydroquinone, 5-fluorouracil and topical corticosteroids in\
+    \ the sentence listing medications that can precipitate milia; minocycline in\
+    \ the milia-en-plaque clause; hyperpigmentation as an extraction risk; exfoliation\
+    \ in the keratolytic sentence.\nWorst remaining CONDITION hubs: perioral-dermatitis\
+    \ 5, keratosis-pilaris 5, hyperpigmentation 5 (was 7), vitiligo 4. Worst overall\
+    \ are goals and belong to the GOAL tick: anti-aging 11 (was 14), even-skin-tone\
+    \ 7, tween-and-teen-skincare 6, smoothing-skin-texture 4.\nNO CROSS-FEED FROM\
+    \ milia, deliberately: the procedures it names (dermabrasion, diathermy, cryotherapy)\
+    \ sit in the non-topical phase the user deferred, and \"milia en plaque\" is already\
+    \ covered in a clause by the page that owns the topic, so a variant hub would\
+    \ be the near-duplicate the standing lesson warns against."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
