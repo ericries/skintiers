@@ -19168,3 +19168,16 @@ oral-jak-inhibitors-for-atopic-dermatitis:
   score: 8
   verdict: publish
   note: 'Main-loop self-check, no subagent. This is a curatorial list that makes no factual claim of its own: every statement is about what the site grades and where. Verified by reading the tier: field of all five linked ingredient pages (dupilumab best; abrocitinib, upadacitinib, baricitinib, delgocitinib good) and confirming the tier_list maps them faithfully to the list vocabulary (best -> top, good -> strong), the same mapping retinoids-by-potency-ranked uses. The baricitinib exclusion was verified by grepping its page, which states its one dermatology indication is severe alopecia areata and names upadacitinib and abrocitinib as the ones "graded here for atopic dermatitis rather than hair". No external source is cited because none is needed and inventing one for a curatorial page would be worse than none.'
+shark-cryoglow-led-mask:
+  last_reviewed: '2026-12-16'
+  score: 8
+  verdict: publish
+  note: 'Main-loop self-verification, no subagent critic. All 13 verbatim quotes and figures were re-checked against the extracted filing: the Indications for Use sentence, the three routine names, the Non-Clinical Testing heading, the bench-testing sentence, the three peak wavelengths and five per-mode power densities. 13 of 13 verified.
+
+    THE ABSENCE CLAIM IS ESTABLISHED, NOT ASSUMED: the page says nothing in the clearance measured an outcome, and the basis is that the word "clinical" occurs EXACTLY ONCE in the whole extracted document, as the heading "Non-Clinical Testing". That was counted rather than inferred from not having seen a clinical section.
+
+    POWER DENSITIES AND THE STANDARDS PAIR ARE REPORTED BY COLUMN POSITION, NOT QUOTED, and the page and footnote both say so. The substantial-equivalence table interleaves under layout-preserving extraction, so a figure read across instead of down lands on the predicate or the reference device. This is the same table shape that nearly produced a false absence claim about this very filing on 2026-12-13.
+
+    NO PRICE: establishing one needs the brand storefront, which was not fetched, and the footnote says so rather than leaving the omission unexplained.
+
+    THE LIST COUNTS WERE RECOUNTED, NOT INCREMENTED: adding this device took the headline from twenty-one to twenty-two and Rung 1 from ten to eleven, and a per-rung recount confirms 11 + 1 + 10 = 22. The rung''s "not the same pair" line was false once CryoGlow joined, since it carries the same 62471-with-2-83 pair as CurrentBody, so it now says three of the eleven name two standards and two of those three share a pair.'

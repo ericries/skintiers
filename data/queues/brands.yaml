@@ -1203,3 +1203,16 @@
     is defunct or absorbed, resolve this row saying so rather than writing a history
     essay, since brand pages here are discovery aids and not company profiles. Only
     worth a page if it still sells products this site would cover.'
+- name: SharkNinja (Shark Beauty)
+  type: brand
+  priority: 4
+  status: pending
+  discovered_from: shark-cryoglow-led-mask
+  source: 'GROUNDED 2026-12-16 in products/shark-cryoglow-led-mask, whose 510(k) names
+    the applicant as SharkNinja Operating, LLC. The site now carries one SharkNinja
+    device and ''SharkNinja'' resolves only to that product page at 83. A brand page
+    is the LEAN discovery-aid type, under 180 words: what the company is, and a linked
+    list of its products already here, which today is just the CryoGlow. QUEUED AT
+    LOW PRIORITY DELIBERATELY: with a single product it would barely earn its place,
+    so leave it until a second SharkNinja product exists, and if that never happens
+    the right answer is no brand page at all rather than a stub that links one item.'

@@ -8489,7 +8489,7 @@
 - name: Shark CryoGlow (SharkNinja LED light therapy device, K242796)
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: home-led-devices-by-photobiological-standard
   source: 'GROUNDED 2026-12-13 in K242796, read in full from accessdata (pdf24). SharkNinja
     Operating, LLC, device name "CryoGlow (FW3XXXX)", product code OHS, decision date
@@ -8575,7 +8575,13 @@
     \ three were moved to the person page by the same rule that moved seven trade\
     \ names to their product pages, and resolution was re-verified in both directions:\
     \ \"Muneeb Shah\" and \"dermdoctor\" now return muneeb-shah, \"Doctorly\" and\
-    \ \"Luke Maxfield\" still return doctorly."
+    \ \"Luke Maxfield\" still return doctorly. AWAITING A USER DECISION, NOT MORE\
+    \ INVESTIGATION. The comparison asked for was completed on 2026-12-15 and the\
+    \ evidence is in the note above: in all three pairs the shorter slug is the keeper.\
+    \ What remains is retiring three published pages, which is the user's call, so\
+    \ a fill tick CANNOT advance this row. Later PRODUCT ticks should read this line\
+    \ and move to the next actionable row rather than re-deriving the comparison;\
+    \ it has been measured once and does not need measuring again."
 - name: Cocokind Milky Soft Face and Body Cleanser
   type: product
   priority: 4
