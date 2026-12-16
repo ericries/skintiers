@@ -1323,7 +1323,7 @@
 - name: Two pages state Muneeb Shah's board certification with different confidence
   type: person
   priority: 3
-  status: pending
+  status: done
   discovered_from: muneeb-shah
   source: 'FOUND 2026-12-15 while separating the doctorly channel page from the muneeb-shah
     person page. THE TWO PAGES DESCRIBE THE SAME PERSON''S CREDENTIAL WITH DIFFERENT
@@ -1341,3 +1341,16 @@
     up explicitly there, or softening it to what the source supports. Do NOT soften
     it merely because the other page is cautious, and do NOT strengthen the doctorly
     page from the person page: check the primary.'
+- name: Luke Maxfield board certification, primary verification
+  type: person
+  priority: 4
+  status: pending
+  discovered_from: doctorly
+  source: 'Six content pages and the roster asserted ''both board-certified dermatologists''
+    for Shah and Maxfield with no source for Maxfield; softened 2026-12-17 to ''dermatologists
+    (Shah board-certified per the AOA)''. To restore it, verify Maxfield against a
+    certifying-board record (American Board of Dermatology or American Osteopathic
+    Board of Dermatology verification), not a directory listing: vitals, doximity,
+    sharecare and medifind are aggregators and uncitable. Note the ~37 pending rows
+    in video-candidates.yaml still carry the old string, so take the credential from
+    the roster, never from a queue row'

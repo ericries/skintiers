@@ -8451,14 +8451,10 @@ mosteirin-2026-efficacy-and-safety-of-amino-acid-enriched-hyaluronic-a:
   score: 9
   verdict: revise-then-fixed
 muneeb-shah:
-  last_reviewed: '2026-08-08'
-  note: 'Lean person discovery-aid (Sonnet-only). Honest credential + linked on-site studies/products.
-
-    assurance=sonnet. lint/style clean.
-
-    '
+  last_reviewed: '2026-12-17'
   score: 8
-  verdict: self-reviewed
+  verdict: publish
+  note: Credential-consistency pass. The AOA certification claim is now attributed in the page voice rather than asserted, and cross-checked against the local source cache after a direct re-fetch returned HTTP 403. One quoted fragment ('one half of the Doctorly team on YouTube') is not present in the cached text and was demoted to unquoted prose. Separately, 'both board-certified dermatologists' was removed from seven video-card credential strings across six pages and from the roster, because the site carries no source for Luke Maxfield's certification; NPI records specialty taxonomy, not certification.
 murad:
   last_reviewed: '2026-08-22'
   note: 'BRAND cron: lean discovery roll-up. Founder verified from the brand''s own site ("Howard Murad,

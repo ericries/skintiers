@@ -231,7 +231,7 @@ videos:
 - title: GLASS SKIN? The TRUTH About the Viral Tretinoin & Azelaic Acid Routine
   creator: Doctorly
   creator_slug: doctorly
-  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, both board-certified dermatologists
+  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)
   platform: YouTube
   url: https://www.youtube.com/watch?v=L80JEx7ovhM
   duration: 830
@@ -274,7 +274,7 @@ videos:
 - title: The TRUTH About Azelaic Acid
   creator: Doctorly
   creator_slug: doctorly
-  credential: Dr. Muneeb Shah, DO & Dr. Luke Maxfield, DO - both board-certified dermatologists
+  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)
   platform: YouTube
   url: https://www.youtube.com/watch?v=PAgoujMiWTg
   posted: '2026-07-30'

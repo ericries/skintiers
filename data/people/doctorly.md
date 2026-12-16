@@ -10,10 +10,10 @@ name: Doctorly (Muneeb Shah and Luke Maxfield)
 slug: doctorly
 status: published
 type: person
-updated: '2026-10-31'
+updated: '2026-12-17'
 ---
 
-Muneeb Shah and Luke Maxfield post dermatology explainers together as Doctorly. Both appear in the federal NPI registry with a primary specialty of Dermatology: Shah as a DO with a North Carolina licence and a Clinton, NC practice location, Maxfield as a DO licensed in four states, with further taxonomies in Mohs micrographic surgery and dermatopathology.[^npi] Board certification is not in that registry and is not asserted here.
+Muneeb Shah and Luke Maxfield post dermatology explainers together as Doctorly. Both appear in the federal NPI registry with a primary specialty of Dermatology: Shah as a DO with a North Carolina licence and a Clinton, NC practice location, Maxfield as a DO licensed in four states, with further taxonomies in Mohs micrographic surgery and dermatopathology.[^npi] Board certification is not recorded in that registry. The American Osteopathic Association describes Shah as board-certified ([[muneeb-shah]]); for Maxfield the site has found no comparable source, so none is claimed here or on the video cards.
 
 **Disclosure that matters when reading their device videos:** their comparison of laser, LED and microcurrent devices is sponsored. Its transcript thanks the maker Tria three times and adds a discount link, so it is not relayed here.[^tria] Shah also has a skincare line: [[remedy-science]], whose own store titles itself "Remedy Science by Dr. Muneeb Shah", so his picks in that range are own-brand rather than independent.
 

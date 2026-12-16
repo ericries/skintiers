@@ -37,7 +37,7 @@
 - name: Dr. Muneeb Shah (DermDoctor)
   creator_slug: muneeb-shah
   backfill_cursor: 9999
-  credential: Board-certified dermatologist
+  credential: "Board-certified dermatologist per the American Osteopathic Association"
   tier: HIGH
   channel: https://www.youtube.com/@dermdoctor/videos
   conflict: runs an affiliate storefront - be cautious treating product picks as unbiased endorsements
@@ -461,7 +461,7 @@
 - name: Doctorly
   creator_slug: doctorly
   backfill_cursor: 60
-  credential: Dr. Muneeb Shah, DO & Dr. Luke Maxfield, DO - both board-certified dermatologists
+  credential: "Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)"
   tier: HIGH
   channel: https://www.youtube.com/channel/UCHCZnC9akNA9pBP7aJGNKdg/videos
   conflict: Muneeb Shah runs own skincare brand (Remedy Science) and Scriptable Rx venture featured on the channel

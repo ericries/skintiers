@@ -9,8 +9,7 @@ updated: '2026-12-12'
 videos:
 - creator: Doctorly
   creator_slug: doctorly
-  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, both board-certified
-    dermatologists
+  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)
   duration: 933
   note: Verified from the video transcript (yt-dlp, read in full). Contains an unrelated
     mid-roll ad for Whoop (a wearable service, not a skincare product or the hosts'

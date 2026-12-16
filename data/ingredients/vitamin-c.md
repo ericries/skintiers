@@ -135,7 +135,7 @@ videos:
 - title: Trader Joe's vs. SkinCeuticals Vitamin C | Dermatologists Compare
   creator: Doctorly
   creator_slug: doctorly
-  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, both board-certified dermatologists
+  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)
   platform: YouTube
   url: https://www.youtube.com/watch?v=Pxf7cuCL8cM
   duration: 933

@@ -10,7 +10,7 @@ videos:
 - title: 'Dyshidrotic eczema: causes, treatment and prevention'
   creator: Doctorly
   creator_slug: doctorly
-  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, both board-certified dermatologists
+  credential: Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)
   platform: YouTube
   url: https://www.youtube.com/watch?v=NhbB5p6WUKk
   posted: '2026-08-03'
