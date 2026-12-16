@@ -41,6 +41,7 @@ No effect size is quoted here because the review's abstract reports none, and th
 - [[skin-firmness-elasticity]], the goal this procedure is sold for
 - [[microneedling]] and [[subcision]], the mechanically similar procedures it is classified and marketed against
 - [[fractional-radiofrequency-microneedling]] for the energy-based alternative
+- [[remy-2025-microcoring-systematic-review-pmid-40116370]], the structured record of the one systematic review this page rests on
 
 ## Sources
 

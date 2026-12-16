@@ -19181,3 +19181,8 @@ shark-cryoglow-led-mask:
     NO PRICE: establishing one needs the brand storefront, which was not fetched, and the footnote says so rather than leaving the omission unexplained.
 
     THE LIST COUNTS WERE RECOUNTED, NOT INCREMENTED: adding this device took the headline from twenty-one to twenty-two and Rung 1 from ten to eleven, and a per-rung recount confirms 11 + 1 + 10 = 22. The rung''s "not the same pair" line was false once CryoGlow joined, since it carries the same 62471-with-2-83 pair as CurrentBody, so it now says three of the eleven name two standards and two of those three share a pair.'
+remy-2025-microcoring-systematic-review-pmid-40116370:
+  last_reviewed: '2026-12-17'
+  score: 9
+  verdict: publish
+  note: 'Main-loop self-review: all 14 verbatim quotations re-checked programmatically against the live PubMed abstract (PMID 40116370, efetch) with whitespace normalised. Two defects found and fixed before publish: a sentence-final period inside a quote whose source sentence continues, and a reproduction of the source''s malformed search string. No pooled effect size exists in the abstract and the page says so. Abstract only; included studies not read.'

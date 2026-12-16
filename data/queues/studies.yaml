@@ -2476,7 +2476,7 @@
     40116370)'
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: micro-coring
   source: Dermatol Surg 2025;51(7):696-701, PMID 40116370; the single evidence anchor
     for micro-coring and the only pooled view of it, so it deserves a structured study
@@ -3155,3 +3155,11 @@
     \ abstract separates the numbers from the plus-minus sign with a U+2009 thin space,\
     \ so a literal string match for \"41.9 \xB1 14.9%\" fails although the figure\
     \ is correct; normalise whitespace before verifying."
+- name: The five clinical microcoring studies pooled in Remy 2025
+  type: study
+  priority: 3
+  status: pending
+  discovered_from: remy-2025-microcoring-systematic-review-pmid-40116370
+  source: Remy 2025 systematic review (PMID 40116370) reports five clinical studies
+    totalling 112 patients but the included-study PMIDs are in the full text, not
+    the abstract; identify and ingest them individually

@@ -1830,3 +1830,11 @@
     effective dose, and whether any trial compares them directly. Do NOT assert that
     short contact is ineffective; the honest finding may be that nobody has tested
     it, which is itself the answer a reader needs before paying mask prices.'
+- name: 'Enlarged pores: micro-coring as an emerging application'
+  type: goal
+  priority: 3
+  status: pending
+  discovered_from: remy-2025-microcoring-systematic-review-pmid-40116370
+  source: Remy 2025 (PMID 40116370) names 'enlarged facial pores' among emerging microcoring
+    applications; goals/enlarged-pores currently has zero mentions of micro-coring.
+    Add one cited clause, do not create a new page
