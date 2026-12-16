@@ -8,6 +8,10 @@ analyzed: '2026-12-16'
 assurance: sonnet
 brand: SharkNinja
 category: Devices
+images:
+- file: shark-cryoglow-led-mask-ulta.png
+  source: Ulta Beauty product listing
+  source_url: https://www.ulta.com/p/cryoglow-red-blue-infrared-iqled-face-mask-under-eye-cooling-pimprod2050546
 grades:
 - effect: unknown
   evidence: none

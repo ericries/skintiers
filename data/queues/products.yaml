@@ -8637,3 +8637,25 @@
     page''s rubric rests on, ''minimal'' may be right and the ingredient page should
     say so; if it matches, one of the two grades is wrong. Do not resolve by making
     them agree without establishing which is correct.'
+- name: 'Shark CryoGlow: the brand claims clinical testing the 510(k) does not contain'
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: shark-cryoglow-led-mask
+  source: 'FOUND 2026-12-16 while fetching a product photo, not while looking for
+    it. Retailer listings for the CryoGlow describe ''clinically-tested iQLED Technology''
+    and say it is ''backed by clinical testing'' and ''developed with Dermatologists''.
+    The 510(k) K242796 contains NO clinical data: its only testing section is headed
+    Non-Clinical Testing and the word clinical occurs exactly once in the whole document,
+    as that heading, which products/shark-cryoglow-led-mask already establishes and
+    counts.
+
+    THESE ARE NOT NECESSARILY IN CONFLICT and the page must not say they are: a company
+    can run clinical testing it never submitted to FDA, because a 510(k) rests on
+    substantial equivalence and does not require it. The honest addition to Common
+    Marketing Claims is that the brand asserts clinical testing while the clearance
+    contains none, and that no such study was located for this page. DO NOT write
+    that the brand is lying, and DO NOT write that no testing exists; look for a published
+    study first and say plainly if none is found. The retailer wording was read from
+    a search result summary, so RE-READ IT FROM THE LISTING ITSELF before quoting
+    any of it, and cache the listing.'
