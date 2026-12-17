@@ -1,4 +1,6 @@
 ---
+aliases:
+- EAA
 analyzed: '2026-08-08'
 assurance: sonnet
 name: 3-O-ethyl ascorbic acid

@@ -5187,7 +5187,17 @@
     \ that is a DESCRIPTOR rather than a name (\"Delivery Systems\", \"skin barrier\
     \ lipids\", \"forms and derivatives\", \"topical and ingested\", \"AHA\" as a\
     \ class) is NOT an alias; \"Delivery Systems\" already resolves at 80 via the\
-    \ name, so excluding it cost nothing."
+    \ name, so excluding it cost nothing. 2026-12-18: first slice done, six pages\
+    \ attempted, five landed. Aliases were taken ONLY from each page's own body text,\
+    \ never invented: EAA on 3-o-ethyl-ascorbic-acid, AZ and Synoxyl AZ on acetyl-zingerone,\
+    \ Aloe and Aloe barbadensis leaf juice on aloe-vera, Bisabolol on alpha-bisabolol,\
+    \ AmLactin on ammonium-lactate. Two proposed aliases were REJECTED by tests/test_alias_uniqueness.py\
+    \ and must not be re-proposed: Differin is the name of its own page, and Lac-Hydrin\
+    \ is already the product page lac-hydrin-ammonium-lactate-lotion-12. That test\
+    \ is the gate for this row, so run it before committing a slice. Count now 82\
+    \ of 237 ingredient pages without aliases, down from 87 at the start of this slice.\
+    \ Note also that a brand name is usually the wrong alias for an ingredient page,\
+    \ because the site tends to cover the branded product separately."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

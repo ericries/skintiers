@@ -1,4 +1,7 @@
 ---
+aliases:
+- AZ
+- Synoxyl AZ
 analyzed: '2026-08-16'
 assurance: sonnet
 name: Acetyl zingerone

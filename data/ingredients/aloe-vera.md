@@ -1,4 +1,7 @@
 ---
+aliases:
+- Aloe
+- Aloe barbadensis leaf juice
 analyzed: '2026-08-26'
 assurance: opus
 name: Aloe Vera

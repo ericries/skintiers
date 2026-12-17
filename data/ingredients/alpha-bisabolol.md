@@ -1,4 +1,6 @@
 ---
+aliases:
+- Bisabolol
 analyzed: '2026-08-23'
 assurance: opus
 name: Alpha-bisabolol

@@ -1,4 +1,6 @@
 ---
+aliases:
+- AmLactin
 analyzed: '2026-08-23'
 assurance: opus
 name: Ammonium lactate
