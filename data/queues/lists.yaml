@@ -2403,7 +2403,7 @@
 - name: Sunscreens by the gap between label SPF and an independent measurement
   type: list
   priority: 3
-  status: pending
+  status: done
   discovered_from: reading-a-brands-clinical-claim
   source: 'GROUNDED 2026-12-15 in goals/reading-a-brands-clinical-claim (new seal
     section) and in product pages that already carry the figures. The site holds several
@@ -2425,3 +2425,12 @@
     are consistent, so link it rather than re-explaining. (4) Check first whether
     lists/tinted-sunscreens-the-uv-camera-check-cannot-verify already covers part
     of this ground, since extending the page that owns a topic beats a near-duplicate.'
+- name: Innisfree pair missing from the SPF-disclosure list
+  type: list
+  priority: 4
+  status: pending
+  discovered_from: sunscreens-by-what-the-maker-discloses-about-spf-testing
+  source: That list's rung 2 (maker publishes nothing, somebody independent measured
+    it) names only Relief Sun, but innisfree-intensive-long-lasting-sunscreen-ex and
+    innisfree-daily-uv-defense-spf-36 both carry CR measurements on their own pages
+    and belong on the same rung

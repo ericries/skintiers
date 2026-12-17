@@ -19182,3 +19182,8 @@ remy-2025-microcoring-systematic-review-pmid-40116370:
   score: 9
   verdict: publish
   note: 'Main-loop self-review: all 14 verbatim quotations re-checked programmatically against the live PubMed abstract (PMID 40116370, efetch) with whitespace normalised. Two defects found and fixed before publish: a sentence-final period inside a quote whose source sentence continues, and a reproduction of the source''s malformed search string. No pooled effect size exists in the abstract and the page says so. Abstract only; included studies not read.'
+sunscreens-by-the-gap-between-label-and-measured-spf:
+  last_reviewed: '2026-12-17'
+  score: 9
+  verdict: publish
+  note: 'Main-loop self-check (list type, no Opus critic required). Every figure re-read from the local source cache: the CR comparison chart (key a3303066f7051a0e) for all four lab measurements, and the KraveBeauty storefront (key 520643508e561ee5) for the maker''s 42 and 43. Two verbatim quotes checked against the cached text. The queue row''s Round Lab claim of a 34-point gap was NOT used: the site''s Round Lab page carries no measurement, and the CR product with that gap (US Birch Juice Mild Up UVLock, 16 vs 50+) has no page here, so it is described in prose with its source rather than ranked.'

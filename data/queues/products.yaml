@@ -8692,3 +8692,23 @@
     is indexed in PubMed. Say that an unpublished internal study may exist; do NOT
     write that the testing does not exist, which is not established. The superlative
     "the only ... to combine" is a vendor claim this site does not assess.'
+- name: Round Lab Birch Juice Mild Up Sunscreen UVLock SPF 50+
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: sunscreens-by-the-gap-between-label-and-measured-spf
+  source: Consumer Reports July 2026 Korean-vs-US chart (cache key a3303066f7051a0e)
+    records this US formula at an average tested SPF of 16 against a 50+ label, UVA
+    3 and UVB 2, the largest shortfall in that study. No page here yet, and it is
+    NOT the same SKU as the existing round-lab-birch-juice-moisturizing-sun-spf-50
+    page, whose Target listing reads SPF 45+
+- name: Round Lab sunscreen SKU identity and its CR figure
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: round-lab-birch-juice-moisturizing-sun-spf-50
+  source: The existing page is named Birch Juice Moisturizing Sun SPF 50 but its Target
+    source says SPF 45+ with US filters (avobenzone, homosalate, octisalate), while
+    the CR chart lists a Korean Birch Juice Moisturizing Sunscreen SPF 50+ measured
+    at 46 and a separate US Birch Juice Mild Up UVLock measured at 16. Establish which
+    SKU the page covers before attaching any measured figure to it
