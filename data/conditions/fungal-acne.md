@@ -97,6 +97,17 @@ videos:
     oil and synthetic fabric and showering promptly after sweating.
   title: Fungal Acne | Why does it happen | How to treat
   url: https://www.youtube.com/watch?v=-oHzrbvAyXM
+- title: Fungal acne vs normal acne
+  creator: Dr. Alexis Stephens
+  creator_slug: alexis-stephens
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=YEHDt2VCWxU
+  posted: '2020-09-22'
+  related: [ketoconazole, acne]
+  thesis: Board-certified dermatologist Dr. Alexis Stephens explains how to tell malassezia folliculitis, commonly called fungal acne, from ordinary acne, saying she made the video after seeing two patients in one week who had irritated their skin treating acne as though it were fungal. Her distinguishing sign is that malassezia folliculitis produces monomorphic papules, bumps that all look identical and sit at the same stage, usually on the forehead, chest, back or neck, while acne shows several stages at once, whiteheads, blackheads, papules, pustules and cysts. She warns that applying an antifungal to skin that has no yeast overgrowth can unbalance the skin microbiome and let other organisms take the space, that ketoconazole is drying enough to cause irritation and pigmentation in people prone to it, and that the diagnosis is hard enough that a clinic sometimes needs a skin scraping read under a microscope.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 "Fungal acne" is not acne, and treating it like acne will not clear it. The name is popular shorthand for Malassezia (formerly Pityrosporum) [[folliculitis]], an itchy eruption caused by overgrowth of the Malassezia yeast that normally lives on skin, inside hair follicles, rather than the bacterial, comedone-driven process behind [[acne]].[^saunte] Because the cause is a yeast, the fix is an antifungal, not a standard acne active, and the clearest tell is bumps that will not budge, or even worsen, on antibiotics.

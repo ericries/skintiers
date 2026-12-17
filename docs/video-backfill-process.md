@@ -876,9 +876,13 @@ with the slice:
 |------:|----|-------|-------------|------------:|
 | 101,073 | `7UPUMcbgFPc` | Your Period Vs Your Skin | `conditions/hormonal-acne` | 3 |
 | 83,808 | `lsPvAXQbwWY` | WHY YOUR DARK SPOT IS NOT IMPROVING | `conditions/hyperpigmentation` | 27, saturated |
-| 68,017 | `YEHDt2VCWxU` | FUNGAL ACNE vs NORMAL ACNE | `conditions/fungal-acne` | 2 |
 
-Take the fungal-acne one next on spread (2 cards) or the period one on views.
+The fungal-acne row was carded on 2026-12-18, in the firing after the
+olive-oil one, on a second cookie-backed fetch made only 5.1 hours later.
+That transcript named no brand at all and carried no plug, which is what a
+clean video from this creator looks like. Take the period one next on
+views; the dark-spot row is for a hub already holding 27 cards and should
+probably be dropped rather than carded.
 Her conflict still applies: product-free explainers only, and the olive-oil
 video showed how that looks in practice, with a clean marker scan but a
 spoken "I'll list one of my favorites down below" that routes through her

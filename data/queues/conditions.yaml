@@ -1898,3 +1898,13 @@
     references and keep removal options separate from the benign-reassurance part,
     which is the same split cherry-angioma uses. Once the page exists, that clip becomes
     cardable.'
+- name: Pomade acne (acne of the hairline from hair products)
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: fungal-acne
+  source: 'Named by Dr. Alexis Stephens in video YEHDt2VCWxU as one of the two misdiagnoses
+    she saw in a single week: acne of the hairline caused by hair products. The site
+    covers acne and fungal acne but sk find returns no pomade-acne page, and it is
+    the kind of thing people self-diagnose as fungal acne. Ground it in a dermatology
+    reference, not the video.'
