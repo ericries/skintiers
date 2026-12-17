@@ -8202,7 +8202,7 @@
     sibling
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: null
   source: 'The third brand pair in the same cached Consumer Reports comparison (research-cache/web/a3303066f7051a0e.md,
     verified 2026-12-10). CR''s table: the Korean Birch Juice Moisturizing Sunscreen
@@ -8252,7 +8252,7 @@
     in the CR table'
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: null
   source: 'COMPUTED 2026-12-11 from the cached Consumer Reports table (research-cache/web/a3303066f7051a0e.md)
     while writing innisfree-daily-uv-defense-spf-36, and it corrects an emphasis error
@@ -8507,7 +8507,13 @@
     and reported rather than quoted, as that table interleaves under extraction. The
     other two clearances K260715 cites (K251042 Guangzhou Ahead, K241857 Dongguan
     Boyuan) are white-label manufacturer filings with model numbers rather than consumer
-    brands, and are NOT queued as products.'
+    brands, and are NOT queued as products. 2026-12-17: spent the one allowed attempt
+    on the manufacturer''s own wording. Two URLs (sharkclean.com product page, sharkbeauty.com/products/cryoglow)
+    with a current Chrome user agent and Accept-Language both returned HTTP 403 carrying
+    a Cloudflare "Just a moment..." interstitial, 5,282 and 5,301 bytes. A bot-block
+    is not data, so nothing was cached and nothing was written to the page. The row''s
+    completion condition is unchanged and still blocked on reaching a citable manufacturer
+    source; try again on a later date, one attempt.'
 - name: Anzupgo (delgocitinib cream)
   type: product
   priority: 4
@@ -8691,11 +8697,18 @@
     clinical study, that the 510(k) contains no clinical data, and that no such study
     is indexed in PubMed. Say that an unpublished internal study may exist; do NOT
     write that the testing does not exist, which is not established. The superlative
-    "the only ... to combine" is a vendor claim this site does not assess.'
+    "the only ... to combine" is a vendor claim this site does not assess. 2026-12-17:
+    spent the one allowed attempt on the manufacturer''s own wording. Two URLs (sharkclean.com
+    product page, sharkbeauty.com/products/cryoglow) with a current Chrome user agent
+    and Accept-Language both returned HTTP 403 carrying a Cloudflare "Just a moment..."
+    interstitial, 5,282 and 5,301 bytes. A bot-block is not data, so nothing was cached
+    and nothing was written to the page. The row''s completion condition is unchanged
+    and still blocked on reaching a citable manufacturer source; try again on a later
+    date, one attempt.'
 - name: Round Lab Birch Juice Mild Up Sunscreen UVLock SPF 50+
   type: product
   priority: 3
-  status: pending
+  status: done
   discovered_from: sunscreens-by-the-gap-between-label-and-measured-spf
   source: Consumer Reports July 2026 Korean-vs-US chart (cache key a3303066f7051a0e)
     records this US formula at an average tested SPF of 16 against a 50+ label, UVA
@@ -8705,10 +8718,57 @@
 - name: Round Lab sunscreen SKU identity and its CR figure
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: round-lab-birch-juice-moisturizing-sun-spf-50
-  source: The existing page is named Birch Juice Moisturizing Sun SPF 50 but its Target
-    source says SPF 45+ with US filters (avobenzone, homosalate, octisalate), while
-    the CR chart lists a Korean Birch Juice Moisturizing Sunscreen SPF 50+ measured
+  source: 'The existing page is named Birch Juice Moisturizing Sun SPF 50 but its
+    Target source says SPF 45+ with US filters (avobenzone, homosalate, octisalate),
+    while the CR chart lists a Korean Birch Juice Moisturizing Sunscreen SPF 50+ measured
     at 46 and a separate US Birch Juice Mild Up UVLock measured at 16. Establish which
-    SKU the page covers before attaching any measured figure to it
+    SKU the page covers before attaching any measured figure to it RESOLVED 2026-12-17
+    from a primary source. The openFDA NDC directory, queried for brand names containing
+    "birch juice", returns nine Round Lab listings from labeler SEORIN COMPANY Co.,
+    Ltd. Two of them are this page''s product: NDC 84616-007 labelled SPF50 and NDC
+    84616-005 labelled SPF45, same three actives at the same strengths (homosalate
+    13.5, octisalate 4.5, avobenzone 2.7 g/100 mL) and the same 2024-09-18 marketing
+    start. So the page''s name and its Target source were never in conflict; the brand
+    registered the same formula under two SPF labels, and the page now says so with
+    the NDC footnote. The US product Consumer Reports tested is a third registration,
+    the zinc-only Mild-Up (NDC 84616-002), which now has its own page. The Korean
+    SPF 50+ PA++++ formula is a Korean-market SKU and is not in openFDA; it has its
+    own queue row.'
+- name: Round Lab Birch Juice Moisturizing Sunscreen SPF 50+ PA++++ (Korean formula)
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: round-lab-birch-juice-mild-up-uvlock-spf-50
+  source: 'The Korean-market sibling of the product shipped today, and the last row
+    of the Consumer Reports July 2026 chart (cache key a3303066f7051a0e) with no page
+    here: CR records it as Birch Juice Moisturizing Sunscreen SPF 50+ PA++++ at UVA
+    5, UVB 5, average tested SPF 46. CAUTION ON IDENTITY: the site already covers
+    a US-sold Round Lab sunscreen labelled SPF 45+ with organic filters (round-lab-birch-juice-moisturizing-sun-spf-50),
+    and the Korean formula is a different product from both that and the zinc-only
+    Mild-Up. A Korean-market product will not be in openFDA; resolve it from Round
+    Lab''s Korean listing or the Korean ingredient declaration, and do not reuse the
+    US page''s filter percentages.'
+- name: Round Lab Birch Juice Moisturizing UVLock Sun Cushion (NDC 84616-004)
+  type: product
+  priority: 6
+  status: pending
+  discovered_from: round-lab-birch-juice-mild-up-uvlock-spf-50
+  source: 'openFDA NDC directory 2026-12-17: NDC 84616-004, labeler SEORIN COMPANY
+    Co., Ltd., zinc oxide 22.28 g/100 g, marketing start 2024-11-06, OTC MONOGRAPH
+    DRUG. Worth a page because it is the highest zinc concentration in the brand''s
+    US range and a cushion is a reapplication format the site covers nowhere; see
+    the stick row queued alongside it. No measured SPF exists for it, so do not borrow
+    the Mild-Up''s figure.'
+- name: Round Lab Birch Juice Moisturizing UVLock Sunstick SPF 50 (NDC 84616-003)
+  type: product
+  priority: 6
+  status: pending
+  discovered_from: round-lab-birch-juice-mild-up-uvlock-spf-50
+  source: 'openFDA NDC directory 2026-12-17: NDC 84616-003, labeler SEORIN COMPANY
+    Co., Ltd., octocrylene 5%, octisalate 4.5%, homosalate 9.5%, avobenzone 3%, marketing
+    start 2024-11-06. The only Round Lab US sunscreen carrying octocrylene, which
+    is the photostabiliser the site''s own avobenzone page says the brand''s cream
+    formula lacks, so this one is the direct comparison. No measured SPF exists for
+    it.'

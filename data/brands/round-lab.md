@@ -5,7 +5,7 @@ name: Round Lab
 slug: round-lab
 status: published
 type: brand
-updated: '2026-08-08'
+updated: '2026-12-17'
 ---
 
 Round Lab is a South Korean skincare brand. Its listed corporate operator is Seorin Company Inc. (representative Lee Young-hak), per the brand's own site.[^1]
@@ -14,6 +14,7 @@ Round Lab is a South Korean skincare brand. Its listed corporate operator is Seo
 
 - [[round-lab-1025-dokdo-cream]]: an emollient moisturizing cream built on glycerin, cetearyl alcohol, and shea butter.
 - [[round-lab-birch-juice-moisturizing-sun-spf-50]]: a broad-spectrum sunscreen labeled SPF45+ as sold in the US.
+- [[round-lab-birch-juice-mild-up-uvlock-spf-50]]: the mineral sunscreen in the same line, zinc oxide 17% and labeled Broad Spectrum SPF 50+ in the US, measured by one independent lab at an average tested SPF of 16.
 
 ## Sources
 

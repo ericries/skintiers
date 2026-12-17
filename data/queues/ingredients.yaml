@@ -5675,3 +5675,12 @@
     Then shrink SHARED_ALIASES in tests/test_alias_uniqueness.py, which has a test
     that fails if a recorded collision no longer exists, so a stale entry cannot be
     left behind.'
+- name: Glyceryl glucoside
+  type: ingredient
+  priority: 6
+  status: pending
+  discovered_from: round-lab-birch-juice-mild-up-uvlock-spf-50
+  source: 'Declared humectant in the Mild-Up UVLock inactive list (openFDA SPL, NDC
+    84616-002). sk find returns only a weak match. Low priority: check first whether
+    the glycerin page should simply gain a clause rather than this getting a page
+    of its own.'
