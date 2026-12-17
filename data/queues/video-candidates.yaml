@@ -1233,7 +1233,8 @@
   conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
   posted: '2026-09-04'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'promo for the creator''s own clinic: caption advertises laser season discounts at his practice'
 - id: UFD6Pse_2o0
   title: The Best Morning & Night Skincare Routine for Mature, Dry Skin
   creator: Dr. Daniel Sugai
@@ -3197,7 +3198,8 @@
   conflict: null
   posted: '2026-09-03'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'not single-topic: anniversary/nostalgia clip, no page subject'
 - id: '7680990769095724318'
   title: They’re so cute!
   creator: ''
@@ -19652,7 +19654,8 @@
   posted: '2026-11-20'
   duration: 128
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'duplicative: restates four existing Ella cards on acne (azelaic AM plus retinoid 4-6 nights, ramp slowly, give it months); acne page already carries 35 cards, 10 of them hers'
 - id: '7710809049276714254'
   title: 'Let’s gooo race night! #ferrari #vegas #f1 '
   creator: Dr. Chris Tomassian
