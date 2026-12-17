@@ -3163,3 +3163,15 @@
   source: Remy 2025 systematic review (PMID 40116370) reports five clinical studies
     totalling 112 patients but the included-study PMIDs are in the full text, not
     the abstract; identify and ingest them individually
+- name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: stratamark-silicone-gel-stretch-marks
+  source: 'PMID 23579949, Arch Dermatol Res 2013;305(7):603-17. The only controlled
+    trial of silicone gel on striae distensae located, and it now carries two product
+    pages (stratamark and, by contrast, strataderm). Worth a compact study page because
+    the abstract cuts both ways: silicone beat placebo on imaged collagen and melanin,
+    while both sides worsened on collagen, elastin and pliability over six weeks.
+    n=20, split-abdomen, six weeks. Read the full text for the gel''s identity, which
+    the abstract does not give.'

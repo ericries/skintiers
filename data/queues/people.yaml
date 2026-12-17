@@ -416,11 +416,20 @@
   priority: 5
   status: done
   discovered_from: chronic-hand-eczema
-  source: 6 video cards already on this site and no person page, so readers meet them
-    only through card credentials. Both board-certified dermatologists per the roster;
-    verify each independently via NPI before asserting, and the page must disclose
-    that Muneeb Shah runs his own skincare brand (Remedy Science) and that their device
-    videos have carried sponsorships, including the Tria-sponsored one rejected 2026-10-30
+  source: '6 video cards already on this site and no person page, so readers meet
+    them only through card credentials. Both board-certified dermatologists per the
+    roster; verify each independently via NPI before asserting, and the page must
+    disclose that Muneeb Shah runs his own skincare brand (Remedy Science) and that
+    their device videos have carried sponsorships, including the Tria-sponsored one
+    rejected 2026-10-30 2026-12-18: attempted the primary verification. The American
+    Osteopathic Association certification verification site (certification.osteopathic.org)
+    answered twice with a Cloudflare error landing page, once as HTTP 404 on a guessed
+    API path and once as a 200 whose body was the interstitial itself, with no links
+    other than cloudflare.com/5xx-error-landing. A bot-block is not data, so nothing
+    was read and nothing changed. The doctorly and muneeb-shah pages remain correct
+    as written: NPI records taxonomy and licensure rather than certification, Shah
+    is described as board-certified by the AOA, and no certification is claimed for
+    Maxfield. Try the AOBD or the ABD verification tool on a later date, one attempt.'
 - name: Dr. Mamina Turegano
   type: person
   priority: 5
@@ -1353,4 +1362,12 @@
     Board of Dermatology verification), not a directory listing: vitals, doximity,
     sharecare and medifind are aggregators and uncitable. Note the ~37 pending rows
     in video-candidates.yaml still carry the old string, so take the credential from
-    the roster, never from a queue row'
+    the roster, never from a queue row 2026-12-18: attempted the primary verification.
+    The American Osteopathic Association certification verification site (certification.osteopathic.org)
+    answered twice with a Cloudflare error landing page, once as HTTP 404 on a guessed
+    API path and once as a 200 whose body was the interstitial itself, with no links
+    other than cloudflare.com/5xx-error-landing. A bot-block is not data, so nothing
+    was read and nothing changed. The doctorly and muneeb-shah pages remain correct
+    as written: NPI records taxonomy and licensure rather than certification, Shah
+    is described as board-certified by the AOA, and no certification is claimed for
+    Maxfield. Try the AOBD or the ABD verification tool on a later date, one attempt.'

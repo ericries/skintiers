@@ -6782,7 +6782,7 @@
 - name: Stratamark (Stratpharma silicone gel for stretch marks)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: stratpharma
   source: https://www.stratpharma.com/
 - name: Trinity Classic LED Red Light Wrinkle Reducer Attachment (K120560?)
@@ -7446,7 +7446,7 @@
 - name: Stratamark (Stratpharma stretch mark gel)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: strataderm-silicone-scar-gel
   source: The fourth Stratpharma product and the only other one holding a US FDA device
     listing, product code MDA, per openFDA 2026-11-19. The site now covers Stratacel,
@@ -8772,3 +8772,13 @@
     is the photostabiliser the site''s own avobenzone page says the brand''s cream
     formula lacks, so this one is the direct comparison. No measured SPF exists for
     it.'
+- name: StrataTriz (Stratpharma)
+  type: product
+  priority: 6
+  status: pending
+  discovered_from: stratamark-silicone-gel-stretch-marks
+  source: Named in the same openFDA registration-listing record as Stratamark and
+    Strataderm (Stratpharma AG, owner operator 10026573, product code MDA, read 2026-12-18),
+    and the only product in that record with no page here. Resolve what it is from
+    the maker's own site before drafting; the site covers four Stratpharma products
+    and this would complete the MDA listing.
