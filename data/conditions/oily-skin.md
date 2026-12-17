@@ -156,6 +156,17 @@ videos:
     things she reads labels for.
   title: Lightweight hydration for oily, acne-prone skin
   url: https://www.tiktok.com/@your.estie.ella/video/7710717488467627277
+- title: How do you fix oily skin
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  platform: TikTok
+  url: https://www.tiktok.com/@jennlexi_/video/7683924120949624078
+  posted: '2026-09-10'
+  related: [niacinamide, salicylic-acid]
+  thesis: 'Esthetician Jenn Lexi explains why washing oily skin harder does not reduce how much oil it makes: cleansing strips the sebum already on the surface, but the sebaceous glands underneath carry on producing at the same rate, and the skin then loses water through the surface it just cleared, which is how skin ends up tight and oily at once. She says oil production is largely set by genetics and hormones, naming androgens and the shift some people notice across their cycle. On ingredients she is deliberately modest: niacinamide may affect sebum levels but will not switch production off, clay can absorb excess oil, and salicylic acid clears congestion, with a lightweight gel or fluid moisturiser rather than skipping moisturiser altogether.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Oily skin (the clinical term is seborrhea) is skin that produces more sebum, the oily secretion of the skin's oil glands, than average. Sakuma and Maibach describe it as oversized sebaceous glands that "produce excessive amounts of sebum giving the appearance of shiny and greasy skin."[^sakuma] It is a skin type and a cosmetic complaint rather than a disease, though the same excess sebum feeds [[acne]] and [[seborrheic-dermatitis|seborrhoeic dermatitis]].

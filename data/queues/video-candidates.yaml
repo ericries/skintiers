@@ -17067,7 +17067,8 @@
   conflict: Paid Chief Medical Advisor to Nutrafol (hair-growth supplement brand); bio links a stan.store link-in-bio storefront (possible aff
   posted: '2026-11-09'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'not single-topic: event recap clip, no page subject'
 - id: '7706124773457153294'
   title: ✨There has been a shift in the world of skincare and wellness from qu...
   creator: Dr. Heather Woolery-Lloyd (drheathermd)
@@ -18946,7 +18947,8 @@
   posted: '2026-11-17'
   duration: 222
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'promo: caption opens ''Sales:'' and tags the brand Remedy Science, a purchase directive with a brand at-tag'
 - id: '7709120811730324750'
   title: Just because you get a breakout doesn’t mean your skincare routine is...
   creator: Ella (@your.estie.ella)
