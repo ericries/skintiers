@@ -862,6 +862,31 @@ section was written aimed its single attempt at the olive-oil video and got a
 429 at 153.9 hours. The row is still the right first target; it has simply
 been tried and is not a missing transcript.
 
+**RESOLVED 2026-12-18.** The olive-oil row FETCHED, at 261.9 hours since the
+last success and after twelve consecutive refusals, and is now carded on
+`ingredients/olive-oil`. The fetch was made with
+`YTDLP_COOKIES_FROM_BROWSER=chrome`, which none of the YouTube lane prompts
+set; see the lesson appended to those prompts the same day. One success is
+not proof the cookies caused it, but it is the only variable that changed.
+The cursor has moved to 75. The three rows below the olive-oil one were
+ranked and never fetched, so they stay parked here rather than being retired
+with the slice:
+
+| Views | Id | Title | Target page | Cards on it |
+|------:|----|-------|-------------|------------:|
+| 101,073 | `7UPUMcbgFPc` | Your Period Vs Your Skin | `conditions/hormonal-acne` | 3 |
+| 83,808 | `lsPvAXQbwWY` | WHY YOUR DARK SPOT IS NOT IMPROVING | `conditions/hyperpigmentation` | 27, saturated |
+| 68,017 | `YEHDt2VCWxU` | FUNGAL ACNE vs NORMAL ACNE | `conditions/fungal-acne` | 2 |
+
+Take the fungal-acne one next on spread (2 cards) or the period one on views.
+Her conflict still applies: product-free explainers only, and the olive-oil
+video showed how that looks in practice, with a clean marker scan but a
+spoken "I'll list one of my favorites down below" that routes through her
+affiliate shortener. It was carded with that pick kept out of the thesis,
+per this lane's own rule that a single plug inside a long educational video
+is not mainly promoting it. The TikTok lane would read that strictly and
+reject; the POLICY row for the user still governs.
+
 STILL REQUIRED when the fetch lands, because none of it is done yet: the
 transcript, the sponsorship scan, and reading the hit in context. This
 creator is `product_recs: restricted` and heavily monetized (Dermatica

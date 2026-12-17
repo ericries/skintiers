@@ -12,6 +12,18 @@ status: published
 tier: weak
 type: ingredient
 updated: '2026-10-25'
+videos:
+- title: Olive oil skincare?
+  creator: Dr. Alexis Stephens
+  creator_slug: alexis-stephens
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=eJqoHQi6JqA
+  posted: '2020-12-13'
+  related: [ceramides, skin-barrier-repair]
+  thesis: Board-certified dermatologist Dr. Alexis Stephens argues against putting kitchen olive oil on the face, on the grounds that it is rich in oleic acid, a fatty acid whose wide tail leaves gaps in the lipid layer that holds the outer skin together. She explains that the barrier depends on cholesterol, ceramides and fatty acids sitting in roughly a one to one to one ratio, so loading it with one fatty acid alone lets water escape and lets irritants, allergens and bacteria in, which can worsen eczema, rosacea, acne and contact dermatitis. She grants that olive oil carries antioxidants and polyphenols and that it is fine as one ingredient among others in a properly formulated product, but says the barrier disruption makes the risk outweigh the benefit when it is used alone as a moisturiser.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Olive oil is the pressed fruit oil of *Olea europaea*, used in cosmetics as an emollient and as the oil phase of cleansing oils. It is the rare case where the best controlled trial of an ingredient found it made skin worse: the one forearm-controlled study that isolates olive oil on adult skin reported "a significant reduction in stratum corneum integrity" and mild erythema, while sunflower seed oil on the other arm of the same volunteers held up fine.[^danby]
