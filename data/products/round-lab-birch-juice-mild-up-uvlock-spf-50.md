@@ -2,6 +2,10 @@
 analyzed: '2026-12-17'
 brand: Round Lab
 category: Sunscreens
+images:
+- file: round-lab-birch-juice-mild-up-uvlock-spf-50-dailymed.jpg
+  source: DailyMed (FDA label image)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/image.cfm?name=ROUND+LAB+BIRCH+JUICE+MILD+UP+UVLOCK_box.jpg&setid=1e7cc417-3c57-c87c-e063-6394a90a670b&type=img
 comparator: US-market broad-spectrum sunscreens, including other mineral-only formulas
 grades:
 - effect: modest
