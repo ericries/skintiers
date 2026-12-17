@@ -30,7 +30,7 @@ tier_list:
     tier: weak
   title: Treatments by evidence for pore appearance
 type: goal
-updated: '2026-08-30'
+updated: '2026-12-17'
 videos:
 - title: How to Actually Minimize Pores   The Full Derm Routine | Dr. Jenny Liu
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -88,6 +88,8 @@ A pore is just the visible opening of a hair follicle and its attached oil (seba
 
 DermNet's own review of the evidence is skeptical: the topical options it lists for pores (avoiding comedogenic creams, weight loss, chemical peels, topical nicotinamide, plant-derived copper chlorophyllin, L-carnitine, and topical retinoids) are all flagged as "not very effective" at preventing or shrinking pores, and the more reliable results come from physical treatments aimed at the sebaceous glands, like lasers and radiofrequency microneedling, which are procedures rather than skincare.[^1] Oral options such as combined oral contraceptives, spironolactone, and isotretinoin are used for related acne and oil control but are prescription medical treatments, not routine skincare.[^1] This is an educational summary, not medical advice; prescription medications and in-office procedures are decided with a qualified clinician.
 
+One device class is being investigated for pores directly, and it is early. A 2025 systematic review of [[micro-coring|dermal micro-coring]], which removes full-thickness cores of skin with hollow needles, reports that the technique has been "most commonly investigated to treat facial rhytids, with emerging applications for enlarged facial pores and acne scars".[^microcore] Emerging is the operative word: that review found five clinical studies totalling 112 patients across the whole technique, with no comparator arm and no pooled effect size, and no trial in it measured pore appearance as a primary outcome. The structured record is on [[remy-2025-microcoring-systematic-review-pmid-40116370]].
+
 Given that, the treatments below aren't pore-shrinkers. They work by controlling the things that make pores look worse: excess oil, clogged follicles, and rough, sun-damaged texture.
 
 ## The Evidence
@@ -102,5 +104,6 @@ A double-blind, placebo-controlled trial of topical 2% niacinamide measured sebu
 
 ## Sources
 
+[^microcore]: Remy K, DePamphilis MA, Buta MR, Vicente KA, Vyas K, Manstein D, Carruthers KH. "Core Innovations in Skin Rejuvenation: A Systematic Review of Microcoring Technology." Dermatologic Surgery. 2025 Mar 21;51(7):696-701. doi: 10.1097/DSS.0000000000004623. PubMed abstract read in full 2026-12-17 and the quotation verified verbatim against it, along with "three preclinical in vivo porcine studies and five clinical studies involving 112 patients." The abstract reports no pooled estimate and names no primary outcome for pores, which is why this page claims nothing about magnitude. PMID: 40116370. https://pubmed.ncbi.nlm.nih.gov/40116370/ (accessed 2026-12-17)
 [^1]: DermNet. Enlarged pores. https://dermnetnz.org/topics/enlarged-pores (accessed 2026-08-30)
 [^2]: Draelos ZD, Matsubara A, Smiles K. The effect of 2% niacinamide on facial sebum production. Journal of Cosmetic and Laser Therapy, 2006;8(2):96-101. PMID: 16766489. https://pubmed.ncbi.nlm.nih.gov/16766489/ (accessed 2026-08-30)
