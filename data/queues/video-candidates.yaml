@@ -2165,7 +2165,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-13'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: makeup swatch, not skincare
 - id: '7684521655883926804'
   title: what do we want to see first; blush, lips or skincare? yesstyle haul!...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -2346,7 +2347,8 @@
   conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
   posted: '2026-09-08'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'no eligible page: site has no DPN page and its nearest match seborrhoeic-keratosis is saturated at 5 cards'
 - id: '7681817078705278238'
   title: When you’re doing a tox assessment and have to think of relatable que...
   creator: Dr. Ife Rodney (@driferodney)
@@ -3012,7 +3014,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-11'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: picks from a creator who monetizes picks via an affiliate storefront
 - id: '7683874165329300749'
   title: 'EGF max your skincare routine for accelerated repair and anti-aging: ...'
   creator: Kristin Leite (kristingl)
@@ -3879,7 +3882,8 @@
   conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
   posted: '2026-09-07'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: comment-for-products funnel, not single-topic education
 - id: '7682083529001340174'
   title: 🖇️ Comment ACNE for my derm-approved acne clearing products Someone t...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -4573,7 +4577,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-14'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'brand promo: caption pitches finding @CLEARSTEM at @target with #clearstemskincare'
 - id: '7685351311918877965'
   title: How are you expecting to meet your goals if you’re not cleansing all ...
   creator: Ella (@your.estie.ella)
