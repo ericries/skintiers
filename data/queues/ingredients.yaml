@@ -5705,3 +5705,14 @@
     (doxycycline-oral-subantimicrobial), which is a tetracycline, so check first whether
     this should be a class page or a clause on the doxycycline page rather than a
     near-duplicate.
+- name: 'Multi-ceramide blends: is five better than one'
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: prequel-half-and-half-moisturizer
+  source: 'Declared sixth on the Half & Half list and also present on other Prequel
+    products. sk find resolves an existing squalane page graded weak, so the gap is
+    not the page but the five-ceramide blend beside it: ceramide NP, AS, NS, EOP and
+    AP all appear in one formula, and the ceramides page should say what, if anything,
+    is known about multi-ceramide blends versus a single ceramide. Check the ceramides
+    page before opening anything new.'

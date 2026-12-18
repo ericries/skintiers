@@ -7431,7 +7431,26 @@
     question directly.
 
     DO NOT spend an Apify call merely to confirm the name; the prompt forbids exactly
-    that.'
+    that. 2026-12-18: could NOT verify the product name against the brand, so nothing
+    was drafted, per this row''s own instruction. What was tried, so the next tick
+    does not repeat it: incidecoder MISSes on the full name and on three slug variants;
+    two guessed paulaschoice.com product URLs returned HTTP 404 with a 274,227-byte
+    body; the brand''s /exfoliants catalogue page returned HTTP 200 at 274,255 bytes,
+    essentially the same shell, with no product data in it. The brand site is a JavaScript
+    application that serves the same payload for a real page and a missing one, so
+    byte size is the tell.
+
+    WHAT IS ESTABLISHED AND WHAT IS NOT. The site''s existing 2 percent page cites
+    a URL that still works (skin-perfecting-2pct-bha-liquid-exfoliant/201.html, fetched
+    200 at 421,573 bytes), and that rendered page references no 1 percent product
+    anywhere. That is NOT evidence the product does not exist; it is one page not
+    linking another. The only assertion the site has is Ella''s spoken one in TikTok
+    7692797526822358286.
+
+    NEXT ATTEMPT SHOULD NOT BE ANOTHER URL GUESS. Either read the name from a rendered
+    source the project can legitimately fetch, or leave the row until the brand site
+    is reachable in rendered form. Do not spend an Apify call merely to confirm a
+    name; this prompt forbids it explicitly.'
 - name: Dupilumab (Dupixent) for topical steroid withdrawal
   type: product
   priority: 3
@@ -7487,7 +7506,7 @@
 - name: Prequel Half & Half Fluid Moisturizer
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: prequel-scar-solutions-stick
   source: Named in the brand's own cached catalogue copy as the moisturiser recommended
     either side of Retinal Renew in the retinal sandwich method, so it is already
@@ -8824,3 +8843,13 @@
     as the predicate for a Silk'n RF device, and now the FX. Check openFDA for the
     firm's other cleared devices before drafting, and prefer whichever has a page-worthy
     clearance file over a marketing-led pick.
+- name: Prequel Travel Half & Half
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: prequel-half-and-half-moisturizer
+  source: Named in the brand's own cached products.json catalogue (key 10c5990234090103)
+    as a separate SKU, TRAVEL HALF & HALF, priced at 10.00 with SKU PRQL-10042 against
+    26.00 for the full size. Only worth a page if the formula differs; check the travel
+    product page's declared list against the full size first, and if it is identical,
+    add a clause to the main page instead of a near-duplicate page.
