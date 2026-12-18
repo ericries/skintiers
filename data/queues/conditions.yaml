@@ -1945,3 +1945,16 @@
     Demodex folliculitis. Either a hub of its own or a section on the folliculitis
     page; prefer extending folliculitis if the literature treats it as a subtype,
     per the standing lesson against near-duplicate hubs.'
+- name: 'Striae distensae: what the tissue actually does over time'
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: ud-din-2013-silicone-gel-striae-distensae-pmid-23579949
+  source: 'The trial''s own framing of what it treated: striae distensae are described
+    as cutaneous lesions often presenting post-pregnancy, and the site covers stretch
+    marks as a GOAL page rather than as a condition with a described natural history.
+    Before opening anything, check whether the existing goals/stretch-marks page should
+    simply carry the histology instead, per the standing lesson against near-duplicate
+    hubs. What the trial adds is concrete: imaging and biopsy over six weeks showed
+    collagen, elastin and pliability falling on untreated and treated skin alike,
+    which is a description of how striae behave, not of any treatment.'

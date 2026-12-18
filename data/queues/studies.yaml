@@ -3166,7 +3166,7 @@
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: stratamark-silicone-gel-stretch-marks
   source: 'PMID 23579949, Arch Dermatol Res 2013;305(7):603-17. The only controlled
     trial of silicone gel on striae distensae located, and it now carries two product
@@ -3187,3 +3187,115 @@
     2000-2009, cross-disciplinary not dermatology, outcome is how consensus was defined
     and reported. Note the window closes in 2009 and reporting guidance has been published
     since, which the method page already flags.'
+- name: 'Cooke 2026 The association between total IgE and treatment efficacy in atopic
+    dermatitis: a systemati (PMID 43193454)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193454/
+- name: Simpson 2026 Efficacy and safety of amlitelimab, a nondepleting anti-OX40
+    ligand antibody, in combinati (PMID 43193453)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193453/
+- name: 'Stein 2026 Efficacy of amlitelimab in improving hand eczema in moderate-to-severe
+    atopic dermatitis:  (PMID 43193446)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193446/
+- name: Kim 2026 Dupilumab provides sustained improvements in itch, lesions, and quality
+    of life in patient (PMID 43193443)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193443/
+- name: Agner 2026 Treatment with delgocitinib cream is associated with a reduction
+    of Staphylococcus aureus  (PMID 43193442)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193442/
+- name: "Kim 2026 Sustained multi-domain bene\uFB01ts with dupilumab in prurigo nodularis:\
+    \ maintenance of itch, l (PMID 43193434)"
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193434/
+- name: Silverberg 2026 Continuous response with nemolizumab-efficacy and safety up
+    to 104 weeks in patients with  (PMID 43193429)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193429/
+- name: "St\xE4nder 2026 Dupilumab improves itch, quality of life, and patient-reported\
+    \ disease severity in patient (PMID 43193398)"
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193398/
+- name: Armstrong 2026 Matching-adjusted indirect comparison of the efficacy at week
+    12 of delgocitinib and topic (PMID 43193393)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193393/
+- name: Silverberg 2026 Comparative efficacy of upadacitinib and nemolizumab with
+    background topical therapy in ad (PMID 43193390)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193390/
+- name: "Tha\xE7i 2026 Long-term (up to 104 weeks) maintenance of itch and skin responses\
+    \ with nemolizumab treatm (PMID 43193388)"
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193388/
+- name: Steinhoff 2026 Anchored matching-adjusted indirect comparison of the efficacy
+    of dupilumab versus nemoliz (PMID 43193385)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193385/
+- name: Silverberg 2026 Efficacy and safety of tapinarof cream 1% once daily monotherapy
+    in adults and children wi (PMID 43193382)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193382/
+- name: Merola 2026 Flare-free disease control up to 3 years following Lebrikizumab
+    treatment in atopic dermat (PMID 43193381)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193381/
+- name: Silverberg 2026 Camoteskimab, a novel anti-IL-18 monoclonal antibody, demonstrates
+    proof-of-concept in ato (PMID 43193378)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/43193378/
+- name: 'Xu 2026 Device-Free Auricular Acupressure for Rosacea: A Randomized Clinical
+    Trial (PMID 42873508)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: https://pubmed.ncbi.nlm.nih.gov/42873508/

@@ -1876,3 +1876,14 @@
     the hydroquinone page against his account of the 2020 CARES Act change, which
     he states as the reason over-the-counter hydroquinone is no longer sold in the
     US; that is a regulatory claim this site should get from the FDA directly.'
+- name: Split-body designs, and why 20 people can still be informative
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: ud-din-2013-silicone-gel-striae-distensae-pmid-23579949
+  source: Grounded in two pages shipped this week. This trial is split-abdomen and
+    the strataderm page used a split-scalp design, so the site now cites the design
+    repeatedly without explaining why letting a patient serve as their own control
+    removes most between-person confounding at small sample sizes. NOTE there is already
+    a very similar pending row on the GOAL queue (Split-face and split-body study
+    designs); check it first and resolve one of the two rather than writing both.
