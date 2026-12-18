@@ -1087,7 +1087,7 @@
 - name: 'Delphi consensus studies: what they are and how much weight to give them'
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: kamsiah-zemlok-2026-topical-steroid-withdrawal-delphi-consensus-pmid-41090229
   source: The site now cites at least one Delphi consensus (PMID 41090229) and will
     cite more, since dermatology uses them wherever trial evidence is thin. No page
@@ -1838,3 +1838,13 @@
   source: Remy 2025 (PMID 40116370) names 'enlarged facial pores' among emerging microcoring
     applications; goals/enlarged-pores currently has zero mentions of micro-coring.
     Add one cited clause, do not create a new page
+- name: The evidence hierarchy this site grades by
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: reading-a-delphi-consensus
+  source: Named as a gap by the new Delphi page, which says a Delphi result belongs
+    at the bottom of the evidence ordering this site uses but has nowhere to link
+    for that ordering. The ingredient rubrics apply it implicitly and spotting-a-fabricated-clinical-claim
+    covers a different problem. Check first whether an existing page already owns
+    it before creating a hub, per the standing lesson against near-duplicates.
