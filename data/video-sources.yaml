@@ -318,12 +318,12 @@
   last_pulled: '2026-11-04'
 - name: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
   creator_slug: jenny-liu
-  backfill_cursor: 60
+  backfill_cursor: 75
   credential: Board-certified dermatologist
   tier: HIGH
   channel: https://www.youtube.com/@dr.jennyliu/videos
   product_recs: restricted
-  conflict: "Pervasive affiliate monetization; a paid-partnership relationship is NOT currently corroborated. Re-verified 2026-12-09 across her 6 most recent descriptions: 36 go.shopmy affiliate links and NO sponsorship or partnership line in any of them, under the standing line \"product links may be affiliate links\". Shiseido and SkinCeuticals appear only as affiliate-linked products, so the truncated 2026-11-09 brand-partnership list is unconfirmed and its lost names were not recovered; do not restate it. Affiliate links appear in EDUCATIONAL videos too, so the educational carve-out does not apply to her."
+  conflict: "Pervasive affiliate monetization; a paid-partnership relationship is NOT currently corroborated. Re-verified 2026-12-09 across her 6 most recent descriptions: 36 go.shopmy affiliate links and NO sponsorship or partnership line in any of them, under the standing line \"product links may be affiliate links\". Shiseido and SkinCeuticals appear only as affiliate-linked products, so the truncated 2026-11-09 brand-partnership list is unconfirmed and its lost names were not recovered; do not restate it. Affiliate links appear in EDUCATIONAL videos too, so the educational carve-out does not apply to her. CONFIRMED AGAIN 2026-12-18 ON THE BACK CATALOGUE, not just recent uploads: the backfill slice at rows 61-75 offered two genuinely single-topic explainers and both are monetized the same way. The niacinamide explainer (4IRnAbhJaUI) lists eight go.shopmy links and its own description promises \"My favorite niacinamide products\"; the growth-factors explainer (2-4yLv1e4wA) lists five and carries a Products chapter running 09:09 to 19:04, about half its length. So this is her format rather than a recent change, and a backfill tick should expect to find nothing cardable rather than hunting for an exception."
   last_pulled: '2026-10-26'
 - name: Dr. Justine Kluk
   creator_slug: justine-kluk
