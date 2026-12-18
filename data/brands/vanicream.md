@@ -5,7 +5,7 @@ name: Vanicream
 slug: vanicream
 status: published
 type: brand
-updated: '2026-08-08'
+updated: '2026-12-19'
 ---
 
 Vanicream is a skincare line formulated without common irritants such as fragrance, dyes, and lanolin, made by Pharmaceutical Specialties, Inc.[^1]
@@ -15,6 +15,8 @@ Vanicream is a skincare line formulated without common irritants such as fragran
 - [[vanicream-gentle-facial-cleanser]]
 - [[vanicream-moisturizing-cream]]
 - [[vanicream-facial-moisturizer-spf-30]]
+- [[vanicream-daily-facial-moisturizer]]
+- [[vanicream-z-bar-pyrithione-zinc]]
 
 ## Sources
 

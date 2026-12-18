@@ -1104,7 +1104,24 @@
     \ any brand whose \"unlinked\" products turn out to be a second copy of something\
     \ already linked, so check that before adding a link.\nRemaining worst: beauty-of-joseon\
     \ 3/8, thayers 2/3, murad 2/3, cetaphil 2/8, the-inkey-list 2/4, youth-to-the-people\
-    \ 2/3, cosrx 2/10."
+    \ 2/3, cosrx 2/10. COUNT CORRECTED 2026-12-19: the row's title says 28 brand pages\
+    \ and its later notes say 27. Re-measured today with the row's own detector (map\
+    \ each product's brand field to its slug, subtract slugs already wikilinked in\
+    \ the brand page body): the real figure is 16, and the worst offenders are 2 each\
+    \ rather than the 6 to 11 recorded earlier. The named worst cases are all fixed\
+    \ or stale: nuface, prequel, paulas-choice and the-ordinary were closed by earlier\
+    \ ticks.\nPROGRESS this tick: vanicream fixed (3 of 5 linked, now all 5, adding\
+    \ the daily facial moisturizer and the Z-Bar) and thayers fixed (1 of 3, now all\
+    \ 3, adding the rose petal and blemish clearing toners to the sentence that already\
+    \ lists what the site covers). Both pages stayed inside the 180-word lean standard;\
+    \ no prose was added beyond the product names.\nA NOTE FOR WHOEVER TAKES paulas-choice:\
+    \ its two remaining unlinked products are NOT real gaps. They are paulas-choice-skin-perfecting-2-bha-liquid-exfoliant\
+    \ and paulas-choice-skin-perfecting-8-aha-gel-exfoliant, both of which are duplicate\
+    \ pages named in the priority-2 PRODUCT row about three identically-named product\
+    \ pairs. Linking them would cement a duplicate into a brand page. Leave them until\
+    \ the user rules on that row, exactly as the 2026-11-23 note did.\nWORST REMAINING,\
+    \ all at 2: youth-to-the-people, the-inkey-list, murad, and eleven others at 1\
+    \ or 2."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

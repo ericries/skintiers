@@ -60,6 +60,17 @@ videos:
     it, and she reserves scrubs for dullness instead.'
   title: Different exfoliants treat different concerns
   url: https://www.tiktok.com/@your.estie.ella/video/7687306650457361678
+- title: 20% glycolic acid? Is it too strong for your skin?
+  creator: Andrea Suarez (Dr Dray)
+  creator_slug: andrea-suarez-dr-dray
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=NtjwNpMiVW8
+  posted: '2026-11-15'
+  related: [glycolic-acid, isotretinoin]
+  thesis: 'Board-certified dermatologist Andrea Suarez, who posts as Dr Dray, answers whether 20 percent glycolic acid is safe on the face, in a weekend question and answer video. Her point is that the number on a home product is not comparable to the same number in a clinic: in-office peels at 20 percent and above penetrate deeply and can burn skin if used badly, while a shop-bought 20 percent product often contains other ingredients that neutralise the acid, so it can behave about as intensely as a 10 percent one. She says higher percentages do generally mean more intensive exfoliation and more irritation, but that free acid value and the rest of the formulation vary so much that buying 20 percent does not mean getting what a dermatologist uses.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Three different things get sold under one word. Removing dead cells from the surface, scrubbing them off, and speeding up how fast new cells are made are not the same mechanism, and conflating them is how people end up using a scrub, an acid and a retinoid at once and wondering why their skin is raw.
