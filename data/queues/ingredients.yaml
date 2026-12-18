@@ -5694,3 +5694,14 @@
     84616-002). sk find returns only a weak match. Low priority: check first whether
     the glycerin page should simply gain a clause rather than this getting a page
     of its own.'
+- name: Tetracycline (oral)
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: perioral-dermatitis
+  source: The 2014 evidence-based review quoted on perioral-dermatitis rates ORAL
+    TETRACYCLINE as having the best valid evidence for that condition, and the site
+    has no tetracycline page; sk find returns no match. The site does cover doxycycline
+    (doxycycline-oral-subantimicrobial), which is a tetracycline, so check first whether
+    this should be a class page or a clause on the doxycycline page rather than a
+    near-duplicate.

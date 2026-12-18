@@ -1733,7 +1733,32 @@
     \ milia, deliberately: the procedures it names (dermabrasion, diathermy, cryotherapy)\
     \ sit in the non-topical phase the user deferred, and \"milia en plaque\" is already\
     \ covered in a clause by the page that owns the topic, so a variant hub would\
-    \ be the near-duplicate the standing lesson warns against."
+    \ be the near-duplicate the standing lesson warns against. PROGRESS 2026-12-18:\
+    \ perioral-dermatitis worked, 5 gaps to 1, and the 1 remaining is a deliberate\
+    \ rejection. Four genuine links added, each read in its own sentence first: seborrheic-dermatitis\
+    \ and contact-dermatitis in the StatPearls differential sentence naming the look-alikes\
+    \ clinicians rule out (the contact-dermatitis page is named \"Contact dermatitis\
+    \ (allergic and irritant)\", so \"allergic contact dermatitis\" matches its scope),\
+    \ erythromycin-topical in the 2014 review's list of topical options, and topical-corticosteroids\
+    \ at the clause saying they can improve the picture short-term, which is the page's\
+    \ central tension since steroid misuse is also the leading cause.\n\nTHE REJECTED\
+    \ ONE IS A NEW VARIANT OF CLASS 5, worth recording because the test that caught\
+    \ it is cheap and mechanical even though the class is not. The detector flags\
+    \ folliculitis inside \"Demodex folliculitis\". Demodex folliculitis IS a folliculitis,\
+    \ so this is not the cathelicidin-peptides case where the words mean different\
+    \ things; the problem is the TARGET. conditions/folliculitis contains the string\
+    \ \"demodex\" zero times, so a reader following that link lands on a page that\
+    \ does not cover the entity the sentence names. THE CHEAP TEST: before linking\
+    \ a narrower compound term to a broader page, grep the target page for the qualifier.\
+    \ If the qualifier is absent, the link does not deliver what the sentence promised.\
+    \ Do not relink it unless the folliculitis page gains Demodex coverage.\n\nAlso\
+    \ note the erythromycin judgement, since the same shape will recur: the ingredient\
+    \ page is named \"Erythromycin (topical, for acne)\" while this hub mentions it\
+    \ for perioral dermatitis. Same molecule, same route, and the ingredient page\
+    \ is where the evidence lives, so the link is right; a piped label keeps the hub's\
+    \ prose unchanged.\n\nWorst remaining CONDITION hubs after this tick, from the\
+    \ 2026-12-15 count minus this one: keratosis-pilaris 5, hyperpigmentation 5, vitiligo\
+    \ 4."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
@@ -1908,3 +1933,15 @@
     covers acne and fungal acne but sk find returns no pomade-acne page, and it is
     the kind of thing people self-diagnose as fungal acne. Ground it in a dermatology
     reference, not the video.'
+- name: Demodex folliculitis (demodicosis)
+  type: condition
+  priority: 4
+  status: pending
+  discovered_from: perioral-dermatitis
+  source: 'Named on perioral-dermatitis, quoting StatPearls, as one of the look-alikes
+    clinicians rule out, and it is the one differential on that list with no page
+    here. Found while closing that hub''s link gaps: conditions/folliculitis contains
+    the string demodex zero times, so there is nowhere to send a reader from the phrase
+    Demodex folliculitis. Either a hub of its own or a section on the folliculitis
+    page; prefer extending folliculitis if the literature treats it as a subtype,
+    per the standing lesson against near-duplicate hubs.'
