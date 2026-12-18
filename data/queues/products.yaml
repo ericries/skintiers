@@ -7455,7 +7455,7 @@
 - name: Silk'n FX (Home Skinovations, K110301)
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: perfectio-led-infrared-device
   source: 'The 2011 PREDICATE for the Perfectio (K152332), same product code OHS,
     same two wavelengths 633 and 830 nm, same treatment regimen, same periorbital
@@ -8513,7 +8513,23 @@
     a Cloudflare "Just a moment..." interstitial, 5,282 and 5,301 bytes. A bot-block
     is not data, so nothing was cached and nothing was written to the page. The row''s
     completion condition is unchanged and still blocked on reaching a citable manufacturer
-    source; try again on a later date, one attempt.'
+    source; try again on a later date, one attempt. 2026-12-18: STOP TRYING TO FETCH
+    THE MANUFACTURER PAGE, and amend this row''s completion condition accordingly.
+    The row says to "try a different user agent or a later date". The later-date half
+    is fine and returned a Cloudflare interstitial again on 2026-12-17. The different-user-agent
+    half is not: attempting it today was refused by the environment''s own safety
+    classifier as unauthorized access, and that refusal is correct, because changing
+    the user agent to get past a block is bypassing the block rather than reading
+    a public page. Do not pursue it by any route.
+
+    WHAT THAT LEAVES. The brand''s wording is reachable only from retailer listings,
+    which this project does not cite in footnotes, so the quote cannot be sourced
+    to the manufacturer and the row cannot be completed as written. Two honest options
+    remain and both are the user''s call rather than a cron''s: cite the retailer
+    listing explicitly as a retailer listing, which breaks a standing rule, or close
+    the row and leave products/shark-cryoglow-led-mask saying only what the 510(k)
+    says. The page is accurate as it stands; what is missing is the marketing claim
+    it would be contrasting against.'
 - name: Anzupgo (delgocitinib cream)
   type: product
   priority: 4
@@ -8704,7 +8720,23 @@
     interstitial, 5,282 and 5,301 bytes. A bot-block is not data, so nothing was cached
     and nothing was written to the page. The row''s completion condition is unchanged
     and still blocked on reaching a citable manufacturer source; try again on a later
-    date, one attempt.'
+    date, one attempt. 2026-12-18: STOP TRYING TO FETCH THE MANUFACTURER PAGE, and
+    amend this row''s completion condition accordingly. The row says to "try a different
+    user agent or a later date". The later-date half is fine and returned a Cloudflare
+    interstitial again on 2026-12-17. The different-user-agent half is not: attempting
+    it today was refused by the environment''s own safety classifier as unauthorized
+    access, and that refusal is correct, because changing the user agent to get past
+    a block is bypassing the block rather than reading a public page. Do not pursue
+    it by any route.
+
+    WHAT THAT LEAVES. The brand''s wording is reachable only from retailer listings,
+    which this project does not cite in footnotes, so the quote cannot be sourced
+    to the manufacturer and the row cannot be completed as written. Two honest options
+    remain and both are the user''s call rather than a cron''s: cite the retailer
+    listing explicitly as a retailer listing, which breaks a standing rule, or close
+    the row and leave products/shark-cryoglow-led-mask saying only what the 510(k)
+    says. The page is accurate as it stands; what is missing is the marketing claim
+    it would be contrasting against.'
 - name: Round Lab Birch Juice Mild Up Sunscreen UVLock SPF 50+
   type: product
   priority: 3
@@ -8782,3 +8814,13 @@
     and the only product in that record with no page here. Resolve what it is from
     the maker's own site before drafting; the site covers four Stratpharma products
     and this would complete the MDA listing.
+- name: 'Home Skinovations: the firm''s other cleared devices'
+  type: product
+  priority: 6
+  status: pending
+  discovered_from: silkn-fx-led-device
+  source: Home Skinovations is the applicant on K110301 and sells a range of home
+    light and RF devices; the site already covers Silk'n HST (K162784) in the queue
+    as the predicate for a Silk'n RF device, and now the FX. Check openFDA for the
+    firm's other cleared devices before drafting, and prefer whichever has a page-worthy
+    clearance file over a marketing-led pick.

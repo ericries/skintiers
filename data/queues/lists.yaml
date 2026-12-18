@@ -2434,3 +2434,16 @@
     it) names only Relief Sun, but innisfree-intensive-long-lasting-sunscreen-ex and
     innisfree-daily-uv-defense-spf-36 both carry CR measurements on their own pages
     and belong on the same rung
+- name: Devices cleared by resembling a device cleared by resembling a device
+  type: list
+  priority: 4
+  status: pending
+  discovered_from: silkn-fx-led-device
+  source: 'Three pages now document one unbroken predicate chain under product code
+    OHS: omnilux-new-u (K072459, 2008), silkn-fx-led-device (K110301, 2011, cleared
+    against it) and perfectio-led-infrared-device (K152332, 2016, cleared against
+    that). None of the three files contains a clinical study, and the 2016 one sells
+    at 1499 dollars. The site has home-devices-by-whether-the-code-defines-the-claim,
+    which ranks by code rather than by lineage, so check whether this belongs as a
+    section there instead of a new list, per the standing lesson against near-duplicate
+    hubs.'
