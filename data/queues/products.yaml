@@ -8853,3 +8853,14 @@
     26.00 for the full size. Only worth a page if the formula differs; check the travel
     product page's declared list against the full size first, and if it is identical,
     add a clause to the main page instead of a near-duplicate page.
+- name: An adapalene product page to land the gentler-retinoid recommendation on
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: azelaic-acid-versus-tretinoin
+  source: The comparison names adapalene as tretinoin's gentler equal, quoting tretinoin's
+    own rubric that the two are equivalent in efficacy but adapalene is better tolerated.
+    The site has an adapalene ingredient page with 7 video cards but a reader following
+    that recommendation needs a product. Check sk find for existing adapalene products
+    before drafting; Differin gel is the obvious one and may already be covered under
+    another name.

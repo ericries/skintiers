@@ -5716,3 +5716,15 @@
     AP all appear in one formula, and the ceramides page should say what, if anything,
     is known about multi-ceramide blends versus a single ceramide. Check the ceramides
     page before opening anything new.'
+- name: Ingredients recommended for ageing skin that have no ageing trial
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: azelaic-acid-versus-tretinoin
+  source: 'The comparison page makes this gap visible: the site grades azelaic acid
+    none demonstrated for skin aging because a 2023 systematic review found no eligible
+    trials, yet azelaic acid is widely recommended online as a gentle retinoid alternative
+    for ageing skin. Nothing here collects what IS and is not graded for that use.
+    Check first whether the existing anti-aging goal hub should carry a section instead
+    of a new page, per the standing lesson against near-duplicate hubs; the useful
+    artefact may be a list, not an ingredient page.'
