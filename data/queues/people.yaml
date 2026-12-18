@@ -1194,7 +1194,7 @@
     discrepancy to resolve'
   type: person
   priority: 5
-  status: pending
+  status: done
   discovered_from: perry-romanowski
   source: 'Found 2026-12-08 in the LOCAL SOURCE CACHE of the SCC 2026 board press
     release while verifying perry-romanowski. That release lists ''Vice President-Elect
