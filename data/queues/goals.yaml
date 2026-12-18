@@ -1848,3 +1848,31 @@
     for that ordering. The ingredient rubrics apply it implicitly and spotting-a-fabricated-clinical-claim
     covers a different problem. Check first whether an existing page already owns
     it before creating a hub, per the standing lesson against near-duplicates.
+- name: 'Mercury in skin-lightening creams: the FDA class I recalls'
+  type: goal
+  priority: 3
+  status: pending
+  discovered_from: even-skin-tone
+  source: 'see note GROUNDED IN AN FDA ACTION, SURFACED BY A VIDEO THAT WAS THEN REJECTED
+    (2026-12-18). Dr. Dustin Portela''s video YUBf8HsvfzI reports that on 2026-10-14
+    the FDA classified recalls of two skin-lightening creams as class I, its highest
+    risk category, after finding mercury: Obagi 20 Whitening Cream at about 27,000
+    ppm and Omni Gold Anti-Marks Cream Extra Brightening at about 12,000 ppm, against
+    an FDA limit around 1 ppm, both sold through eBay. He says the FDA site lists
+    further creams tested in 2026 plus older reports from 2019 and 2022.
+
+    THE VIDEO IS NOT THE SOURCE AND MUST NOT BE CITED AS ONE. It was rejected from
+    the video queue because its close pitches the creator''s own telehealth clinic.
+    Every figure above is HIS account of the FDA''s and must be verified against the
+    FDA''s own recall and advisory pages before any of it is written down. The point
+    of the page is the FDA action, not the video.
+
+    WHAT A PAGE WOULD COVER, if the FDA sources hold it up: that mercury is used as
+    a lightening agent and is banned in cosmetics; that it is absorbed through skin
+    and accumulates; the kidney and neurological effects; and the household-contamination
+    finding, where people who never used the cream showed elevated levels. Check whether
+    this belongs on the existing even-skin-tone hub (1 card, under-covered) or as
+    its own page, per the standing lesson against near-duplicate hubs. Also check
+    the hydroquinone page against his account of the 2020 CARES Act change, which
+    he states as the reason over-the-counter hydroquinone is no longer sold in the
+    US; that is a regulatory claim this site should get from the FDA directly.'
