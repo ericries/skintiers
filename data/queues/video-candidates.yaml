@@ -3428,7 +3428,8 @@
   conflict: 'Past paid brand-consultant roles: Kiehl''s (''NEW US Consulting Dermatologist'', ~5yr-old campaign) and Clinique Derm Pro spokesperso; no YouTube; TikTok/IG intake'
   posted: '2026-06-22'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 17 seconds, below the 25s floor; the queue row carried duration None so the filter could not exclude it
 - id: '7651850953699675405'
   title: Carry-on only means my vacation skincare has to work harder. I am pac...
   creator: Dr. Michelle Henry, MD FAAD
@@ -12217,7 +12218,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-10-12'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: no English transcript available from the TikTok subtitle endpoint, so it cannot be read or cited
 - id: '7695532719551417621'
   title: the jacket is from zara btw but i was tempted to lie and say it’s vin...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -16111,7 +16113,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-11-02'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'not single-topic: home furnishing day-in-the-life clip, no page subject'
 - id: '7703608910736968974'
   title: Time to clear another breakout 🫠 @byoma @SKIN1004 US @CLEARSTEM Skinc...
   creator: Ella (@your.estie.ella)
@@ -18745,7 +18748,8 @@
   posted: '2026-11-16'
   duration: 79
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: pick video from a creator who monetises picks through an affiliate storefront; treated as effectively paid
 - id: '7709141207653420319'
   title: 3 pairs of glasses, a bag of crystals. Standard nightstand when you’r...
   creator: Dr. Mamina Turegano

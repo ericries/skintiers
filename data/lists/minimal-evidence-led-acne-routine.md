@@ -34,6 +34,18 @@ steps:
   when: PM
 type: list
 updated: '2026-08-03'
+videos:
+- title: Simple skincare saves skin
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7696125913586568462
+  posted: '2026-10-13'
+  related: [acne, azelaic-acid, retinoids]
+  thesis: Licensed esthetician Ella argues that a skincare routine which actually works is a boring one, and that the beauty industry's novelty belongs in hair and makeup instead. The shape she describes is a cleanser, a moisturiser and a sunscreen, with a retinoid as the main treatment and azelaic acid as the secondary one, plus extra exfoliation only if and when skin needs it. She says acne can need extra help in the initial clearing stage but still starts from those same two actives, and that the next serum will not clear skin faster than the three already in the bathroom, so a routine deserves a fair run before small tweaks.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 A stripped-down acne routine assembled only from products already graded on the site, each carrying its own trial-level evidence: a gentle cleanser, an over-the-counter retinoid at night, azelaic acid at a studied strength in the morning, a plain barrier moisturizer, and a daily sunscreen to cover the sun sensitivity retinoids bring.

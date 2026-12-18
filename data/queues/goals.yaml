@@ -1887,3 +1887,16 @@
     removes most between-person confounding at small sample sizes. NOTE there is already
     a very similar pending row on the GOAL queue (Split-face and split-body study
     designs); check it first and resolve one of the two rather than writing both.
+- name: 'Give a routine time: how long before you judge it'
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: minimal-evidence-led-acne-routine
+  source: 'Grounded in Ella''s clip 7696125913586568462, carded today: her argument
+    is that a routine which works is boring and changes little, and that the churn
+    comes from creators showing new products daily. The site has a Routine Builder
+    and a minimal acne routine list but nothing that states the principle, which is
+    a skincare-literacy point rather than an acne one: how long to give a routine
+    before judging it, and what is worth changing when you do change something. Check
+    the existing routine pages first; this may belong as a section rather than a hub,
+    per the standing lesson against near-duplicates.'
