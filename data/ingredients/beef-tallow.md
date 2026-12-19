@@ -33,6 +33,16 @@ videos:
   related: [spotting-a-fabricated-clinical-claim]
   thesis: Beef tallow for the face is one of the viral claims this video takes apart. Michelle Wong, a cosmetic chemist with a chemistry PhD, says the usual selling points, antioxidants, antimicrobial action and fewer wrinkles, rest on the reasoning that tallow contains a substance which does something rather than on testing tallow on skin, and that the highest vitamin figures she could find are thousands of times lower than the amounts in products formulated for those vitamins. She also notes the clip she is answering comes from a chiropractor rather than a medical doctor, which is her wider tip to check what kind of doctor an expert actually is.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Filming at Ulta when someone asked about discoloration around her eyes
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7689864225870581006
+  posted: '2026-09-26'
+  related: [dark-circles, sunscreen-uv-filters, hyperpigmentation]
+  thesis: Filmed as an unplanned conversation in a shop aisle, licensed esthetician Ella is told by a shopper that she washes with water and moisturises with a home-made blend of beef tallow, shea butter, vitamin E oil and lavender essential oil. Ella says she is not a fan of the beef tallow trend because preservatives are necessary rather than evil in skincare, tells the shopper to keep the home-made jar in the fridge if she continues, and warns separately that bergamot near the eyes can worsen dryness. Asked about discoloration around the eyes, she argues that sunscreen will do more than anything else on that aisle, since every discoloration serum there is wasted money without it, and she attributes 80 to 90 percent of visible ageing to the UVA that reaches skin daily, a figure she states and this page does not verify.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

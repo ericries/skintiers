@@ -6005,7 +6005,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-19'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'retail sale haul: Sephora AU and NZ sale shop with a products-mentioned list of brand tags'
 - id: Oia1TB5HX-k
   title: CONTAMINATED MICELLAR WATER, Fake FDA Approved Products And More UGLY BEAUTY NEWS
   creator: James Welsh
@@ -6975,7 +6976,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-22'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'own-brand promo language: so excited for you to try it, Remedy Science has absolutely crushed it again with another phenomenal product, plus the brand tag and hashtag'
 - id: gr7OVCQC6Mg
   title: 'reminding you what’s actually normal in 20 seconds 💁🏻‍♀️ #dermatologist #deinfluencing'
   creator: Dr Aamna Adel
@@ -11319,7 +11321,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-10-08'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'new-arrivals showcase: five brand at-tags (Biossance, INNBeauty, Fenty Skin, Kiehls, Olive Young) with #newatsephora, the shape of a PR or launch roundup'
 - id: MXjOuGV5pj8
   title: 'beauty recommendations i would text you #dermatologist #productrecommendations'
   creator: Dr Aamna Adel
@@ -12449,7 +12452,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-10-11'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: brand at-tag on content whose whole substance examines that brand's product; strict reading per the 2026-12-05 Murad hard case, and the creator monetises picks through an affiliate storefront
 - id: 5ZNoOBLpWPU
   title: 'Korean Skincare I’m Literally Addicted To — As A Derm | #shorts #skincare |'
   creator: Dr. Lindsey Zubritsky (DermGuru)

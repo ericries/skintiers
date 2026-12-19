@@ -5740,3 +5740,17 @@
     reported to fade within two weeks and resolve within four to eight, from case
     reports rather than a controlled trial. If sk find resolves nothing, this is a
     page to write.'
+- name: 'Preservatives in skincare: why an unpreserved jar is the risk'
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: beef-tallow
+  source: 'Raised concretely in Ella''s clip 7689864225870581006, carded on beef-tallow
+    today: she tells a shopper using a home-made tallow blend that preservatives are
+    necessary rather than evil and that an unpreserved jar belongs in the fridge.
+    sk find resolves no preservatives page; the nearest hit is an unrelated ingredient.
+    The site covers individual preservatives (phenoxyethanol and others appear in
+    product INCI lists) but has nothing explaining why a water-containing or animal-fat
+    product needs one, which is the load-bearing fact behind the whole DIY-skincare
+    safety question. Check whether an existing page already owns it before opening
+    a hub.'
