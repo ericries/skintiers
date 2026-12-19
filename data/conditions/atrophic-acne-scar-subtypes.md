@@ -12,6 +12,19 @@ slug: atrophic-acne-scar-subtypes
 status: published
 type: condition
 updated: '2026-10-19'
+videos:
+- title: How to treat every type of acne scar
+  creator: John Barbieri, MD
+  creator_slug: john-barbieri
+  credential: Dermatologist, Department of Dermatology, Brigham and Women's Hospital
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=hA5RNKA89s0
+  posted: '2025-03-01'
+  related: [acne-scars, subcision, microneedling, tazarotene, fractional-co2-laser-resurfacing]
+  thesis: Dermatologist John Barbieri walks through the three depressed acne scar subtypes and matches each to what he considers mechanically sensible. Icepick scars he describes as under one or two millimetres and V-shaped, boxcar scars as two to four millimetres or wider with sharp rectangular borders, and rolling scars as a few millimetres across with rolled edges plus tethering beneath the skin, which is why he singles out subcision, cutting those adhesions so the scar pops back up, as the treatment for that subtype specifically. On topicals he says retinoids have the best evidence and that for scars, unlike for acne, intensity matters more than consistency, so stronger agents such as tazarotene and trifarotene may work better than adapalene or tretinoin. He also cites a study he does not name, reporting that about 50 percent of scars under one millimetre improve on their own while only 3 percent of those above one and a half millimetres do, which is his stated reason for sending larger
+    scars to procedures rather than creams.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Dermatologists sort true (atrophic) acne scars into three types: icepick, rolling and boxcar.[^boen] Every treatment ranking on this site is built on trials that mostly ignore which of the three they were treating. **Bottom line:** your subtype decides what is even mechanically sensible, the reviews all say selection should start there, and the comparative evidence cannot tell you which treatment wins for your type. The hub for all post-acne marks is [[acne-scars]].

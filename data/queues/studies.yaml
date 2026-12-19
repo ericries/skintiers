@@ -3299,3 +3299,17 @@
   status: pending
   discovered_from: null
   source: https://pubmed.ncbi.nlm.nih.gov/42873508/
+- name: 'The natural history of atrophic acne scars: the 50 percent versus 3 percent
+    figures'
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: atrophic-acne-scar-subtypes
+  source: 'Barbieri cites an unnamed study for the natural history of acne scars:
+    about 50 percent of scars under 1 millimetre improve on their own, against only
+    3 percent of those over 1.5 millimetres. The thesis attributes both figures to
+    him and the site cannot currently check either. That contrast is load-bearing
+    for the whole scar-treatment argument, since it is the reason large scars go to
+    procedures rather than creams. Find the underlying study, which is likely a natural-history
+    or placebo-arm analysis, and write it compact. If it cannot be found, say so on
+    the row.'
