@@ -11,7 +11,7 @@ slug: 4-t-butylcyclohexanol
 status: published
 tier: weak
 type: ingredient
-updated: '2026-11-21'
+updated: '2026-12-20'
 ---
 
 A small molecule sold to formulators as Symsitive and used in sensitive-skin products, where it is meant to blunt the stinging and burning those products are bought to stop. It works on TRPV1, the same receptor [[capsaicin]] activates.[^concept] **Bottom line:** the mechanism is real and the human testing is thin, short and conducted by the company that sells it, so the grade here is `weak`.
@@ -24,7 +24,7 @@ A small molecule sold to formulators as Symsitive and used in sensitive-skin pro
 
 **The human endpoint is a sensation, not something you can see.** The trials measure self-reported stinging and burning after the skin is deliberately provoked with capsaicin. A reader hoping for visible calming should note that the only visible outcome reported, reduced shaving-induced erythema, came from a cream containing "a combination of 4-t-butylcyclohexanol and a licochalcone A-rich licorice extract".[^concept] That result cannot be assigned to this ingredient alone, and [[licochalcone-a]] has its own page for a reason.
 
-**The head-to-head win is real but narrow.** In 31 women with self-perceived sensitive skin, split-face against a competitor product, the 4-t-butylcyclohexanol cream gave "significant lower values for burning/stinging after one, and two minutes post-application".[^split] Read the next sentence too: "No significant difference was determined between the two test products for the point in time with most intense burning sensation, the severity of burning and the duration of burning".[^split] So it acted faster, and by fifteen minutes both products had done the same job.[^split]
+**The head-to-head win is real but narrow.** In 31 women with self-perceived sensitive skin, split-face, the 4-t-butylcyclohexanol cream was [[eucerin]] UltraSensitive Soothing Care Dry Skin and the competitor was La Roche-Posay Toleriane Ultra Intense Soothing Care, which carries [[acetyl-dipeptide-1-cetyl-ester]] instead.[^split] The Eucerin product gave "significant lower values for burning/stinging after one, and two minutes post-application".[^split] Read the next sentence too: "No significant difference was determined between the two test products for the point in time with most intense burning sensation, the severity of burning and the duration of burning".[^split] So it acted faster, and by fifteen minutes both products had done the same job.[^split]
 
 **A provocation model is not daily life.** Subjects had 40 ppm capsaicin cream applied to the nasolabial fold, then the test product.[^split] That isolates the receptor neatly and tells you little about how skin feels on an ordinary day.
 

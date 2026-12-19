@@ -7515,13 +7515,35 @@
 - name: Eucerin UltraSensitive Soothing Care Dry Skin
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: 4-t-butylcyclohexanol
-  source: The named 4-t-butylcyclohexanol product in Schoelermann 2016 (PMID 26805418),
+  source: 'The named 4-t-butylcyclohexanol product in Schoelermann 2016 (PMID 26805418),
     the only human head-to-head on that ingredient. Worth a page because the trial
     behind it is manufacturer-authored, which is exactly the kind of claim-versus-evidence
     gap this site exists to show. Check current availability and naming first; the
-    trial is from 2016 and the line may have been renamed
+    trial is from 2016 and the line may have been renamed NOT WRITTEN AS A PRODUCT
+    PAGE 2026-12-20, and the reason is the standing lesson about near-duplicates rather
+    than a block. The row''s rationale is that the trial behind this product is manufacturer-authored
+    and that the gap is worth a page. The ingredient page ingredients/4-t-butylcyclohexanol
+    ALREADY owns all of it: it reports the trial''s n of 31, the split-face design,
+    the quoted one-and-two-minute result, the quoted no-significant-difference sentence
+    on severity and duration, the 40 ppm capsaicin provocation caveat, the fact that
+    every human result on the ingredient comes from Beiersdorf, and a conflict note
+    saying the comparison is a manufacturer testing its own product against a competitor''s.
+    A product page would restate that and add nothing.
+
+    IDENTITY AND AVAILABILITY COULD NOT BE CONFIRMED EITHER, which is the row''s own
+    precondition. incidecoder MISSes on the full product name. Two eucerin.com and
+    eucerin.co.uk URLs were tried: one returned HTTP 404 and the other a country-selector
+    page, so neither is a product record. No INCI, no price and no current listing
+    was obtained, and guessing further URLs is not an option this project allows.
+
+    WHAT WAS DONE INSTEAD, which is the real work the row was pointing at: the ingredient
+    page''s body described the comparator only as "a competitor product" while naming
+    both products in a footnote. Both are now named in the body, with eucerin and
+    acetyl-dipeptide-1-cetyl-ester linked, so a reader who never opens a footnote
+    can see which two products the head-to-head actually compared. Lint, verify and
+    style clean.'
 - name: 'Sunday Riley Good Genes is LACTIC acid, not glycolic: check where the site
     says otherwise'
   type: product
@@ -8936,3 +8958,16 @@
     one database, and NDC listings lag. The honest state is that the claim is unverified,
     not that the product is unlisted. Next attempt should try the brand''s own site
     for a Drug Facts panel, then DailyMed by labeler, before concluding anything.'
+- name: La Roche-Posay Toleriane Ultra Intense Soothing Care (the trial comparator)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: 4-t-butylcyclohexanol
+  source: 'The comparator arm of Schoelermann 2016 (PMID 26805418), now named in the
+    body of the 4-t-butylcyclohexanol page: La Roche-Posay Toleriane Ultra Intense
+    Soothing Care, the acetyl dipeptide-1 cetyl ester product. sk find resolves several
+    Toleriane cleansers but not this one. CAUTION BEFORE DRAFTING: the priority-2
+    row about three identically-named product pairs involves Toleriane pages, so check
+    that queue row first and confirm which Toleriane SKUs already exist before adding
+    another. The trial is the reason to cover it, and the same manufacturer-conflict
+    caveat applies in reverse, since Beiersdorf ran the comparison.'
