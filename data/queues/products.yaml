@@ -5628,7 +5628,7 @@
 - name: reVive Perioral (LED Technologies)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: home-led-devices-by-what-the-file-publishes
   source: "GROUNDED IN A RECORD ALREADY CITED ON THE SITE, NOT A GUESS: the openFDA\
     \ device/510k query by applicant 'LED Technologies' quoted in footnote [^openfda]\
@@ -8890,4 +8890,23 @@
     weeks. Ketoconazole 1 percent is an OTC monograph active, so query openFDA for
     the NDC and read marketing_category and the Drug Facts label BEFORE writing any
     of those figures down. The brand page remedy-science exists and the site already
-    covers the separate actives.'
+    covers the separate actives. NOT WRITTEN 2026-12-19: the composition claim could
+    not be verified and this row forbids drafting without it. Four openFDA queries
+    were run and all failed to find the product. (1) NDC directory, brand_name remedy
+    AND active ingredient KETOCONAZOLE: NOT_FOUND. (2) NDC directory, labeler_name
+    remedy*: four records, all from a company called The Flower Remedy, none related.
+    (3) NDC directory, brand_name remedy*: 79 records, all cold remedies and homeopathic
+    products, none from this brand. (4) drug label API, brand remedy AND active ingredient
+    ketoconazole: NOT_FOUND.
+
+    A SEPARATE AND MORE INTERESTING RESULT, which is worth checking before anyone
+    writes this page: openFDA''s NDC directory returns NOT_FOUND for ANY product combining
+    KETOCONAZOLE and SALICYLIC ACID as active ingredients. Not just this brand, any.
+    If that holds up, a product marketed as combining ketoconazole 1 percent with
+    salicylic acid 1.8 percent raises a regulatory question worth asking rather than
+    a composition to transcribe.
+
+    DO NOT TREAT THE ABOVE AS PROOF OF ABSENCE. These are four bounded queries against
+    one database, and NDC listings lag. The honest state is that the claim is unverified,
+    not that the product is unlisted. Next attempt should try the brand''s own site
+    for a Drug Facts panel, then DailyMed by labeler, before concluding anything.'

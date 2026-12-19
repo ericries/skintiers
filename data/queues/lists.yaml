@@ -2461,3 +2461,15 @@
     names. Verify each match by hand before listing it; a name collision here would
     be far worse than on an ingredient page, as the Obagi versus Orbi mix-up in the
     row that produced this one shows.'
+- name: Home LED devices by area treated, now that four files publish the dose
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: revive-perioral
+  source: 'K172662''s predicate chart publishes treatment area and energy level for
+    FOUR devices at once: reVive Perioral 24 cm2 at 67.7 mW/cm2, dpl Nuve 30 at 62.07,
+    dpl II Panel 415 at 70.16, dpl SpectraLite 28 at 61.59, all at 3 minutes per treatment.
+    All four have pages here. The existing list home-led-devices-by-what-the-file-publishes
+    ranks by disclosure; this is the comparison that disclosure makes possible, namely
+    that the irradiance barely moves while the treated area varies seventeen-fold.
+    Check whether it belongs as a section on that list rather than a new page.'
