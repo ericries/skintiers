@@ -7833,7 +7833,7 @@
 - name: IDENTIFY whether reVive Light Therapy Lux Glo has an FDA clearance at all
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: newa-skin-therapy-system
   source: 'FOUND 2026-12-02 by re-measuring the withdrawn ''17 silent LED pages''
     row. data/products/revive-light-therapy-lux-glo.md is the ONE home light device
@@ -7848,7 +7848,33 @@
     for the family''s K numbers. Three outcomes are all acceptable: name the clearance,
     or state that the device is marketed without one, or say plainly that the file
     could not be identified. Do NOT infer a clearance from a sibling device''s K number,
-    and do NOT read the absence of a K number as evidence that no clearance exists'
+    and do NOT read the absence of a K number as evidence that no clearance exists
+    PREMISE WAS STALE, AND THE REAL WORK IS DONE 2026-12-19. This row says the page
+    "carries no K number and no clearance discussion of any kind". That was false
+    by the time I read it: the page already carried a body paragraph headed "What
+    the clearance record says about the Lux name: nothing", citing an openFDA query
+    of 2026-10-18 that returned 15 clearances for LED Technologies with none named
+    Lux, Lux Glo or Glo, and already refused to read that absence as proof no clearance
+    exists.
+
+    WHAT WAS ACTUALLY MISSING, and is now added. (1) The brand claims a clearance
+    SPECIFICALLY, not just via a browse category: its product page lists "FDA-cleared
+    acne treatment" and "OTC Class II medical device" in the specifications, and names
+    no clearance number anywhere, which a search of the fetched page for any K-plus-six-digits
+    pattern confirms returns zero. (2) There is an obvious candidate file by description,
+    K223482, "reVive Light Therapy Wrinkle and Acne LED Device", cleared 2022-12-21
+    under both OHS and OLP, which are the two codes a dual acne and wrinkle device
+    would carry. The page NAMES the candidate and explicitly declines to treat it
+    as this device''s file, because nothing in the FDA record ties the retail name
+    to it.
+
+    THE REGISTRATION LISTING CANNOT CLOSE THIS GAP EITHER, which is worth recording
+    so nobody re-runs it: device/registrationlisting for this firm returns 12 records
+    and the proprietary_name field is EMPTY in every one, so there is no retail-name-to-K-number
+    mapping available from that endpoint.
+
+    OUTCOME 3 of the three this row allows: the file could not be identified, said
+    plainly, with the candidate named and the reason it is not confirmed.'
 - name: COSRX The Vitamin C 23 Serum
   type: product
   priority: 4
