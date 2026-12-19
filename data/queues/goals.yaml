@@ -1851,7 +1851,7 @@
 - name: 'Mercury in skin-lightening creams: the FDA class I recalls'
   type: goal
   priority: 3
-  status: pending
+  status: done
   discovered_from: even-skin-tone
   source: 'see note GROUNDED IN AN FDA ACTION, SURFACED BY A VIDEO THAT WAS THEN REJECTED
     (2026-12-18). Dr. Dustin Portela''s video YUBf8HsvfzI reports that on 2026-10-14
@@ -1875,7 +1875,26 @@
     its own page, per the standing lesson against near-duplicate hubs. Also check
     the hydroquinone page against his account of the 2020 CARES Act change, which
     he states as the reason over-the-counter hydroquinone is no longer sold in the
-    US; that is a regulatory claim this site should get from the FDA directly.'
+    US; that is a regulatory claim this site should get from the FDA directly. CORRECTED
+    AND RESOLVED 2026-12-19. The product name in this row was WRONG and must not be
+    reused: the row says "Obagi 20 Whitening Cream", taken from the video. The FDA''s
+    own enforcement record says ORBI 20. Obagi is an unrelated real skincare company
+    with no part in this recall, and the row as written would have attached a mercury
+    recall to the wrong brand. This is exactly what the row''s own instruction to
+    verify against the FDA was for.
+
+    SHIPPED as goals/mercury-in-skin-lightening-creams, built from two durable primaries:
+    openFDA drug enforcement records D-0043-2027 and D-0044-2027 (one event, 99857,
+    recalling firm DANALVIG LLC of Lincoln NE, products manufactured by White Gold
+    International of Lahore Pakistan, distributed nationwide through eBay, 17 containers
+    each, initiated 2026-06-15, classified Class I on 2026-10-14, ongoing) and 21
+    CFR 7.3(m) for what Class I means.
+
+    THE PPM FIGURES WERE NOT VERIFIABLE and are deliberately absent. The enforcement
+    records carry no concentration, no test method and no statement of health effects.
+    One guessed FDA advisory URL returned 404, which is not data, and no agency page
+    carrying those numbers was located. The page says so in a named section rather
+    than repeating the video''s figures.'
 - name: Split-body designs, and why 20 people can still be informative
   type: goal
   priority: 5

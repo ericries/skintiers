@@ -1977,3 +1977,15 @@
     hubs. What the trial adds is concrete: imaging and biopsy over six weeks showed
     collagen, elastin and pliability falling on untreated and treated skin alike,
     which is a description of how striae behave, not of any treatment.'
+- name: 'Mercury exposure from topical products: what the toxicology says'
+  type: condition
+  priority: 6
+  status: pending
+  discovered_from: mercury-in-skin-lightening-creams
+  source: 'The new mercury page explicitly refuses to describe what mercury does to
+    the body, because its two sources are a recall record and a regulation and neither
+    is a source for health effects. That leaves a real gap a reader will feel: the
+    page says a Class I hazard was assigned and cannot say what the hazard is. Fill
+    it only from a primary toxicology source, not from the video that surfaced the
+    recall, and check first whether this belongs as a section on the mercury page
+    rather than a hub of its own.'

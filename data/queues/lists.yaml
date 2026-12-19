@@ -2447,3 +2447,17 @@
     which ranks by code rather than by lineage, so check whether this belongs as a
     section there instead of a new list, per the standing lesson against near-duplicate
     hubs.'
+- name: Products on this site that have been recalled, by FDA recall class
+  type: list
+  priority: 4
+  status: pending
+  discovered_from: mercury-in-skin-lightening-creams
+  source: 'The openFDA drug enforcement API is a durable primary the site barely uses,
+    and one query (reason_for_recall contains mercury) returned exactly two records
+    and produced a whole page today. The same endpoint will carry recalls for products
+    the site already covers. A list ranking covered products by whether they have
+    ever been recalled, and at what class, would be unusually checkable and is mechanically
+    derivable: query enforcement by product description against the site''s own product
+    names. Verify each match by hand before listing it; a name collision here would
+    be far worse than on an ingredient page, as the Obagi versus Orbi mix-up in the
+    row that produced this one shows.'
