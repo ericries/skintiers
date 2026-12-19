@@ -2557,7 +2557,7 @@
 - name: 'Leskela 2025: benign skin tumors in 552 Finns aged 70-93 (PMID 40188076)'
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: cherry-angioma
   source: BMC Geriatr 2025;25(1):226. Population-based cross-sectional, dermatologist
     total body skin exam. Covers seborrheic keratosis, lentigo solaris, cherry angiomas
@@ -3313,3 +3313,15 @@
     procedures rather than creams. Find the underlying study, which is likely a natural-history
     or placebo-arm analysis, and write it compact. If it cannot be found, say so on
     the row.'
+- name: Read Leskela 2025 full text for effect sizes (PMC11971830)
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: leskela-2025-benign-skin-tumors-older-adults-pmid-40188076
+  source: The Leskela page records effect size as none stated, because the abstract
+    gives only direction and p<0.05 for every association. The full article is OPEN
+    ACCESS at PMC11971830 and would carry the magnitudes and any correction for multiple
+    comparisons, which is the single thing that would let the site say whether the
+    cherry-angioma metabolic associations (HbA1c, HDL, triglycerides, haemoglobin)
+    are worth repeating at all. Read the PMC full text and update the existing page
+    rather than writing a new one.

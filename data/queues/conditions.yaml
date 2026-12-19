@@ -2003,3 +2003,16 @@
     with eczema; the others shade into general infectious disease rather than skincare.
     Ground any page in a dermatology reference, not in the video, which is a signs
     roundup rather than a source.'
+- name: Solar lentigo (sun spots), as distinct from actinic keratosis
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: leskela-2025-benign-skin-tumors-older-adults-pmid-40188076
+  source: 'The Leskela 2025 cohort studies four benign lesion types and this site
+    covers two of them. sk find resolves no page for solar lentigo (lentigo solaris),
+    the flat brown sun spots, and the nearest hit is actinic-keratosis, which is a
+    different and premalignant lesion, so a reader searching for sun spots currently
+    lands on the wrong page. The study gives a concrete hook: outdoor work history
+    was associated with more solar lentigines, and they were commoner in women in
+    this cohort. Ground the page in a dermatology reference, with the cross-sectional
+    caveat; the study is an association, not a cause.'
