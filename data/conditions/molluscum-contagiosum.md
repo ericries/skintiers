@@ -40,6 +40,18 @@ tier_list:
   title: Molluscum treatments with pages here, by the pediatric network meta-analysis
 type: condition
 updated: '2026-10-18'
+videos:
+- title: 20 skin signs of infectious diseases you should know
+  creator: Andrea Suarez (Dr Dray)
+  creator_slug: andrea-suarez-dr-dray
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=Qd17ufUyjks
+  posted: '2026-11-18'
+  related: []
+  thesis: Board-certified dermatologist Andrea Suarez, who posts as Dr Dray, runs through named clinical signs that point to a specific infection. For molluscum contagiosum she describes firm fleshy pink bumps with a central dimple she calls umbilication, spread when the virus enters small cracks in the skin and then reaches neighbouring areas, and mentions the grimly named boat sign, short for beginning of the end. For tinea capitis she describes the ear sign, a red scaly patch on the helix and behind the ear, and stresses that scalp ringworm needs oral antifungal treatment because the fungus sits down inside the follicle where a cream cannot reach it. For tinea versicolor she describes the scratch sign and explains the rash comes from Malassezia yeast that lives on everyone but thrives on oily sweaty skin, particularly in hot humid climates or in people who sweat heavily.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Molluscum contagiosum is a common viral skin infection of childhood that a 2026 pediatric network meta-analysis says "affects up to 11.5% of children".[^nma] **Bottom line:** two prescription drugs are now FDA-approved for it, but the treatment that ranked highest in the pediatric evidence is a cheap keratolytic combination, and a substantial fraction of children clear on placebo alone.

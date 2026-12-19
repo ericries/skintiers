@@ -1989,3 +1989,17 @@
     it only from a primary toxicology source, not from the video that surfaced the
     recall, and check first whether this belongs as a section on the mercury page
     rather than a hub of its own.'
+- name: Impetigo (the one uncovered infection from the signs roundup that fits this
+    site)
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: molluscum-contagiosum
+  source: 'Named and described in Dr Dray''s clinical-signs video Qd17ufUyjks, carded
+    today across three condition pages. Five of the infections she covers have NO
+    page here, checked with sk find rather than guessed: impetigo, shingles, cellulitis,
+    measles and chickenpox. Impetigo is the strongest candidate for this site, since
+    it is common, bacterial, treated topically in mild cases and routinely confused
+    with eczema; the others shade into general infectious disease rather than skincare.
+    Ground any page in a dermatology reference, not in the video, which is a signs
+    roundup rather than a source.'
