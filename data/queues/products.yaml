@@ -8876,3 +8876,18 @@
     cover the other 12 percent ammonium lactate lotion people actually buy. Check
     openFDA for its marketing category before writing anything regulatory; the Lac-Hydrin
     page is the model.
+- name: Remedy for Dandruff (REMEDY Science, salicylic acid plus ketoconazole)
+  type: product
+  priority: 4
+  status: pending
+  discovered_from: dandruff
+  source: 'SURFACED BY A VIDEO THAT WAS THEN REJECTED, so treat the composition as
+    a claim to verify rather than a fact. In Doctorly video FJ-604WT6Q8 (rejected
+    2026-12-19: five mentions of this product inside a 551-second educational video,
+    which is a brand segment rather than a single plug), Dr Muneeb Shah describes
+    Remedy for Dandruff as combining salicylic acid 1.8 percent with ketoconazole
+    1 percent in one product, and says the label directs every-other-day use for 8
+    weeks. Ketoconazole 1 percent is an OTC monograph active, so query openFDA for
+    the NDC and read marketing_category and the Drug Facts label BEFORE writing any
+    of those figures down. The brand page remedy-science exists and the site already
+    covers the separate actives.'

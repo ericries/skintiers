@@ -891,6 +891,25 @@ per this lane's own rule that a single plug inside a long educational video
 is not mainly promoting it. The TikTok lane would read that strictly and
 reject; the POLICY row for the user still governs.
 
+## PARKED, RANKED SLICE: Doctorly, cursor 60, rows 61-75 (walked 2026-12-19)
+
+The cursor moved to 75 because the slice was JUDGED, not blocked: the
+fetch succeeded and the top candidate was read and rejected. Two ranked
+rows were never fetched and are parked here so the ranking is not lost.
+
+| Views | Id | Title | Target page | Cards on it |
+|------:|----|-------|-------------|------------:|
+| 370,204 | `fHhTXLPdSFE` | The ULTIMATE Routine to Achieve Glass or Dewy Skin | `goals/glass-skin` | 2 |
+| 327,356 | `Ro1j61PZYKQ` | 11 Dark Spot & Hyperpigmentation Mistakes | `conditions/hyperpigmentation` | 27, saturated |
+
+Read both sceptically before spending a fetch on either. The 192k dandruff
+row from this same slice was chosen over the 370k glass-skin row precisely
+because a routine video from a duo who sell a face-care line is the
+likeliest format to become a product parade, and the dandruff one still
+mentioned their own product five times. The glass-skin row is the higher
+risk of the two remaining; the dark-spot row targets a hub already holding
+27 cards and is probably not worth a fetch at all.
+
 STILL REQUIRED when the fetch lands, because none of it is done yet: the
 transcript, the sponsorship scan, and reading the hit in context. This
 creator is `product_recs: restricted` and heavily monetized (Dermatica

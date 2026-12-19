@@ -460,11 +460,11 @@
   last_pulled: '2026-12-18'
 - name: Doctorly
   creator_slug: doctorly
-  backfill_cursor: 60
+  backfill_cursor: 75
   credential: "Dr. Muneeb Shah, DO and Dr. Luke Maxfield, DO, dermatologists (Shah board-certified per the AOA)"
   tier: HIGH
   channel: https://www.youtube.com/channel/UCHCZnC9akNA9pBP7aJGNKdg/videos
-  conflict: Muneeb Shah runs own skincare brand (Remedy Science) and Scriptable Rx venture featured on the channel
+  conflict: "Muneeb Shah runs own skincare brand (Remedy Science) and Scriptable Rx venture featured on the channel. MEASURED ON THE BACK CATALOGUE 2026-12-19, rows 61-75: the own-brand routing is not occasional, it is the format. Two of the fifteen rows are product launches (Introducing REMEDY for Dark Circles, New Advanced Vitamin C: Introducing Our Latest Remedy), one is a Black Friday deals video, and three more are favourites roundups or head-to-head product comparisons, all off-limits for a restricted creator. Of the three genuinely educational rows, the one fetched and read (FJ-604WT6Q8, 8 Dandruff Hacks, 551 seconds, 192k views) mentions Remedy for Dandruff FIVE times, each time as the one-product shortcut to the step just described, including the line that it was just not in the universe before. Its marker scan returned zero hits, so this is the clean-scan-is-not-sufficient case again. REJECTED under the rule that a single plug inside a long educational video is cardable but five is a brand segment. Expect this shape from this creator and read every candidate for it before spending a fetch."
   product_recs: restricted
   last_pulled: '2026-10-30'
 - name: John Barbieri, MD
