@@ -429,7 +429,24 @@
     was read and nothing changed. The doctorly and muneeb-shah pages remain correct
     as written: NPI records taxonomy and licensure rather than certification, Shah
     is described as board-certified by the AOA, and no certification is claimed for
-    Maxfield. Try the AOBD or the ABD verification tool on a later date, one attempt.'
+    Maxfield. Try the AOBD or the ABD verification tool on a later date, one attempt.
+    2026-12-20: second attempt, different source, still unverified. The AOA route
+    was already recorded as Cloudflare-blocked on 2026-12-18. Today I tried the American
+    Board of Dermatology instead, which is a different certifying body rather than
+    a retry of the blocked one: abderm.org returns HTTP 200 and is readable, but its
+    navigation exposes only a /diplomates section with no public verification search,
+    and a scan of the homepage for any verification link returns none. So the ABD
+    does not appear to offer the lookup this row needs, at least not from its front
+    page, and guessing deeper URLs is not something this project does.
+
+    STATE UNCHANGED AND CORRECT: the doctorly and muneeb-shah pages claim no certification
+    for Maxfield, and the six content pages say dermatologists with Shah board-certified
+    per the AOA. Nothing asserts anything unverified about him.
+
+    NEXT ATTEMPT SHOULD TRY A DIFFERENT KIND OF SOURCE, not another board website:
+    the American Osteopathic College of Dermatology membership listing, or certificationmatters.org
+    which is the ABMS public tool. One attempt, on a later date, and a bot-block is
+    still not data.'
 - name: Dr. Mamina Turegano
   type: person
   priority: 5
@@ -1233,7 +1250,7 @@
     tie
   type: person
   priority: 5
-  status: pending
+  status: done
   discovered_from: null
   source: 'MEASURED 2026-12-10 while fixing ranella-hirsch, whose roster conflict
     was null although her page documented co-founding Atolla. Scanned every roster
@@ -1244,7 +1261,29 @@
     chemist whose page may be describing a venture she writes about rather than owns.
     If the tie is real and sourced on the page, record it with sk roster-set --conflict
     and word it as present or past accordingly; if it is not, leave the roster blank
-    and say so here so nobody re-checks it. Small and bounded: two entries.'
+    and say so here so nobody re-checks it. Small and bounded: two entries. RESOLVED
+    2026-12-20, and the two entries went opposite ways, which is why the row''s instruction
+    to read the sentence first was right.
+
+    DUSTIN PORTELA: conflict RECORDED. His page documents him as founder of his own
+    practice, Treasure Valley Dermatology and Skin Cancer Center in Boise, sourced
+    to his own site. That alone would be worth noting, but there is a concrete observation
+    behind it: his video YUBf8HsvfzI on the FDA mercury recalls was fetched and read
+    in full on 2026-12-18 and rejected because its close directs viewers to his telehealth
+    clinic page for a melasma plan, with a marker scan returning zero hits. The roster
+    now says to treat a pitch for his own consults as a sponsorship and to expect
+    it at the END of otherwise clean educational videos. Worded as a SERVICE conflict,
+    not an own-brand product line, because no skincare range is involved.
+
+    MICHELLE WONG: conflict LEFT BLANK, deliberately, and this is the false positive
+    the row anticipated. The detector matched "co-founder" in the sentence "Wong is
+    a co-founder of BeautySciComm". BeautySciComm is a science-communication organisation
+    that describes itself as founded by those who care about the science behind beauty;
+    it is not a brand and sells no product that her recommendations could favour.
+    The page''s other founder wording is that she founded Lab Muffin Beauty Science,
+    which is her own media channel rather than a product line. Neither is a commercial
+    tie of the kind this field exists to flag. DO NOT RE-CHECK THIS ONE; the blank
+    is correct and considered.'
 - name: Dormant TikTok creators still consume rotation ticks
   type: person
   priority: 3
@@ -1370,4 +1409,21 @@
     was read and nothing changed. The doctorly and muneeb-shah pages remain correct
     as written: NPI records taxonomy and licensure rather than certification, Shah
     is described as board-certified by the AOA, and no certification is claimed for
-    Maxfield. Try the AOBD or the ABD verification tool on a later date, one attempt.'
+    Maxfield. Try the AOBD or the ABD verification tool on a later date, one attempt.
+    2026-12-20: second attempt, different source, still unverified. The AOA route
+    was already recorded as Cloudflare-blocked on 2026-12-18. Today I tried the American
+    Board of Dermatology instead, which is a different certifying body rather than
+    a retry of the blocked one: abderm.org returns HTTP 200 and is readable, but its
+    navigation exposes only a /diplomates section with no public verification search,
+    and a scan of the homepage for any verification link returns none. So the ABD
+    does not appear to offer the lookup this row needs, at least not from its front
+    page, and guessing deeper URLs is not something this project does.
+
+    STATE UNCHANGED AND CORRECT: the doctorly and muneeb-shah pages claim no certification
+    for Maxfield, and the six content pages say dermatologists with Shah board-certified
+    per the AOA. Nothing asserts anything unverified about him.
+
+    NEXT ATTEMPT SHOULD TRY A DIFFERENT KIND OF SOURCE, not another board website:
+    the American Osteopathic College of Dermatology membership listing, or certificationmatters.org
+    which is the ABMS public tool. One attempt, on a later date, and a bot-block is
+    still not data.'
