@@ -5754,3 +5754,16 @@
     product needs one, which is the load-bearing fact behind the whole DIY-skincare
     safety question. Check whether an existing page already owns it before opening
     a hub.'
+- name: Hydrogen peroxide at 40 percent versus the 3 percent bottle
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: benign-facial-lesions-by-evidence-design
+  source: ESKATA, 40 percent hydrogen peroxide topical solution, is the only drug
+    ever FDA-approved for any lesion on the new benign-lesions list, approved 2017-12-14
+    under NDA 209305 and now marked Discontinued. sk find resolves a hydrogen-peroxide
+    page only as a weak match, so check first whether one exists at domestic strengths.
+    The interesting content is the gap between a 40 percent in-office solution and
+    the 3 percent bottle people have at home, which is the kind of concentration confusion
+    this site exists to correct. Source the approval and label from the seborrhoeic-keratosis
+    page, which already carries them.

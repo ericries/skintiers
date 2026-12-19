@@ -1820,7 +1820,7 @@
 - name: Benign facial lesions, by whether any treatment has controlled evidence
   type: list
   priority: 4
-  status: pending
+  status: done
   discovered_from: sebaceous-hyperplasia
   source: 'The site now covers five benign lesions (seborrhoeic-keratosis, skin-tags,
     milia, cherry-angioma, sebaceous-hyperplasia) and the same pattern keeps recurring:
@@ -2473,3 +2473,15 @@
     ranks by disclosure; this is the comparison that disclosure makes possible, namely
     that the irradiance barely moves while the treated area varies seventeen-fold.
     Check whether it belongs as a section on that list rather than a new page.'
+- name: At-home skin tag removers, by what basis they claim
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: benign-facial-lesions-by-evidence-design
+  source: 'The skin-tags page records 26 consumer removal products and grades none
+    of them, and the new benign-lesions list puts skin tags at the bottom precisely
+    because that market is unreviewed here. A list ranking at-home removal products
+    by what their own labelling claims and what regulatory basis they assert would
+    make the gap legible without the site endorsing any of them. Method is the same
+    as home-devices-by-whether-the-code-defines-the-claim: rank by basis, not by claimed
+    efficacy. Check the openFDA NDC directory for any that are drug-listed at all.'
