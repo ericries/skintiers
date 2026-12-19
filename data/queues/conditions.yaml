@@ -1758,7 +1758,26 @@
     \ is where the evidence lives, so the link is right; a piped label keeps the hub's\
     \ prose unchanged.\n\nWorst remaining CONDITION hubs after this tick, from the\
     \ 2026-12-15 count minus this one: keratosis-pilaris 5, hyperpigmentation 5, vitiligo\
-    \ 4."
+    \ 4. PROGRESS 2026-12-19: keratosis-pilaris worked, 5 gaps to 1, and the 1 remaining\
+    \ is a deliberate rejection. Four genuine links added, each read in its sentence\
+    \ first: ammonium-lactate at the sentence naming it as the over-the-counter lactic\
+    \ acid form, tazarotene in the case-report clause about a related topical retinoid,\
+    \ and folliculitis and milia in the differential-diagnosis parenthetical of the\
+    \ medical-disclaimer paragraph.\nTHE REJECTED ONE IS A CLASS 5, and it is the\
+    \ same shape as the seborrhoeic-keratosis hyperpigmentation case that is already\
+    \ documented twice. The detector flags smoothing-skin-texture on the phrase \"\
+    skin texture\", which appears inside a report of a trial's OUTCOME MEASURE: a\
+    \ 20 percent urea cream found a statistically significant improvement in skin\
+    \ texture. That is the endpoint the study measured, not a reference to the goal\
+    \ hub about improving texture, and linking it would send a reader from a trial\
+    \ result to a goal page they did not ask for. Do not relink it.\nONE THING THAT\
+    \ ALMOST FOOLED ME, worth recording as a near miss rather than a class: ammonium\
+    \ lactate also appears inside the frontmatter tier_list note for lactic-acid,\
+    \ in a sentence that reads very like the prose one. I checked which occurrence\
+    \ the detector meant by parsing the body separately from the frontmatter before\
+    \ editing. Wikilinks still do not belong in frontmatter notes, per the pityriasis-versicolor\
+    \ tick, so only the prose occurrence was linked.\nWORST REMAINING CONDITION HUBS\
+    \ after this tick: hyperpigmentation 5, vitiligo 4."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition

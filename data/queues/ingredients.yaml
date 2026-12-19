@@ -5728,3 +5728,15 @@
     Check first whether the existing anti-aging goal hub should carry a section instead
     of a new page, per the standing lesson against near-duplicate hubs; the useful
     artefact may be a list, not an ingredient page.'
+- name: 'Tazarotene: does the page carry its keratosis pilaris case reports'
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: keratosis-pilaris
+  source: 'Named in the keratosis-pilaris prose as the related topical retinoid behind
+    the case reports, and now linked there, but check what the tazarotene page actually
+    contains before treating this as covered. If it exists and is thin, the gap is
+    its keratosis pilaris evidence: 0.01 percent tazarotene applied nightly, lesions
+    reported to fade within two weeks and resolve within four to eight, from case
+    reports rather than a controlled trial. If sk find resolves nothing, this is a
+    page to write.'

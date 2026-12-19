@@ -8864,3 +8864,15 @@
     that recommendation needs a product. Check sk find for existing adapalene products
     before drafting; Differin gel is the obvious one and may already be covered under
     another name.
+- name: AmLactin ammonium lactate 12% lotion
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: keratosis-pilaris
+  source: The keratosis-pilaris page now links ammonium-lactate as the over-the-counter
+    lactic acid form and names AmLactin in prose, and the ingredient page carries
+    AmLactin as an alias, but sk find resolves no AmLactin product page. The site
+    covers Lac-Hydrin as a product (lac-hydrin-ammonium-lactate-lotion-12) and should
+    cover the other 12 percent ammonium lactate lotion people actually buy. Check
+    openFDA for its marketing category before writing anything regulatory; the Lac-Hydrin
+    page is the model.
