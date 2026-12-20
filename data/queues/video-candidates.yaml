@@ -369,7 +369,8 @@
   conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
   posted: '2026-09-09'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: day-in-the-life motherhood clip, not single-topic, and the caption promotes her own brand More Than Nine
 - id: '7681804346757090590'
   title: Can you relate? Moms don’t have time to figure out skincare. Thinking...
   creator: Dr. Aegean Chan
@@ -2180,7 +2181,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-12'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: YesStyle haul from a product_recs restricted creator
 - id: '7684412423272418580'
   title: which ones are not cool toned enough, do you think? cool toned lip li...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -3029,7 +3031,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-10'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: EGF product pitch from a creator whose picks route through an affiliate storefront, so treated as effectively paid
 - id: '7683579188250463502'
   title: Replying to @W Accutane skincare routine explained by a beauty produc...
   creator: Kristin Leite (kristingl)
@@ -3640,7 +3643,8 @@
   conflict: Runs an in-house 'Apothecary' and 'Shop' tied to Boutik Dermatology (her own practice's product line) — treat any product endorsem
   posted: '2024-01-28'
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 7 seconds, far below the 25s floor (queue row had duration None); also tags her own Boutik Dermatology line
 - id: '7319222558388423982'
   title: 'What a year ! @Boutik Dermatology by ObiohaMD #boutik #botox #dermato...'
   creator: Dr. Onyeka Obioha-Lolagne, MD, FAAD (Dr. Onyeka Obioha)
@@ -4221,7 +4225,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-12'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'industry commentary not education: criticises a brand''s esthetician training and teaches one line about adapalene; no page owns practitioner conflicts of interest'
 - id: '7684409901883444493'
   title: I’m NOT anti-prescription but that is just ONE piece of a puzzle that...
   creator: Ella (@your.estie.ella)
@@ -4594,7 +4599,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-14'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 'duplicative + creator domination: goals/double-cleansing already carries both of Ella''s cards, one of them the companion oil-spray test this clip refers to'
 - id: jUsyhQbwAWI
   title: 'dermatologist explains how to protect your hair in 60 seconds #dermatologist #haircare #hairgrowth'
   creator: Dr Aamna Adel

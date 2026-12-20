@@ -1969,3 +1969,20 @@
     faster onset in that model does not mean a better product in use. It is the sensitive-skin
     equivalent of the evidence-literacy pages the site already carries, and the sensitive-skin
     validation list names the model without explaining it.
+- name: Skincare advice from someone who sells the products
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: double-cleansing
+  source: 'Grounded in TikTok 7684618929989291278 (Ella, licensed esthetician, 2026-09-12,
+    transcript read and cached), which was REJECTED as a video card because it teaches
+    almost nothing about its nominal topic. Its actual argument is the one this site
+    already applies to brands and creators and has no page for when applied to practitioners:
+    ''A good esthetician will tell you about products that they don''t carry, because
+    what they genuinely care about is your skin, not your money'', and that an esthetician
+    who requires clients to buy a whole line on every visit is selling rather than
+    treating. If this becomes a page it must be built from checkable things, not from
+    one creator''s opinion: what esthetician licensure actually requires by state,
+    what a back-bar or retail commission arrangement is, and how the site''s own creator-vetting
+    rubric already handles the same conflict. Note the clip also criticises one named
+    training brand, which is commentary and not evidence.'
