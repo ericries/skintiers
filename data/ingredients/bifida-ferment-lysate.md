@@ -1,4 +1,6 @@
 ---
+aliases:
+- BFL
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Bifida ferment lysate

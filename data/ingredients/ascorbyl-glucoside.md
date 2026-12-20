@@ -1,4 +1,7 @@
 ---
+aliases:
+- AA2G
+- Ascorbic acid 2-glucoside
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Ascorbyl glucoside

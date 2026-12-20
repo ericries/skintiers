@@ -5197,7 +5197,22 @@
     \ is the gate for this row, so run it before committing a slice. Count now 82\
     \ of 237 ingredient pages without aliases, down from 87 at the start of this slice.\
     \ Note also that a brand name is usually the wrong alias for an ingredient page,\
-    \ because the site tends to cover the branded product separately."
+    \ because the site tends to cover the branded product separately. SLICE DONE 2026-12-20.\
+    \ Four more pages aliased, all taken from the page's own body text: ascorbyl-glucoside\
+    \ (AA2G, Ascorbic acid 2-glucoside), bifida-ferment-lysate (BFL), cocoa-butter\
+    \ (Theobroma Cacao Seed Butter), drometrizole-trisiloxane (Mexoryl XL). tests/test_alias_uniqueness.py\
+    \ passes.\n\nTHE ROW'S COUNT IS STALE AND HAS BEEN SINCE IT WAS WRITTEN. It says\
+    \ 190 of 237 carry none; the value test now returns 78 of 237. Do not re-copy\
+    \ the 190.\n\nSOURCE-PLANT NAMES ARE NOT ALIASES, and this slice turned up two\
+    \ more cases of the rule: baobab-seed-oil names \"(Adansonia digitata)\" and colloidal-oatmeal\
+    \ names \"(Avena sativa)\", but in both the binomial is the PLANT, while the page\
+    \ is about a pressed oil and a milled grain preparation respectively. The INCI\
+    \ names would be \"Adansonia Digitata Seed Oil\" and \"Avena Sativa Kernel Flour\"\
+    , and neither appears verbatim in the body, so both were left alone rather than\
+    \ aliased to a shortened plant name. Same reason arbutin was not aliased to bearberry\
+    \ and allantoin was not aliased to Symphytum officinale.\n\nSTILL REJECTED, never\
+    \ re-propose: Differin (the name of its own page) and Lac-Hydrin (already the\
+    \ product page lac-hydrin-ammonium-lactate-lotion-12)."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Theobroma Cacao Seed Butter
 analyzed: '2026-08-25'
 assurance: opus
 name: Cocoa Butter

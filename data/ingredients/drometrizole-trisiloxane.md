@@ -1,4 +1,6 @@
 ---
+aliases:
+- Mexoryl XL
 analyzed: '2026-08-08'
 assurance: opus
 name: Drometrizole Trisiloxane
