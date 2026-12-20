@@ -5792,3 +5792,22 @@
     2133w, 11 cards, tier weak); both claim the aliases PDRN and Polydeoxyribonucleotide.
     Retiring a published page is the user''s call, so this row is a FLAG, not a licence
     to delete.'
+- name: Butyloctyl Salicylate
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: tower-28-sunnydays-tinted-spf-30
+  source: 'FDA Drug Facts label for SunnyDays Broad Spectrum SPF 30 Tinted Sunscreen
+    (openFDA, NDC 81899-010): listed fourth in the inactive ingredients, i.e. high
+    in the list, on a sunscreen whose only declared active is zinc oxide 12.6%. The
+    site grades octisalate and homosalate but has no page for this salicylate ester,
+    which appears in many mineral sunscreens. Open question the page must answer from
+    primary sources: whether it contributes UV absorbance and why it is declared inactive.'
+- name: Ethylhexyl Methoxycrylene
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: tower-28-sunnydays-tinted-spf-30
+  source: 'FDA Drug Facts label for SunnyDays Broad Spectrum SPF 30 Tinted Sunscreen
+    (openFDA, NDC 81899-010): declared inactive, seventh in the list. No page exists;
+    ls data/ingredients shows octocrylene but nothing for methoxycrylene.'

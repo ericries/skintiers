@@ -5,7 +5,7 @@ name: Tower 28
 slug: tower-28
 status: published
 type: brand
-updated: '2026-12-04'
+updated: '2026-12-20'
 ---
 
 Tower 28 Beauty is a United States clean-beauty makeup and skincare brand founded by Amy Liu, its founder and CEO.[^t28] Its best-known skincare item is a hypochlorous acid facial spray positioned for sensitive, eczema-, and acne-prone skin, which the brand says carries the National Eczema Association Seal of Acceptance.[^t28] That seal and the "clean" positioning are the brand's own claims; the evidence for any single product is on its own page.
@@ -22,6 +22,10 @@ Other SOS products:
 - [[tower-28-sos-faceguard-spf-30]], a mineral sunscreen using [[zinc-oxide]].
 - [[tower-28-sos-daily-balancing-gel-cleanser]], a cleanser.
 - [[tower-28-sos-rescue-relief-body-wash]], a body wash.
+
+Outside the SOS line:
+
+- [[tower-28-sunnydays-tinted-spf-30]], a tinted mineral sunscreen sold in 17 shades, also built on [[zinc-oxide]].
 
 ## Sources
 

@@ -2485,3 +2485,11 @@
     make the gap legible without the site endorsing any of them. Method is the same
     as home-devices-by-whether-the-code-defines-the-claim: rank by basis, not by claimed
     efficacy. Check the openFDA NDC directory for any that are drug-listed at all.'
+- name: Add Tower 28 SunnyDays Tinted SPF 30 to the tinted-sunscreen list
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: tower-28-sunnydays-tinted-spf-30
+  source: lists/tinted-sunscreens-the-uv-camera-check-cannot-verify enumerates the
+    tinted sunscreens this site covers; tower-28-sunnydays-tinted-spf-30 was published
+    2026-12-20 and is not on it yet. Check the list's own inclusion rule before adding.
