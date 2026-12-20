@@ -84,6 +84,16 @@ videos:
   related: [copper-peptides, acne, adapalene, azelaic-acid, benzoyl-peroxide]
   thesis: 'Licensed esthetician Ella builds a step-by-step routine for hormonal acne on combination skin, filmed in a shop aisle, naming a product for each step: a Cocokind milky cleanser, Byoma''s redness relief toner, a Remedy Skin copper peptide serum, then one of two Purito moisturizers chosen by whether the skin runs oily and reactive or dry and dehydrated, sunscreen in the morning, and at night either 0.1 percent adapalene for clogged pores or Epiduo for inflammatory acne. She recommends the copper peptide serum for post-acne healing and brightening, which this site grades weak on evidence, so that is her recommendation rather than an endorsement here. Her closing guidance is to start the benzoyl peroxide combination two to three nights a week and build up slowly, and that consistency matters more than the exact order of steps.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Your Period Vs Your Skin
+  creator: Dr. Alexis Stephens
+  creator_slug: alexis-stephens
+  credential: Board-certified dermatologist (MD, FAAD), Modern Dermatology of Miami
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=7UPUMcbgFPc
+  posted: '2020-09-29'
+  related: [acne, salicylic-acid, glycolic-acid, retinoids, hyaluronic-acid, anti-aging-perimenopause]
+  thesis: 'Dermatologist Dr. Alexis Stephens maps hormonal breakouts onto the four phases of the menstrual cycle and suggests changing the routine phase by phase: gentler hydration during the period itself, resuming retinoids and introducing new actives in the days after it when she says skin sensitivity is lowest, and reaching for salicylic or glycolic acid from roughly day 15 as progesterone rises and oil production picks up. She also argues breakouts should be treated at the root rather than symptomatically, and makes dietary claims about dairy and androgens that go further than the evidence on this page supports.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

@@ -5767,3 +5767,13 @@
     the 3 percent bottle people have at home, which is the kind of concentration confusion
     this site exists to correct. Source the approval and label from the seborrhoeic-keratosis
     page, which already carries them.
+- name: Retire or merge the duplicate PDRN ingredient pages
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: pdrn
+  source: 'backfill tick 2026-12-20: sk find PDRN returns ingredients/pdrn (opus,
+    1610w, 1 card, tier weak) and ingredients/polydeoxyribonucleotide-pdrn (sonnet,
+    2133w, 11 cards, tier weak); both claim the aliases PDRN and Polydeoxyribonucleotide.
+    Retiring a published page is the user''s call, so this row is a FLAG, not a licence
+    to delete.'

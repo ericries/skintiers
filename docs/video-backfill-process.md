@@ -874,7 +874,6 @@ with the slice:
 
 | Views | Id | Title | Target page | Cards on it |
 |------:|----|-------|-------------|------------:|
-| 101,073 | `7UPUMcbgFPc` | Your Period Vs Your Skin | `conditions/hormonal-acne` | 3 |
 | 83,808 | `lsPvAXQbwWY` | WHY YOUR DARK SPOT IS NOT IMPROVING | `conditions/hyperpigmentation` | 27, saturated |
 
 The fungal-acne row was carded on 2026-12-18, in the firing after the
@@ -883,6 +882,15 @@ That transcript named no brand at all and carried no plug, which is what a
 clean video from this creator looks like. Take the period one next on
 views; the dark-spot row is for a hub already holding 27 cards and should
 probably be dropped rather than carded.
+
+**The period row was CARDED on 2026-12-20** on `conditions/hormonal-acne`,
+which then held four cards and none from this creator. Its transcript named
+exactly one product, a BHA the auto-captions garbled, inside a thirteen
+minute cycle-phase explainer, so the pick stayed out of the thesis under
+this lane's own single-plug rule. The thesis also flags that her dairy and
+androgen claims go further than this site's evidence supports, because
+relaying them flat would have been the error. Only the dark-spot row is left
+parked here and it targets a hub holding 27 cards.
 Her conflict still applies: product-free explainers only, and the olive-oil
 video showed how that looks in practice, with a clean marker scan but a
 spoken "I'll list one of my favorites down below" that routes through her
@@ -924,3 +932,52 @@ Hyperpigmentation with Good Molecules" (brand-named), and the Jada Pinkett
 routine reaction. Excluded as vague listicles: the 10-tips and fall-routine
 uploads. None of the fifteen rows was already carded, and none has a cached
 transcript, so no card is possible from this slice without the network.
+
+
+## PARKED, RANKED SLICE: Dr. Aleksandra Brown, cursor 60, rows 61-75 (walked 2026-12-20)
+
+Cursor advanced to 75 because the slice was JUDGED, not blocked: two caption
+fetches succeeded in the firing and the top eligible candidate was read in
+full and rejected.
+
+She is `product_recs: restricted`, and the restriction did most of the work
+here. Nine of the fifteen rows are routines, gift guides, save-vs-splurge or
+drugstore picks, and three more are ingredient explainers whose titles end in
+"Best Products" (azelaic acid, niacinamide, peptides), which the restriction
+excludes on its face. That left four title candidates.
+
+| Views | Id | Title | Target page | Cards on it | Verdict |
+|------:|----|-------|-------------|------------:|---------|
+| 108,334 | `e0X4L_68TWM` | Can Topical Estrogen Reverse Skin Aging? Estriol & Estradiol | `goals/anti-aging-perimenopause` | 5, at the saturation line | parked, unfetched |
+| 33,641 | `LLK5juvAiLo` | PDRN in Skincare | `ingredients/pdrn` | 1 | FETCHED, READ, REJECTED |
+| 16,812 | `UsY_GkJHJSM` | How to Repair Sun Damaged Skin | `conditions/sun-damage-photoaging` | 8 | LOW, below the 30k floor |
+| 11,971 | `poMEjuH95Nc` | Menopause Skincare: What Actually Works | `goals/anti-aging-perimenopause` | 5 | LOW, below the 30k floor |
+
+WHY THE PDRN ROW WAS REJECTED, because the title is exactly the kind that
+looks safe: a normalised marker scan returned ZERO hits across 1,883 words,
+no sponsor, no code, no affiliate word, no link-in-bio and no euphemism for
+one. Reading it is what caught the problem. She says in the first minute
+that she will "share a couple of products that I've tried", and from roughly
+42% of the runtime to the end the video is a product-by-product walkthrough
+of the Anua PDRN capsule serum, the Medicube pink peptide serum and a VT
+product, each with a personal verdict and each described in vendor register
+("plump and luminous", "radiant appearance"). Her roster conflict says picks,
+rankings and favourites route through a go.shopmy.us affiliate shortener and
+are treated as effectively paid; a segment that is more than half the video
+is not the single plug the olive-oil precedent allowed. This is the clean
+counterexample to the olive-oil call rather than a contradiction of it: there
+the pick was one sentence in an explainer, here the explainer is the preamble.
+
+The estrogen row is the only one worth a future fetch, and it is a weak
+prospect: its one plausible target already carries five cards, which is the
+saturation line this lane is told not to cross, and the site's standing scope
+note puts hormone therapy in a later phase. A tick that walks this creator
+again should expect the restriction to empty most slices.
+
+ALSO FOUND, and it is a structural problem rather than a video one: PDRN has
+TWO published ingredient pages, `ingredients/pdrn` (opus, 1,610 words, one
+card) and `ingredients/polydeoxyribonucleotide-pdrn` (sonnet, 2,133 words,
+eleven cards). Both are `tier: weak` and both claim the aliases "PDRN" and
+"Polydeoxyribonucleotide", so `sk find "PDRN"` returns them as the top two
+hits. Retiring or merging a published page is the user's call, so it is
+queued rather than acted on.
