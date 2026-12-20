@@ -7,6 +7,18 @@ status: published
 tier: weak
 type: ingredient
 updated: '2026-08-23'
+videos:
+- title: Can You Mix These Skincare Ingredients? Tretinoin, Urea, Azelaic Acid, Peptides and More
+  creator: Andrea Suarez (Dr Dray)
+  creator_slug: andrea-suarez-dr-dray
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=GUPCaf7m6QI
+  posted: '2026-11-21'
+  related: [urea, tretinoin, azelaic-acid, peptides, retinoids]
+  thesis: Board-certified dermatologist Andrea Suarez, who posts as Dr Dray, opens this viewer-question video on the difference between hydroxyethylurea and plain urea. She calls hydroxyethylurea a synthetic derivative that is very hydrating like urea, but says she does not typically see it formulated where a keratolytic effect is intended, and that she does not know it exfoliates to the same extent high percentages of urea reliably do. On urea itself she describes a humectant that is naturally present in skin and that above 10 percent also dissolves dry, rough, stuck-together cells. The rest of the video answers combination questions on tretinoin, azelaic acid and peptides.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Hydroxyethyl urea (CAS 1320-51-0) is a small, water-soluble urea derivative formulated into moisturizers, cleansers, and hair-care products as a humectant and skin- and hair-conditioning agent.[^cir][^pubchem] It is a distinct molecule from urea itself and from the formaldehyde-releasing preservatives diazolidinyl urea and imidazolidinyl urea, despite the shared "urea" name; none of the identified literature on hydroxyethyl urea flags it as a formaldehyde source.[^cir] It is sold under the trade name Hydrovance by manufacturer Nouryon, which describes it as a "moisturizing agent" that "provides excellent moisturization, increases skin elasticity, and enhances tactile sensory properties of formulations" with a "non-tacky, non-greasy aesthetic," a formulator-facing marketing claim rather than an independently tested result.[^nouryon]
