@@ -2519,7 +2519,7 @@
 - name: Drug survival of omalizumab in chronic urticaria, meta-analysis (PMID 42714921)
   type: study
   priority: 4
-  status: pending
+  status: done
   discovered_from: omalizumab
   source: JAMA Dermatol 2026 Oct, discontinuation and factors associated with it.
     This is exactly the durability question the omalizumab page names as missing from

@@ -2428,7 +2428,7 @@
 - name: Innisfree pair missing from the SPF-disclosure list
   type: list
   priority: 4
-  status: pending
+  status: done
   discovered_from: sunscreens-by-what-the-maker-discloses-about-spf-testing
   source: That list's rung 2 (maker publishes nothing, somebody independent measured
     it) names only Relief Sun, but innisfree-intensive-long-lasting-sunscreen-ex and
