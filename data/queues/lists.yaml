@@ -1543,7 +1543,17 @@
     would be checkable and new. BUILD IT ONLY OVER PRODUCTS WHOSE BRAND PUBLISHES
     A FULL ORDERED INCI, since that is the whole axis, and say which products had
     to be excluded for not publishing one. Do not use an ingredient database to fill
-    the gaps; that is the exact shortcut this axis exists to expose.'
+    the gaps; that is the exact shortcut this axis exists to expose. FIRST VERIFIED
+    ENTRY, 2026-12-21: tower-28-sos-recovery-cream is a clean example of exactly what
+    this list is for. The brand highlights "Ceramides" in the plural; the ingredient
+    list it publishes contains ONE, Ceramide NP, at position 16 of 25, below microcrystalline
+    cellulose, sodium polyacrylate starch and sclerotium gum. Both facts are on that
+    page with the figures verified against the cached brand page (key d406fa2ed05b84d4).
+
+    COUNT THE LIST PROPERLY WHEN YOU BUILD THIS. Splitting an INCI string on commas
+    is wrong: "1,2-Hexanediol" contains one, which shifted every position after it
+    by one and turned 25 ingredients into 26 on the first pass here. Protect embedded
+    commas before counting, or the whole premise of this list reports the wrong positions.'
 - name: Sunscreens by what the maker discloses about its SPF testing
   type: list
   priority: 4
