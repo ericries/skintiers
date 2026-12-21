@@ -3325,3 +3325,24 @@
     cherry-angioma metabolic associations (HbA1c, HDL, triglycerides, haemoglobin)
     are worth repeating at all. Read the PMC full text and update the existing page
     rather than writing a new one.
+- name: 'Rele and Mohile 2003: three oils compared for hair protein loss (PMID 12715094)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: 'J Cosmet Sci 2003;54(2):175-92. The one head-to-head oil comparison the
+    dry-hair hub rests on. Compact study page should record what the abstract does
+    NOT give, which is most of it: no per-condition protein-loss figures, no sample
+    size, no statistical test, no confidence interval, and ''remarkably'' as the abstract''s
+    own unquantified word. Taguchi design of experimentation. Industry authorship
+    at Marico Industries. Getting the full text would be the point of the page.'
+- name: 'Csuka 2023: systematic review of human hair lipid composition (PMID 35218566)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: Int J Dermatol 2023;62(3):404-415. PRISMA, PubMed/MEDLINE to March 2021,
+    59 articles. Supplies the dry-hair hub's causal claim that bleach, dye, perm,
+    straightening, surfactant use, sun and ageing accelerate lipid loss. Worth a page
+    because the abstract gives direction without magnitude; the full text would say
+    how much lipid each treatment costs.

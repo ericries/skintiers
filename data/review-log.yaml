@@ -19249,3 +19249,8 @@ altayf-2026-omalizumab-drug-survival-chronic-urticaria-pmid-42714921:
   score: 8
   verdict: publish
   note: Main-loop verification against the PubMed record itself (efetch XML, not a secondary summary). Every quoted string, every number (median 3.1y CI 2.8-3.4; mean 3.75y CI 3.62-3.87; 43-49pct vs 30pct at 7 years; HR 2.03 CI 1.20-3.41; 8 studies, 4516 patients, 3167 female 70.1pct, 3276 CSU), the journal citation 162(10):1046-1053, the DOI, the author list and the full COI statement were read from the XML and match. Absences stated on the page were established by reading the whole abstract, not inferred. The Novartis disclosure is quoted from the published COI statement; PubMed records no grant agency.
+dry-hair:
+  last_reviewed: '2026-12-20'
+  score: 8
+  verdict: publish
+  note: 'Main-loop verification. Every Dias quote was string-matched against the PMC open-access full text fetched to disk, and ONE FAILED: the cuticle-thickness range is written with an en dash in the source, which this site does not reproduce, so that claim is now paraphrased and the footnote says so instead of presenting an altered string as a quotation. Csuka and Sinclair author lists and initials were re-fetched from PubMed rather than trusted from a truncated earlier read. The Rele conflict of interest is quoted from the PubMed affiliation field, not inferred: both authors at Marico Industries, a hair-oil company, reporting a result favouring coconut oil. Absences on the page (no effect sizes, no sample size, no statistical test in Rele; no magnitude in Csuka) were established by reading each whole abstract.'

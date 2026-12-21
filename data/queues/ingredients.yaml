@@ -5811,3 +5811,17 @@
   source: 'FDA Drug Facts label for SunnyDays Broad Spectrum SPF 30 Tinted Sunscreen
     (openFDA, NDC 81899-010): declared inactive, seventh in the list. No page exists;
     ls data/ingredients shows octocrylene but nothing for methoxycrylene.'
+- name: Coconut Oil
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: 'The highest-value gap the dry-hair hub exposed: coconut oil is the ONLY
+    ingredient with a real hair-fibre measurement behind it (Rele and Mohile 2003,
+    PMID 12715094, J Cosmet Sci 54(2):175-92: the only one of three oils to reduce
+    protein loss on damaged and undamaged hair, pre-wash and post-wash) and the site
+    has no page for it, so the dry-hair tier_list cannot rank it. The page MUST carry
+    the conflict: both authors'' PubMed affiliation is Research and Development Department,
+    Nature Care Division, Marico Industries Ltd., a hair-oil manufacturer. It must
+    also separate the hair claim from the SKIN claims (comedogenicity, atopic dermatitis),
+    which are a different evidence base.'

@@ -10,7 +10,7 @@ tier_list:
   items: []
   title: Hair loss treatments by evidence
 type: condition
-updated: '2026-10-25'
+updated: '2026-12-20'
 videos:
 - creator: Andrea Suarez (Dr Dray)
   creator_slug: andrea-suarez-dr-dray
@@ -317,6 +317,7 @@ Male pattern hair loss affects the large majority of men over a lifetime, "up to
 
 ## See Also
 
+- [[dry-hair]] for the other common hair complaint, which is a damaged-fibre problem rather than a growth one and has a separate evidence base.
 - [[ketoconazole]] for the anti-dandruff shampoo active with some supporting evidence as an androgenetic alopecia adjunct.
 - [[pcos]] for the hormonal condition that can present with hair loss alongside acne and irregular periods.
 - [[microneedling]] for the procedure with an adjunct-only case here, and [[foreo-faq-302]] plus [[home-led-devices-by-what-the-file-publishes]] for what the home hair devices do and do not publish.
