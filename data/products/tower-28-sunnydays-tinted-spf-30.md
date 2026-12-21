@@ -3,6 +3,10 @@ analyzed: '2026-12-20'
 assurance: sonnet
 brand: Tower 28
 category: Sunscreens
+images:
+- file: tower-28-sunnydays-tinted-spf-30-tower28.png
+  source: Tower 28 Beauty (brand product page)
+  source_url: https://www.tower28beauty.com/products/sunnydays-tinted-spf
 comparator: other tinted mineral facial sunscreens, including [[eltamd-uv-elements-tinted-mineral-sunscreen-spf-44]]
   and [[cotz-sensitive-spf-40]]
 grades:
