@@ -1,4 +1,6 @@
 ---
+aliases:
+- Cortexolone 17alpha-propionate
 analyzed: '2026-08-11'
 assurance: sonnet
 name: Clascoterone

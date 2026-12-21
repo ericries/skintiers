@@ -5212,7 +5212,24 @@
     \ aliased to a shortened plant name. Same reason arbutin was not aliased to bearberry\
     \ and allantoin was not aliased to Symphytum officinale.\n\nSTILL REJECTED, never\
     \ re-propose: Differin (the name of its own page) and Lac-Hydrin (already the\
-    \ product page lac-hydrin-ammonium-lactate-lotion-12)."
+    \ product page lac-hydrin-ammonium-lactate-lotion-12). 2026-12-21, thin slice\
+    \ and the reason is worth recording. 78 pages still carry no alias. Nine were\
+    \ read for body-stated alternative names and only ONE yielded a clean candidate:\
+    \ clascoterone gets \"Cortexolone 17alpha-propionate\", which its own first paragraph\
+    \ gives as the chemical name. tests/test_alias_uniqueness.py passes.\nWHAT THE\
+    \ OTHER EIGHT TAUGHT, so nobody re-reads them: the reservoir of easy aliases is\
+    \ largely exhausted and what remains fails on the rules already established. adenosine,\
+    \ ascorbyl-palmitate and coal-tar state no alternative name at all. bakuchiol\
+    \ names Psoralea corylifolia, which is the SOURCE PLANT. astragalus-membranaceus\
+    \ names astragaloside IV and cycloastragenol, which are CONSTITUENTS, not other\
+    \ names for the ingredient. betamethasone-dipropionate names Diprolene, and clascoterone\
+    \ also names Winlevi; both are BRAND names that are already their own product\
+    \ pages here, which is the exact class the Differin and Lac-Hydrin rejections\
+    \ established. climbazole gives only its full IUPAC name, which is technically\
+    \ an alias and useless as a search term.\nSO EXPECT ONE OR TWO PER SLICE FROM\
+    \ HERE, not five. A page with no alias in its body is not a defect, and inventing\
+    \ one to clear the row would be the real failure.\nSTILL REJECTED, never re-propose:\
+    \ Differin, Lac-Hydrin, and now Winlevi and Diprolene."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient

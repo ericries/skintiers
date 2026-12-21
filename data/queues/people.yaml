@@ -1426,4 +1426,31 @@
     NEXT ATTEMPT SHOULD TRY A DIFFERENT KIND OF SOURCE, not another board website:
     the American Osteopathic College of Dermatology membership listing, or certificationmatters.org
     which is the ABMS public tool. One attempt, on a later date, and a bot-block is
-    still not data.'
+    still not data. 2026-12-21: third attempt, third kind of source, still unverified,
+    and this one produced a usable negative. The row said to try the American Osteopathic
+    College of Dermatology membership listing. aocd.org returns HTTP 200 and is readable.
+    Reading its homepage links rather than guessing deeper URLs, the only membership-related
+    destinations it exposes are an informational /membership/ page, a 2025-2026 membership
+    annual report, and a member LOGIN at aocd.site-ym.com. There is no public searchable
+    member directory and no certification verification tool linked from the front
+    page. One guessed search URL returned connection failure, which is not data and
+    is not counted.
+
+    SO THREE ROUTES ARE NOW EXHAUSTED OR RULED OUT: the AOA verification site (Cloudflare-blocked
+    twice, 2026-12-18), the American Board of Dermatology (readable but publishes
+    no public verification search, 2026-12-20), and the AOCD (readable, no public
+    directory, today). That is worth stating as a finding rather than as three separate
+    failures: for an osteopathic dermatologist, a free public certification lookup
+    may simply not exist, in which case this row is not closeable by the means it
+    specifies.
+
+    STATE UNCHANGED AND STILL CORRECT: no page asserts certification for Maxfield.
+    The doctorly and muneeb-shah pages say dermatologists with Shah board-certified
+    per the AOA, which is sourced.
+
+    WHAT TO TRY NEXT, and then consider closing the row: certificationmatters.org,
+    the ABMS public tool, which has not been tried and which covers MD boards rather
+    than osteopathic ones, so expect it to confirm nothing about a DO. If that also
+    yields no lookup, the honest resolution is to close this row saying the verification
+    is not publicly available, rather than leaving it to cycle indefinitely. One attempt
+    per date, and a bot-block is still not data.'
