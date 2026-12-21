@@ -3,6 +3,10 @@ analyzed: '2026-12-21'
 assurance: sonnet
 brand: Tower 28
 category: Moisturizers
+images:
+- file: tower-28-sos-recovery-cream-tower28.png
+  source: Tower 28 Beauty (brand product page)
+  source_url: https://www.tower28beauty.com/products/sos-daily-barrier-recovery-cream
 comparator: other fragrance-free ceramide moisturizers aimed at sensitive skin, including
   the much cheaper drugstore ceramide creams
 grades:
