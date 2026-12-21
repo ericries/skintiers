@@ -83,7 +83,7 @@ tier_list_reviewed:
 - eltamd-uv-aox-elements-tinted-mineral-spf-50
 - eltamd-uv-daily-tinted-broad-spectrum-spf-40
 type: condition
-updated: '2026-11-27'
+updated: '2026-12-20'
 videos:
 - creator: Dr. Sam Ellis
   creator_slug: samantha-ellis
@@ -693,7 +693,7 @@ videos:
   url: https://www.tiktok.com/@jennlexi_/video/7706665311633771790
 ---
 
-Hyperpigmentation is a darkening of the skin caused by excess melanin (the pigment skin cells make), and its common facial forms are [[melasma]], post-inflammatory hyperpigmentation (dark marks left after a pimple, bug bite, or other injury), and pigmentation driven by sun exposure.[^handel][^davis] The color change is usually the only symptom: the skin stays flat and is neither itchy nor sore, and the same person can have more than one form at once. The skeptical bottom line: among topical options with controlled evidence, [[sunscreen-uv-filters|daily sun protection]] is the foundation with the strongest support, the depigmenting creams (like [[hydroquinone]]) are real but modest, and without ongoing sun protection the pigment tends to come back.[^liu][^castanedo][^delrosario]
+Hyperpigmentation is a darkening of the skin caused by excess melanin (the pigment skin cells make), and its common facial forms are [[melasma]], [[post-inflammatory-hyperpigmentation|post-inflammatory hyperpigmentation]] (dark marks left after a pimple, bug bite, or other injury), and pigmentation driven by sun exposure.[^handel][^davis] The color change is usually the only symptom: the skin stays flat and is neither itchy nor sore, and the same person can have more than one form at once. The skeptical bottom line: among topical options with controlled evidence, [[sunscreen-uv-filters|daily sun protection]] is the foundation with the strongest support, the depigmenting creams (like [[hydroquinone]]) are real but modest, and without ongoing sun protection the pigment tends to come back.[^liu][^castanedo][^delrosario]
 
 **Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. Most hyperpigmentation is benign, but a new, changing, or single dark spot can be something other than melasma or a sun spot, so a board-certified dermatologist is the person who can tell them apart. Several of the treatments with the best evidence are prescription drugs or in-office procedures: the fixed triple-combination cream with hydroquinone, oral tranexamic acid, prescription retinoids, chemical peels, and lasers.[^liu][^delrosario] They require a prescriber or a procedure. Nothing here should be used to delay appropriate medical care.
 
@@ -741,9 +741,9 @@ Graded against controlled evidence, and framed relative to named comparators. Th
 
 ## What's Overhyped
 
-- **"Natural" lightening with lemon or other citrus.** There is no controlled evidence that citrus juice fades pigment, and it carries a specific hazard that is self-defeating here: citrus contains furocoumarins that cause phytophotodermatitis, a phototoxic reaction whose blistering heals into exactly the kind of hyperpigmentation the person was trying to remove.[^phyto]
+- **"Natural" lightening with lemon or other citrus.** There is no controlled evidence that citrus juice fades pigment, and it carries a specific hazard that is self-defeating here: citrus contains furocoumarins that cause [[phytophotodermatitis]], a phototoxic reaction whose blistering heals into exactly the kind of hyperpigmentation the person was trying to remove.[^phyto]
 - **Hydroquinone as the strongest possible fix.** In the 59-trial network meta-analysis, hydroquinone monotherapy ranked 13th of 14 melasma treatments for efficacy.[^liu] It is the long-used reference agent, not the most effective option, and its full grade and its safety limits are on [[hydroquinone]].
-- **Scrubs and aggressive exfoliation to "buff away" dark spots.** In pigment-prone skin, irritation is itself a trigger for post-inflammatory hyperpigmentation, and the Davis and Callender review cautions to "use caution with all of the above treatments to prevent irritation and worsening of postinflammatory hyperpigmentation."[^davis] A harsh physical scrub adds inflammation rather than removing pigment.
+- **Scrubs and aggressive [[exfoliation]] to "buff away" dark spots.** In pigment-prone skin, irritation is itself a trigger for post-inflammatory hyperpigmentation, and the Davis and Callender review cautions to "use caution with all of the above treatments to prevent irritation and worsening of postinflammatory hyperpigmentation."[^davis] A harsh physical scrub adds inflammation rather than removing pigment.
 - **A cream that "erases it permanently."** Melasma is chronic and sun-sensitive: it "improves in the winter and worsens in the summer," and even effective drugs relapse without ongoing photoprotection.[^handel] In the oral tranexamic acid trial the 49% pigment reduction on treatment had fallen back toward placebo three months after stopping.[^delrosario]
 
 ## The Evidence

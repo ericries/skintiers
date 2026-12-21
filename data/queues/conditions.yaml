@@ -1777,7 +1777,32 @@
     \ the detector meant by parsing the body separately from the frontmatter before\
     \ editing. Wikilinks still do not belong in frontmatter notes, per the pityriasis-versicolor\
     \ tick, so only the prose occurrence was linked.\nWORST REMAINING CONDITION HUBS\
-    \ after this tick: hyperpigmentation 5, vitiligo 4."
+    \ after this tick: hyperpigmentation 5, vitiligo 4. 2026-12-20, two more hubs\
+    \ worked. hyperpigmentation 5 gaps to 2, vitiligo 4 to 2. Five links added after\
+    \ reading each in its sentence: hyperpigmentation now links [[post-inflammatory-hyperpigmentation]]\
+    \ in its opening definition (it was defining the term inline while linking melasma\
+    \ beside it), [[phytophotodermatitis]] where it explains that citrus furocoumarins\
+    \ cause it, and [[exfoliation]] in the scrubs bullet; vitiligo now links [[pimecrolimus]]\
+    \ in a sentence that already linked tacrolimus next to it, and [[vitamin-d-topical]]\
+    \ on \"Topical vitamin D derivatives\".\n\nFOUR REJECTIONS, RECORDED SO THE NEXT\
+    \ TICK DOES NOT RE-LITIGATE THEM. The detector has no suppression field, unlike\
+    \ the tier_list lane's tier_list_reviewed, so this note is the only place they\
+    \ can be parked:\n- hyperpigmentation / fractional-co2-laser-resurfacing, matched\
+    \ on \"ablative fractional laser\". That is a generic category, not this page's\
+    \ subject, and it sits inside a twelve-item ranking quoted from one source. Linking\
+    \ one item of twelve makes an arbitrary partial.\n- hyperpigmentation / microneedling,\
+    \ same sentence, same twelve-item list, same reason. The name matches exactly,\
+    \ which is why the detector flags it, but the fix would be to link all twelve\
+    \ or none.\n- vitiligo / phototherapy-atopic-dermatitis, matched on \"UVB phototherapy\"\
+    . That page is phototherapy for a DIFFERENT disease; sending a vitiligo reader\
+    \ there would mislead.\n- vitiligo / punch-excision-and-elevation, matched on\
+    \ \"punch grafting\". Same words, different operation: that page is an acne-scar\
+    \ technique, while punch grafting in vitiligo is melanocyte transfer.\n\nA FIFTH\
+    \ FALSE-POSITIVE CLASS, to add to the three the row already names: SAME NAME,\
+    \ DIFFERENT PROCEDURE OR DIFFERENT DISEASE. Both vitiligo rejections are this\
+    \ class, and neither is catchable by looking at the sentence alone; you have to\
+    \ open the candidate page and check what it is actually about. Detector total\
+    \ went 216 to 211."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
