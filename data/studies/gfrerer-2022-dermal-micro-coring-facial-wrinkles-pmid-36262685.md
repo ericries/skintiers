@@ -9,7 +9,7 @@ name: 'Gfrerer 2022: dermal micro-coring for facial wrinkles, 51 subjects, singl
 slug: gfrerer-2022-dermal-micro-coring-facial-wrinkles-pmid-36262685
 status: published
 type: study
-updated: '2026-12-21'
+updated: '2026-12-22'
 ---
 
 Whether removing cores of skin from the mid to lower face reduces wrinkles. The procedure and its FDA clearances are at [[micro-coring]]; neither is retold here.[^1]
@@ -32,7 +32,7 @@ Whether removing cores of skin from the mid to lower face reduces wrinkles. The 
 
 **Key limitation:** no control group. Wrinkle scales scored before and after, photographs taken months apart, and self-reported satisfaction are all sensitive to expectation, to lighting and positioning, and to regression to the mean, and a single-arm design cannot separate any of that from the treatment. Reported tolerability was good: "Procedure bleeding and pain was mild with good healing responses and patient-reported average down time of 3 days."[^1]
 
-**What this page did not read, and one thing it therefore cannot claim.** Only the PubMed abstract. The Remy 2025 systematic review pools five clinical micro-coring studies and identifies them only in its full text, which has not been read here, so whether THIS trial is one of those five is not established. It is a clinical micro-coring trial of the right vintage, and nothing beyond that is claimed.[^2]
+**What this page did not read, and one thing it therefore cannot claim.** Only the PubMed abstract. The Remy 2025 systematic review pools five clinical micro-coring studies and names them only in its full text. Its REFERENCE LIST is readable without the full text, and this trial is in it, which is stronger than the nothing this page could claim when it was written but still short of proof: a reference list does not separate included studies from background citations. Given that this is a 51-patient clinical trial and the review pooled 112 clinical patients, it is very likely one of the five, and the page states that as likelihood rather than fact.[^2]
 
 **Funding and conflicts: not disclosed in the record.** PubMed carries no conflict-of-interest statement and no grant or funding agency for this article, which is established by reading the record rather than inferred. The author affiliations are academic and private laser and dermatology practices, and the authors are investigators who publish on energy-based devices.[^1]
 

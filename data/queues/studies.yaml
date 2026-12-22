@@ -3160,30 +3160,48 @@
   priority: 3
   status: pending
   discovered_from: remy-2025-microcoring-systematic-review-pmid-40116370
-  source: 'Remy 2025 systematic review (PMID 40116370) reports five clinical studies
-    totalling 112 patients but the included-study PMIDs are in the full text, not
-    the abstract; identify and ingest them individually ONE OF THE FIVE DONE, 2026-12-21,
-    with a caveat that matters for the rest of the row. Published gfrerer-2022-dermal-micro-coring-facial-wrinkles-pmid-36262685
-    (Plast Reconstr Surg Glob Open 2022;10(10):e4547, 51 subjects, single-arm, mean
-    Lemperle change 1.3 grades, no control and no p-value anywhere).
-
-
-    THE ROW''S PREMISE IS ONLY PARTLY SATISFIABLE THIS WAY. Remy 2025 identifies its
-    five clinical studies in its FULL TEXT, which has not been read, so a PubMed search
-    can find clinical micro-coring trials but cannot confirm which ones Remy pooled.
-    The page published today says so explicitly rather than claiming membership. To
-    actually close this row someone has to read Remy''s full text and list the five
-    PMIDs; until then each ingest is "a clinical micro-coring study", not "one of
-    the five".
-
-
-    OTHER CANDIDATES FOUND BY SEARCH, for whoever continues: 23357983 (Plast Reconstr
-    Surg 2013, micro-mechanical fractional skin rejuvenation), 29058788 (Lasers Surg
-    Med 2018, skin tightening by closure of fractional ablative laser holes), 38716679
-    (Lasers Surg Med 2024, histological analysis of laser-enabled tissue coring) and
-    40600385 (J Cosmet Dermatol 2025, histologic study of abdominal skin). Note the
-    last two are HISTOLOGY, which means they are more likely among Remy''s three preclinical
-    studies than its five clinical ones.'
+  source: "Remy 2025 systematic review (PMID 40116370) reports five clinical studies\
+    \ totalling 112 patients but the included-study PMIDs are in the full text, not\
+    \ the abstract; identify and ingest them individually ONE OF THE FIVE DONE, 2026-12-21,\
+    \ with a caveat that matters for the rest of the row. Published gfrerer-2022-dermal-micro-coring-facial-wrinkles-pmid-36262685\
+    \ (Plast Reconstr Surg Glob Open 2022;10(10):e4547, 51 subjects, single-arm, mean\
+    \ Lemperle change 1.3 grades, no control and no p-value anywhere).\n\nTHE ROW'S\
+    \ PREMISE IS ONLY PARTLY SATISFIABLE THIS WAY. Remy 2025 identifies its five clinical\
+    \ studies in its FULL TEXT, which has not been read, so a PubMed search can find\
+    \ clinical micro-coring trials but cannot confirm which ones Remy pooled. The\
+    \ page published today says so explicitly rather than claiming membership. To\
+    \ actually close this row someone has to read Remy's full text and list the five\
+    \ PMIDs; until then each ingest is \"a clinical micro-coring study\", not \"one\
+    \ of the five\".\n\nOTHER CANDIDATES FOUND BY SEARCH, for whoever continues: 23357983\
+    \ (Plast Reconstr Surg 2013, micro-mechanical fractional skin rejuvenation), 29058788\
+    \ (Lasers Surg Med 2018, skin tightening by closure of fractional ablative laser\
+    \ holes), 38716679 (Lasers Surg Med 2024, histological analysis of laser-enabled\
+    \ tissue coring) and 40600385 (J Cosmet Dermatol 2025, histologic study of abdominal\
+    \ skin). Note the last two are HISTOLOGY, which means they are more likely among\
+    \ Remy's three preclinical studies than its five clinical ones. THE BLOCKER IS\
+    \ MOSTLY GONE, 2026-12-22. Yesterday this row said closing it needs Remy's full\
+    \ text, which is paywalled (Europe PMC: isOpenAccess N, inEPMC N, no PMCID). It\
+    \ does NOT. Europe PMC exposes the REFERENCE LIST without the full text:\n  https://www.ebi.ac.uk/europepmc/webservices/rest/MED/40116370/references?format=json\n\
+    22 references. Stripping the obvious methods and background citations (PRISMA,\
+    \ Rayyan, SYRCLE, MINORS, JBI, RoB 2, Manstein 2004 fractional photothermolysis,\
+    \ Graber 2008 laser side effects, the Carver and Gowda reviews, the Cytrellis\
+    \ press release), the microcoring primary studies in the list are:\n  CLINICAL\
+    \ candidates: 34729291 Pozner 2021 (Cytrellis summary), 36262685 Gfrerer 2022\
+    \ (DONE), 37218872 Yi 2023 (enlarged pores), 38174806 Ahn 2024 (acne scars, DONE\
+    \ 2026-12-22), 38820175 Carruthers 2024 (perioral), and possibly 23357983 Fernandes\
+    \ 2013.\n  PRECLINICAL porcine, matching the review's \"three preclinical in vivo\
+    \ porcine studies\": 26627306 Russe 2015, 36683728 Ramot 2022, and one of Fernandes\
+    \ 2013 or the unindexed Lasers Surg Med 2019 item.\nWHAT IS STILL NOT ESTABLISHED,\
+    \ and do not overstate it: a reference list does not distinguish INCLUDED studies\
+    \ from background citations, so this is a shortlist of six for five slots, not\
+    \ the five. Both pages written so far say so in those words.\nWORTH NOTING FOR\
+    \ THE REVIEW'S OWN PAGE: Carruthers KH and Remy K are co-authors of the review\
+    \ AND of 38820175, so that candidate is a self-citation.\nTHE POOL IS THINNER\
+    \ THAN 112 PATIENTS SOUNDS. Gfrerer alone is 51 and Ahn is THREE, with no control,\
+    \ no scar scale and no statistic of any kind. If both are among the five, about\
+    \ 58 patients are spread across the other three. Ingest Pozner 2021, Yi 2023 and\
+    \ Carruthers 2024 next, one per tick; after those the row can be resolved with\
+    \ a shortlist rather than left open indefinitely."
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4
