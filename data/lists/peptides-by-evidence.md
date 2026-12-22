@@ -5,6 +5,8 @@ kind: best-of
 name: Peptides by evidence
 slug: peptides-by-evidence
 status: published
+tier_list_reviewed:
+- peptides
 tier_list:
   by: strength of the independent human evidence for a visible (cosmetic) skin benefit.
     Peptides are one of the most heavily marketed anti-aging ingredient classes, yet
@@ -27,7 +29,7 @@ tier_list:
     tier: weak
   title: Peptides by evidence
 type: list
-updated: '2026-08-18'
+updated: '2026-12-22'
 ---
 
 Ranks the peptides the site profiles by how much independent human evidence supports a visible skin benefit. Peptides are one of the most heavily marketed anti-aging ingredient classes, but the honest picture is thin: most claims rest on manufacturer studies or in-vitro data, and none reach the evidence level of retinoids or vitamin C. The general class story (signal, carrier, and neurotransmitter peptides) lives on [[peptides]]; this list is only the evidence ranking of the specific peptides profiled here.

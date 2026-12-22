@@ -1760,7 +1760,42 @@
     hyaluronic acid. This one is the cleanest because OTC drug labels split active
     from inactive explicitly, so it is mechanically checkable: for every covered product
     with an FDA label, compare the name against the active_ingredient field. Thayers
-    is the worked example, with witch hazel in the name and inactive on the label'
+    is the worked example, with witch hazel in the name and inactive on the label
+    THE NAIVE DETECTOR DOES NOT WORK, measured 2026-12-22, and this is worth recording
+    before anyone else tries it. The row says the comparison is "mechanically checkable".
+    The obvious implementation is not.
+
+    WHAT I RAN: for each product page containing the word "inactive", grab the text
+    after an "inactive ingredients" header, extract capitalised or chemical-looking
+    words from the product NAME, and flag any that appear in that text. It returned
+    75 of about 477 product pages, which is absurd for something the row itself calls
+    a third instance.
+
+    TWO BUGS, BOTH THE SAME FAMILY (the check measures the wrong layer, like the key-grep
+    and href-shape errors before it):
+
+    1. THE WINDOW SPILLS. A fixed character window after the header runs past the
+    end of the inactive list into surrounding prose, so an ACTIVE named in the next
+    paragraph scores as inactive. Winlevi was flagged for clascoterone, which is its
+    active; its page reads "inactive ingredients: cetyl alcohol..." and the window
+    swallowed nearby text naming the active.
+
+    2. BRAND NAMES MATCH. Thayers, CeraVe, EltaMD, Aveeno, Neutrogena, Cetaphil, Prequel
+    and Round Lab all appeared, because a brand name occurs in the prose near the
+    ingredient list. Worse, the Thayers hit was the RAPID ACNE TREATMENT, whose active
+    is Sulfur 10%, not the Blemish Clearing Toner that is this row''s actual worked
+    example.
+
+    WHAT A WORKING VERSION NEEDS: parse the ACTIVE ingredient field as a field, not
+    by proximity (openFDA drug/label.json gives active_ingredient separately, which
+    is the row''s own suggestion and the part I skipped); restrict name words to a
+    known ingredient vocabulary rather than any capitalised token, so brands cannot
+    match; and require BOTH that the name word is absent from the actives AND present
+    in the declared inactives, since absence alone is not the claim.
+
+    SO THE ROW IS STILL VALID AND STILL UNBUILT. Its premise is sound, its worked
+    example is real, and the shortcut is not available. Build it from openFDA active_ingredient
+    per product, not from page prose.'
 - name: Er:YAG versus CO2 for atrophic acne scars, by what the comparisons actually
     report
   type: list
