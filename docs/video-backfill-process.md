@@ -981,3 +981,43 @@ eleven cards). Both are `tier: weak` and both claim the aliases "PDRN" and
 "Polydeoxyribonucleotide", so `sk find "PDRN"` returns them as the top two
 hits. Retiring or merging a published page is the user's call, so it is
 queued rather than acted on.
+
+## PARKED, RANKED SLICE: Dr. Maren Locke, cursor 60, rows 61-75 (walked 2026-12-22)
+
+The cursor STAYS AT 60. This slice is BLOCKED, not judged-empty: it was walked
+and ranked, and then no caption fetch was available (7.7 hours since the last
+YouTube success, far too soon). Advancing would retire two vetted candidates
+for nothing. A later tick that holds a fetch should come straight here and spend
+nothing on re-listing or re-ranking.
+
+She is `product_recs: restricted` and the restriction does most of the work:
+her roster conflict records extensive Amazon Associates and ShopMy storefronts
+monetizing nearly every product mention. Eight of the fifteen rows are product
+reviews, favourites or routines by title and are excluded on sight, including
+"Reviewing $25 CeraVe Vitamin C Eye Cream", "12 DAYS OF SKINCARE FAVORITES",
+"$13.48 Vitamin C Serum?!", "My TOP Skincare Product of 2024!", "INSTANT
+RESULTS To Fix Redness Under $15!", "3 Drugstore Products To Fix Eyelash
+Mites!" and two current-routine uploads.
+
+| Views | Id | Title | Target page | Cards on it | Eligibility risk |
+|------:|----|-------|-------------|------------:|------------------|
+| 46,783 | `dxPAwRtRQ1A` | Should You SPEND $100 On A Neck Cream?! | `goals/neck-chest-decolletage-care` | **3** | HIGHER: a price-worth-it framing usually means named creams |
+| 34,605 | `WRMOvAYZ3RY` | Which Acid Is Best For YOUR Anti-aging Routine? Salicylic vs Glycolic | `ingredients/salicylic-acid`, `ingredients/glycolic-acid` | 8 and 9 | LOWER: an ingredient comparison, no product in the title |
+
+THE RANKING AND THE RISK POINT DIFFERENT WAYS, which is the useful part. The
+top row has both the higher view count and the emptier target page, so the two
+spread rules agree on it; but "should you spend $100 on X" is exactly the shape
+that turns into a review of three named creams, which this creator may not have
+carded. The second row is the safer bet on eligibility and lands on pages that
+are already moderately covered. Read the top row first and be ready to drop it.
+
+LOW and excluded on views: `aFnONM6P49U` 5 Hair Loss Tips at 25,443, whose
+target `conditions/hair-loss-thinning` already holds 16 cards anyway;
+`23m4WMagzN4` Choose The RIGHT Vitamin C Serum at 21,190; `9YrlCYaLFz8` Try
+THIS ingredient at 10,426.
+
+STILL REQUIRED when a fetch lands, because none of it is done: transcript,
+sponsorship scan, reading any hit in context, and counting brand mentions. Her
+pattern makes the brand-mention count the decisive check rather than the marker
+list, exactly as it was for the Aleksandra Brown PDRN rejection on 2026-12-20.
+
