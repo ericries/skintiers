@@ -1392,7 +1392,7 @@
 - name: Luke Maxfield board certification, primary verification
   type: person
   priority: 4
-  status: pending
+  status: done
   discovered_from: doctorly
   source: 'Six content pages and the roster asserted ''both board-certified dermatologists''
     for Shah and Maxfield with no source for Maxfield; softened 2026-12-17 to ''dermatologists
@@ -1453,4 +1453,32 @@
     than osteopathic ones, so expect it to confirm nothing about a DO. If that also
     yields no lookup, the honest resolution is to close this row saying the verification
     is not publicly available, rather than leaving it to cycle indefinitely. One attempt
-    per date, and a bot-block is still not data.'
+    per date, and a bot-block is still not data. FOURTH AND FINAL ATTEMPT, 2026-12-22,
+    and this row is now RESOLVED as not publicly verifiable. certificationmatters.org,
+    the ABMS public tool and the last route this row named, returns HTTP 403 with
+    a 4,971-byte Cloudflare interstitial titled "Just a moment..." That is a bot-block,
+    not data, so nothing was read from it and it is not counted as evidence either
+    way.
+
+    THE FOUR ROUTES, ALL NOW CLOSED: the AOA certification verification site (Cloudflare-blocked
+    twice, 2026-12-18); the American Board of Dermatology (readable, publishes no
+    public verification search, 2026-12-20); the American Osteopathic College of Dermatology
+    (readable, exposes only an informational membership page, an annual report and
+    a member login, no public directory, 2026-12-21); and certificationmatters.org
+    (bot-blocked today). Two of the four are blocked rather than negative, and ABMS
+    would in any case cover MD boards rather than the osteopathic ones relevant to
+    a DO.
+
+    WHY RESOLVING IS THE RIGHT CALL RATHER THAN CYCLING: this row''s own instruction
+    says to close it if certificationmatters yielded nothing. More importantly, NOTHING
+    ON THIS SITE DEPENDS ON THE ANSWER. The claim was softened on 2026-12-17 and the
+    current state is correct: the doctorly and muneeb-shah pages say "dermatologists
+    (Shah board-certified per the AOA)", and no page asserts certification for Maxfield.
+    A row that cannot be closed by any available means and whose answer changes nothing
+    is costing one verification attempt a day for no benefit.
+
+    IF IT IS EVER REOPENED, do not repeat these four. The remaining routes are a state
+    medical board licensure lookup, which records licensure and not board certification
+    and so cannot answer the question, or asking the creator directly, which this
+    project does not do. The honest statement for a reader is the one already on the
+    pages: his co-host''s certification is sourced and his is not claimed.'
