@@ -33,6 +33,18 @@ tier_list:
   title: What clears comedones, by evidence
 type: goal
 updated: '2026-09-24'
+videos:
+- title: Can You Actually Get Rid of Sebaceous Filaments?
+  creator: Dr. Aleksandra Brown, DO, FAAD
+  creator_slug: aleksandra-brown
+  credential: Board-certified dermatologist (DO, FAOCD, FAAD), practicing at River Ridge Dermatology / HCA Virginia (LewisGale), Blacksburg VA
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=hWMSwBRNBhs
+  posted: '2026-09-10'
+  related: [blackheads-clogged-pores, enlarged-pores, salicylic-acid, retinoids, tretinoin, niacinamide, oily-skin, sulfur]
+  thesis: Board-certified dermatologist Dr. Aleksandra Brown argues that the tiny dots on the nose and chin people try to extract are usually sebaceous filaments rather than blackheads or dead skin, that everyone has them, and that they cannot be removed for good because the oil refills them. Her stated aim is to make them less visible, and the routine she recommends is a salicylic acid cleanser, then alternating a salicylic acid toner with a retinoid on separate nights, a weekly sulfur or clay mask, and niacinamide in the morning for very oily skin. She tells viewers to skip pore strips, harsh scrubs and DIY filament masks, on the grounds that any improvement lasts a day or two and comes with a risk of barrier damage. She names no products or brands anywhere in the video.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Blackheads and whiteheads are comedones, the non-inflammatory clogged pores of [[acne]]: an open comedone (a blackhead) is a plug whose surface is exposed to air, while a closed comedone (a whitehead) is sealed over. "Congestion" is an informal term for skin dotted with them. They are cleared and prevented with the same evidence-based topicals used for acne, led by topical [[retinoids]]; the American Academy of Dermatology's 2024 acne guideline makes a strong recommendation for topical retinoids and benzoyl peroxide, and a conditional one for salicylic acid and azelaic acid.[^aad]

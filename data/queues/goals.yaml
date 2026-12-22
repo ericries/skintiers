@@ -1986,3 +1986,16 @@
     what a back-bar or retail commission arrangement is, and how the site''s own creator-vetting
     rubric already handles the same conflict. Note the clip also criticises one named
     training brand, which is commentary and not evidence.'
+- name: Retire or merge the duplicate blackhead goal pages
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: blackheads-comedones-congestion
+  source: 'Found while choosing a target for a video card on 2026-12-21: goals/blackheads-comedones-congestion
+    (''Blackheads, comedones, and congestion'') and goals/blackheads-clogged-pores
+    (''Blackheads and Clogged Pores'') are BOTH published and both open by defining
+    an open comedo. They had 0 video cards each, which is how the overlap surfaced.
+    This is the same class as the PDRN ingredient pair queued on 2026-12-20. Retiring
+    or merging a published page is the user''s call, so this row is a FLAG, not a
+    licence to delete. If they are merged, the card added today sits on the congestion
+    page.'
