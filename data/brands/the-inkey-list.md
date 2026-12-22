@@ -5,7 +5,7 @@ name: The INKEY List
 slug: the-inkey-list
 status: published
 type: brand
-updated: '2026-08-08'
+updated: '2026-12-22'
 videos:
 - title: Continuing Skincare Trends, Lindsay Lohan, Inkey List vs. The Ordinary & Longest Working Countries
   creator: Dr. Muneeb Shah (DermDoctor)
@@ -27,6 +27,8 @@ The INKEY List is a British direct-to-consumer skincare brand that sells single-
 
 - [[the-inkey-list-retinol-serum|The INKEY List Retinol Serum]]: a discontinued-in-the-US, budget entry-level retinoid serum built on retinyl acetate and a diluted Granactive Retinoid blend.
 - [[the-inkey-list-starter-retinol-serum|The INKEY List Starter Retinol Serum]]: the replacement dual-retinoid serum, pairing hydroxypinacolone retinoate with 0.01% retinal.
+- [[the-inkey-list-tranexamic-acid-night-treatment|The INKEY List Tranexamic Acid Night Treatment]]: a dark-spot serum with a declared 2% [[tranexamic-acid]] and 2% [[ascorbyl-glucoside]].
+- [[the-inkey-list-oat-cleansing-balm|The INKEY List Oat Cleansing Balm]]: an oil-to-milk balm built on sweet almond oil, with [[colloidal-oatmeal]] as its named ingredient.
 
 ## Sources
 

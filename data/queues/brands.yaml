@@ -1121,7 +1121,26 @@
     \ pairs. Linking them would cement a duplicate into a brand page. Leave them until\
     \ the user rules on that row, exactly as the 2026-11-23 note did.\nWORST REMAINING,\
     \ all at 2: youth-to-the-people, the-inkey-list, murad, and eleven others at 1\
-    \ or 2."
+    \ or 2. THE ROW'S COUNT IS STALE. It says 28 brand pages have unlinked products.\
+    \ Measured 2026-12-22 by comparing each published product's `brand:` field against\
+    \ the brand page's body text: the real figure was THIRTEEN, and is now TEN after\
+    \ this batch. Do not re-copy the 28.\n\nDONE THIS BATCH, three pages, six product\
+    \ links:\n- youth-to-the-people gains the Superfood Air-Whip moisture cream and\
+    \ the Superfood Antioxidant Cleanser.\n- the-inkey-list gains the Tranexamic Acid\
+    \ Night Treatment and the Oat Cleansing Balm.\n- murad gains Resurgence Retinal\
+    \ ReSculpt and Retinol Youth Renewal.\nEach descriptor names the actual active\
+    \ from the product's own page rather than repeating the brand's framing, and links\
+    \ the ingredient page where one exists.\n\nONE PAGE IS BLOCKED AND SHOULD BE SKIPPED\
+    \ UNTIL THE USER RULES. paulas-choice has exactly two unlinked products and both\
+    \ are the DUPLICATES parked for retirement: paulas-choice-skin-perfecting-2-bha-liquid-exfoliant\
+    \ and paulas-choice-skin-perfecting-8-aha-gel-exfoliant, each of which duplicates\
+    \ a shorter-slugged page. They are two of the three entries in SHARED_NAMES in\
+    \ tests/test_alias_uniqueness.py. Linking them would wire the duplicates into\
+    \ the brand page and make the retirement harder, so they are deliberately left\
+    \ unlinked. Note this means the row can never reach zero while those pairs stand.\n\
+    \nREMAINING TEN, worst first: revive-light-therapy 2, paulas-choice 2 (blocked,\
+    \ above), then one each on torriden, therabody, prequel, pollogen, panoxyl, nuface,\
+    \ la-roche-posay, el-global-trade."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3

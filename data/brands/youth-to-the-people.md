@@ -5,7 +5,7 @@ name: Youth To The People
 slug: youth-to-the-people
 status: published
 type: brand
-updated: '2026-08-04'
+updated: '2026-12-22'
 ---
 
 Youth To The People is a California vegan skincare brand founded in 2015 by cousins Joe Cloyes and Greg Gonzalez; L'Oréal signed an agreement to acquire it on December 8, 2021, and it now operates within L'Oréal Luxe.[^loreal-pr][^beautymatter]
@@ -29,6 +29,8 @@ Youth To The People markets itself around vegan, plant-derived "superfood" ingre
 ## Products reviewed here
 
 - [[youth-to-the-people-retinal-niacinamide-serum|Youth To The People Retinal + Niacinamide Youth Serum]]: a leave-on night serum pairing 0.15% retinaldehyde with 5% niacinamide, ceramides, and adaptogenic plant extracts, named NYT Wirecutter's "Best for sensitive skin" retinoid pick.
+- [[youth-to-the-people-superfood-air-whip-moisture-cream|Superfood Air-Whip Hyaluronic Acid Moisture Cream]]: a leave-on moisturizer built on glycerin and [[hyaluronic-acid]], with [[3-o-ethyl-ascorbic-acid]] as its vitamin C derivative.
+- [[youth-to-the-people-superfood-antioxidant-cleanser|Superfood Antioxidant Cleanser]]: a gel face wash whose "superfood" framing rests on kale, spinach and green tea extracts.
 
 ## Sources
 
