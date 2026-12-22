@@ -5453,7 +5453,42 @@
     DO NOT fix one by adding a CLASS name as an alias for a member. AHA was refused
     for glycolic-acid on exactly these grounds: it is the class, it resolves to lactic-acid,
     and aliasing it to one member would mis-point every query about the class. Vitamin
-    A was refused for retinol for the same reason.'
+    A was refused for retinol for the same reason. SWEEP RUN 2026-12-22. Three results,
+    and one correction to how this row has been described elsewhere.
+
+
+    1. THE FULL-NAME HALF IS CLEAN. All 237 published ingredient pages were checked
+    by running find_entities on each page''s own `name` field: every one returns itself
+    as the top hit. 0 failures. The four original examples (ethylhexyl salicylate,
+    glycerol, BPO, GHK-Cu) were all ALTERNATIVE names, not page names, so the generator
+    is the alias and abbreviation layer, not `name`.
+
+
+    2. THE ABBREVIATION HALF HAS EXACTLY THREE MIS-RESOLUTIONS, AND ALL THREE WERE
+    ALREADY KNOWN. Of 97 abbreviation-style aliases across all published types (length
+    <= 8 with two or more capitals), these resolve elsewhere: RFMN (claimed by rf-microneedling-acne-scars,
+    won by fractional-radiofrequency-microneedling), PDRN (claimed by polydeoxyribonucleotide-pdrn,
+    won by pdrn) and NuFACE (claimed by the Trinity product, won by the brand). Every
+    one is already an entry in SHARED_ALIASES in tests/test_alias_uniqueness.py, documented
+    there since 2026-12-15 under its own class. So the alias layer currently holds
+    NO unknown collisions, and this sweep confirms the existing gate from a different
+    direction rather than finding anything new.
+
+
+    3. ONE FIXED: the bare brand name NuFACE is no longer an alias of nuface-trinity-microcurrent-device,
+    because the brand page owns it, and the SHARED_ALIASES entry was removed with
+    it. find_entities(''NuFACE'') now returns the brand. The test passes. RFMN and
+    PDRN were NOT touched: RFMN is genuinely ambiguous between a general hub and an
+    acne-scar-specific one, which this row says should stay ambiguous, and PDRN is
+    the duplicate page pair already queued for the user.
+
+
+    COST, WHICH THE ROW UNDERSTATES. It calls this "a self-contained local sweep with
+    no network", true but misleading: find_entities rescans the whole corpus on every
+    call, so the sweep is O(queries x corpus). 237 name queries took about three minutes.
+    The full alias set across roughly 1300 published pages ran 45 minutes at a healthy
+    load average of 8 without finishing and was killed. A full-alias version must
+    build the index ONCE and query it in memory; do not re-run the naive loop.'
 - name: Potassium sorbate and sodium benzoate, the acid-preservative pair
   type: ingredient
   priority: 5

@@ -44,7 +44,6 @@ SHARED_ALIASES = {
     'lotrimin ultra': ['butenafine', 'lotrimin-ultra-athletes-foot-cream', 'lotrimin-ultra-butenafine-1-cream'],
     'mentax': ['butenafine', 'mentax-butenafine-1-cream'],
     'microcurrent facial device': ['microcurrent-for-facial-skin', 'nuface-trinity-microcurrent-device'],
-    'nuface': ['nuface', 'nuface-trinity-microcurrent-device'],
     'nuface trinity plus': ['nuface-trinity-microcurrent-device', 'nuface-trinity-plus-device'],
     'pdrn': ['pdrn', 'polydeoxyribonucleotide-pdrn'],
     'pmid 16766489': ['draelos-2006-niacinamide-2-facial-sebum-production', 'niacinamide-sebum-studies'],

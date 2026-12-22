@@ -1,7 +1,6 @@
 ---
 aliases:
 - NuFACE Trinity
-- NuFACE
 - TRINITY+
 - NuFACE microcurrent
 - K181008
@@ -42,7 +41,7 @@ price:
 slug: nuface-trinity-microcurrent-device
 status: published
 type: product
-updated: '2026-10-17'
+updated: '2026-12-22'
 ---
 
 The NuFACE Trinity is a handheld microcurrent device from Carol Cole Company, cleared by the FDA in October 2018 under 510(k) number K181008.[^fda] Its summary describes it plainly: "It produces microcurrent discharged through the two spherical probes".[^fda] The current retail version is the TRINITY+ Starter Kit at $395.00.[^brand] The home device landscape is on [[home-use-skincare-devices-by-evidence]].
