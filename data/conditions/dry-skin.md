@@ -118,6 +118,16 @@ videos:
   related: [tretinoin, skin-barrier-repair, retinoids]
   thesis: Esthetician Jenn Lexi, who identifies herself as an esthetician rather than a dermatologist or cosmetic chemist, explains why skin flakes around the nose and mouth in winter and on tretinoin. She says tretinoin collects in the crevices of the face, that cold air holds less humidity while wind strips moisture away, so the two compound each other, and she warns that licking chapped lips makes it worse because saliva carries a digestive enzyme. Her fixes are the sandwich method, meaning moisturiser applied before the tretinoin and again after, which she says slows absorption and reduces irritation, plus keeping tretinoin off the mouth, lips and nose and layering a thick occlusive only on the dry patches so a heavy cream does not clog the rest of the face.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Accutane skincare routine explained by a beauty product developer
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@kristingl/video/7683579188250463502
+  posted: '2026-09-09'
+  related: [isotretinoin, acne, skin-barrier-strengthening, moisturizing]
+  thesis: Answering a viewer question, beauty product developer Kristin Leite, who is not a dermatologist or cosmetic chemist, sets out how she would build a routine around the dryness that oral isotretinoin causes, describing the drug as an oral retinoid that dramatically reduces the oil produced by the sebaceous glands. Her sequence is a very gentle cleanser with no actives, then a hydrating and soothing step she says barrier-repair products suit well, then a moisturizer chosen for how much moisture the skin needs without clogging pores, on the assumption that anyone taking the drug was acne prone to begin with. Where one gel cream is not enough she suggests layering two, or a lightweight cream with a gel cream over it. She names no product and no brand anywhere in the clip.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

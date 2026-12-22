@@ -2256,8 +2256,9 @@
   conflict: Paid Chief Medical Advisor to Nutrafol (hair-growth supplement brand); bio links a stan.store link-in-bio storefront (possible aff
   posted: '2026-05-04'
   feed_rank: 5
-  status: pending
+  status: skipped
   duration: 128
+  skip_reason: no page owns sleep; queued as goal 'Sleep and skin' 2026-12-22 with this clip id recorded as its first card
 - id: vtfG3f6fkNw
   title: Reacting to America Ferrera's Skin Care Routine
   creator: Hyram (Skincare by Hyram)
