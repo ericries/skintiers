@@ -1999,3 +1999,28 @@
     or merging a published page is the user''s call, so this row is a FLAG, not a
     licence to delete. If they are merged, the card added today sits on the congestion
     page.'
+- name: Sleep and skin
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: diet-and-skin
+  source: 'Grounded in TikTok 7636102990654360846 (Dr Heather Woolery-Lloyd, board-certified
+    dermatologist, 128s, manual captions, posted 2026-05-04, transcript READ IN FULL
+    from the cache). The clip was NOT carded because no page on this site owns sleep:
+    sk find ''sleep'' returns nothing, and attaching sleep-hygiene advice to an unrelated
+    hub would be a mismatch. It is a real gap, not an invented hub, because the site
+    already covers diet-and-skin as the analogous lifestyle factor and because two
+    separate clips from this creator make skin-specific sleep claims.
+
+    WHAT A PAGE WOULD HAVE TO CHECK, since all of these are currently unsourced assertions
+    from one creator: that skin cell turnover peaks during sleep; that chronic sleep
+    deprivation raises cortisol, accelerates collagen breakdown and weakens the barrier
+    (from the caption of clip 7636814223166754061); and the sleep-hygiene specifics
+    she attributes to studies, namely a 60 to 67F bedroom with a 65F sweet spot, that
+    small amounts of light suppress melatonin, and that pink noise may beat white
+    noise. Her conflict matters here: she is a paid Chief Medical Advisor to Nutrafol
+    and runs a stan.store storefront, so the clip is eligible only because it names
+    no product, and a page must not inherit her framing.
+
+    If this page is built, that 128s clip is its obvious first video card and needs
+    no new fetch.'

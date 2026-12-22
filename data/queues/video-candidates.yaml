@@ -383,7 +383,8 @@
   conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
   posted: '2026-09-04'
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: day-in-the-life motherhood clip, not single-topic; creator has an own-brand line
 - id: '7681430662028545294'
   title: There’s nothing that will prepare you.  Every stage of motherhood is ...
   creator: Dr. Aegean Chan
@@ -396,7 +397,8 @@
   conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
   posted: '2026-09-03'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: motherhood clip, not skincare education
 - id: -HieMKKdAPs
   title: How to Use Peptides in Your 40s | Dermatologist Guide
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -2038,7 +2040,8 @@
   conflict: null
   posted: '2026-09-06'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: vague collab clip, no single topic
 - id: gTN8fYMs1nY
   title: My Korean Pharmacy OTC Haul!
   creator: Gothamista
@@ -2196,7 +2199,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-11'
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: makeup shade talk, not skincare
 - id: '7684387389673868564'
   title: if it’s not heart, star or daisy I don’t want it
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -2209,7 +2213,8 @@
   conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
   posted: '2026-09-11'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: makeup, not skincare
 - id: '7638985215381196046'
   title: 💄 Iconic brand MAC Cosmetics is now available at Sephora! 🏬 MAC Cosme...
   creator: Dr. Heather Woolery-Lloyd (drheathermd)
@@ -2222,8 +2227,9 @@
   conflict: Paid Chief Medical Advisor to Nutrafol (hair-growth supplement brand); bio links a stan.store link-in-bio storefront (possible aff
   posted: '2026-05-12'
   feed_rank: 3
-  status: pending
+  status: skipped
   duration: 50
+  skip_reason: 'promotional on its face: MAC Cosmetics now at Sephora'
 - id: '7636814223166754061'
   title: HORROR MOVIES AS A DERMATOLOGIST🚨 HERE'S WHY⬇️ 🍋Using lemon juice to ...
   creator: Dr. Heather Woolery-Lloyd (drheathermd)
@@ -2236,7 +2242,8 @@
   conflict: Paid Chief Medical Advisor to Nutrafol (hair-growth supplement brand); bio links a stan.store link-in-bio storefront (possible aff
   posted: '2026-05-06'
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: 6 seconds, far below the 25s floor (queue row had duration None); its five claims live in the caption text, not a readable transcript
 - id: '7636102990654360846'
   title: Doctor approved sleep routine. Save this and try these tips if you ca...
   creator: Dr. Heather Woolery-Lloyd (drheathermd)
