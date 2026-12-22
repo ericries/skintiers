@@ -2041,3 +2041,16 @@
     was associated with more solar lentigines, and they were commoner in women in
     this cohort. Ground the page in a dermatology reference, with the cross-sectional
     caveat; the study is an association, not a cause.'
+- name: Dyshidrotic eczema
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: molluscum-contagiosum
+  source: 'Found 2026-12-22 while ranking video candidates: sk find ''dyshidrotic
+    eczema'' returns nothing, so the site has no page for it although it covers atopic
+    dermatitis and several other eczema-adjacent conditions. A Doctorly upload on
+    it (''Treat Itchy Fingers FAST: Dyshidrotic Eczema'', id DBCyRDvEylo) is pending
+    in the video queue and was NOT carded precisely because no page owns the topic,
+    so a card would follow the page immediately. Note that creator is product_recs
+    restricted and heavily monetized, so the clip needs the full scan before it is
+    used.'

@@ -231,7 +231,7 @@
   channel: https://www.youtube.com/@danielsugaimd/videos
   product_recs: restricted
   conflict: Chief Medical Officer of hair-growth-serum brand REYUS; advisory-board member of Bubble Skincare; periodic disclosed paid brand partnerships
-  last_pulled: '2026-10-27'
+  last_pulled: '2026-12-22'
 - name: Jen Novakovich (The Eco Well)
   creator_slug: jen-novakovich
   backfill_cursor: 9999

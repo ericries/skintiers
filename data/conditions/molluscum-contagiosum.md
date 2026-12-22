@@ -51,6 +51,16 @@ videos:
   related: []
   thesis: Board-certified dermatologist Andrea Suarez, who posts as Dr Dray, runs through named clinical signs that point to a specific infection. For molluscum contagiosum she describes firm fleshy pink bumps with a central dimple she calls umbilication, spread when the virus enters small cracks in the skin and then reaches neighbouring areas, and mentions the grimly named boat sign, short for beginning of the end. For tinea capitis she describes the ear sign, a red scaly patch on the helix and behind the ear, and stresses that scalp ringworm needs oral antifungal treatment because the fungus sits down inside the follicle where a cream cannot reach it. For tinea versicolor she describes the scratch sign and explains the rash comes from Malassezia yeast that lives on everyone but thrives on oily sweaty skin, particularly in hot humid climates or in people who sweat heavily.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Dermatologist Explains Molluscum and Why I Favor Treating It
+  creator: Dr. Daniel Sugai
+  creator_slug: daniel-sugai
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=7JOTo7BBh-4
+  posted: '2026-09-14'
+  related: [ycanth-cantharidin-topical-solution, topical-corticosteroids, atopic-dermatitis]
+  thesis: Board-certified dermatologist Dr. Daniel Sugai explains that molluscum contagiosum is caused by a pox virus, spreads easily between siblings and classmates, and argues for treating it rather than waiting the six months to a year a watchful-waiting approach implies. He calls the virus harmless and weak compared with HPV, but says it can leave a shallow depressed scar like a chicken pox mark, which is his reason for not leaving facial lesions alone. He describes in-clinic liquid nitrogen and cantharidin, a beetle-derived extract applied to blister the lesions, while warning against home freeze-off kits and against caustic chemicals found online, particularly near the eyes. He also notes topical steroids can make molluscum spread, and says plainly that he does not know whether pool water itself transmits the virus.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

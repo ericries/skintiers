@@ -5855,3 +5855,17 @@
     a product has rather than that it has ceramides, and should be explicit that the
     barrier-repair literature concerns ceramides with cholesterol and free fatty acids
     in ratio, not a single species.'
+- name: Minoxidil
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: hair-loss-thinning
+  source: 'Found 2026-12-22: sk find ''minoxidil'' returns NOTHING. The site has conditions/hair-loss-thinning
+    whose tier_list block is EMPTY, and the best-evidenced over-the-counter hair-loss
+    active has no page to rank in it, which is a plausible reason that list has never
+    been filled. Two roster creators have uploads on it pending in the video queue
+    (daniel-sugai ''Surprising Facts About Minoxidil''), so a card would follow the
+    page immediately. Build it from the FDA monograph and the NDC directory, not brand
+    copy: topical minoxidil is an OTC monograph active at 2 and 5 percent, so check
+    marketing_category before writing anything about approval, and keep oral minoxidil,
+    which is prescription and off-label for hair, clearly separate.'
