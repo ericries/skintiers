@@ -1016,8 +1016,33 @@ target `conditions/hair-loss-thinning` already holds 16 cards anyway;
 `23m4WMagzN4` Choose The RIGHT Vitamin C Serum at 21,190; `9YrlCYaLFz8` Try
 THIS ingredient at 10,426.
 
-STILL REQUIRED when a fetch lands, because none of it is done: transcript,
-sponsorship scan, reading any hit in context, and counting brand mentions. Her
-pattern makes the brand-mention count the decisive check rather than the marker
-list, exactly as it was for the Aleksandra Brown PDRN rejection on 2026-12-20.
+**RESOLVED 2026-12-22, AND BOTH ROWS FAILED.** Two cookie-backed fetches were
+spent, both candidates were read in full, and both are rejected. The cursor has
+moved to 75 because the slice is now JUDGED rather than blocked.
+
+`dxPAwRtRQ1A`, the 46.8k neck-cream video, is the clearer reject and it is worse
+than the named-creams risk this section predicted. The transcript contains
+"they sent this to me so they are sponsoring this device portion of the video",
+which is a disclosed sponsorship AND a gifted product in one sentence, plus "i'm
+going to include the links for both of these in the description of this video".
+
+`WRMOvAYZ3RY`, the 34.6k salicylic-versus-glycolic explainer, is the harder
+call and was rejected on the strict reading. Its 1,465 words are genuine
+category education, AHA against BHA and which skin texture suits which, with
+only one brand named in passing. But it opens with "everything i mentioned in
+this video will be linked in the description" and later "i will link my
+favorite budget friendly gentle cleansers in the description". Against a
+creator whose roster conflict records storefronts monetizing nearly every
+product mention, a blanket affiliate callout over the whole video is
+monetization of its content, which is how the TikTok lane has treated
+link-in-bio callouts and their euphemisms.
+
+WHAT THIS CREATOR LOOKS LIKE, for whoever walks rows 76 to 90: two for two on
+monetization callouts, and her channel name is The Budget Dermatologist, a
+format built on telling viewers what to buy cheaply. The restricted tier still
+has a path, and the Aleksandra Brown sebaceous-filaments clip carded on
+2026-12-22 shows its shape: no product named, no link callout, categorical
+advice only. Expect most of this catalogue to fail that test and rank
+accordingly, preferring titles that promise a mechanism over titles that
+promise a purchase.
 
