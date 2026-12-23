@@ -1274,7 +1274,7 @@
 - name: 'Eye creams: whether the category is justified'
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: periorbital-wrinkles
   source: Grounded in this hub. The site now grades five items for the eye area and
     carries several dedicated eye products, without anywhere addressing the standing
@@ -2024,3 +2024,15 @@
 
     If this page is built, that 128s clip is its obvious first video card and needs
     no new fetch.'
+- name: Split-face and split-body designs
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: do-you-need-an-eye-cream
+  source: 'Already queued as ''Split-face and split-body study designs: why treating
+    one side is stronger''; noting a second page now WANTS it. do-you-need-an-eye-cream
+    published 2026-12-23 needed to explain why a split-face design is the shape that
+    would settle the eye-cream question, found no page to link, and had to describe
+    it in prose instead. The site cites at least three split-face studies (bissett-2005-niacinamide-aging-facial-skin-split-face-rct,
+    grimes-2026-malassezin-vs-hydroquinone, draelos-2025-age-inhibiting-moisturizer),
+    so the explainer would have real inbound demand.'

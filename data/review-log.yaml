@@ -19269,3 +19269,8 @@ ahn-2024-microcoring-acne-scars-pmid-38174806:
   score: 8
   verdict: publish
   note: 'Main-loop verification against the PubMed efetch XML. Every quoted string matched, including the conflict statement and the conclusion''s ''lasting and quantifiable results''. Citation 30(1):e13545, DOI, PMCID and the eight-author list read from the record. The page''s central claim is an ABSENCE and it was established by reading the entire abstract: n=3, no control, no randomisation, no named scar scale, no assessor, no percentage or p-value anywhere, two-month follow-up. The arithmetic about Remy''s pool (51 of 112 patients from Gfrerer, leaving roughly 58 across three other studies if both are among the five) is stated conditionally because the review names its included studies only in its full text.'
+do-you-need-an-eye-cream:
+  last_reviewed: '2026-12-22'
+  score: 8
+  verdict: publish
+  note: 'Main-loop verification. Both load-bearing quote sets were re-fetched from PubMed and string-matched today rather than trusted from this site''s own study pages: Ha 2005 ''three fresh adult cadavers'', ''the upper eyelid had the thinnest skin'', ''3.30 times thicker'', ''2.8 times thicker''; Meng 2022 ''118 participants'', the eight-site list, and the men-versus-women sentence with its two named exceptions. The page''s central absence, that Meng 2022 does not say which site is thinnest, was established by reading its whole abstract. ONE ERROR CAUGHT BY LINT: the draft linked [[split-face-and-split-body-designs]], a slug I invented for what is only a QUEUED goal row, not a page; replaced with prose. The dependency this row carried, the eyelid-thickness study, was confirmed resolved before writing.'

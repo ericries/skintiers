@@ -14,12 +14,12 @@ tier_list:
   - anua-pdrn-caffeine-rejuvenating-eye-cream
   title: Eye creams and under-eye products by evidence
 type: list
-updated: '2026-08-30'
+updated: '2026-12-23'
 ---
 
 Eye creams are a small, crowded category and most of the marketing outruns the evidence. Per [[dark-circles]], topicals mainly help the pigmentary type of dark circle, and only modestly; retinoids are the best-studied active for that, brighteners are adjuncts, and caffeine gives a real but transient de-puffing effect rather than fixing pigment or hollowing. Nothing here reaches vascular or structural dark circles, which respond better to lasers or fillers, outside topical skincare.
 
-Only a handful of dedicated eye-area products exist on the site so far; this list ranks those, not the wider category.
+Only a handful of dedicated eye-area products exist on the site so far; this list ranks those, not the wider category. Whether the category itself is justified, as opposed to which product in it ranks highest, is argued separately on [[do-you-need-an-eye-cream]].
 
 ## The tier list
 
