@@ -5,11 +5,11 @@ name: Dry Hair
 slug: dry-hair
 status: published
 tier_list:
-  by: 'hair-specific evidence only. Almost nothing here is graded on a dry-hair trial,
-    because almost no dry-hair trials exist: the ranking below reflects what has been
-    measured on hair fibres, and the site covers only two of the ingredients that
-    have been. Skin-side grades on these pages do not transfer, because the question
-    on hair is what happens to a dead keratin fibre, not to living skin'
+  by: 'what has actually been measured on hair fibres. A skin grade is not a hair grade:
+    the hair shaft is dead keratin, so an ingredient well evidenced on skin can be wholly
+    untested here and reads as untested. This ranking is INCOMPLETE by design. Coconut oil
+    is the best-evidenced ingredient for this problem and has no page here yet, so read the
+    two entries below as the graded minority rather than as the field'
   items:
   - note: Named in the standard hair-cosmetics review as the most used and most active
       conditioning agent, working by lubricating the cuticle and restoring the water-repellency
@@ -23,13 +23,13 @@ tier_list:
       oil being a hydrocarbon with no affinity for hair protein.
     slug: mineral-oil
     tier: minimal
-  title: What the site can actually rank for dry hair, which is two things
+  title: Dry-hair ingredients by hair-fibre evidence (incomplete)
 type: condition
-updated: '2026-12-20'
+updated: '2026-12-23'
 videos: []
 ---
 
-Dry hair is a fibre problem, not a skin problem. The hair that leaves your scalp is already dead, so nothing applied to it heals: what "dry" describes is a cuticle whose lipid layer has been stripped, which makes the fibre absorb water it should repel, tangle, break and stop reflecting light.[^dias][^csuka] That distinction decides what can work, and it is why this hub grades differently from the rest of the site.
+Dry hair is a fibre problem, not a skin problem. The hair that leaves your scalp is already dead, so nothing applied to it heals: what "dry" describes is a cuticle whose lipid layer has been stripped, which makes the fibre absorb water it should repel, tangle, break and stop reflecting light.[^dias][^csuka] That distinction decides what can work, and it is why an ingredient's skin evidence says nothing about it here.
 
 > **The thing most dry-hair advice gets backwards.** The damage is cumulative and the causes are known: bleach, dye, perms, chemical straightening, surfactants, sun and age all accelerate lipid loss from the fibre, and a 59-study systematic review ties that loss directly to hair that is "dehydrated, breakable, disordered, and dull".[^csuka] So the largest available effect is not a product. It is doing less of what caused it. Products that help do so by sitting on the fibre, and they wash off.
 
@@ -49,14 +49,14 @@ Breakage is mechanical and depends on whether the hair is wet. "Combing dry hair
 
 **Conditioner, and the physics behind it is not controversial.** Washing leaves the fibre negatively charged; conditioners "act by neutralizing the electrical negative charge of the hair fiber by adding positive charges and by lubricating the cuticle", using five ingredient families: polymers, oils, waxes, hydrolyzed amino acids and cationic molecules.[^dias] Silicone is named as "the most active and used conditioner agent", with different silicones differing in how much they deposit and how easily they wash out ([[dimethicone]]).[^dias]
 
-**One oil has a real measurement behind it, and it is coconut oil.** In the only head-to-head comparison this page can point to, coconut, sunflower and mineral oil were tested as pre-wash and post-wash treatments on damaged and undamaged hair. Coconut oil "was the only oil found to reduce the protein loss remarkably" in both, while sunflower and mineral oil "do not help at all in reducing the protein loss from hair".[^rele] The stated mechanism is that coconut oil is a triglyceride of lauric acid with a low molecular weight and a straight chain, so it penetrates the shaft, whereas mineral oil is a hydrocarbon with no affinity for protein and sunflower oil is too bulky.[^rele] Read the provenance before repeating it: both authors were in the Research and Development Department, Nature Care Division, Marico Industries Ltd., a hair-oil manufacturer, and the finding favours the ingredient class their employer sells.[^rele] The site has no coconut oil page yet, which is why the tier list above cannot rank it.
+**One oil has a real measurement behind it, and it is coconut oil.** In the only head-to-head comparison this page can point to, coconut, sunflower and mineral oil were tested as pre-wash and post-wash treatments on damaged and undamaged hair. Coconut oil "was the only oil found to reduce the protein loss remarkably" in both, while sunflower and mineral oil "do not help at all in reducing the protein loss from hair".[^rele] The stated mechanism is that coconut oil is a triglyceride of lauric acid with a low molecular weight and a straight chain, so it penetrates the shaft, whereas mineral oil is a hydrocarbon with no affinity for protein and sunflower oil is too bulky.[^rele] Read the provenance before repeating it: both authors were in the Research and Development Department, Nature Care Division, Marico Industries Ltd., a hair-oil manufacturer, and the finding favours the ingredient class their employer sells.[^rele] Coconut oil has no page here yet, so the ranking above is missing its strongest entry.
 
 **Hydrolysed protein deposits on the cuticle rather than repairing it.** Keratin hydrolysates from nails, horns, wool, hair and feathers are used in hair products, and feather-derived hydrolysed protein "was deposited on the cuticle scales, and helped sealing the cuticle especially after heating with a flat iron, improving hair color and shine".[^dias] Sealing the outside is a cosmetic effect that lasts until the next wash; it is not reconstruction.
 
 ## What's overhyped
 
 - **"Sulfate-free" as a dryness fix.** The review is blunt that the term is theoretical: a sulfate-free shampoo "creates a minimum electrical net, but there are no published analysis about effectiveness of these products regarding either cleansing power or hair shaft aggression".[^dias] Surfactant use does accelerate lipid loss, which is a reason to wash gently, but that is not evidence that removing one surfactant class does anything measurable.
-- **Oils in general, on the strength of coconut oil in particular.** The one trial tested three oils and two of them did nothing. The site's pages for [[argan-oil]], [[olive-oil]] and [[shea-butter]] grade them on skin, and none of them was in that comparison, so nothing here says whether they behave like coconut oil or like sunflower oil. Treat "a nourishing oil" as an untested claim until someone measures that oil on hair.
+- **Oils in general, on the strength of coconut oil in particular.** The one trial tested three oils and two of them did nothing. [[argan-oil]], [[olive-oil]] and [[shea-butter]] carry grades for skin uses, which say nothing about hair, and none of the three was in that comparison, so nothing establishes whether they behave like coconut oil or like sunflower oil. Treat "a nourishing oil" as an untested claim until someone measures that oil on hair.
 - **Repairing split ends.** The ends relate to the cortex and the fibre is dead.[^sinclair] A product can glue a split closed cosmetically; cutting is the only thing that removes one.
 
 ## The Evidence
@@ -66,8 +66,8 @@ The honest summary is that the mechanism is well described and the interventions
 ## See Also
 
 - [[hair-loss-thinning]], a different hair complaint with a different evidence base
-- [[dimethicone]] and [[mineral-oil]], the two ingredients here the site grades
-- [[glycerin]] and [[panthenol]], humectants this site grades on skin, both used in hair products, neither tested for dry hair in the sources read here
+- [[dimethicone]] and [[mineral-oil]], the two ingredients with hair-fibre evidence either way
+- [[glycerin]] and [[panthenol]], both common in hair products and both untested for dry hair in the sources read here; their existing grades are for skin uses and do not carry over
 
 ## Sources
 

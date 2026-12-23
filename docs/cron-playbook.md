@@ -17,13 +17,47 @@ from the prompts it replaces, so no guardrail was reworded in the move.
 
 PURPOSE & SCOPE (this decides how much to write — obey it):
 - The site's CORE VALUE is product reviews + evidence tier lists, backed by ingredient evidence. Concentrate effort there.
-- product / ingredient: CORE. Write the full standard page (product-page standard / prose "## The Rubric"). Worth the depth and the Opus critic. FOR INGREDIENT PAGES: also set a top-level evidence `tier:` frontmatter field (one of best/good/mid/weak) that reflects the page's OWN rubric verdict for a visible skin benefit (best=top-evidenced, good=strong, mid=moderate, weak=minimal/thin). This is the same grade the prose already argues, expressed structurally so the routine builder can group the ingredient by evidence (entity_tier reads it). Do NOT invent a tier; it must match the rubric you wrote/verified. If you only touch an already-published ingredient page that lacks `tier:`, add it from its existing rubric.
+- product / ingredient: CORE. Write the full standard page (product-page standard / prose "## The Rubric"). Worth the depth and the Opus critic. FOR INGREDIENT PAGES: also set a top-level evidence `tier:` frontmatter field (one of best/good/mid/weak) that reflects the page's OWN rubric verdict for the VISIBLE BENEFIT THE PAGE IS ABOUT (best=top-evidenced, good=strong, mid=moderate, weak=minimal/thin). For most pages that benefit is a skin one; for an ingredient whose evidence is in an adjacent category it is that category's benefit, and the page must say which use the tier grades. This is the same grade the prose already argues, expressed structurally so the routine builder can group the ingredient by evidence (entity_tier reads it). Do NOT invent a tier; it must match the rubric you wrote/verified. If you only touch an already-published ingredient page that lacks `tier:`, add it from its existing rubric.
 - list: CORE (best-of / tier lists / routines). Curatorial over pages that ALREADY exist; keep any tier_list block; be concise, no padding.
 - condition / goal: hubs that drive DISCOVERY and host topic tier lists. Keep prose tight; PREFER adding/maintaining a tier_list of the graded items over a long essay.
 - brand: DISCOVERY AID ONLY. LEAN, <=180 words: what it is, founder in one line, and a linked list of its products/ingredients ALREADY on the site. NO founding-history or positioning essay. Attribute any brand claim as the brand's own. Its job is to link to products.
 - person: DISCOVERY AID ONLY. LEAN, <=150 words: who they are, an honest credential, and the products/videos they point to (linked). NO biography essay. Never state an unverified claim about a living person.
 - study: AGENT-FACING INFRASTRUCTURE for routine analysis, NOT a reader essay. COMPACT + structured: one line on what it tested; design/population/n; intervention vs comparator; the PRIMARY result with the numbers; effect size; who it generalizes to; the one key limitation. Do NOT re-tell the ingredient's general story — link out.
 NEVER re-explain what another page already owns — link out in ONE clause. Redundant prose is the enemy of this site.
+
+**IN SCOPE, AND FIRST-CLASS: skin-adjacent topical categories (user decision, 2026-12-23).**
+Hair and scalp, nails, and lips are covered on the same evidence discipline as skin:
+condition and goal hubs, ingredient pages, study pages and product reviews. They are not
+grudging extensions of the skin catalogue.
+
+This was already half-true and unacknowledged. The site carries twelve shampoos, every one
+of them filed under the generic category `Treatments`, because they entered through scalp
+conditions (dandruff, seborrhoeic dermatitis, tinea capitis, scalp psoriasis) and no hair
+vocabulary existed to receive them. The coverage arrived through the skin door and the
+taxonomy never caught up, which is why the first dry-hair hub read as an apology.
+
+THREE RULES, and the dry-hair hub of 2026-12-20 broke all three before the user corrected it:
+
+1. **Evidence does not transfer between categories.** A skin grade is not a hair grade. The
+   hair shaft is dead keratin, so penetration, irritation and repair mean different things
+   there. An ingredient graded `good` on skin may be untested on hair, and must then read as
+   untested rather than inheriting the skin tier. State which use a grade belongs to, and
+   where one ingredient has evidence in two categories give it a grade per `use` in `grades`.
+
+2. **Anchor the hub in its own category.** Do not write an adjacent-category page as an
+   apology for what the skin catalogue lacks. A tier_list titled around what the site cannot
+   rank, a See Also leaning on pages "this site grades on skin", and a ranking built only
+   from skin ingredient pages because the category's own ingredients have none are all the
+   same error. If the best-evidenced item in the category has no page, QUEUE IT and say the
+   ranking is incomplete rather than ranking substitutes. On dry hair that item was coconut
+   oil, the one ingredient with a real hair-fibre measurement behind it.
+
+3. **Give the category its own vocabulary.** Name the product `category:` for what it is
+   (Shampoos, Conditioners, Scalp treatments, Nail treatments) rather than defaulting to
+   `Treatments`, and queue the category's real ingredients instead of reaching for skin ones.
+
+The out-of-scope rule below is separate and unchanged: it is about the non-topical ROUTE
+(oral, injected, in-office), not about which body site a topical treats.
 
 **OUT OF SCOPE FOR NOW: oral supplements and other non-topical anti-ageing.** By prior
 user decision, recorded in `docs/ROADMAP.md` under "Phase D - Expansion (later)", the

@@ -5904,3 +5904,29 @@
     copy: topical minoxidil is an OTC monograph active at 2 and 5 percent, so check
     marketing_category before writing anything about approval, and keep oral minoxidil,
     which is prescription and off-label for hair, clearly separate.'
+- name: Cationic conditioning agents (behentrimonium and cetrimonium chloride)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: 'Skin-adjacent category work, opened by the user''s 2026-12-23 scope decision.
+    Grounded in the Gavazzoni Dias hair-cosmetics review already cited on conditions/dry-hair
+    (PMID 25878443, PMC4387693, read in full): conditioners work by ''neutralizing
+    the electrical negative charge of the hair fiber by adding positive charges and
+    by lubricating the cuticle'', across five families of which CATIONIC MOLECULES
+    are one. sk find returns no page for behentrimonium chloride or cetrimonium chloride,
+    the two commonest. This is a HAIR ingredient: grade it on hair-fibre evidence
+    only and do not import any skin grade, per the playbook''s adjacent-category rules.'
+- name: Hydrolyzed keratin and other protein hydrolysates for hair
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: 'Skin-adjacent category work (user 2026-12-23). Grounded in the same Dias
+    review: keratin hydrolysates from nails, horns, wool, hair and feathers are used
+    in hair products, and feather-derived hydrolysed protein ''was deposited on the
+    cuticle scales, and helped sealing the cuticle especially after heating with a
+    flat iron, improving hair color and shine''. That is a DEPOSITION finding, not
+    repair, and the page must say so. sk find returns nothing for hydrolyzed keratin.
+    Note the site separately covers collagen-topical for skin; do not conflate the
+    two or let either grade carry over.'

@@ -8971,3 +8971,32 @@
     that queue row first and confirm which Toleriane SKUs already exist before adding
     another. The trial is the reason to cover it, and the same manufacturer-conflict
     caveat applies in reverse, since Beiersdorf ran the comparison.'
+- name: 'Hair conditioners: the category the site has none of'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: 'Measured 2026-12-23: the site carries TWELVE shampoos (Nizoral x2, Selsun
+    Blue x2, Head & Shoulders x2, Neutrogena T/Gel x2 and T/Sal, DHS Tar, MG217, Loprox)
+    and ZERO conditioners, while conditions/dry-hair concludes that conditioner is
+    the one intervention whose physics is not controversial. Every shampoo entered
+    through a scalp CONDITION (dandruff, seborrhoeic dermatitis, tinea capitis, scalp
+    psoriasis), which is why the leave-on side of haircare is absent. Pick real products
+    by what their INCI actually declares as the conditioning agent, not by marketing,
+    and use a proper category: Conditioners, not Treatments.'
+- name: Re-categorise the twelve shampoos out of the generic Treatments bucket
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: dry-hair
+  source: 'Mechanical and verifiable, opened by the user''s 2026-12-23 scope decision.
+    All twelve shampoo pages carry category ''Treatments'': dhs-tar-gel-shampoo, head-and-shoulders-classic-clean-anti-dandruff-shampoo,
+    head-shoulders-clinical-strength-dandruff-defense-sensitive-scalp-selenium-sulfide,
+    loprox-ciclopirox-shampoo, mg217-medicated-tar-shampoo-coal-tar, neutrogena-tgel-extra-strength-therapeutic-shampoo,
+    neutrogena-tgel-therapeutic-shampoo-coal-tar, neutrogena-tsal-therapeutic-shampoo,
+    nizoral-anti-dandruff-shampoo-ketoconazole-1, nizoral-anti-dandruff-shampoo-ketoconazole-2,
+    selsun-blue-itchy-dry-scalp-pyrithione-zinc, selsun-blue-selenium-sulfide-shampoo.
+    Check how build.py groups by category BEFORE changing any of them, because category
+    drives site grouping; the existing vocabulary is already inconsistent (Devices/Device,
+    Sunscreens/Sunscreen, Exfoliants/Exfoliant), so decide the label once and apply
+    it to all twelve in one commit.'
