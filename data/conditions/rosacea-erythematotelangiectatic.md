@@ -49,7 +49,7 @@ tier_list:
     tier: weak
   title: Erythematotelangiectatic rosacea treatments by evidence
 type: condition
-updated: '2026-12-11'
+updated: '2026-12-22'
 videos:
 - title: 'WTH ARE LASERS??? #skincare #dermatologist #dermangelo #lasers'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -89,7 +89,7 @@ Rosacea's cause is still officially open. Steinhoff and colleagues describe it a
 
 **Neurovascular dysregulation and neurogenic inflammation (well supported).** The flushing-and-redness phenotype behaves like a nerve-driven vascular reaction. Schwab and colleagues found that "rosacea has all the characteristics of neurogenic inflammation, a condition induced by sensory nerves via antidromically released neuromediators," and that gene-expression studies "confirmed upregulation of genes involved in vasoregulation and neurogenic inflammation."[^schwab] In plain terms: sensory nerves in the skin release signalling molecules that dilate vessels and recruit inflammation, which fits the burning, stinging, and flushing patients report.
 
-**TRP ion channels (well supported as an association).** Transient receptor potential (TRP) channels are the sensors on nerves and skin cells that respond to heat, cold, and irritants such as capsaicin, and several of the classic rosacea triggers (heat, spice, temperature swings) act through them. Sulk and colleagues measured these channels in rosacea skin and reported that in erythematotelangiectatic rosacea "dermal immunolabeling of TRPV2 and TRPV3 and gene expression of TRPV1 is significantly increased," and concluded that "TRP ion channels may be targets for the treatment of rosacea."[^sulk] That the trigger-sensing channels are over-expressed in exactly the redness subtype is a strong mechanistic clue, though it is an association in patient tissue, not proof of cause.
+**TRP ion channels (well supported as an association).** Transient receptor potential (TRP) channels are the sensors on nerves and skin cells that respond to heat, cold, and irritants such as [[capsaicin]], and several of the classic rosacea triggers (heat, spice, temperature swings) act through them. Sulk and colleagues measured these channels in rosacea skin and reported that in erythematotelangiectatic rosacea "dermal immunolabeling of TRPV2 and TRPV3 and gene expression of TRPV1 is significantly increased," and concluded that "TRP ion channels may be targets for the treatment of rosacea."[^sulk] That the trigger-sensing channels are over-expressed in exactly the redness subtype is a strong mechanistic clue, though it is an association in patient tissue, not proof of cause.
 
 **The cathelicidin / serine-protease (innate immune) axis (well supported in the papulopustular direction).** Yamasaki and colleagues showed that people with rosacea "express abnormally high levels of cathelicidin in their facial skin" and that "the proteolytically processed forms of cathelicidin peptides found in rosacea are different from those present in normal individuals," driven by increased activity of a stratum corneum tryptic enzyme (the serine protease also known as kallikrein-5, which cleaves the cathelicidin precursor into the peptide LL-37).[^yamasaki] Injecting those rosacea-type peptides, or adding the enzyme, "increases inflammation in mouse skin."[^yamasaki] This axis is the strongest molecular story in rosacea, but it is most directly tied to inflammation (the papules and pustules of type 2); its weight in the fixed erythema of type 1, versus the neurovascular mechanism, is less settled.
 
@@ -115,7 +115,7 @@ Graded against controlled evidence, and separated by which problem it addresses:
 
 ## What Does Not Work Well for This Subtype, and What Is Overhyped
 
-The topicals with the strongest rosacea evidence, azelaic acid, ivermectin, and metronidazole, carry their Cochrane certainty for the papules and pustules of the inflammatory subtype, not for the fixed redness and vessels of type 1.
+The topicals with the strongest rosacea evidence, azelaic acid, [[ivermectin-topical|ivermectin]], and metronidazole, carry their Cochrane certainty for the papules and pustules of the inflammatory subtype, not for the fixed redness and vessels of type 1.
 
 - **Azelaic acid, ivermectin, and metronidazole target the papulopustular subtype, not type 1's fixed erythema or telangiectasia.** The 2019 Cochrane review placed these under papules and pustules, finding "high-certainty evidence for topical azelaic acid and topical ivermectin" and moderate-certainty evidence for topical [[metronidazole]], all for reducing inflammatory lesions.[^cochrane2019] [[azelaic-acid]] is a genuinely well-evidenced topical, but its rosacea grade is for papulopustular disease, so it is the sibling page's tool ([[rosacea-papulopustular]]), not an eraser of type 1 redness or visible vessels. Where inflammation coexists it can help; against pure fixed erythema and telangiectasia it is off-label extrapolation, not graded evidence.
 - **Oral doxycycline and isotretinoin** likewise carry their Cochrane certainty for papules and pustules, not for the type 1 redness.[^cochrane2019] They belong to the inflammatory-subtype discussion.

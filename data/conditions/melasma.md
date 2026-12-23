@@ -71,7 +71,7 @@ tier_list_reviewed:
     topical active, and this hub already routes procedures out of scope.
   slug: glycolic-acid
 type: condition
-updated: '2026-10-26'
+updated: '2026-12-22'
 videos:
 - creator: 'Dr. Chris Tomassian'
   creator_slug: chris-tomassian
@@ -233,7 +233,7 @@ These are the features clinicians use to recognize melasma. They are for recogni
 - **Symmetric, blotchy patches, not single spots.** The patches are flat and tan to grey-brown, roughly mirror-image on both sides of the face, and cluster in two patterns: a central pattern across the forehead, nose, cheeks, upper lip, and chin, and a peripheral pattern along the cheekbones and jawline.[^handel]
 - **Worsens with sun and heat.** Historical and modern descriptions agree that melasma "worsening was reported to happen after sun exposure, fire heat, cold and skin inflammations," and the same review cites bakers and other workers exposed to oven heat reporting difficulty treating melasma and worsening tied to their working conditions.[^handel]
 - **Persistent and prone to come back.** Melasma is "a chronic acquired hypermelanosis of the skin," and because recurrence rates are high, the review states that long-term therapy is what it takes to keep it controlled, rather than a single course clearing it for good.[^handel]
-- **Tell it apart from a single dark mark.** Post-inflammatory hyperpigmentation and sun-driven spots trace to a specific earlier injury or track wherever light lands, so each mark's location is explained by something that happened at that exact spot; melasma has no single preceding lesion and instead forms its own symmetric pattern.[^handel][^davis]
+- **Tell it apart from a single dark mark.** [[post-inflammatory-hyperpigmentation|Post-inflammatory hyperpigmentation]] and sun-driven spots trace to a specific earlier injury or track wherever light lands, so each mark's location is explained by something that happened at that exact spot; melasma has no single preceding lesion and instead forms its own symmetric pattern.[^handel][^davis]
 
 **Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. Several of the treatments with the best evidence are prescription drugs or in-office procedures, including the fixed triple-combination cream with hydroquinone, oral tranexamic acid, chemical peels, and lasers, and they require a prescriber or a procedure.[^liu][^delrosario] A new, changing, asymmetric, or single dark spot is a reason to see a board-certified dermatologist rather than assume melasma. Nothing here should be used to delay appropriate medical care.
 

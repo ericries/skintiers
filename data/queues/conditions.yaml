@@ -1802,7 +1802,36 @@
     \ DIFFERENT PROCEDURE OR DIFFERENT DISEASE. Both vitiligo rejections are this\
     \ class, and neither is catchable by looking at the sentence alone; you have to\
     \ open the candidate page and check what it is actually about. Detector total\
-    \ went 216 to 211."
+    \ went 216 to 211. 2026-12-22, two more condition hubs. rosacea-erythematotelangiectatic\
+    \ 4 gaps to 2, melasma 4 to 3. Detector total 211 to 208. Three links added: ETR\
+    \ now links [[ivermectin-topical]] where it names ivermectin alongside azelaic\
+    \ acid and metronidazole as the papulopustular topicals, and [[capsaicin]] where\
+    \ it names it as the TRP-channel irritant exemplar; melasma now links [[post-inflammatory-hyperpigmentation]]\
+    \ in the bullet that tells melasma apart from a single dark mark.\n\nFIVE REJECTED,\
+    \ three of them the same-name-different-thing class this row already carries:\n\
+    - ETR / collagen-topical, matched on \"UV degrades dermal collagen and elastin\"\
+    . That is collagen IN the skin; the page is about collagen as a topical ingredient.\n\
+    - ETR / peptides, matched on \"those rosacea-type peptides\". Those are cathelicidin\
+    \ peptides such as LL-37, not cosmetic peptides.\n- melasma / sulfur, matched\
+    \ on \"its sulfur odor\". The sentence is about CYSTEAMINE, whose odor is sulfurous;\
+    \ the sulfur page is about sulfur as an acne active.\n- melasma / skin-type, matched\
+    \ on \"weigh a person's skin type\", a generic phrase, not the skin-typing page.\n\
+    - melasma / vitamin-c, see the new class below.\n\nTWO NEW FALSE-POSITIVE CLASSES,\
+    \ and the first one matters more than any individual rejection:\n(6) THE DETECTOR'S\
+    \ CONTEXT SNIPPET IS ASSEMBLED, NOT THE REAL SENTENCE. For ivermectin it printed\
+    \ \"The two prescription drugs approved specifically for the persistent redness,\
+    \ brimonidine and , reduce it only temporarily\", which reads as though ivermectin\
+    \ belonged in that gap. It does not: the real sentence on that page names OXYMETAZOLINE\
+    \ with brimonidine, and ivermectin is named three sections away in a different\
+    \ claim. Had I linked from the snippet I would have implied ivermectin is approved\
+    \ for erythema, which is false. ALWAYS grep the page for the real line before\
+    \ editing; the snippet is a pointer, not evidence.\n(7) IT MATCHES TEXT INSIDE\
+    \ VIDEO CARD THESES. melasma's two \"vitamin C\" hits are at lines 138 and 141,\
+    \ both inside a video card's thesis, where wikilinks do not belong. The canonical\
+    \ page is also already in that hub's See Also, as [[ascorbic-acid-vitamin-c]].\n\
+    WORTH CHECKING SEPARATELY: ingredients/vitamin-c and ingredients/ascorbic-acid-vitamin-c\
+    \ both exist. That may be a legitimate class-hub-versus-molecule split or another\
+    \ duplicate pair like PDRN; this tick did not establish which."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
