@@ -3406,3 +3406,17 @@
     straightening, surfactant use, sun and ageing accelerate lipid loss. Worth a page
     because the abstract gives direction without magnitude; the full text would say
     how much lipid each treatment costs.
+- name: 'Robinson 2005: topical palmitoyl pentapeptide in photoaged facial skin (n=93
+    split-face RCT)'
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: peptides-by-evidence
+  source: https://pubmed.ncbi.nlm.nih.gov/18492182/
+- name: 'Kraeling 2015: in vitro skin penetration of acetyl hexapeptide-8 (US FDA
+    CFSAN)'
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: peptides-by-evidence
+  source: https://pubmed.ncbi.nlm.nih.gov/24754410/

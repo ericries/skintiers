@@ -5930,3 +5930,21 @@
     repair, and the page must say so. sk find returns nothing for hydrolyzed keratin.
     Note the site separately covers collagen-topical for skin; do not conflate the
     two or let either grade carry over.'
+- name: Palmitoyl tripeptide-38 (Matrixyl synthe'6)
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: peptides-by-evidence
+  source: https://pubmed.ncbi.nlm.nih.gov/33103342/
+- name: Dipeptide diaminobutyroyl benzylamide diacetate (SYN-AKE)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: peptides-by-evidence
+  source: https://theordinary.com/en-us/multi-peptide-ha-serum-100613.html
+- name: Acetylarginyltryptophyl diphenylglycine
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: peptides-by-evidence
+  source: https://theordinary.com/en-us/multi-peptide-ha-serum-100613.html

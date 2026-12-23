@@ -9893,15 +9893,10 @@ peptides:
     while the ingredient page explains the four classes, so they complement rather than duplicate. Lint,
     verify and style clean.'
 peptides-by-evidence:
-  last_reviewed: '2026-08-18'
-  note: 'LIST cron (curatorial ladder, no fresh critic). Built ''Peptides by evidence'' - finally unblocked
-    after publishing the Matrixyl page (3 real rungs now). Honest evidence ranking: copper-peptides (moderate,
-    best-evidenced), palmitoyl-pentapeptide-4-matrixyl + argireline (weak); NO strong rung - the point
-    is peptides are over-marketed vs the evidence. Grades aggregate the already-verified ingredient pages
-    (no new claims). All 3 slugs resolve; gates clean; force-published. Was deferred twice as premature
-    at 2 rungs.'
-  score: 8
+  last_reviewed: '2026-12-23'
+  score: 9
   verdict: publish
+  note: 'Self-reviewed in the main loop. Fixed a ranking that contradicted the site''s own ingredient pages: copper peptides was placed at Moderate and called the best-evidenced cosmetic peptide, while data/ingredients/copper-peptides.md grades its cosmetic case ''not established in independent controlled trials'' and carries tier: weak. Re-read all seven rubrics; every peptide the site profiles for visible aging is Minimal, so the per-item tier overrides were removed and each rung now renders from its own page''s tier:. Added the four peptides published after the list was written (acetyl-octapeptide-3, palmitoyl-tripeptide-1, palmitoyl-tetrapeptide-7) plus carnosine, and set tier: weak on palmitoyl-pentapeptide-4-matrixyl from its existing rubric. Verified the rendered HTML shows seven rows in one Minimal bucket and no Unrated bucket.'
 perez-bootello-2025-medipso-mediterranean-diet-psoriasis-rct:
   last_reviewed: '2026-10-06'
   note: 'Main-loop self-verify (no critic; standing no-subagent instruction). All 15 quotes machine-checked
