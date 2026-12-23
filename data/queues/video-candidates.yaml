@@ -2014,7 +2014,8 @@
   conflict: null
   posted: '2026-09-08'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: 23s, below the 25s floor (row carried duration=None); skip/swap/splurge picks format
 - id: '7682782166861745421'
   title: Watching so many of my patients commit to their health and finally fe...
   creator: Fatima Fahs
@@ -2373,7 +2374,8 @@
   conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
   posted: '2026-09-04'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: botulinum-toxin assessment skit; injectables are a later phase and this is not education
 - id: '7678862291206409486'
   title: Have you ever heard of filler being injected around the lips like thi...
   creator: Dr. Ife Rodney (@driferodney)
@@ -3225,7 +3227,8 @@
   conflict: null
   posted: '2026-09-02'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: caption 'Theyre so cute!' names no topic the site has a page for
 - id: '7679680565938900254'
   title: If you’re dealing with acne, melasma, rosacea, or signs of aging, I’d...
   creator: ''
@@ -3455,7 +3458,8 @@
   conflict: 'Past paid brand-consultant roles: Kiehl''s (''NEW US Consulting Dermatologist'', ~5yr-old campaign) and Clinique Derm Pro spokesperso; no YouTube; TikTok/IG intake'
   posted: '2026-06-16'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: vacation-packing picks clip; MED tier with product_recs restricted, so picks are not eligible
 - id: '7645421387162701070'
   title: '#LaRochePosayPartner Dermatology myth: benzoyl peroxide only treats p...'
   creator: Dr. Michelle Henry, MD FAAD
@@ -3913,7 +3917,8 @@
   conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
   posted: '2026-09-05'
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: comment-ACNE funnel to a derm-approved product list, not single-topic education
 - id: '7681713793574997279'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
   creator: Dr. Sheila Farhang (dr.sheila_derm)

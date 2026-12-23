@@ -61,6 +61,16 @@ videos:
   related: [salicylic-acid, acne, hydrocolloid]
   thesis: Licensed esthetician Ella demonstrates using a sulfur mask as a targeted spot and zone treatment rather than waiting for a spot to surface. Her method is to cleanse properly first, working the cleanser in for a full 90 seconds rather than 20, dry the skin completely, apply the mask only where clogs tend to form, leave it about five minutes, then lift it off with a warm damp washcloth rather than rubbing. She applies it to the nose and central forehead as well as the chin on the reasoning that sebaceous filaments are normal but turn into clogs if left unchecked, and she describes the routine as something she has done for years. Her verdict that the treatment is like magic is her own enthusiasm, not a measured result.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Day 3 part 3: what ingredients treat acne?'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  platform: TikTok
+  url: https://www.tiktok.com/@jennlexi_/video/7683170880867880205
+  posted: '2026-09-08'
+  related: [azelaic-acid, retinoids, acne, oily-skin, post-inflammatory-hyperpigmentation]
+  thesis: Esthetician Jenn Lexi covers sulfur in a series on the ingredients that treat acne, calling it the oldest of them while saying she does not recommend it often. She credits sulfur with keratolytic properties that help with the build-up of dead skin cells and with antimicrobial activity against the bacteria involved in acne, and says it is usually sold as a spot treatment or a mask. Her reservation is that sulfur can be very drying, so in her view it needs care over how often it is used and for how long.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
