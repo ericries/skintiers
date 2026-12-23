@@ -18205,7 +18205,8 @@
   posted: ''
   duration: 1533
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: feminine hygiene guide; no page on this site matches the subject
 - id: -IT6N0tVEaA
   title: Why Your Retinol Isn't Working (7 Fixes From a Dermatologist)
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -19360,7 +19361,8 @@
   posted: ''
   duration: 181
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: eos advent calendar haul; hashtag-stuffed 181s brand promo, not education
 - id: '7710464416713624845'
   title: 'We always moving up #skincare #beauty #ferrari #f1 '
   creator: Dr. Chris Tomassian

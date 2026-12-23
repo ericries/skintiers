@@ -9,6 +9,18 @@ status: published
 tier: good
 type: ingredient
 updated: '2026-12-23'
+videos:
+- title: Why Your Retinol Isn't Working (7 Fixes From a Dermatologist)
+  creator: Dr. Aleksandra Brown, DO, FAAD
+  creator_slug: aleksandra-brown
+  credential: Board-certified dermatologist (DO, FAOCD, FAAD), practicing at River Ridge Dermatology / HCA Virginia (LewisGale), Blacksburg VA
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=-IT6N0tVEaA
+  posted: '2026-11-15'
+  related: [retinol, retinoids, tretinoin, retinaldehyde, adapalene, anti-aging]
+  thesis: 'Board-certified dermatologist Dr. Aleksandra Brown argues that when a retinoid is not working, a stronger one is usually not the answer, and she uses tazarotene as the example: just because tretinoin has a good reputation does not mean tazarotene is better, and what matters is the retinoid a person can use consistently. She describes tazarotene as a prescription option used for acne and photoaging that can be somewhat more irritating depending on the formulation and the individual, and says she rotates it with retinol, retinaldehyde and tretinoin on different nights according to how her skin feels. On technique she says a pea-sized amount of prescription tretinoin is enough for the entire face rather than for each cheek, and that applying more invites irritation rather than faster results.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Tazarotene is a prescription-only topical [[retinoids|retinoid]], a member of the third-generation acetylenic class, and unlike [[tretinoin]] it is a pro-drug: the applied molecule is inactive until skin enzymes hydrolyze it into its active form, tazarotenic acid.[^3] That active acid is receptor-selective, favoring two of the three retinoic acid receptors (RAR-beta and RAR-gamma) rather than binding all three broadly, the same selective design used by [[adapalene]] and [[trifarotene]].[^3] It carries FDA approval across several formulations and three distinct uses (plaque psoriasis, acne, and photodamaged skin), and because the controlled evidence differs by use, this profile grades each one separately.
