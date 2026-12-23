@@ -3201,7 +3201,28 @@
     \ no scar scale and no statistic of any kind. If both are among the five, about\
     \ 58 patients are spread across the other three. Ingest Pozner 2021, Yi 2023 and\
     \ Carruthers 2024 next, one per tick; after those the row can be resolved with\
-    \ a shortlist rather than left open indefinitely."
+    \ a shortlist rather than left open indefinitely. TWO OF THE SHORTLIST DONE, 2026-12-23.\
+    \ Published pozner-2021-cytrellis-microcoring-three-safety-trials-pmid-34729291\
+    \ (Plast Reconstr Surg Glob Open 2021;9(10):e3905). Remaining from the shortlist:\
+    \ 37218872 Yi 2023 (enlarged pores) and 38820175 Carruthers 2024 (perioral, and\
+    \ a self-citation since Carruthers and Remy co-authored the review).\n\nTWO FINDINGS\
+    \ THAT CHANGE HOW THE \"FIVE CLINICAL STUDIES, 112 PATIENTS\" FIGURE SHOULD BE\
+    \ READ, both verified from the PubMed records rather than inferred:\n1. POZNER\
+    \ IS NOT A TRIAL, IT IS A SUMMARY OF THREE. Its own abstract says \"Three prospective\
+    \ clinical safety trials ... are described\", and it reports NO participant count\
+    \ for any of them, no total, and no numeric outcome of any kind. So one slot in\
+    \ a five-study pool is a paper that folds three unreported trials into a single\
+    \ citation.\n2. THE INVESTIGATORS OVERLAP. Kilmer SL and Geronemus RG are authors\
+    \ of BOTH Pozner 2021 and Gfrerer 2022, confirmed by comparing the two author\
+    \ lists. And all six Pozner authors are paid consultants to the manufacturer:\
+    \ \"Disclosure: All authors act as consultants for Cytrellis.\" The five clinical\
+    \ studies are therefore not five independent teams.\nSO THE HONEST SUMMARY OF\
+    \ THIS EVIDENCE BASE, now that three of the shortlist are written up: 112 patients\
+    \ across five studies, of which 51 come from one single-arm trial with no control\
+    \ and no p-value, three come from an uncontrolled case series with no scar scale\
+    \ and no statistic, and an unknown number come from a manufacturer-authored summary\
+    \ that publishes no counts at all. Whoever eventually builds a list or hub page\
+    \ from this should say that rather than quoting 112 as though it were a cohort."
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4

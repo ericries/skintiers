@@ -11,7 +11,7 @@ name: Micro-coring (dermal micro-coring for skin laxity)
 slug: micro-coring
 status: published
 type: goal
-updated: '2026-12-21'
+updated: '2026-12-23'
 ---
 
 An in-office procedure that removes skin rather than heating or injuring it in place: hollow needles punch out full-thickness cores, and the holes close without visible scarring. It is the one minimally invasive option that actually removes a small amount of excess skin, which is why it sits apart from [[microneedling]] and the energy devices at [[fractional-radiofrequency-microneedling]].
@@ -43,6 +43,7 @@ No effect size is quoted here because the review's abstract reports none, and th
 - [[fractional-radiofrequency-microneedling]] for the energy-based alternative
 - [[remy-2025-microcoring-systematic-review-pmid-40116370]], the structured record of the one systematic review this page rests on
 - [[gfrerer-2022-dermal-micro-coring-facial-wrinkles-pmid-36262685]], a 51-subject single-arm trial of the mid to lower face, the largest clinical record this site holds for the procedure
+- [[pozner-2021-cytrellis-microcoring-three-safety-trials-pmid-34729291]], a manufacturer-authored summary of three safety trials that reports no participant count and no measurement, and [[ahn-2024-microcoring-acne-scars-pmid-38174806]], a three-patient acne-scar series
 
 ## Sources
 

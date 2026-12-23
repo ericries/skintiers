@@ -19274,3 +19274,8 @@ do-you-need-an-eye-cream:
   score: 8
   verdict: publish
   note: 'Main-loop verification. Both load-bearing quote sets were re-fetched from PubMed and string-matched today rather than trusted from this site''s own study pages: Ha 2005 ''three fresh adult cadavers'', ''the upper eyelid had the thinnest skin'', ''3.30 times thicker'', ''2.8 times thicker''; Meng 2022 ''118 participants'', the eight-site list, and the men-versus-women sentence with its two named exceptions. The page''s central absence, that Meng 2022 does not say which site is thinnest, was established by reading its whole abstract. ONE ERROR CAUGHT BY LINT: the draft linked [[split-face-and-split-body-designs]], a slug I invented for what is only a QUEUED goal row, not a page; replaced with prose. The dependency this row carried, the eyelid-thickness study, was confirmed resolved before writing.'
+pozner-2021-cytrellis-microcoring-three-safety-trials-pmid-34729291:
+  last_reviewed: '2026-12-23'
+  score: 8
+  verdict: publish
+  note: 'Main-loop verification against the PubMed efetch XML. Every quoted string matched, including the conflict statement in full (''Disclosure: All authors act as consultants for Cytrellis.'') and the authors'' own deferral of efficacy. Citation corrected during drafting: the efetch Year/Month fields read 2022/04, which is the entry date, while JournalIssue and PubDate both read 2021 Oct and ArticleDate 2021-10-29, so the page cites 2021 Oct;9(10):e3905. The author overlap with Gfrerer 2022 (Kilmer SL, Geronemus RG) was established by comparing the two PubMed author lists directly, not inferred. The page makes NO claim about which studies Remy 2025 pooled beyond what its reference list shows.'
