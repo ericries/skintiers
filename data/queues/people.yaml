@@ -1206,7 +1206,38 @@
     entry restricts product_recs. All eight targets confirmed to exist before building,
     and 149 words against the 150 limit after one trim. NOTE FOR WHOEVER TAKES THE
     REST: her cards span 14 distinct pages, so a creator can be heavily carded and
-    still have a person page that points nowhere; card count is not link count.'
+    still have a person page that points nowhere; card count is not link count. COUNT
+    WAS STALE AND IS NOW LOWER. The row says 16 remaining; measured 2026-12-23 by
+    testing for any wikilink in the prose above the Sources heading, the figure was
+    TWELVE, and is now TEN. Do not re-copy the 16.
+
+
+    TWO DONE, and they needed opposite things:
+
+    - javon-ford was the clearest case on the whole list. He is a HIGH-tier rostered
+    cosmetic chemist with SEVEN clips already carded across this site, and his own
+    page linked none of them. It now lists where they sit: retinol and cocokind-retinol-body-cream-0-05
+    (the same stitched clip), moisturizing, anti-aging, hypochlorous-acid, la-roche-posay-cicaplast-baume-b5
+    and trader-joes-nourish-vitamins-c-e-facial-serum. Before doing any more of this
+    row, CHECK EACH PERSON FOR CARDED VIDEOS FIRST; that is the lane''s stated job
+    and the material is already in the repo.
+
+    - marisa-plescia had no linkable products or videos at all, so the link came from
+    the fact pattern instead. The cached SCC election release (key 8525bdfd82fed444,
+    already on valerie-george) names her "President Marisa Plescia - FemChem Beauty;
+    Minneapolis, MN; SCC Twin Cities Chapter", which independently confirms what her
+    page had sourced only to a CEW mentor profile, and names the two other 2026 officers
+    who DO have pages. She now links perry-romanowski and valerie-george, and cites
+    the release.
+
+
+    ONE DELIBERATELY LEFT ALONE, and it should stay that way: ron-robinson. Its prose
+    already states "No product, ingredient, or video page on this site currently cites
+    Robinson or BeautyStat", and sk find confirms BeautyStat still has no page, so
+    the statement is still true. A page that correctly explains why it links nothing
+    is not a defect, and forcing a link into it would be worse than the gap. Any future
+    tick on this row should check whether a page has nothing to link before counting
+    it as unfinished.'
 - name: 'valerie-george: SCC Vice President-Elect office missing, and an employer
     discrepancy to resolve'
   type: person
