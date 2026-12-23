@@ -71,11 +71,31 @@ def is_url(target: str) -> bool:
 
 
 def blocked_host(target: str):
-    """Return the offending host fragment, or None."""
-    hay = urlparse(target).netloc.lower() if is_url(target) else target.lower()
+    """Return the offending host fragment, or None.
+
+    For a URL this matches HOSTNAME LABELS, not a substring of the netloc.
+    `"x.com" in "www.cosrx.com"` is true, so the old substring test denied every
+    fetch of the brand's own site for cosrx.com, skinfix.com, goodrx.com and
+    jubliarx.com, all four of which this site already cites in footnotes. A DENY
+    is absolute and must never be worked around, which is exactly what makes a
+    false DENY expensive: it removes the one source the page is built from.
+
+    For a bare query the substring test is kept, so a `site:` operator such as
+    `site:amazon.com serum` still matches.
+    """
+    if not is_url(target):
+        hay = target.lower()
+        for host in BLOCKED_HOSTS:
+            if host in hay:
+                return host
+        return None
+    hay = urlparse(target).netloc.lower().split(":")[0]
+    labels = hay.split(".")
     for host in BLOCKED_HOSTS:
-        # match a site: operator in a query too, e.g. site:amazon.com
-        if host in hay:
+        if host.endswith("."):          # any-TLD pattern, e.g. "amazon."
+            if host[:-1] in labels:
+                return host
+        elif hay == host or hay.endswith("." + host):
             return host
     return None
 

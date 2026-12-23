@@ -3785,7 +3785,13 @@
     topical trial exists on intact skin. SCOPE WARNING: oral and IV glutathione are
     the dominant commercial forms and both are OUT OF SCOPE per docs/cron-playbook.md,
     so a page here must be about the TOPICAL route only and must say so plainly. Links
-    naturally from [[hyperpigmentation]] and [[melasma]].'
+    naturally from [[hyperpigmentation]] and [[melasma]]. SECOND GROUNDING 2026-12-23:
+    COSRX markets glutathione as one of three headline actives on its Advanced The
+    Vitamin C 23 Serum (products/cosrx-the-vitamin-c-23-serum), where it is declared
+    23rd of 30, and the brand''s FAQ credits the vitamin C / Super Vitamin E / glutathione
+    blend with stabilising pure ascorbic acid. That stabilisation claim is the specific
+    thing to check, separately from the brightening literature, most of which is oral
+    or intravenous rather than topical.'
 - name: UVA filters and the PPD / persistent pigment darkening rating
   type: ingredient
   priority: 4
@@ -5979,3 +5985,16 @@
   status: pending
   discovered_from: lotrimin-af-miconazole-2-powder-spray
   source: https://api.fda.gov/drug/ndc.json?search=generic_name:%22miconazole+nitrate%22
+- name: Tocotrienols (marketed as Super Vitamin E; distinct from the tocopherol page,
+    named as a key ingredient on the COSRX C23 serum)
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: cosrx-the-vitamin-c-23-serum
+  source: https://www.cosrx.com/products/the-vitamin-c-23-serum
+- name: Acetyl glucosamine (declared 13th on the COSRX C23 serum, no ingredient page)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: cosrx-the-vitamin-c-23-serum
+  source: https://www.cosrx.com/products/the-vitamin-c-23-serum

@@ -2538,3 +2538,10 @@
   source: lists/tinted-sunscreens-the-uv-camera-check-cannot-verify enumerates the
     tinted sunscreens this site covers; tower-28-sunnydays-tinted-spf-30 was published
     2026-12-20 and is not on it yet. Check the list's own inclusion rule before adding.
+- name: Place COSRX Advanced The Vitamin C 23 Serum on the vitamin C serum lists (it
+    is the highest declared L-ascorbic acid strength on the site, above Timeless 20%)
+  type: list
+  priority: 4
+  status: pending
+  discovered_from: cosrx-the-vitamin-c-23-serum
+  source: data/products/cosrx-the-vitamin-c-23-serum.md

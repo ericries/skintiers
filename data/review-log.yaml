@@ -19274,3 +19274,9 @@ pozner-2021-cytrellis-microcoring-three-safety-trials-pmid-34729291:
   score: 8
   verdict: publish
   note: 'Main-loop verification against the PubMed efetch XML. Every quoted string matched, including the conflict statement in full (''Disclosure: All authors act as consultants for Cytrellis.'') and the authors'' own deferral of efficacy. Citation corrected during drafting: the efetch Year/Month fields read 2022/04, which is the entry date, while JournalIssue and PubDate both read 2021 Oct and ArticleDate 2021-10-29, so the page cites 2021 Oct;9(10):e3905. The author overlap with Gfrerer 2022 (Kilmer SL, Geronemus RG) was established by comparing the two PubMed author lists directly, not inferred. The page makes NO claim about which studies Remy 2025 pooled beyond what its reference list shows.'
+cosrx-the-vitamin-c-23-serum:
+  last_reviewed: '2026-12-23'
+  score: 9
+  verdict: publish
+  note: 'Self-reviewed in the main loop; no subagent critic. Every load-bearing quote, figure, price and the full 30-ingredient declaration were checked against the local cache of the brand page: 22 of 23 strings matched verbatim, and the one that did not (a storefront banner line, ''is the ONLY official COSRX store'') was removed rather than cited, since a load-bearing quote from a non-primary domain requires a cache entry. The 20%-maximal-absorption claim is Pinnell 2001, PMID 11207686, the same citation the Timeless page uses. Absence of product research was established before being asserted, by two PubMed searches: the named testing laboratory returns 0 affiliation records and ''COSRX'' returns exactly 1 record, an unrelated 2024 commentary on adolescents and social media, which the page names so a later tick does not mistake it for product research. Comparator price-per-ml is attributed to the Timeless page, not to the COSRX source. Rendered HTML checked, not just the source: no unrendered
+    wikilinks and all five key cross-links resolve.'
