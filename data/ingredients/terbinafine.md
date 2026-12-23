@@ -1,4 +1,7 @@
 ---
+aliases:
+- Lamisil
+- Terbinafine hydrochloride
 analyzed: '2026-09-21'
 assurance: opus
 name: Terbinafine
@@ -6,7 +9,7 @@ slug: terbinafine
 status: published
 tier: good
 type: ingredient
-updated: '2026-11-30'
+updated: '2026-12-23'
 ---
 
 Terbinafine is an allylamine antifungal, dispensed as an oral tablet by prescription (generic; the Lamisil tablet brand is discontinued) and as an OTC topical cream, gel, or spray (Lamisil AT and store-brand equivalents), never as a cosmetic ingredient.[^tablet][^cream] The oral tablet's FDA-approved indication is onychomycosis of the toenail or fingernail caused by dermatophytes, confirmed by KOH preparation, fungal culture, or nail biopsy before treatment starts.[^tablet] The topical 1% cream is sold over the counter, labeled to "cures most athlete's foot (tinea pedis)" and "cures most jock itch (tinea cruris) and ringworm (tinea corporis)."[^cream] Its route to that shelf is an NDA rather than the monograph: every Lamisil AT listing in the FDA drug directory is marketing category NDA, under NDA 020980 for the cream and NDA 021124, and the terbinafine over-the-counter category overall is mixed, 25 ANDA listings referencing an NDA, 7 NDA and 3 monograph.[^ndcterb] Both forms work the same way: terbinafine inhibits squalene epoxidase, blocking ergosterol synthesis in the fungal cell membrane, and the tablet label states this mechanism makes it active against dermatophytes such as *Trichophyton rubrum* and *Trichophyton mentagrophytes*, while activity against *Candida albicans*, a yeast, is only an in vitro finding whose "safety and efficacy... in treating clinical infections... have not been established in adequate and well-controlled clinical trials."[^tablet]

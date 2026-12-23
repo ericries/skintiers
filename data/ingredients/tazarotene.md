@@ -1,12 +1,14 @@
 ---
+aliases:
+- Fabior
 analyzed: '2026-07-27'
 assurance: opus
 name: Tazarotene
 slug: tazarotene
-tier: good
 status: published
+tier: good
 type: ingredient
-updated: '2026-07-27'
+updated: '2026-12-23'
 ---
 
 Tazarotene is a prescription-only topical [[retinoids|retinoid]], a member of the third-generation acetylenic class, and unlike [[tretinoin]] it is a pro-drug: the applied molecule is inactive until skin enzymes hydrolyze it into its active form, tazarotenic acid.[^3] That active acid is receptor-selective, favoring two of the three retinoic acid receptors (RAR-beta and RAR-gamma) rather than binding all three broadly, the same selective design used by [[adapalene]] and [[trifarotene]].[^3] It carries FDA approval across several formulations and three distinct uses (plaque psoriasis, acne, and photodamaged skin), and because the controlled evidence differs by use, this profile grades each one separately.

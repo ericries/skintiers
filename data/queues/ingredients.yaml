@@ -5229,7 +5229,24 @@
     \ an alias and useless as a search term.\nSO EXPECT ONE OR TWO PER SLICE FROM\
     \ HERE, not five. A page with no alias in its body is not a defect, and inventing\
     \ one to clear the row would be the real failure.\nSTILL REJECTED, never re-propose:\
-    \ Differin, Lac-Hydrin, and now Winlevi and Diprolene."
+    \ Differin, Lac-Hydrin, and now Winlevi and Diprolene. PREMISE CORRECTED 2026-12-23:\
+    \ the row says 190 of 237 carry no aliases; the real count was 77 before this\
+    \ tick and is 71 after it. The bigger correction is to what the gap is worth.\
+    \ The highest-value aliases on an Rx-heavy corpus are drug brand names, and tests/test_alias_uniqueness.py\
+    \ refused six of the ten added in this batch (Differin, Aklief, Arazlo, Tazorac,\
+    \ Vtama, pyrithione zinc) because a PRODUCT page already owns each one. That is\
+    \ the correct outcome, not a test to work around: the brand name identifies the\
+    \ branded product, not the molecule, so adapalene, tapinarof, trifarotene and\
+    \ zinc-pyrithione were left alias-less on purpose. Verified from openFDA NDC brand_name\
+    \ counts, which also refused three guesses outright: Sporanox is absent from the\
+    \ directory, griseofulvin shows no US brand in the top eight, and Differin's own\
+    \ brand family lists benzoyl-peroxide and salicylic-acid products, so the adapalene\
+    \ link needed a generic_name AND brand_name query to establish. Six pages gained\
+    \ aliases: isotretinoin, ketoconazole, roflumilast, tazarotene, terbinafine, snail-secretion-filtrate.\
+    \ What remains of the 71 is mostly pages whose slug already IS the common name\
+    \ (kaolin, caffeine, petrolatum, squalane), so a raw count overstates the work\
+    \ by a wide margin; a useful successor row would name the pages a reader would\
+    \ search under a different string, not a count."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -5948,3 +5965,17 @@
   status: pending
   discovered_from: peptides-by-evidence
   source: https://theordinary.com/en-us/multi-peptide-ha-serum-100613.html
+- name: Halobetasol propionate (class I corticosteroid; in the shipped Duobrii product,
+    no ingredient page)
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: topical-corticosteroids
+  source: https://api.fda.gov/drug/ndc.json?search=generic_name:%22halobetasol+propionate%22
+- name: Miconazole nitrate (OTC azole antifungal named in two shipped product pages,
+    no ingredient page)
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: lotrimin-af-miconazole-2-powder-spray
+  source: https://api.fda.gov/drug/ndc.json?search=generic_name:%22miconazole+nitrate%22

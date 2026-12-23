@@ -1,4 +1,6 @@
 ---
+aliases:
+- Zoryve
 analyzed: '2026-08-30'
 assurance: opus
 name: Roflumilast
@@ -6,7 +8,7 @@ slug: roflumilast
 status: published
 tier: good
 type: ingredient
-updated: '2026-08-30'
+updated: '2026-12-23'
 ---
 
 Roflumilast is a small-molecule phosphodiesterase-4 (PDE4) inhibitor, chemically 3-(cyclopropylmethoxy)-N-(3,5-dichloro-4-pyridinyl)-4-(difluoromethoxy)benzamide (C17H14Cl2F2N2O3), originally developed as an oral drug for COPD and reformulated as a topical for inflammatory skin disease.[^pubchem] Topical roflumilast is FDA-approved as a 0.3% cream for plaque psoriasis, a 0.15% cream for atopic dermatitis, and a 0.3% foam for seborrheic dermatitis, the active ingredient in [[zoryve-roflumilast-cream]]; across four identically structured phase 3 trials it beat vehicle on Investigator Global Assessment (IGA) success by roughly 17 to 40 percentage points, one of the larger effect sizes documented for a non-steroidal topical in this rubric.[^dermis][^integument][^stratum]
