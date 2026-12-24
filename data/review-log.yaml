@@ -862,16 +862,10 @@ athletes-foot:
     the unrestricted claim to terbinafine generally, which was incomplete. All five added quotes machine-checked
     verbatim against the saved openFDA JSON. No Apify call.'
 atopic-dermatitis:
-  last_reviewed: '2026-07-28'
-  note: 'Held blocker cleared. Full-text verification (Group C workflow, independently spot-checked):
-    Eichenfield 2014 JAAD full text confirms verbatim "The diagnosis of atopic dermatitis is made clinically"
-    and the findings list "erythema, edema, xerosis, erosions/excoriations, oozing and crusting, and lichenification"
-    + "vary by patient age and chronicity"; a mis-inserted comma in "chronic, pruritic inflammatory" corrected.
-    van Zuuren 2017 Cochrane oat subgroup figures confirmed exact: SMD -0.23 (CI -0.66 to 0.21), RR 0.31
-    (CI 0.12-0.7), Peto OR 7.26 (CI 1.76-29.92). Residual defensive meta trimmed from the disclaimer line.
-    lint+style clean.'
-  score: 10
+  last_reviewed: '2026-12-23'
+  score: 9
   verdict: publish
+  note: 'Self-reviewed in the main loop; no facts changed, three links added and one alias removed. Each of the four reported gaps was read in its real sentence before acting, because this tool''s context snippet is assembled rather than quoted and has produced a near-miss false drug-approval claim before. Three were genuine: crisaborole is named unlinked in the medical disclaimer, which is its first mention and precedes the linked mention in The Evidence; Palmer 2006 and Williams 1994 are named in bold call-outs whose study pages exist. The fourth was a false positive caused by a data defect, not a tool defect: delgocitinib carried the generic class alias ''topical JAK inhibitor'' while the hub''s sentence uses that phrase for ruxolitinib and already links opzelura-ruxolitinib-cream. Verified the hub re-measures at 0 gaps, and that the three new wikilinks resolve to real pages.'
 atrophic-acne-scar-subtypes:
   last_reviewed: '2026-10-19'
   note: 'The routing layer the acne-scar cluster was missing. 17 quotes verified verbatim across three

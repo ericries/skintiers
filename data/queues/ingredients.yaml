@@ -5998,3 +5998,11 @@
   status: pending
   discovered_from: cosrx-the-vitamin-c-23-serum
   source: https://www.cosrx.com/products/the-vitamin-c-23-serum
+- name: Ruxolitinib (topical JAK inhibitor, Opzelura) - the only topical anti-inflammatory
+    in the atopic-dermatitis hub with a product page but no ingredient page
+  type: ingredient
+  priority: 4
+  status: pending
+  discovered_from: atopic-dermatitis
+  source: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm (Opzelura NDA);
+    the site holds the product page opzelura-ruxolitinib-cream but no ingredient page

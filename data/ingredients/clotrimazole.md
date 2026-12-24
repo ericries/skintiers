@@ -1,10 +1,7 @@
 ---
 aliases:
 - Clotrimazole
-- Lotrimin
-- Lotrimin AF
 - clotrimazole 1%
-- topical azole antifungal
 analyzed: '2026-10-12'
 assurance: sonnet
 name: Clotrimazole
@@ -12,7 +9,7 @@ slug: clotrimazole
 status: published
 tier: good
 type: ingredient
-updated: '2026-10-12'
+updated: '2026-12-23'
 ---
 
 Clotrimazole is an over-the-counter topical azole antifungal, sold at 1% in creams such as Lotrimin AF. On the Bayer label its purpose is simply "Antifungal", and its stated use is that it "cures most ringworm" and "relieves itching, redness, irritation and discomfort which accompany this condition".[^dailymed] It is an OTC Monograph Drug under citation M005 rather than an approved NDA, so the regulatory basis is the monograph for the active, not trials of this product.[^dailymed]

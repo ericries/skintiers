@@ -3420,3 +3420,17 @@
   status: pending
   discovered_from: peptides-by-evidence
   source: https://pubmed.ncbi.nlm.nih.gov/24754410/
+- name: 'Eichenfield 2014: AAD guidelines of care for atopic dermatitis (the treatment
+    hierarchy the atopic-dermatitis hub rests on; cited there only as a footnote)'
+  type: study
+  priority: 4
+  status: pending
+  discovered_from: atopic-dermatitis
+  source: https://pubmed.ncbi.nlm.nih.gov/24290431/
+- name: 'Chiesa Fuxench 2019: Atopic Dermatitis in America, US adult prevalence and
+    burden (cited on the atopic-dermatitis hub with no study page)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: atopic-dermatitis
+  source: https://pubmed.ncbi.nlm.nih.gov/30389491/

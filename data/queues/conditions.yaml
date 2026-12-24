@@ -1831,7 +1831,39 @@
     \ page is also already in that hub's See Also, as [[ascorbic-acid-vitamin-c]].\n\
     WORTH CHECKING SEPARATELY: ingredients/vitamin-c and ingredients/ascorbic-acid-vitamin-c\
     \ both exist. That may be a legitimate class-hub-versus-molecule split or another\
-    \ duplicate pair like PDRN; this tick did not establish which."
+    \ duplicate pair like PDRN; this tick did not establish which. PREMISE CORRECTED\
+    \ 2026-12-23: the row says 33 hubs; hub_link_gaps.py now reports 204 gaps across\
+    \ 93 hubs, down from 208/94 after this tick cleared atopic-dermatitis from 4 to\
+    \ 0. The row undercounts by a factor of three, so do not treat 33 as a target.\
+    \ MORE USEFUL THAN THE COUNT, the per-gap verification rate on the one hub worked\
+    \ here: of 4 gaps, 3 were genuine (crisaborole named unlinked in the medical disclaimer,\
+    \ which is its FIRST mention and sits above the linked one in The Evidence; Palmer\
+    \ 2006 and Williams 1994 named in bold call-outs with study pages that exist)\
+    \ and 1 was a false positive whose cause was a DATA defect rather than a tool\
+    \ defect. data/ingredients/delgocitinib.md carried the alias 'topical JAK inhibitor',\
+    \ a generic CLASS term, so every mention of that class resolved to delgocitinib;\
+    \ the hub's sentence uses the phrase to mean ruxolitinib and already links opzelura-ruxolitinib-cream.\
+    \ Removed the alias, which cleared the gap at source. THE SAME DEFECT CLASS, FOUND\
+    \ BY SCANNING ALL ALIASES FOR CLASS TERMS: clotrimazole claimed 'topical azole\
+    \ antifungal' plus 'Lotrimin' and 'Lotrimin AF', while this site carries TWO different\
+    \ Lotrimin AF products with two different actives (clotrimazole 1% cream and miconazole\
+    \ nitrate 2% powder spray) and a Lotrimin Ultra that is butenafine, so sk find\
+    \ 'Lotrimin AF' returned the molecule ahead of both products. All three removed.\
+    \ tests/test_alias_uniqueness.py cannot catch this class because the collision\
+    \ is with a product's ACTIVE rather than with its name. Of 49 class-term aliases\
+    \ scanned, the rest read as legitimate chemical synonyms (9-cis-retinoic acid,\
+    \ octadecanoic acid, beta hydroxy acid) or as pages that genuinely ARE the class.\
+    \ A tick working this row should verify each gap in its real sentence before linking,\
+    \ and should expect roughly one in four to be a bad alias rather than a missing\
+    \ link. A CLASS THE DETECTOR IS BLIND TO, found in the same tick: this hub cited\
+    \ van Zuuren 2017, its single most load-bearing source, only as the footnote [^cochrane2017],\
+    \ and did not link the study page van-zuuren-2017-emollients-moisturisers-eczema\
+    \ that the site already holds. hub_link_gaps.py cannot see it because match_surface()\
+    \ strips footnote DEFINITIONS, so a study named nowhere but its own footnote never\
+    \ enters the surface text. Linked it by hand. Any tick working this row should\
+    \ also grep each hub's footnote definitions against data/studies/ slugs, because\
+    \ the most load-bearing citation on a hub is exactly the one most likely to live\
+    \ only in a footnote."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition

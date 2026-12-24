@@ -3,7 +3,6 @@ aliases:
 - Delgocitinib
 - Anzupgo
 - delgocitinib cream
-- topical JAK inhibitor
 - pan-JAK inhibitor
 analyzed: '2026-10-08'
 assurance: sonnet
@@ -12,7 +11,7 @@ slug: delgocitinib
 status: published
 tier: good
 type: ingredient
-updated: '2026-11-30'
+updated: '2026-12-23'
 ---
 
 Delgocitinib is a prescription topical Janus kinase inhibitor, sold as Anzupgo cream, "indicated for the topical treatment of moderate to severe chronic hand eczema (CHE) in adults who have had an inadequate response to, or for whom topical corticosteroids are not advisable".[^dailymed] Each gram of cream "contains 20 mg of delgocitinib", which is 2% by weight, and it is FDA-approved under NDA219155 with a marketing start date of 24 July 2025.[^dailymed] The condition it treats is on [[chronic-hand-eczema]].

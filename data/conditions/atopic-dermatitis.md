@@ -5,30 +5,30 @@ name: Atopic dermatitis (eczema)
 slug: atopic-dermatitis
 status: published
 tier_list:
-  by: strength of the evidence for OTC topical skincare in atopic dermatitis; prescription anti-inflammatories
-    (topical corticosteroids and calcineurin inhibitors) are the first-line treatment for active
-    flares and sit above every option here
+  by: strength of the evidence for OTC topical skincare in atopic dermatitis; prescription
+    anti-inflammatories (topical corticosteroids and calcineurin inhibitors) are the
+    first-line treatment for active flares and sit above every option here
   items:
-  - note: 'The best-evidenced topical measure: a Cochrane review found regular moisturizer use
-      reduces flares and the amount of prescription steroid needed, with no one moisturizer shown
-      to beat another.'
+  - note: 'The best-evidenced topical measure: a Cochrane review found regular moisturizer
+      use reduces flares and the amount of prescription steroid needed, with no one
+      moisturizer shown to beat another.'
     slug: moisturizing
     tier: strong
-  - note: An FDA skin-protectant monograph active for eczema itch; a randomized trial of a 1%
-      cream was non-inferior to a prescription barrier cream, and a second manufacturer trial
-      cut EASI and Atopic Dermatitis Severity Index scores by 51% and 54% at 14 days, though both
-      trials were manufacturer-funded. A directional severity signal, unlike ceramides below,
-      but still adjunctive to moisturizing.
+  - note: An FDA skin-protectant monograph active for eczema itch; a randomized trial
+      of a 1% cream was non-inferior to a prescription barrier cream, and a second
+      manufacturer trial cut EASI and Atopic Dermatitis Severity Index scores by 51%
+      and 54% at 14 days, though both trials were manufacturer-funded. A directional
+      severity signal, unlike ceramides below, but still adjunctive to moisturizing.
     slug: colloidal-oatmeal
     tier: moderate
-  - note: Barrier lipids atopic skin is short of; adding them moves water-loss measures, but the
-      one randomized trial found no advantage over a matched base on eczema severity itself, so
-      the incremental benefit beyond a plain emollient is weak.
+  - note: Barrier lipids atopic skin is short of; adding them moves water-loss measures,
+      but the one randomized trial found no advantage over a matched base on eczema
+      severity itself, so the incremental benefit beyond a plain emollient is weak.
     slug: ceramides
     tier: weak
-  - note: Preliminary evidence for raising the skin's own ceramide production and lowering water
-      loss in dry skin generally (no atopic-dermatitis-specific trial); an adjunct inside a moisturizer,
-      not a stand-alone atopic-dermatitis therapy.
+  - note: Preliminary evidence for raising the skin's own ceramide production and
+      lowering water loss in dry skin generally (no atopic-dermatitis-specific trial);
+      an adjunct inside a moisturizer, not a stand-alone atopic-dermatitis therapy.
     slug: niacinamide
     tier: weak
   title: Topical skincare for atopic dermatitis by evidence
@@ -43,7 +43,7 @@ tier_list_reviewed:
 - aveeno-eczema-therapy-itch-relief-balm
 - dupilumab
 type: condition
-updated: '2026-10-10'
+updated: '2026-12-23'
 videos:
 - creator: Dr. Scott Walter
   creator_slug: scott-walter
@@ -52,48 +52,52 @@ videos:
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
   platform: YouTube
   posted: '2025-10-14'
-  thesis: 'Board-certified dermatologist Dr. Scott Walter runs through three newer non-steroidal
-    prescription creams for eczema (atopic dermatitis): tapinarof (Vtama), ruxolitinib (Opzelura),
-    and roflumilast (Zoryve), explaining that they calm the inflammation of eczema through different
-    mechanisms than steroids do. He notes topical steroids remain effective but that incorrect
-    long-term use can cause skin thinning, discoloration, or a withdrawal reaction, which is part
-    of why some patients look for alternatives. He cautions that because these options are new
-    to market they can be expensive and often require insurance prior authorization.'
+  thesis: 'Board-certified dermatologist Dr. Scott Walter runs through three newer
+    non-steroidal prescription creams for eczema (atopic dermatitis): tapinarof (Vtama),
+    ruxolitinib (Opzelura), and roflumilast (Zoryve), explaining that they calm the
+    inflammation of eczema through different mechanisms than steroids do. He notes
+    topical steroids remain effective but that incorrect long-term use can cause skin
+    thinning, discoloration, or a withdrawal reaction, which is part of why some patients
+    look for alternatives. He cautions that because these options are new to market
+    they can be expensive and often require insurance prior authorization.'
   title: 'Derm explains new NO-STEROID Eczema Creams: Vtama, Opzelura and Zoryve'
   url: https://www.youtube.com/watch?v=KaPdhHj32u4
-- creator: 'Dr. Usama Syed'
+- creator: Dr. Usama Syed
   creator_slug: usama-syed
-  credential: 'Board-certified dermatologist'
+  credential: Board-certified dermatologist
   duration: 436
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
   platform: YouTube
   posted: '2022-04-14'
   related: []
-  thesis: Board-certified dermatologist Dr. Usama Syed explains that eczema results from an impaired
-    skin barrier that lets moisture escape, and walks through treatment tiers starting with moisturizers,
-    humidifiers, and shorter cooler showers, then topical steroids ranging from over-the-counter
-    hydrocortisone to prescription-strength options, non-steroid creams like tacrolimus and crisaborole
-    ointments, and phototherapy. He also covers the biologic dupilumab, given as an at-home injection
-    every two weeks for more severe eczema, and newer oral JAK inhibitor medications for resistant
+  thesis: Board-certified dermatologist Dr. Usama Syed explains that eczema results
+    from an impaired skin barrier that lets moisture escape, and walks through treatment
+    tiers starting with moisturizers, humidifiers, and shorter cooler showers, then
+    topical steroids ranging from over-the-counter hydrocortisone to prescription-strength
+    options, non-steroid creams like tacrolimus and crisaborole ointments, and phototherapy.
+    He also covers the biologic dupilumab, given as an at-home injection every two
+    weeks for more severe eczema, and newer oral JAK inhibitor medications for resistant
     cases.
   title: How To Treat Eczema (Dermatologist Explains)
   url: https://www.youtube.com/watch?v=f_sMpdifzVc
-- creator: 'Andrea Suarez (Dr Dray)'
+- creator: Andrea Suarez (Dr Dray)
   creator_slug: andrea-suarez-dr-dray
-  credential: 'Board-certified dermatologist'
+  credential: Board-certified dermatologist
   duration: 964
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
   platform: YouTube
   posted: '2026-07-24'
   related: []
-  thesis: Board-certified dermatologist Andrea Suarez (Dr Dray), who also has atopic dermatitis
-    herself, reviews what is new in eczema (atopic dermatitis) treatment in 2026, covering barrier
-    dysfunction, immune overactivity involving interleukin 4, 13, and 31, genetics, and the skin
-    microbiome as underlying causes. She walks through newer targeted therapies including biologics
-    like dupilumab, tralokinumab, lebrikizumab, and the itch-targeting nemolizumab, oral JAK inhibitors
-    such as baricitinib and upadacitinib, and newer topicals like ruxolitinib cream, tapinarof,
-    and roflumilast, while emphasizing that consistent fragrance-free moisturizing and gentle
-    bathing habits remain a mainstay of management alongside these newer options.
+  thesis: Board-certified dermatologist Andrea Suarez (Dr Dray), who also has atopic
+    dermatitis herself, reviews what is new in eczema (atopic dermatitis) treatment
+    in 2026, covering barrier dysfunction, immune overactivity involving interleukin
+    4, 13, and 31, genetics, and the skin microbiome as underlying causes. She walks
+    through newer targeted therapies including biologics like dupilumab, tralokinumab,
+    lebrikizumab, and the itch-targeting nemolizumab, oral JAK inhibitors such as
+    baricitinib and upadacitinib, and newer topicals like ruxolitinib cream, tapinarof,
+    and roflumilast, while emphasizing that consistent fragrance-free moisturizing
+    and gentle bathing habits remain a mainstay of management alongside these newer
+    options.
   title: 'Eczema Treatment: What''s New in 2026? | Dermatologist Explains'
   url: https://www.youtube.com/watch?v=E8jpYRmSd9k
 - creator: Andrea Suarez (Dr Dray)
@@ -107,15 +111,17 @@ videos:
   - psoriasis
   - rosacea
   - acne
-  thesis: Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains how diet can worsen
-    chronic inflammatory skin conditions like eczema, psoriasis, and hidradenitis suppurativa,
-    while stressing that diet changes rarely replace medical treatment. She highlights that high-sodium
-    diets (mostly from ultra-processed foods, not table salt) accumulate in skin and activate
-    IL-17 inflammatory pathways, citing a JAMA Dermatology study linking higher sodium excretion
-    to increased eczema risk, flares, and severity. She also discusses small studies showing weight
-    loss and Mediterranean-style eating patterns are associated with reduced hidradenitis suppurativa
-    severity, and recommends a whole-food, vegetable- and legume-rich diet while cautioning that
-    anecdotal "diet cured my disease" claims may reflect misdiagnosis rather than true cure.
+  thesis: Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains how diet
+    can worsen chronic inflammatory skin conditions like eczema, psoriasis, and hidradenitis
+    suppurativa, while stressing that diet changes rarely replace medical treatment.
+    She highlights that high-sodium diets (mostly from ultra-processed foods, not
+    table salt) accumulate in skin and activate IL-17 inflammatory pathways, citing
+    a JAMA Dermatology study linking higher sodium excretion to increased eczema risk,
+    flares, and severity. She also discusses small studies showing weight loss and
+    Mediterranean-style eating patterns are associated with reduced hidradenitis suppurativa
+    severity, and recommends a whole-food, vegetable- and legume-rich diet while cautioning
+    that anecdotal "diet cured my disease" claims may reflect misdiagnosis rather
+    than true cure.
   title: Your Diet Could Be Making Your Skin Inflammation Worse
   url: https://www.youtube.com/watch?v=kwdfMqF6SSk
 - creator: Andrea Suarez (Dr Dray)
@@ -126,40 +132,72 @@ videos:
   platform: YouTube
   posted: '2026-08-27'
   related: []
-  thesis: 'Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains the gut-skin axis:
-    dietary fiber that reaches the colon is fermented by gut bacteria into short-chain fatty acids
-    (like butyrate), which can reduce inflammatory mediators such as IL-6 and TNF-alpha and support
-    the skin barrier. She reviews evidence for fiber and inflammatory skin conditions including
-    atopic dermatitis and psoriasis, noting most of this comes from observational and animal studies
-    rather than large human trials, so fiber should not replace prescribed treatment. For acne,
-    she highlights fiber''s role in lowering the glycemic load of the diet, which is linked to
-    less insulin-driven breakout activity, and she gives practical guidance on safely increasing
-    fiber intake (start slow with lentils, prioritize whole foods over fiber-fortified processed
-    foods, and drink enough water to avoid GI discomfort).'
+  thesis: 'Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains the
+    gut-skin axis: dietary fiber that reaches the colon is fermented by gut bacteria
+    into short-chain fatty acids (like butyrate), which can reduce inflammatory mediators
+    such as IL-6 and TNF-alpha and support the skin barrier. She reviews evidence
+    for fiber and inflammatory skin conditions including atopic dermatitis and psoriasis,
+    noting most of this comes from observational and animal studies rather than large
+    human trials, so fiber should not replace prescribed treatment. For acne, she
+    highlights fiber''s role in lowering the glycemic load of the diet, which is linked
+    to less insulin-driven breakout activity, and she gives practical guidance on
+    safely increasing fiber intake (start slow with lentils, prioritize whole foods
+    over fiber-fortified processed foods, and drink enough water to avoid GI discomfort).'
   title: Can Eating More Fiber Improve Your Skin? | Dermatologist Explains
   url: https://www.youtube.com/watch?v=FzrowYqQnnE
-- title: Foods to avoid with eczema? What the science actually says
-  creator: Andrea Suarez (Dr Dray)
+- creator: Andrea Suarez (Dr Dray)
   creator_slug: andrea-suarez-dr-dray
   credential: Board-certified dermatologist
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
   platform: YouTube
-  url: https://www.youtube.com/watch?v=FOKqG4zhKlc
   posted: '2026-10-30'
-  related: [diet-and-skin, skin-barrier-repair, dry-skin]
-  thesis: Board-certified dermatologist Andrea Suarez, who posts as Dr Dray, takes on the question of whether cutting foods helps eczema and lands against blanket elimination. She separates having atopic dermatitis, which she describes as a chronic inflammatory condition involving an impaired skin barrier, immune activity, genetic susceptibility and environmental factors, from having a confirmed food allergy, and stresses that a confirmed allergy, a food intolerance and a suspected dietary trigger are not interchangeable and call for different approaches. On the evidence she says research has not shown consistent benefits from elimination diets for people with atopic dermatitis generally, particularly where no specific food allergy has been established, and she warns that unnecessary restriction carries its own downsides. She also discusses a JAMA Dermatology study reporting that higher dietary sodium was associated with higher odds of eczema and greater severity, which is an association
-    rather than a demonstrated cause.
-  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-- title: 'Eczema Explained by a Dermatologist: Types, Triggers, and Treatments That Work'
-  creator: Dr. Aleksandra Brown, DO, FAAD
+  related:
+  - diet-and-skin
+  - skin-barrier-repair
+  - dry-skin
+  thesis: Board-certified dermatologist Andrea Suarez, who posts as Dr Dray, takes
+    on the question of whether cutting foods helps eczema and lands against blanket
+    elimination. She separates having atopic dermatitis, which she describes as a
+    chronic inflammatory condition involving an impaired skin barrier, immune activity,
+    genetic susceptibility and environmental factors, from having a confirmed food
+    allergy, and stresses that a confirmed allergy, a food intolerance and a suspected
+    dietary trigger are not interchangeable and call for different approaches. On
+    the evidence she says research has not shown consistent benefits from elimination
+    diets for people with atopic dermatitis generally, particularly where no specific
+    food allergy has been established, and she warns that unnecessary restriction
+    carries its own downsides. She also discusses a JAMA Dermatology study reporting
+    that higher dietary sodium was associated with higher odds of eczema and greater
+    severity, which is an association rather than a demonstrated cause.
+  title: Foods to avoid with eczema? What the science actually says
+  url: https://www.youtube.com/watch?v=FOKqG4zhKlc
+- creator: Dr. Aleksandra Brown, DO, FAAD
   creator_slug: aleksandra-brown
-  credential: Board-certified dermatologist (DO, FAOCD, FAAD), practicing at River Ridge Dermatology / HCA Virginia (LewisGale), Blacksburg VA
-  platform: YouTube
-  url: https://www.youtube.com/watch?v=d6p6mRK-Yag
-  posted: '2025-12-21'
-  related: [ceramides, colloidal-oatmeal, dupilumab, glycerin, petrolatum, shea-butter]
-  thesis: Board-certified dermatologist Dr. Aleksandra Brown walks through what eczema is, which types and triggers she sees, and how she treats it, in four steps rather than as a single product recommendation. Those steps are repairing the barrier with a thick fragrance-free cream applied to damp skin after bathing, calming inflammation with a topical steroid matched in strength to the body site and kept to short courses, breaking the itch and scratch cycle by other means including cold compresses and damp cotton gloves over moisturizer, and escalating widespread or stubborn disease to phototherapy or the newer targeted drugs. On diet she argues that cutting dairy or gluten does not make eczema go away even in a child who is genuinely sensitive, and that a diagnosis should come before any elimination trial. She names no branded products anywhere in the video.
+  credential: Board-certified dermatologist (DO, FAOCD, FAAD), practicing at River
+    Ridge Dermatology / HCA Virginia (LewisGale), Blacksburg VA
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
-
+  platform: YouTube
+  posted: '2025-12-21'
+  related:
+  - ceramides
+  - colloidal-oatmeal
+  - dupilumab
+  - glycerin
+  - petrolatum
+  - shea-butter
+  thesis: Board-certified dermatologist Dr. Aleksandra Brown walks through what eczema
+    is, which types and triggers she sees, and how she treats it, in four steps rather
+    than as a single product recommendation. Those steps are repairing the barrier
+    with a thick fragrance-free cream applied to damp skin after bathing, calming
+    inflammation with a topical steroid matched in strength to the body site and kept
+    to short courses, breaking the itch and scratch cycle by other means including
+    cold compresses and damp cotton gloves over moisturizer, and escalating widespread
+    or stubborn disease to phototherapy or the newer targeted drugs. On diet she argues
+    that cutting dairy or gluten does not make eczema go away even in a child who
+    is genuinely sensitive, and that a diagnosis should come before any elimination
+    trial. She names no branded products anywhere in the video.
+  title: 'Eczema Explained by a Dermatologist: Types, Triggers, and Treatments That
+    Work'
+  url: https://www.youtube.com/watch?v=d6p6mRK-Yag
 ---
 
 Atopic dermatitis, the form of eczema meant when people say "eczema" without qualification, is a chronic, intensely itchy inflammatory skin disease that relapses and remits over years and has no cure, where treatment "at best achieves symptom control rather than cure."[^nutten2015] The American Academy of Dermatology guideline describes it as "a chronic, pruritic inflammatory dermatosis that affects up to 25% of children and 2% to 3% of adults."[^eichenfield2014]
@@ -180,7 +218,7 @@ The single feature the U.K. Working Party found most discriminating is a **histo
 
 How it is told apart from look-alikes follows from those features. Atopic dermatitis is defined by itch, an eczematous (not comedonal) rash, a flexural distribution, early onset, and a chronic relapsing course with atopy, a combination that distinguishes it from conditions defined by other lesions, such as the blackheads and whiteheads of [[acne]] or the centrofacial flushing and visible vessels of [[rosacea]].[^williams1994][^eichenfield2014] Distinguishing overlapping rashes still requires clinical examination.[^eichenfield2014]
 
-**Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. Atopic dermatitis is a *medical* condition that can become infected, disturb sleep, and carries measurably higher rates of anxiety and depression, so evaluation by a board-certified dermatologist is appropriate, especially for widespread, weeping, or poorly controlled disease.[^chiesafuxench2019] The anti-inflammatory treatments with the strongest evidence are prescription drugs rather than topical skincare, including topical corticosteroids, the topical calcineurin inhibitors tacrolimus and pimecrolimus, topical crisaborole, and, for more severe disease, the injectable biologic dupilumab and oral drugs such as JAK inhibitors and ciclosporin.[^eichenfield2014] These require a prescriber. Nothing here should be used to delay appropriate medical care.
+**Medical disclaimer.** This is educational content, not medical advice, and it does not diagnose or treat any individual. Atopic dermatitis is a *medical* condition that can become infected, disturb sleep, and carries measurably higher rates of anxiety and depression, so evaluation by a board-certified dermatologist is appropriate, especially for widespread, weeping, or poorly controlled disease.[^chiesafuxench2019] The anti-inflammatory treatments with the strongest evidence are prescription drugs rather than topical skincare, including topical corticosteroids, the topical calcineurin inhibitors tacrolimus and pimecrolimus, topical [[crisaborole]], and, for more severe disease, the injectable biologic dupilumab and oral drugs such as JAK inhibitors and ciclosporin.[^eichenfield2014] These require a prescriber. Nothing here should be used to delay appropriate medical care.
 
 ## What Atopic Dermatitis Is
 
@@ -197,7 +235,7 @@ Atopic dermatitis arises from a damaged skin barrier and a misdirected immune re
 
 ## What Actually Works
 
-The best-evidenced topical **skincare** for atopic dermatitis rests on a Cochrane systematic review of 77 randomized trials (6,603 participants) of emollients and moisturizers for eczema.[^cochrane2017] The prescription anti-inflammatory drugs are more potent but are not topical skincare; each now has its own page here: the corticosteroid class ([[topical-corticosteroids]]), the topical calcineurin inhibitors [[tacrolimus-topical]] ([[protopic-tacrolimus-ointment|Protopic]]) and [[pimecrolimus]] ([[elidel-pimecrolimus-cream|Elidel]]), the steroid-free [[tapinarof]] ([[vtama-tapinarof-cream|Vtama]], now approved for eczema), and the topical JAK inhibitor [[opzelura-ruxolitinib-cream|ruxolitinib (Opzelura)]].
+The best-evidenced topical **skincare** for atopic dermatitis rests on [[van-zuuren-2017-emollients-moisturisers-eczema|a Cochrane systematic review]] of 77 randomized trials (6,603 participants) of emollients and moisturizers for eczema.[^cochrane2017] The prescription anti-inflammatory drugs are more potent but are not topical skincare; each now has its own page here: the corticosteroid class ([[topical-corticosteroids]]), the topical calcineurin inhibitors [[tacrolimus-topical]] ([[protopic-tacrolimus-ointment|Protopic]]) and [[pimecrolimus]] ([[elidel-pimecrolimus-cream|Elidel]]), the steroid-free [[tapinarof]] ([[vtama-tapinarof-cream|Vtama]], now approved for eczema), and the topical JAK inhibitor [[opzelura-ruxolitinib-cream|ruxolitinib (Opzelura)]].
 
 **1. Moisturizing and emollients (the barrier-repair category) - Effect: modest to notable (flare prevention and steroid-sparing) - Evidence: solid.** This is the best-evidenced skincare step for eczema. In the Cochrane review, moisturizer use produced lower investigator-assessed severity than control (SMD -1.04, 95% CI -1.57 to -0.51; 12 studies, 1,281 participants; high-quality evidence) and fewer flares (RR 0.33, 95% CI 0.17-0.62; moderate quality), and against no moisturizer at all it cut flares (RR 0.40, 95% CI 0.23-0.70), prolonged time to flare (median 180 vs 30 days), and reduced the topical corticosteroid needed (mean difference -9.30 g, 95% CI -15.3 to -3.27).[^cochrane2017] Adding a moisturizer to an active drug beat the active drug alone (SMD -0.87, 95% CI -1.17 to -0.57; moderate quality).[^cochrane2017] Moisturizing is a well-evidenced barrier intervention for eczema that reduces flares and spares steroids; how it works and how to read the evidence is covered on [[moisturizing]]. The honest ceiling: the review "did not find reliable evidence that one moisturiser is better than another."[^cochrane2017]
 
@@ -215,9 +253,9 @@ The best-evidenced topical **skincare** for atopic dermatitis rests on a Cochran
 
 **The skincare anchor: van Zuuren 2017 (Cochrane).** A systematic review of 77 randomized controlled trials (6,603 participants; mean age 18.6 years; mean duration 6.7 weeks) assessed emollients and moisturizers for eczema.[^cochrane2017] Its GRADE conclusions: moisturizer use lowered investigator-assessed severity (SMD -1.04, 95% CI -1.57 to -0.51; high-quality evidence) and reduced flares (RR 0.33, 95% CI 0.17-0.62; moderate quality); versus no moisturizer it reduced flares (RR 0.40, 95% CI 0.23-0.70), prolonged time to flare (median 180 vs 30 days), and reduced corticosteroid use (MD -9.30 g, 95% CI -15.3 to -3.27); and combining a moisturizer with an active drug beat the active drug alone (SMD -0.87, 95% CI -1.17 to -0.57).[^cochrane2017] The authors concluded that "Most moisturisers showed some beneficial effects," working best with active treatment and "prolonging time to flare, and reducing the number of flares," while "We did not find reliable evidence that one moisturiser is better than another."[^cochrane2017] The takeaway is that the effect is a class effect of moisturizing, and the head-to-head differences the marketing turns on are not established.
 
-**Why barrier care makes mechanistic sense: Palmer 2006 (Nature Genetics).** This genetic study identified two loss-of-function filaggrin variants as "very strong predisposing factors for atopic dermatitis," carried by "approximately 9% of people of European origin," establishing "a key role for impaired skin barrier function."[^palmer2006] A barrier that leaks water and admits allergens is the physical target that moisturizing and occlusion address.[^palmer2006][^nutten2015]
+**Why barrier care makes mechanistic sense: [[palmer-2006-filaggrin-atopic-dermatitis|Palmer 2006]] (Nature Genetics).** This genetic study identified two loss-of-function filaggrin variants as "very strong predisposing factors for atopic dermatitis," carried by "approximately 9% of people of European origin," establishing "a key role for impaired skin barrier function."[^palmer2006] A barrier that leaks water and admits allergens is the physical target that moisturizing and occlusion address.[^palmer2006][^nutten2015]
 
-**Recognition rests on validated criteria: Williams 1994 (U.K. Working Party).** From 224 patients examined blind by two observers, multiple logistic regression derived a minimum discriminating set: a history of a pruritic skin condition plus a history of flexural involvement, a history of dry skin, onset under age 2, a personal history of asthma, and visible flexural dermatitis; the set held up in a further community sample of 150.[^williams1994] These are the features that ground the recognition section above, not a home test.
+**Recognition rests on validated criteria: [[williams-1994-uk-diagnostic-criteria-atopic-dermatitis|Williams 1994]] (U.K. Working Party).** From 224 patients examined blind by two observers, multiple logistic regression derived a minimum discriminating set: a history of a pruritic skin condition plus a history of flexural involvement, a history of dry skin, onset under age 2, a personal history of asthma, and visible flexural dermatitis; the set held up in a further community sample of 150.[^williams1994] These are the features that ground the recognition section above, not a home test.
 
 **Burden and prevalence: Chiesa Fuxench 2019 and Nutten 2015.** The U.S. population survey put adult prevalence at "7.3% (5.9-8.8)" with a worse quality-of-life index (4.71 vs 0.97, P < 0.001) among those affected, and the global epidemiology review reported it "affects up to 20% of children and up to 3% of adults" and is "still increasing."[^chiesafuxench2019][^nutten2015]
 
