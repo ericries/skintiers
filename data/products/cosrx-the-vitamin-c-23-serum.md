@@ -30,6 +30,10 @@ grades:
     30.14% figure to three different endpoints (in Common Marketing Claims)'
   use: Cosmetic brightening, texture and elasticity, as measured by the brand's own
     study (cosmetic)
+images:
+- file: cosrx-the-vitamin-c-23-serum-incidecoder.jpg
+  source: INCIDecoder
+  source_url: https://incidecoder.com/products/cosrx-the-vitamin-c-23-serum
 key_actives:
 - ascorbic-acid-vitamin-c
 - 3-o-ethyl-ascorbic-acid
@@ -85,7 +89,7 @@ The supporting cast is a long one, and most of it is present below the derivativ
 
 The brand's own page states the size twice and does not agree with itself: the description reads "Size: 20ml / 0.67fl. oz" while the Product Fact Pack row reads "Volume | 20g".[^cosrx] Millilitres and grams are not the same measure. This page reports the 20 ml figure because it is the one given with a fluid-ounce equivalent, and notes the discrepancy rather than resolving it.
 
-A longer ingredient list circulates under the product's earlier name, without "Advanced". This page reports only the list the manufacturer publishes today for the Advanced version, so an older list found elsewhere may not describe the bottle now on sale.[^cosrx]
+A longer ingredient list circulates under the product's earlier name, without "Advanced". This page reports only the list the manufacturer publishes today for the Advanced version, so an older list found elsewhere may not describe the bottle now on sale.[^cosrx] The photograph above shows that earlier bottle, whose label reads "The Vitamin C 23" with no "Advanced", which is a quick way to tell which generation is in hand.
 
 ## Common Marketing Claims
 

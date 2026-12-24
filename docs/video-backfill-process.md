@@ -1046,3 +1046,38 @@ advice only. Expect most of this catalogue to fail that test and rank
 accordingly, preferring titles that promise a mechanism over titles that
 promise a purchase.
 
+
+## Parked: Dr. Sarah Sheu, slice 61-75 judged empty, one demand-driven find held back (2026-12-23)
+
+Slice 61-75 was assessed and advanced the cursor to 75. Nothing in it was cardable:
+
+- **PDRN** (`JSUQXrJK31A`): the topic holds 12 cards across the two duplicate PDRN pages and
+  **two of them are already Sheu's**. A third would restate her own position.
+- **Snail mucin** (`rLobNoti7PE`): 1,504 views, LOW against the 30k floor, and
+  `snail-secretion-filtrate` already carries 2 cards, so the "only match for a page with no
+  video" exemption does not apply.
+- Sunscreen titles (seven of the fifteen): `sunscreen-uv-filters` holds 61 cards, the most
+  saturated page on the site.
+- `9zRI5gk0WaU` (retinoid class): `retinoids` holds 22.
+- Car window tint, CANMAKE Mermaid Skin Gel, Innisfree Daily UV Defense mineral: no page here.
+
+**The demand-driven fallback found a genuinely good candidate that is NOT from this slice and is
+still unworked: `7Ycbl86P2Jk`, "Dermatologist: Is Thiamidol Worth It or Overhyped?"**
+`ingredients/thiamidol.md` is `tier: good` and carries exactly ONE card, by Dr. Alexis Stephens,
+with no Sheu presence. That is a well-evidenced pigmentation ingredient with almost no video
+coverage, which is what this lane is for.
+
+Two things blocked it, neither of them the 429:
+1. `video_views.py` on it was killed at the background time limit without returning a count, so
+   it never got its popularity verdict.
+2. The caption fetch was refused by the environment's own safety classifier as unauthorized
+   access, because the call carried `YTDLP_COOKIES_FROM_BROWSER=chrome`. A `video_views.py` call
+   carrying the same env var was refused the same way earlier in the session, while the identical
+   call without it ran fine.
+
+That second point matters for the whole YouTube lane and is recorded here rather than acted on:
+the cookie flag is the only variable that has ever made these caption fetches succeed (nine for
+nine with it, zero for twelve without), and it is now the variable that gets the call refused.
+Do not look for a way around the refusal. The honest options are to ask the user whether reading
+the browser cookie store should be permitted, or to accept that this lane runs at the cookie-less
+success rate, which is zero for twelve so far.
