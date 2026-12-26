@@ -21,6 +21,16 @@ videos:
   related: [hydroquinone, melasma, hyperpigmentation, tranexamic-acid, niacinamide, resorcinol]
   thesis: Board-certified dermatologist Dr. Alexis Stephens explains thiamidol (isobutylamido thiazolyl resorcinol), a synthetic tyrosinase inhibitor that blocks the enzyme skin uses to make melanin, positioning it as an over-the-counter alternative to prescription hydroquinone for fading hyperpigmentation and melasma. She cites clinical studies led in South Africa reporting that pigmentation began to fade after about two weeks and that roughly 90 percent of users showed marked improvement by three months, with minimal stinging or irritation. She cautions that no single ingredient is a cure, that thiamidol currently appears mainly in Eucerin's line (some versions contain fragrance), and that consistent sun protection remains essential.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Dermatologist: Is Thiamidol Worth It or Overhyped?'
+  creator: Dr. Sarah Sheu
+  creator_slug: dr-sarah-sheu
+  credential: Board-certified dermatologist, MD (Northwestern Feinberg), Stanford dermatology residency (chief resident); Medical Director of Dermatology, Valley Medical Center, Seattle WA
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=7Ycbl86P2Jk
+  posted: '2026-03-28'
+  related: [melasma, hydroquinone, post-inflammatory-hyperpigmentation, even-skin-tone, azelaic-acid, tretinoin]
+  thesis: Dermatologist Dr. Sarah Sheu reviews thiamidol, the trademarked name for isobutylamido thiazolyl resorcinol, which she says Beiersdorf arrived at by screening about 50,000 compounds against human tyrosinase rather than the mushroom enzyme most brightening research had relied on. Her central caution is that the comparison studies putting thiamidol level with hydroquinone were run by the company selling it, the same pattern she notes for L'Oreal and melasyl, and that the concentration in the retail products is a trade secret. She reports using the Eucerin line herself, finding it heavily fragranced and over a hundred dollars for all three, and concludes that thiamidol is not magic but that she has seen stubborn melasma and sun spots fade rather than disappear.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
