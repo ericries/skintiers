@@ -3222,7 +3222,25 @@
     \ and no p-value, three come from an uncontrolled case series with no scar scale\
     \ and no statistic, and an unknown number come from a manufacturer-authored summary\
     \ that publishes no counts at all. Whoever eventually builds a list or hub page\
-    \ from this should say that rather than quoting 112 as though it were a cohort."
+    \ from this should say that rather than quoting 112 as though it were a cohort.\
+    \ COUNT CORRECTED 2026-12-25. The note above says ONE OF THE FIVE DONE; three\
+    \ candidate micro-coring studies are now published, not one: gfrerer-2022-dermal-micro-coring-facial-wrinkles-pmid-36262685,\
+    \ ahn-2024-microcoring-acne-scars-pmid-38174806 (n=3, no control, no scar scale)\
+    \ and pozner-2021-cytrellis-microcoring-three-safety-trials-pmid-34729291 (itself\
+    \ a summary of three trials, no participant counts, all authors consultants for\
+    \ Cytrellis). The membership caveat is unchanged and still governs: none of them\
+    \ is confirmed to be one of Remy's five, because Remy names them only in full\
+    \ text nobody has read. ONE CANDIDATE IS NOW ELIMINATED RATHER THAN PENDING. 23357983\
+    \ was listed above as a candidate; its abstract opens 'One swine was treated with\
+    \ three needle types', so it is an ANIMAL study and cannot be one of five CLINICAL\
+    \ studies. Do not spend another tick evaluating it for this row. It is published\
+    \ anyway, as fernandes-2013-micro-mechanical-fractional-skin-rejuvenation-pmid-23357983,\
+    \ because it is the foundational Massachusetts General paper the whole device\
+    \ descends from and a reader should know the origin of micro-coring is a one-pig\
+    \ histology study with no appearance endpoint of any kind. REMAINING CANDIDATES\
+    \ from the earlier search, all still unevaluated: 29058788, 38716679, 40600385.\
+    \ Read each abstract for the word swine, porcine, mouse or cadaver BEFORE treating\
+    \ it as clinical; the titles do not distinguish."
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4
