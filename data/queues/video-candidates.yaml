@@ -19163,7 +19163,8 @@
   posted: ''
   duration: 638
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Gothamista LED mask picks video; MED tier without product_recs ok, and LED explainers are a known brand-segment risk
 - id: onKmOGjQIWA
   title: JLo Beauty's Latest EXPENSIVE Mistake
   creator: James Welsh
@@ -19177,7 +19178,8 @@
   posted: ''
   duration: 901
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: JLo Beauty commentary; no page on this site for that brand or product
 - id: '7704666316568874254'
   title: 'Part 1: What NOT to fall for during the holiday season/shopping #shop...'
   creator: Jenn Lexi (@jennlexi_)
@@ -19206,7 +19208,8 @@
   posted: ''
   duration: 205
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 'Jenny Liu: affiliate links appear in her educational uploads too, so the educational carve-out does not apply to her'
 - id: '7709922911884266783'
   title: 'CHEAT CODE: Damaged Skin Barrier → Glass Skin Start with KOPHER Curep...'
   creator: Kristin Leite (kristingl)
@@ -19265,7 +19268,8 @@
   posted: ''
   duration: 420
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 'Vanita Rattan: owns a skincare line, roster says treat all product mentions as own-brand promotion'
 - id: t5R6cqzXIHw
   title: No white cast. No compromise. Just SPF 50 protection
   creator: Dr. Vanita Rattan (Doctor V)
@@ -19425,7 +19429,8 @@
   posted: ''
   duration: 781
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Sugai favourites roundup; CMO of REYUS with disclosed paid partnerships, picks not eligible
 - id: F9Z6Crgc2D8
   title: The BEST Moisturizers of 2026! 🧴
   creator: Hyram (Skincare by Hyram)
