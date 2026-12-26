@@ -2545,3 +2545,10 @@
   status: pending
   discovered_from: cosrx-the-vitamin-c-23-serum
   source: data/products/cosrx-the-vitamin-c-23-serum.md
+- name: Topical JAK inhibitors compared (ruxolitinib and delgocitinib both have pages
+    now; state that neither is THE topical JAK inhibitor)
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: ruxolitinib
+  source: data/ingredients/ruxolitinib.md

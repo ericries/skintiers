@@ -6002,7 +6002,7 @@
     in the atopic-dermatitis hub with a product page but no ingredient page
   type: ingredient
   priority: 4
-  status: pending
+  status: done
   discovered_from: atopic-dermatitis
   source: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm (Opzelura NDA);
     the site holds the product page opzelura-ruxolitinib-cream but no ingredient page

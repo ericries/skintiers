@@ -2115,3 +2115,10 @@
     so a card would follow the page immediately. Note that creator is product_recs
     restricted and heavily monetized, so the clip needs the full scan before it is
     used.'
+- name: 'Vitiligo hub: check it covers the TRuE-V trial numbers and that about seven
+    in ten treated people did not reach the 75% facial endpoint'
+  type: condition
+  priority: 4
+  status: pending
+  discovered_from: ruxolitinib
+  source: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OPZELURA%22
