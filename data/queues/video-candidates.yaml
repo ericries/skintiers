@@ -19444,7 +19444,8 @@
   posted: ''
   duration: 1317
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Hyram best-moisturizers roundup; MED tier without product_recs ok, and he has an own-brand line
 - id: 2v-G-Pw6RX4
   title: ad Something Strange Is Happening in Korean Skincare...
   creator: James Welsh
@@ -19458,7 +19459,8 @@
   posted: ''
   duration: 1290
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: title begins with 'ad', a disclosed sponsored upload
 - id: '7704666731033234702'
   title: 'Part 2: What NOT to fall for during the holiday season/shopping #shop...'
   creator: Jenn Lexi (@jennlexi_)
@@ -19532,7 +19534,8 @@
   posted: ''
   duration: 1529
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Maren Locke product review; roster records she monetizes nearly every product mentioned via Amazon Associates and ShopMy
 - id: '7710656170775629087'
   title: 🖇️ Comment LONGEVITY for my FULL guide to the right skincare for skin...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -19575,7 +19578,8 @@
   posted: ''
   duration: 670
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: 1000-dollar beauty budget haul; shopping format and she runs PillowtalkDerm
 - id: py3THtlptn4
   title: 'Doctor: If You Wake Up at 3AM, Your Body Is Warning You'
   creator: Dr. Vanita Rattan (Doctor V)
