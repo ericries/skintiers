@@ -51,6 +51,16 @@ videos:
   related: [acne, hormonal-acne, skin-barrier-strengthening, post-inflammatory-hyperpigmentation]
   thesis: Licensed esthetician Ella argues that a skincare routine is not meant to end acne permanently, because skin is continuously trying to clog and a routine's job is to disrupt that process rather than stop it forever. She says the process sometimes wins anyway, naming hormones, dirty makeup brushes, touching the face, pets and children touching the face, and weather changes among the triggers. Her advice when a breakout does surface is a spot treatment, consistency and small changes, rather than overhauling a routine that is otherwise working.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Can You Actually Get Rid of Sebaceous Filaments?
+  creator: Dr. Aleksandra Brown, DO, FAAD
+  creator_slug: aleksandra-brown
+  credential: Board-certified dermatologist (DO, FAOCD, FAAD), practicing at River Ridge Dermatology / HCA Virginia (LewisGale), Blacksburg VA
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=hWMSwBRNBhs
+  posted: '2026-09-10'
+  related: [enlarged-pores, salicylic-acid, retinoids, niacinamide, sulfur, oily-skin, tretinoin]
+  thesis: Board-certified dermatologist Dr. Aleksandra Brown explains that sebaceous filaments are normal collections of oil inside pores, that everyone has them, and that they cannot be removed permanently, so the realistic goal is making them less visible rather than clearing them. Her routine is a salicylic acid cleanser, then alternating a salicylic acid toner with a retinoid on separate nights rather than layering both unless skin is unusually tolerant or oily, plus a weekly sulfur or clay mask and a 2 to 5 percent niacinamide serum in the morning for very oily skin. She tells viewers to skip pore strips, harsh scrubs and do-it-yourself sebaceous filament masks, because any improvement lasts a day or two while the risk of barrier disruption does not.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 A blackhead is an open comedo: a hair follicle plugged with keratin (skin cell debris) and sebum, its opening dilated enough to expose the plug to air. It is not trapped dirt. StatPearls describes the mechanism directly: "Oxidized lipids and melanin within the comedo contribute to its characteristic dark black color."[^1] A closed comedo (whitehead) is the same plug under an intact skin surface, so it stays white. Neither responds to scrubbing the way dirt does, because there's no dirt to scrub out.
