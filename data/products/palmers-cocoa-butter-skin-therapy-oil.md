@@ -1,12 +1,10 @@
 ---
+aliases:
+- Palmer's Cocoa Butter Skin Therapy Oil
 analyzed: '2026-08-24'
 assurance: opus
 brand: Palmer's
 category: Treatments
-images:
-- file: palmers-cocoa-butter-skin-therapy-oil-palmers.jpg
-  source: Palmer's
-  source_url: https://palmers.com/products/skin-therapy-oil-rosehip
 comparator: Palmer's own [[palmers-cocoa-butter-massage-lotion-stretch-marks|Cocoa
   Butter Massage Lotion for Stretch Marks]], and other stretch-mark topicals graded
   on [[stretch-marks]]
@@ -24,12 +22,16 @@ grades:
     on [[stretch-marks]]); the brand''s 92-93% figures come from its own 8-week home-user
     trial of 200 female panelists (self-reported satisfaction), not a controlled study'
   use: Scars and stretch marks (cosmetic)
+images:
+- file: palmers-cocoa-butter-skin-therapy-oil-palmers.jpg
+  source: Palmer's
+  source_url: https://palmers.com/products/skin-therapy-oil-rosehip
 key_actives: []
 name: Palmer's Cocoa Butter Skin Therapy Oil (Rosehip)
 slug: palmers-cocoa-butter-skin-therapy-oil
 status: published
 type: product
-updated: '2026-08-24'
+updated: '2026-12-25'
 videos: []
 ---
 

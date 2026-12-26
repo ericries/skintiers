@@ -1,4 +1,6 @@
 ---
+aliases:
+- Emepelle Serum
 analyzed: '2026-08-30'
 assurance: opus
 brand: Biopelle
@@ -38,7 +40,7 @@ price:
 slug: emepelle-serum-mep
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-25'
 videos: []
 ---
 

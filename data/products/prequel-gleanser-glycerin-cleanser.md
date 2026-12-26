@@ -1,4 +1,6 @@
 ---
+aliases:
+- Prequel Gleanser
 analyzed: '2026-08-05'
 assurance: sonnet
 brand: Prequel
@@ -40,14 +42,14 @@ images:
 name: Prequel Gleanser (Glycerin Cleanser)
 price:
 - amount: 18
-  currency: USD
-  size: "13.5 fl oz"
   as_of: '2026-08-05'
-  source: "Prequel"
+  currency: USD
+  size: 13.5 fl oz
+  source: Prequel
 slug: prequel-gleanser-glycerin-cleanser
 status: published
 type: product
-updated: '2026-08-05'
+updated: '2026-12-25'
 ---
 
 Prequel Gleanser (Glycerin Cleanser) is a fragrance-free, sulfate-free rinse-off cleanser for face and body built around 50 percent glycerin, made by Prequel, a skincare brand whose product page identifies its founder, Dr. Samantha Ellis, as a dermatologist.[^pdp]

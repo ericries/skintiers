@@ -1,12 +1,10 @@
 ---
+aliases:
+- La Roche-Posay Anthelios Mineral Tinted Sunscreen for Face SPF 50
 analyzed: '2026-08-16'
 assurance: sonnet
 brand: La Roche-Posay
 category: Sunscreens
-images:
-- file: la-roche-posay-anthelios-mineral-tinted-spf-50-target.jpg
-  source: Target
-  source_url: https://www.target.com/p/la-roche-posay-anthelios-tinted-face-sunscreen-spf-50-ultra-light-fluid-mineral-face-sunscreen-with-titanium-dioxide-spf-50-1-7-fl-oz/-/A-14225598
 comparator: mineral sunscreens that pair titanium dioxide with zinc oxide (e.g. CeraVe
   Hydrating Mineral Sunscreen)
 grades:
@@ -33,6 +31,10 @@ grades:
     saying iron oxides "can help reduce signs of skin damage caused by visible light,"
     a claim about visible-light protection generally, not a trial of this product'
   use: Tint and visible-light (blue-light) coverage (cosmetic/adjunct)
+images:
+- file: la-roche-posay-anthelios-mineral-tinted-spf-50-target.jpg
+  source: Target
+  source_url: https://www.target.com/p/la-roche-posay-anthelios-tinted-face-sunscreen-spf-50-ultra-light-fluid-mineral-face-sunscreen-with-titanium-dioxide-spf-50-1-7-fl-oz/-/A-14225598
 key_actives:
 - titanium-dioxide
 name: La Roche-Posay Anthelios Mineral Tinted Sunscreen for Face SPF 50 (Tinted shade)
@@ -45,7 +47,7 @@ price:
 slug: la-roche-posay-anthelios-mineral-tinted-spf-50
 status: published
 type: product
-updated: '2026-08-16'
+updated: '2026-12-25'
 ---
 
 Anthelios Mineral Tinted Sunscreen for Face is a 100% mineral face sunscreen from [[la-roche-posay]], sold in four shades (Tinted, Medium, Medium-Deep, Deep).[^1] The base "Tinted" shade carries titanium dioxide 11% as its sole active and is rated Broad Spectrum SPF 50, per a Target retailer listing and its FDA Drug Facts label on DailyMed.[^2][^4]

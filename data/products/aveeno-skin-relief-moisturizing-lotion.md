@@ -1,12 +1,10 @@
 ---
+aliases:
+- Aveeno Skin Relief Moisturizing Lotion
 analyzed: '2026-08-23'
 assurance: opus
 brand: Aveeno
 category: Moisturizers
-images:
-- file: aveeno-skin-relief-moisturizing-lotion-dailymed.jpg
-  source: DailyMed (FDA label)
-  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bad1069-b169-4bc9-8eb8-5123d57f74e5
 grades:
 - effect: modest
   evidence: established
@@ -15,12 +13,16 @@ grades:
     and temporarily protect chafed, chapped, or cracked skin" and protect from wind
     and cold, i.e. basic barrier protection, not an eczema-treatment claim'
   use: Skin protection for dry, chapped skin (health)
+images:
+- file: aveeno-skin-relief-moisturizing-lotion-dailymed.jpg
+  source: DailyMed (FDA label)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bad1069-b169-4bc9-8eb8-5123d57f74e5
 key_actives: []
 name: Aveeno Skin Relief Moisturizing Lotion (Fragrance-Free)
 slug: aveeno-skin-relief-moisturizing-lotion
 status: published
 type: product
-updated: '2026-08-23'
+updated: '2026-12-25'
 videos: []
 ---
 

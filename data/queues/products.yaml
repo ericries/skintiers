@@ -8511,7 +8511,7 @@
 - name: Short-form aliases for the six descriptor-parenthetical product pages
   type: product
   priority: 4
-  status: pending
+  status: done
   discovered_from: neutrogena-hydro-boost-gel-cream-fragrance-free
   source: 'FOUND 2026-12-12. Six product pages were skipped by the alias pass because
     their parenthetical is a DESCRIPTOR rather than a second name: aveeno-skin-relief-moisturizing-lotion
