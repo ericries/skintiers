@@ -3240,7 +3240,25 @@
     \ histology study with no appearance endpoint of any kind. REMAINING CANDIDATES\
     \ from the earlier search, all still unevaluated: 29058788, 38716679, 40600385.\
     \ Read each abstract for the word swine, porcine, mouse or cadaver BEFORE treating\
-    \ it as clinical; the titles do not distinguish."
+    \ it as clinical; the titles do not distinguish. THE THREE REMAINING CANDIDATES\
+    \ ARE NOW CLASSIFIED, 2026-12-26, by reading each abstract for swine/porcine/mouse/cadaver\
+    \ exactly as this row instructed. 29058788 (Russe 2018, Lasers Surg Med) is ANIMAL:\
+    \ 'Four adult swine', 98 test sites per pig. Not clinical, do not re-evaluate.\
+    \ Worth knowing anyway and NOT yet written up: it ran a coring-needle arm against\
+    \ laser, and found that coring WITH compressive wound closure shrank skin 8% (P\
+    \ < 0.0021) while coring WITHOUT closure produced no significant reduction (P\
+    \ = 0.1289), which bears on what the mechanism actually is. 38716679 (Murray 2024)\
+    \ IS human, five subjects, but it is LASER-enabled coring with a 2910 nm fiber\
+    \ laser (UltraClear, Acclaro Medical), a different technology from mechanical\
+    \ micro-coring, and its endpoints are histology only: microchannel diameter 242.5\
+    \ +/- 65.2 um, ablative depth 980 +/- 318.8 um, coagulation zone 104 +/- 32 um.\
+    \ Queue it separately if the site ever covers laser coring; it is not one of Remy's\
+    \ five. 40600385 (Bhatia 2025) IS human AND mechanical micro-coring, and is now\
+    \ published as bhatia-2025-mechanical-micro-coring-abdominal-histology-pmid-40600385.\
+    \ SO THE ROW IS NOW EXHAUSTED OF SEARCH-FOUND CANDIDATES. Four micro-coring studies\
+    \ are on the site and NONE is confirmed to be one of Remy's five, because Remy\
+    \ lists them only in full text nobody has read. Either read that full text or\
+    \ close the row and drop the 'one of the five' framing."
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4
@@ -3452,3 +3470,11 @@
   status: pending
   discovered_from: atopic-dermatitis
   source: https://pubmed.ncbi.nlm.nih.gov/30389491/
+- name: 'Murray 2024: laser-enabled tissue coring histology, 5 subjects, 2910 nm fiber
+    laser (a DIFFERENT technology from mechanical micro-coring; queue only if the
+    site covers laser coring)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: bhatia-2025-mechanical-micro-coring-abdominal-histology-pmid-40600385
+  source: https://pubmed.ncbi.nlm.nih.gov/38716679/
