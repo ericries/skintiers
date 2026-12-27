@@ -9159,3 +9159,13 @@
     UVB and UVA rubrics because both strings contain "protection". Different wavelengths,
     different question. That is the next instance of this family if anyone wants it,
     and it needs care not to overfit.'
+- name: Clotrimazole and Betamethasone Dipropionate Lotion (generic Lotrisone lotion,
+    ANDA076493)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: clotrimazole-betamethasone-dipropionate-cream
+  source: 'openFDA NDC directory: clotrimazole 10 mg/mL with betamethasone dipropionate
+    0.5 mg/mL lotion, marketing category ANDA, ANDA076493, Sun Pharmaceutical Industries;
+    the brand lotion NDA020010 is Discontinued. The cream page is published; the lotion
+    is the same combination in a different vehicle for larger or hair-bearing areas'

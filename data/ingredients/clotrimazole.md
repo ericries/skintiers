@@ -9,7 +9,7 @@ slug: clotrimazole
 status: published
 tier: good
 type: ingredient
-updated: '2026-12-23'
+updated: '2026-12-27'
 ---
 
 Clotrimazole is an over-the-counter topical azole antifungal, sold at 1% in creams such as Lotrimin AF. On the Bayer label its purpose is simply "Antifungal", and its stated use is that it "cures most ringworm" and "relieves itching, redness, irritation and discomfort which accompany this condition".[^dailymed] It is an OTC Monograph Drug under citation M005 rather than an approved NDA, so the regulatory basis is the monograph for the active, not trials of this product.[^dailymed]
@@ -38,7 +38,7 @@ Clotrimazole is an over-the-counter topical azole antifungal, sold at 1% in crea
 
 **A naming trap worth knowing.** The Lotrimin family does not all share one active. The DailyMed index lists Lotrimin AF Jock Itch and Lotrimin Antifungal powders as **miconazole nitrate**, Lotrimin Daily Prevention as **tolnaftate**, and Lotrimin Ultra Jock Itch as **butenafine hydrochloride**, alongside this clotrimazole cream.[^dailymed] Buying by brand name does not tell you which antifungal you are getting, so read the active-ingredient line.
 
-**Where it sits against the alternatives on this site.** [[ketoconazole]] is the azole with the deeper dermatological literature, particularly for Malassezia conditions, and [[terbinafine]] is an allylamine rather than an azole. The conditions themselves are on [[athletes-foot]] and [[seborrheic-dermatitis]]. This page does not repeat those cases.
+**Where it sits against the alternatives on this site.** [[ketoconazole]] is the azole with the deeper dermatological literature, particularly for Malassezia conditions, and [[terbinafine]] is an allylamine rather than an azole. The conditions themselves are on [[athletes-foot]] and [[seborrheic-dermatitis]]. This page does not repeat those cases. Clotrimazole is also sold fixed-combined with a corticosteroid as [[clotrimazole-betamethasone-dipropionate-cream|clotrimazole and betamethasone dipropionate cream]], a prescription product whose own label compares it against clotrimazole alone.
 
 **On fungal acne, be careful.** Malassezia folliculitis is a different organism and a different problem from ringworm, and nothing on this label covers it. The hub is [[fungal-acne]], and any use of clotrimazole there is off-label rather than supported by the claim above.
 

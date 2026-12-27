@@ -40,7 +40,7 @@ tier_list:
     tier: good
   title: Jock itch treatments by label claim and inherited evidence
 type: condition
-updated: '2026-11-27'
+updated: '2026-12-27'
 ---
 
 Jock itch is tinea cruris, the same dermatophyte infection as [[athletes-foot]] and [[tinea-corporis-ringworm]] in a different place. A 2025 clinical review groups it with them, noting that "tinea cruris, tinea pedis, and tinea unguium (most common type of onychomycosis) are more likely in adolescents and adults" and that all three "generally respond to inexpensive topical antifungal agents".[^afp] The general antifungal evidence is on those pages and not repeated here; what this page adds is what the labels say about the groin specifically.
@@ -63,7 +63,7 @@ The honest answer is that you often cannot be certain by looking. The same revie
 
 The tier list above inherits its grades, and that is worth stating plainly rather than hiding in a footnote. The pooled randomised evidence separating these drug classes comes from a Cochrane review of "fungal infections of the skin and nails of the foot", quoted in full on [[athletes-foot]].[^cochrane] Nothing in it was measured in the groin. The 2025 review treats the sites together for treatment purposes, which is a reasonable clinical position and still not the same as groin trial data.[^afp]
 
-**Do not reach for a combination steroid cream.** The same review ends on stewardship, advising that "Antifungal stewardship, including avoiding the use of combination antifungal-corticosteroids, should be emphasized to optimize outcomes and help prevent resistance."[^afp] That advice lands hardest in the groin, where combination antifungal-steroid products are commonly prescribed for an itchy fold and where the steroid can blunt the appearance of an infection it is not curing.
+**Do not reach for a combination steroid cream.** The same review ends on stewardship, advising that "Antifungal stewardship, including avoiding the use of combination antifungal-corticosteroids, should be emphasized to optimize outcomes and help prevent resistance."[^afp] That advice lands hardest in the groin, where combination antifungal-steroid products are commonly prescribed for an itchy fold and where the steroid can blunt the appearance of an infection it is not curing. The product that advice is usually about is [[clotrimazole-betamethasone-dipropionate-cream|clotrimazole with betamethasone dipropionate]], still widely called Lotrisone; its indication, its dosing caps and the adrenal-suppression figures from its own tinea cruris trial are set out on that page.
 
 ## See Also
 

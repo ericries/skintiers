@@ -2552,3 +2552,12 @@
   status: pending
   discovered_from: ruxolitinib
   source: data/ingredients/ruxolitinib.md
+- name: 'Betamethasone dipropionate augmented vs non-augmented: what the vehicle changes'
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: clotrimazole-betamethasone-dipropionate-cream
+  source: data/ingredients/betamethasone-dipropionate.md states US class II-III potency,
+    class I when augmented as Diprolene. The site now carries three products containing
+    this steroid (Enstilar, the clotrimazole combination cream, and the ingredient
+    page itself) and no page explains why the same molecule sits in two potency classes
