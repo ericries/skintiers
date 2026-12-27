@@ -230,3 +230,39 @@ def test_uv_filter_check_skipped_for_non_products():
         "Contains oxybenzone.",
         PUB)
     assert errs == []
+
+
+# A rubric shaped like tolnaftate's: the heading names TREATING a condition, and the
+# body site ('athlete's foot') is the only long word it shares with a product grade
+# about PREVENTING the same thing.
+TOLNAFTATE_BODY = """Intro paragraph about tolnaftate.
+
+## The Rubric
+
+**Treating athlete's foot and body ringworm**
+- **Effect size: notable.** Cochrane puts cure rates well above vehicle.
+- **Evidence quality: solid.** Multiple randomised trials.
+"""
+
+
+def test_grade_consistency_silent_across_prevention_vs_treatment():
+    # Tinactin's prevention claim is 'minimal' because nothing cited measures a
+    # prevention RATE; the ingredient page's 'notable' is for TREATMENT. The two
+    # share the body site but not the action, so this is not a disagreement at all -
+    # it was flagged as one because keyword overlap matched on 'athlete' alone.
+    warns = sklib.check_grade_consistency(
+        {"type": "product", "key_actives": ["tolnaftate"],
+         "grades": [{"effect": "minimal", "evidence": "preliminary",
+                     "use": "Preventing athlete's foot (the distinguishing label claim)"}]},
+        {"tolnaftate": TOLNAFTATE_BODY})
+    assert warns == []
+
+
+def test_grade_consistency_still_warns_when_both_are_about_treating():
+    # the guard above must not silence the real case: same action, opposite direction
+    warns = sklib.check_grade_consistency(
+        {"type": "product", "key_actives": ["tolnaftate"],
+         "grades": [{"effect": "minimal", "evidence": "preliminary",
+                     "use": "Treating athlete's foot on this label"}]},
+        {"tolnaftate": TOLNAFTATE_BODY})
+    assert len(warns) == 1 and "notable" in warns[0]

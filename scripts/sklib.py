@@ -897,6 +897,25 @@ def _grade_topic_keywords(text, exclude):
     return {w for w in words if len(w) >= 5 and w not in _GRADE_TOPIC_STOPWORDS} - exclude
 
 
+_PREVENTION_RE = re.compile(r"\b(prevent\w*|prophyla\w*|recurrence|maintenance)\b")
+_TREATMENT_RE = re.compile(r"\b(treat\w*|curing|cures|clearing|clearance|healing)\b")
+
+
+def _grade_action_class(text):
+    """'prevention', 'treatment', or None when the text does not commit to either.
+
+    Keyword overlap alone matches a product's 'Preventing athlete's foot' against an
+    ingredient rubric's 'Treating athlete's foot' on the shared body site, and the two
+    are not the same question: prophylaxis and therapy are graded off different trials
+    (tinactin-antifungal-cream, 2026-12-27). The topic matched, the ACTION did not."""
+    s = (text or "").lower()
+    prevention = bool(_PREVENTION_RE.search(s))
+    treatment = bool(_TREATMENT_RE.search(s))
+    if prevention == treatment:
+        return None            # both or neither: no determinate action to compare
+    return "prevention" if prevention else "treatment"
+
+
 def check_grade_consistency(metadata, ingredient_bodies):
     """WARNING-level, advisory only (see module comment above): flags a product grade
     for a key_active that directionally disagrees with that ingredient page's own
@@ -931,6 +950,9 @@ def check_grade_consistency(metadata, ingredient_bodies):
             heading_kw = _grade_topic_keywords(heading, name_stop)
             if not (use_kw & heading_kw):
                 continue
+            use_action, heading_action = _grade_action_class(use), _grade_action_class(heading)
+            if use_action and heading_action and use_action != heading_action:
+                continue       # same condition, different question - not a disagreement
             flip = ((product_effect in _EFFECT_HIGH and ing_effect in _EFFECT_LOW) or
                     (product_effect in _EFFECT_LOW and ing_effect in _EFFECT_HIGH))
             if flip:
