@@ -23,12 +23,13 @@ images:
 - file: zilxi-minocycline-foam-dailymed.jpg
   source: DailyMed
   source_url: https://dailymed.nlm.nih.gov/dailymed/image.cfm?name=carton-30g-zilxi-jmc.jpg&setid=cbffa96e-2446-43cf-ba5e-38c645302afd&type=img
-key_actives: []
+key_actives:
+- minocycline-topical-oral
 name: Zilxi (Minocycline 1.5% Topical Foam)
 slug: zilxi-minocycline-foam
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 ---
 

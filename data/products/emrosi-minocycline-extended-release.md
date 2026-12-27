@@ -26,12 +26,13 @@ images:
 - file: emrosi-minocycline-extended-release-dailymed.jpg
   source: DailyMed
   source_url: https://dailymed.nlm.nih.gov/dailymed/image.cfm?name=container.jpg&setid=0899eb25-8807-037c-f66c-141a2696b1c0&type=img
-key_actives: []
+key_actives:
+- minocycline-topical-oral
 name: Emrosi (Minocycline Hydrochloride Extended-Release Capsules, 40 mg)
 slug: emrosi-minocycline-extended-release
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 videos:
 - title: How good is the new Minocycline-MR (Emrosi) for rosacea?
