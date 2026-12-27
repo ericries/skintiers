@@ -30,7 +30,7 @@ tier_list:
     tier: weak
   title: Treatments by evidence for pore appearance
 type: goal
-updated: '2026-12-17'
+updated: '2026-12-27'
 videos:
 - title: How to Actually Minimize Pores   The Full Derm Routine | Dr. Jenny Liu
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -88,7 +88,7 @@ A pore is just the visible opening of a hair follicle and its attached oil (seba
 
 DermNet's own review of the evidence is skeptical: the topical options it lists for pores (avoiding comedogenic creams, weight loss, chemical peels, topical nicotinamide, plant-derived copper chlorophyllin, L-carnitine, and topical retinoids) are all flagged as "not very effective" at preventing or shrinking pores, and the more reliable results come from physical treatments aimed at the sebaceous glands, like lasers and radiofrequency microneedling, which are procedures rather than skincare.[^1] Oral options such as combined oral contraceptives, spironolactone, and isotretinoin are used for related acne and oil control but are prescription medical treatments, not routine skincare.[^1] This is an educational summary, not medical advice; prescription medications and in-office procedures are decided with a qualified clinician.
 
-One device class is being investigated for pores directly, and it is early. A 2025 systematic review of [[micro-coring|dermal micro-coring]], which removes full-thickness cores of skin with hollow needles, reports that the technique has been "most commonly investigated to treat facial rhytids, with emerging applications for enlarged facial pores and acne scars".[^microcore] Emerging is the operative word: that review found five clinical studies totalling 112 patients across the whole technique, with no comparator arm and no pooled effect size, and no trial in it measured pore appearance as a primary outcome. The structured record is on [[remy-2025-microcoring-systematic-review-pmid-40116370]].
+One device class is being investigated for pores directly, and it is early. A 2025 systematic review of [[micro-coring|dermal micro-coring]], which removes full-thickness cores of skin with hollow needles, reports that the technique has been "most commonly investigated to treat facial rhytids, with emerging applications for enlarged facial pores and acne scars".[^microcore] Emerging is the operative word: that review found five clinical studies totalling 112 patients across the whole technique, with no comparator arm and no pooled effect size, and no trial in it measured pore appearance as a primary outcome. The structured record is on [[remy-2025-microcoring-systematic-review-pmid-40116370]]. The one paper in that review's reference list that targets pores specifically is [[yi-2023-microcoring-enlarged-pores-pmid-37218872]], three patients treated once and photographed at 30 days, which concludes that the technique "produces measurable permanent results for enlarged pore removal" while publishing no measurement of any kind.
 
 Given that, the treatments below aren't pore-shrinkers. They work by controlling the things that make pores look worse: excess oil, clogged follicles, and rough, sun-damaged texture.
 

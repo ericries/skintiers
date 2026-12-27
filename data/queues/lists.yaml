@@ -2561,3 +2561,13 @@
     class I when augmented as Diprolene. The site now carries three products containing
     this steroid (Enstilar, the clotrimazole combination cream, and the ingredient
     page itself) and no page explains why the same molecule sits in two potency classes
+- name: Pore-reducing procedures by evidence
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: yi-2023-microcoring-enlarged-pores-pmid-37218872
+  source: goals/enlarged-pores now cites microcoring, retinoids, niacinamide, salicylic
+    acid and azelaic acid, and the site has graded pages for all of them plus three
+    microcoring study pages, but there is no ranked list for the pore-reduction claim
+    specifically. Build it only from pages that already exist and say where the evidence
+    runs out

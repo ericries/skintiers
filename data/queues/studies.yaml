@@ -3258,7 +3258,25 @@
     \ SO THE ROW IS NOW EXHAUSTED OF SEARCH-FOUND CANDIDATES. Four micro-coring studies\
     \ are on the site and NONE is confirmed to be one of Remy's five, because Remy\
     \ lists them only in full text nobody has read. Either read that full text or\
-    \ close the row and drop the 'one of the five' framing."
+    \ close the row and drop the 'one of the five' framing. 2026-12-27: Yi 2023 (PMID\
+    \ 37218872) ingested and published as yi-2023-microcoring-enlarged-pores-pmid-37218872,\
+    \ the enlarged-pores candidate from the reference-list shortlist. Three patients,\
+    \ one treatment, 0.5 mm scalpels on the cheeks, photographed at 30 days in bilateral\
+    \ 45 degree views, and the conclusion claims the technique produces measurable\
+    \ permanent results while the abstract publishes no measurement at all. That is\
+    \ now FOUR of the six shortlisted clinical candidates done: Gfrerer 2022, Ahn\
+    \ 2024, Pozner 2021 and Yi 2023. The one clinical candidate left on the shortlist\
+    \ is 38820175 Carruthers 2024 (perioral), and note the conflict already recorded\
+    \ on this row: Carruthers KH and Remy K co-authored both the review and that paper,\
+    \ so it is a self-inclusion. MEMBERSHIP IS STILL NOT ESTABLISHED and the new page\
+    \ says so in those words; what it adds is one supporting signal, that the review\
+    \ abstract names enlarged facial pores as an emerging application and Yi 2023\
+    \ is the only enlarged-pores paper in the reference list. Two of the four done\
+    \ are three-patient case series from overlapping author groups, which is the finding\
+    \ this row has actually produced: the clinical evidence base for a procedure sold\
+    \ as an in-office alternative to surgery is one 51-patient single-arm trial plus\
+    \ a handful of tiny series. Both hubs now link the new page (goals/micro-coring\
+    \ and goals/enlarged-pores)."
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4
@@ -3478,3 +3496,20 @@
   status: pending
   discovered_from: bhatia-2025-mechanical-micro-coring-abdominal-histology-pmid-40600385
   source: https://pubmed.ncbi.nlm.nih.gov/38716679/
+- name: 'Carruthers 2024: micro-coring of the perioral region (PMID 38820175)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: yi-2023-microcoring-enlarged-pores-pmid-37218872
+  source: 'The last clinical candidate on the Remy 2025 reference-list shortlist,
+    and a self-inclusion: Carruthers KH and Remy K co-authored both the review and
+    this paper. Ingest from the PubMed abstract and record the co-authorship in the
+    page itself'
+- name: 'Russe 2015: porcine micro-coring (PMID 26627306)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: yi-2023-microcoring-enlarged-pores-pmid-37218872
+  source: One of the three preclinical in vivo porcine studies the Remy 2025 abstract
+    counts, identified from its Europe PMC reference list; the site already holds
+    Fernandes 2013 as a one-pig study, so this would complete the preclinical side
