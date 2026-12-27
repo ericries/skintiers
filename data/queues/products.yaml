@@ -9109,4 +9109,42 @@
     matched the class page peptides. So the conclusion in the note above survives:
     the cheap end of the empty-list half is exhausted. 56 empty, 92 no-key-at-all
     as of this correction. Apremilast still genuinely has no ingredient page, so otezla-apremilast-tablets
-    stays empty.'
+    stays empty. 2026-12-27, third pass, commit d67cae1: moved to the OTHER half of
+    this row (the 92 with NO key at all) and measured it first. 91 of the 92 are GRADED,
+    so that half is 91 missing evidence boxes. Eight done, each active read off the
+    page''s own Drug Facts quote: lamisil-at-cream-terbinafine-1 (terbinafine), tinactin-antifungal-cream
+    (tolnaftate), lotrimin-ultra-athletes-foot-cream (butenafine), luzu-luliconazole-1-cream
+    (luliconazole), cotz-sensitive-spf-40 (zinc-oxide, the only active at 20%), prequel-retinal-renew
+    (retinaldehyde), strataderm-silicone-scar-gel (silicone-gel-and-sheeting-for-scars),
+    lotrimin-af-antifungal-cream (clotrimazole -- took this from the page''s own identity
+    line, NOT the carton name, because that page documents that the Lotrimin name
+    spans at least four actives and every "Lotrimin AF" record in the FDA directory
+    is miconazole).
+
+
+    A no-key page needs an INSERT, not a replace: there is no `key_actives: []` line
+    to swap. Insert the block before the first top-level frontmatter key that sorts
+    after `key_actives` (usually `name:`) so the alphabetical order holds.
+
+
+    TOOLING DEFECT FOUND, worth a separate fix: sk lint''s key_active grade cross-check
+    pairs a product use with an ingredient rubric that does not correspond to it.
+    On tinactin-antifungal-cream it compared the PREVENTION grade (minimal/preliminary)
+    against tolnaftate''s TREATMENT rubric (notable) and called it a directional disagreement,
+    while the product''s own treatment grade matches that rubric exactly. Same family
+    as every other "the check measures the wrong layer" bug here. The fix is to match
+    uses before comparing grades, or to say in the message which rubric it chose and
+    why. Left the WARN standing on purpose; nothing to change on the page.
+
+
+    STILL TO DO on this half: 77 graded no-key products have no name or alias match
+    at all, so they need a real read of the page, plus six name-matched ones I did
+    not take -- three sunscreens matching the class page sunscreen-uv-filters (beauty-of-joseon-day-dew-sunscreen-spf-50,
+    la-roche-posay-anthelios-melt-in-milk-spf-60, trader-joes-sunscreen-lip-balm,
+    the last also matching four specific filters, which looks like an alias artefact
+    and needs checking before it is trusted), prequel-gleanser-glycerin-cleanser (glycerin
+    is named in the product name but it is a multi-ingredient cleanser), and prequel-lucent-c-vitamin-c-serum
+    and trader-joes-nourish-vitamins-c-e-facial-serum, both of which match `vitamin-c`
+    -- and vitamin-c vs ascorbic-acid-vitamin-c is one of the parked duplicate-page
+    questions, so do not pick a side here. For a sunscreen the honest key_actives
+    is the declared UV filter set from the Drug Facts panel, not the class page.'
