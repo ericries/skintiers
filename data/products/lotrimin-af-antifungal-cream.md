@@ -35,11 +35,13 @@ grades:
 image_unresolvable: this SPL publishes no label images (its media list is empty, unlike
   the Tinactin SPL which did) and incidecoder returned a MISS, which is expected for
   an OTC drug rather than a cosmetic. No metered lookup was spent.
+key_actives:
+- clotrimazole
 name: Lotrimin AF Antifungal Cream (clotrimazole 1%)
 slug: lotrimin-af-antifungal-cream
 status: published
 type: product
-updated: '2026-10-26'
+updated: '2026-12-27'
 ---
 
 Lotrimin AF Antifungal is clotrimazole 1% cream from Bayer. **Bottom line:** it shares a brand with an FDA-approved product and is not one itself, and the AF on its carton is attached to a different active elsewhere in the same range. Active-ingredient evidence is on [[clotrimazole]].

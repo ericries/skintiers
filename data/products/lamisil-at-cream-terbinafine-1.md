@@ -40,11 +40,13 @@ image_unresolvable: No clean product-only photograph found. The brand site is a 
   and symptom-guide site with no product imagery suitable for reuse, incidecoder does
   not index OTC drug cartons, and the DailyMed SPL for this setid carries label artwork
   rather than a product photograph.
+key_actives:
+- terbinafine
 name: Lamisil AT Cream (terbinafine hydrochloride 1%)
 slug: lamisil-at-cream-terbinafine-1
 status: published
 type: product
-updated: '2026-10-25'
+updated: '2026-12-27'
 ---
 
 Lamisil AT is terbinafine hydrochloride 1% cream, the over-the-counter version of the allylamine that holds the only head-to-head win in the foot-infection evidence. **Bottom line:** it is a genuinely approved drug rather than a monograph product, and its label claims one thing its closest rival's label explicitly declines. The active's own evidence is on [[terbinafine]] and the class ranking is on [[otc-antifungals-by-evidence]].

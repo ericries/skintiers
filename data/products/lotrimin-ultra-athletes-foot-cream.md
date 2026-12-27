@@ -34,11 +34,13 @@ grades:
 image_unresolvable: the DailyMed SPL for this product carries no label images (its
   media list is empty) and incidecoder returned a MISS, which is expected for an OTC
   drug rather than a cosmetic. No metered lookup was spent.
+key_actives:
+- butenafine
 name: Lotrimin Ultra Athlete's Foot Cream (butenafine hydrochloride 1%)
 slug: lotrimin-ultra-athletes-foot-cream
 status: published
 type: product
-updated: '2026-11-30'
+updated: '2026-12-27'
 ---
 
 Lotrimin Ultra is butenafine hydrochloride 1% cream from Bayer, and it is one of the few products on this site that is genuinely **FDA-approved** rather than sold under an OTC monograph.[^label] **Bottom line:** for athlete's foot between the toes it rests on a reviewed approval rather than a monograph, which it shares with several antifungals here rather than owning: [[lamisil-at-cream-terbinafine-1|Lamisil AT]] is NDA 020980, [[loprox-ciclopirox-shampoo|Loprox]] is NDA 021159 and [[jublia-efinaconazole-10-topical-solution|Jublia]] is NDA 203567.[^ndaset] Its own label then tells you where that evidence stops. Active-ingredient evidence is on [[butenafine]].

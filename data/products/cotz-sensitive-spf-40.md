@@ -45,11 +45,13 @@ images:
 - file: cotz-sensitive-spf-40-incidecoder.jpg
   source: incidecoder
   source_url: https://incidecoder.com/products/cotz-sensitive-spf-40
+key_actives:
+- zinc-oxide
 name: CoTZ Sensitive SPF 40 (zinc oxide 20%)
 slug: cotz-sensitive-spf-40
 status: published
 type: product
-updated: '2026-10-27'
+updated: '2026-12-27'
 ---
 
 A zinc-only mineral sunscreen at 20%, sold under a registered trademark that calls it the healthier sunscreen. **Bottom line:** the sun protection is real and FDA-regulated, the "healthier" part is a trademark rather than a finding, and the formula is more silicone than cream. Filter evidence is on [[zinc-oxide]].

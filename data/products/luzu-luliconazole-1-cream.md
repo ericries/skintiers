@@ -40,11 +40,13 @@ images:
     panel; the filed image is a full prepress dieline, so cut guides are visible at
     the edges)
   source_url: https://dailymed.nlm.nih.gov/dailymed/image.cfm?setid=a7016010-ce43-4c09-8d21-aeb697ffed31&name=carton.jpg
+key_actives:
+- luliconazole
 name: Luzu (Luliconazole) Cream, 1%
 slug: luzu-luliconazole-1-cream
 status: published
 type: product
-updated: '2026-11-16'
+updated: '2026-12-27'
 ---
 
 A prescription azole antifungal cream, and a genuinely short course: **once daily for one week** for jock itch and ringworm, two weeks for athlete's foot between the toes.[^label] Unlike most of the antifungals covered here it is an approved drug rather than an over-the-counter monograph product, cleared under NDA 204153.[^ndc] The molecule's general case is on [[luliconazole]].

@@ -33,11 +33,13 @@ grades:
 image_unresolvable: incidecoder has no page for it, as it is a medical device rather
   than a cosmetic, and no clean product photograph was obtained from the maker's cached
   products page, which carries no product image for this item.
+key_actives:
+- silicone-gel-and-sheeting-for-scars
 name: Strataderm (Stratpharma's silicone scar gel)
 slug: strataderm-silicone-scar-gel
 status: published
 type: product
-updated: '2026-11-19'
+updated: '2026-12-27'
 ---
 
 A self-drying silicone gel for scars, from the maker of [[stratacel-film-forming-dressing]] and [[stratamed-film-forming-wound-dressing]]. **Bottom line:** it is the one product in this family named in a properly conducted randomised trial, and that trial's finding is that it did not beat the alternative it was tested against.

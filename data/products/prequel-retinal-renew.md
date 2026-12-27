@@ -27,6 +27,8 @@ images:
 - file: prequel-retinal-renew-brand.jpg
   source: Prequel (brand product page; plain tube shot on white, no overlay text)
   source_url: https://cdn.shopify.com/s/files/1/0556/1388/2680/files/1-PRQL_PDP_RetinalRenew_1_7cd1d021-0ab6-4c80-853c-3022c82fc2d9.jpg
+key_actives:
+- retinaldehyde
 name: Prequel Retinal Renew (Retinaldehyde Gel)
 price:
 - amount: 29.0
@@ -37,7 +39,7 @@ price:
 slug: prequel-retinal-renew
 status: published
 type: product
-updated: '2026-11-20'
+updated: '2026-12-27'
 ---
 
 A retinaldehyde gel sold in two stated strengths, 0.1% at $29 and 0.2% at $35, both for 50 mL.[^brand] **Bottom line:** the strength is on the tube and the ingredient list is consistent with it, which is more than most retinoid products here can say. The case for the molecule is at [[retinaldehyde]] and is not re-argued.

@@ -33,11 +33,13 @@ images:
 - file: tinactin-antifungal-cream-dailymed.jpg
   source: DailyMed (FDA SPL carton image)
   source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c3b715a9-233a-401a-ba60-f78c1ddf1ded
+key_actives:
+- tolnaftate
 name: Tinactin Antifungal Cream (tolnaftate 1%)
 slug: tinactin-antifungal-cream
 status: published
 type: product
-updated: '2026-10-17'
+updated: '2026-12-27'
 ---
 
 Tinactin Antifungal Cream is Bayer's 1% tolnaftate cream, an over-the-counter antifungal for athlete's foot and body ringworm. Its purpose on the label is "Antifungal", and its stated uses are that it is "proven clinically effective in the treatment of most athlete's foot (tinea pedis) and ringworm (tinea corporis)".[^dailymed] The active's full evidence case is on [[tolnaftate]].
