@@ -6323,7 +6323,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-09-19'
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: 'Brand segment: caption tags epii Global with that brands own branded-ingredient hashtags (epii, hpt6)'
 - id: '7686930352102739214'
   title: Not the only options but definitely some of the best in my profession...
   creator: Ella (@your.estie.ella)
@@ -16166,7 +16167,8 @@
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
   posted: '2026-11-02'
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: Routine clip whose caption tags seven brands (byoma, SKIN1004, CLEARSTEM, reale actives, Dr.Althea, Paulas Choice, Medik8); brand tags plus a product walkthrough is treated as a promo under the strict reading
 - id: '7704339719596920078'
   title: AI IS NOT ALWAYS RIGHT It’s just reading all the misinformation out t...
   creator: Dr. Aegean Chan

@@ -6,6 +6,18 @@ slug: how-often-to-wash-your-face
 status: published
 type: goal
 updated: '2026-09-22'
+videos:
+- title: I care more that you work your cleanser in long enough than I do what cleanser you use
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7695913809784933646
+  posted: '2026-10-12'
+  related: [double-cleansing, blackheads-clogged-pores, acne, skin-barrier-strengthening]
+  thesis: 'Licensed esthetician Ella argues that how long you work a cleanser in matters more than which cleanser you buy, and says that without 60 to 90 seconds of massaging it in, a cleanser is not actually cleansing the skin. She describes the target as a middle ground between stripping the skin and under-cleansing it: skin should not feel tight afterwards, and a toner pad used next should not pick up leftover makeup or gunk. She also recommends drying with a fresh cloth every time rather than whatever hand towel is hanging in the bathroom, especially for acne-prone skin.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 The evidence-based answer is twice a day, morning and night, plus after heavy sweating. The American Academy of Dermatology advises to "limit washing to twice a day and after sweating," washing "once in the morning and once at night, as well as after sweating heavily."[^aad] The bigger risk is usually the method, not the number of washes: scrubbing and harsh, high-pH cleansers strip the [[skin-barrier-strengthening|skin barrier]] and can make skin worse, not cleaner. As the trial evidence below shows, washing frequency itself was not the main driver of harm.
