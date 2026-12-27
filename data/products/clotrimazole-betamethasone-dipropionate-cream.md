@@ -8,6 +8,11 @@ analyzed: '2026-12-27'
 assurance: sonnet
 brand: Generic (multiple ANDA holders)
 category: Treatments
+images:
+- file: clotrimazole-betamethasone-dipropionate-cream-dailymed.jpg
+  source: DailyMed (FDA labeling, principal display panel for the Preferred Pharmaceuticals
+    ANDA075673 cream this page cites)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=196e24fc-3315-4366-ad40-51b7ea54b211
 comparator: '[[clotrimazole]] alone, which is the comparator the label''s own trials
   used, and which costs less and carries no steroid risk'
 grades:
