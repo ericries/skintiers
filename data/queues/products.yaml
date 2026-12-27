@@ -9147,4 +9147,15 @@
     and trader-joes-nourish-vitamins-c-e-facial-serum, both of which match `vitamin-c`
     -- and vitamin-c vs ascorbic-acid-vitamin-c is one of the parked duplicate-page
     questions, so do not pick a side here. For a sunscreen the honest key_actives
-    is the declared UV filter set from the Drug Facts panel, not the class page.'
+    is the declared UV filter set from the Drug Facts panel, not the class page. 2026-12-27,
+    the tooling defect on the line above is FIXED (commit 0206f36), so do not re-queue
+    it: _grade_action_class now classifies a product use and a rubric heading as prevention
+    / treatment / neither and skips the pair when both are determinate and differ.
+    Measured corpus-wide, it silences exactly one warning (the Tinactin false positive)
+    and leaves the other five standing, three of which are the legitimate azelaic-acid
+    10%-OTC-versus-15%-prescription divergence this check exists to surface. Two survivors
+    are the SAME layer error in a form the fix does not reach: tower-28-sunnydays-tinted-spf-30
+    grades VISIBLE-LIGHT protection minimal and is compared against zinc oxide''s
+    UVB and UVA rubrics because both strings contain "protection". Different wavelengths,
+    different question. That is the next instance of this family if anyone wants it,
+    and it needs care not to overfit.'
