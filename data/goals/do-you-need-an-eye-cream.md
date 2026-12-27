@@ -1,6 +1,5 @@
 ---
 aliases:
-- Eye cream
 - Do eye creams work
 - Is an eye cream necessary
 - Eye cream versus face cream
@@ -10,7 +9,7 @@ name: Do You Need an Eye Cream?
 slug: do-you-need-an-eye-cream
 status: published
 type: goal
-updated: '2026-12-22'
+updated: '2026-12-26'
 videos: []
 ---
 

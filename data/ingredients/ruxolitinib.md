@@ -1,7 +1,6 @@
 ---
 aliases:
 - Ruxolitinib
-- Opzelura
 - ruxolitinib cream
 - ruxolitinib phosphate
 analyzed: '2026-12-26'
