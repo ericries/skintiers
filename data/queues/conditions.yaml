@@ -2119,6 +2119,6 @@
     in ten treated people did not reach the 75% facial endpoint'
   type: condition
   priority: 4
-  status: pending
+  status: done
   discovered_from: ruxolitinib
   source: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OPZELURA%22
