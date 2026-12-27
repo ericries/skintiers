@@ -1255,7 +1255,27 @@
     the statement is still true. A page that correctly explains why it links nothing
     is not a defect, and forcing a link into it would be worse than the gap. Any future
     tick on this row should check whether a page has nothing to link before counting
-    it as unfinished.'
+    it as unfinished. 2026-12-27: THE ROW SAID 16 REMAINING AND THE REAL COUNT WAS
+    10, re-measured by parsing each published person page and looking for wikilinks
+    in the body with the Sources section stripped. The ten were adam-friedman, anjali-mahto,
+    cassandra-bankson, david-kim-dermatologist, dustin-portela, heather-d-rogers,
+    peter-lio, renee-rouleau, ron-robinson and whitney-bowe. Nine remain after this
+    tick. Pick the next one by how much the site already points at them rather than
+    alphabetically: counting video cards whose creator matches each name gives dustin-portela
+    30, whitney-bowe 15, ron-robinson 14, cassandra-bankson 4, david-kim-dermatologist
+    3 and ZERO for adam-friedman, anjali-mahto, heather-d-rogers, peter-lio and renee-rouleau.
+    A person with no cards and no products here has nothing honest to link, so those
+    five are not the same job and should not be forced; the useful work is whitney-bowe
+    and ron-robinson next. DONE: dustin-portela now lists the 28 pages his 18 carded
+    videos sit on, grouped by vitamin C, other actives, conditions and goals, and
+    the four products his acne-routine video names. Note the card schema has no id
+    field, it carries url, so count distinct videos on url. SEPARATE DEFECT FOUND
+    ON THAT PAGE, worth checking on the others: its source-cache entry for the creator
+    own site is not a verbatim capture but a 519-byte written summary, so no quote
+    can be verified against it, and a re-fetch returned a Cloudflare interstitial.
+    The prose now attributes board certification to his own site rather than asserting
+    it, since NPI confirms the DO credential, the dermatology specialty and the active
+    Idaho license but not board certification.'
 - name: 'valerie-george: SCC Vice President-Elect office missing, and an employer
     discrepancy to resolve'
   type: person
@@ -1531,3 +1551,16 @@
     and so cannot answer the question, or asking the creator directly, which this
     project does not do. The honest statement for a reader is the one already on the
     pages: his co-host''s certification is sourced and his is not claimed.'
+- name: Audit the source-cache for written summaries stored as if they were page captures
+  type: person
+  priority: 5
+  status: pending
+  discovered_from: dustin-portela
+  source: 'Found 2026-12-27 on data/people/dustin-portela.md: the cache entry for
+    https://drdustinportela.com/ is a 519-byte written summary beginning ''Dr. Dustin
+    Portela Credentials and Platforms'' with lines like ''The page indicates he maintains
+    an active presence'', not the fetched page. A critic verifying a quote against
+    that entry is verifying against a paraphrase. Sweep research-cache/web for entries
+    whose body reads as prose summary rather than captured markup, starting with the
+    person pages that cite a creator''s own site, and record which pages depend on
+    them'

@@ -4098,11 +4098,13 @@
 - name: Clotrimazole 1% / betamethasone dipropionate 0.05% cream (Lotrisone)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: tinea-cruris-jock-itch
   source: the combination antifungal-corticosteroid the 2025 AFP tinea review (PMID
     41118183) explicitly advises avoiding; no page covers it and it is commonly prescribed
     for groin rashes
+  resolved_reason: 'auto-reconciled: a product page already exists for ''Clotrimazole
+    1% / betamethasone dipropionate 0.05% cream (Lotrisone)'' (queue_reconcile)'
 - name: Omnilux Contour Face
   type: product
   priority: 5

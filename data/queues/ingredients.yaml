@@ -2045,11 +2045,13 @@
 - name: Ruxolitinib cream (Opzelura, topical selective JAK1/JAK2 inhibitor)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: delgocitinib
   source: The other FDA-approved topical JAK inhibitor; delgocitinib is pan-JAK (JAK1/2/3+TYK2)
     per its DailyMed label, so the selective-vs-pan contrast needs the comparison
     page
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Ruxolitinib
+    cream (Opzelura, topical selective JAK1/JAK2 inhibitor)'' (queue_reconcile)'
 - name: Alitretinoin (oral, 9-cis-retinoic acid, Toctino)
   type: ingredient
   priority: 5
@@ -2768,11 +2770,13 @@
 - name: Ruxolitinib (topical, JAK1/JAK2 inhibitor)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: zirwas-2026-ruxolitinib-cream-chronic-hand-eczema
   source: the active in Opzelura; the product page exists but no ingredient page grades
     the molecule, and it now has trial evidence in two distinct indications (atopic
     dermatitis and non-atopic chronic hand eczema)
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Ruxolitinib
+    (topical, JAK1/JAK2 inhibitor)'' (queue_reconcile)'
 - name: 'Sunflower seed oil (Helianthus annuus seed oil) - the comparator arm that
     WON in Danby 2013 (PMID 22995032): preserved stratum corneum integrity, no erythema,
     improved hydration, where olive oil on the other forearm of the same volunteers
@@ -3061,7 +3065,7 @@
 - name: Ruxolitinib cream (Opzelura)
   type: ingredient
   priority: 4
-  status: pending
+  status: done
   discovered_from: dupilumab
   source: Topical JAK inhibitor cream for atopic dermatitis and vitiligo, and the
     site covers the ORAL JAKs (abrocitinib, upadacitinib) but not the topical one,
@@ -3070,6 +3074,8 @@
     has none (verified absent 2026-10-27) - that contrast is the page's reason to
     exist. Read the boxed warning verbatim from DailyMed and do not soften it; grade
     from the TRuE-AD trials in the label's own tables. DailyMed route.
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Ruxolitinib
+    cream (Opzelura)'' (queue_reconcile)'
 - name: Aminophylline
   type: ingredient
   priority: 4
@@ -3356,7 +3362,7 @@
 - name: Ruxolitinib (topical, Opzelura)
   type: ingredient
   priority: 5
-  status: pending
+  status: done
   discovered_from: incyte
   source: The site now carries the product page opzelura-ruxolitinib-cream, TWO study
     pages (kircik-2025 and zirwas-2026) and the incyte brand page, with no ingredient
@@ -3364,6 +3370,8 @@
     2021-09-21, four approved supplements) rather than off either trial alone; note
     the oral form carries a boxed warning, so check the topical label's own warnings
     directly
+  resolved_reason: 'auto-reconciled: a ingredient page already exists for ''Ruxolitinib
+    (topical, Opzelura)'' (queue_reconcile)'
 - name: Hydrogen peroxide (topical, 40% w/w)
   type: ingredient
   priority: 5

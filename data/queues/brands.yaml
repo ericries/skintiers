@@ -1252,3 +1252,11 @@
     LOW PRIORITY DELIBERATELY: with a single product it would barely earn its place,
     so leave it until a second SharkNinja product exists, and if that never happens
     the right answer is no brand page at all rather than a stub that links one item.'
+- name: Treasure Valley Dermatology
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: dustin-portela
+  source: Not a product brand and probably NOT worth a page; queued only so the decision
+    is recorded once rather than re-made. It is a single clinic practice with no products
+    on this site, so the default answer is no page
