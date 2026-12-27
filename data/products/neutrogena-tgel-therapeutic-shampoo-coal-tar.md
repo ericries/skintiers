@@ -17,12 +17,13 @@ grades:
     seborrheic dermatitis, and psoriasis; the effect is real but modest and dated,
     the full picture (and the settled cancer-safety question) on [[coal-tar]]'
   use: Dandruff, seborrheic dermatitis, and scalp psoriasis (health)
-key_actives: []
+key_actives:
+- coal-tar
 name: Neutrogena T/Gel Therapeutic Shampoo (coal tar)
 slug: neutrogena-tgel-therapeutic-shampoo-coal-tar
 status: published
 type: product
-updated: '2026-08-23'
+updated: '2026-12-27'
 videos: []
 ---
 

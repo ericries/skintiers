@@ -26,12 +26,13 @@ grades:
     side effects; the review''s own head-to-head comparison found 2% significantly
     outperformed the OTC 1% strength on the same endpoint'
   use: Scalp seborrheic dermatitis (health)
-key_actives: []
+key_actives:
+- ketoconazole
 name: Nizoral Anti-Dandruff Shampoo (ketoconazole 2%, prescription)
 slug: nizoral-anti-dandruff-shampoo-ketoconazole-2
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 ---
 

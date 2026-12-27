@@ -26,12 +26,13 @@ images:
 - file: palmers-cocoa-butter-skin-therapy-oil-palmers.jpg
   source: Palmer's
   source_url: https://palmers.com/products/skin-therapy-oil-rosehip
-key_actives: []
+key_actives:
+- cocoa-butter
 name: Palmer's Cocoa Butter Skin Therapy Oil (Rosehip)
 slug: palmers-cocoa-butter-skin-therapy-oil
 status: published
 type: product
-updated: '2026-12-25'
+updated: '2026-12-27'
 videos: []
 ---
 

@@ -23,12 +23,13 @@ grades:
     rather than a high responder-rate cure'
   use: Topical treatment of plaque psoriasis of the scalp and body, its FDA-approved
     indication (health)
-key_actives: []
+key_actives:
+- calcipotriene
 name: Sorilux (Calcipotriene Foam 0.005%)
 slug: sorilux-calcipotriene-foam
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 ---
 

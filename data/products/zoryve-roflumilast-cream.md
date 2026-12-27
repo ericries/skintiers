@@ -25,12 +25,13 @@ grades:
     older, and 0.05% for ages 2 to 5; the eczema evidence and where it sits among
     treatments are on [[atopic-dermatitis]]'
   use: Mild-to-moderate atopic dermatitis / eczema (health)
-key_actives: []
+key_actives:
+- roflumilast
 name: Zoryve (roflumilast cream)
 slug: zoryve-roflumilast-cream
 status: published
 type: product
-updated: '2026-08-27'
+updated: '2026-12-27'
 videos: []
 ---
 

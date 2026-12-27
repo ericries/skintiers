@@ -25,12 +25,13 @@ grades:
     base centers on azole antifungals and selenium sulfide, not pyrithione zinc, so
     this use is extrapolation from mechanism rather than documented for this active'
   use: Fungal acne / Malassezia folliculitis (health, off-label)
-key_actives: []
+key_actives:
+- zinc-pyrithione
 name: Selsun Blue Itchy Dry Scalp (pyrithione zinc) Shampoo
 slug: selsun-blue-itchy-dry-scalp-pyrithione-zinc
 status: published
 type: product
-updated: '2026-08-21'
+updated: '2026-12-27'
 videos: []
 ---
 

@@ -21,7 +21,8 @@ grades:
     almond and coconut oils, vitamin E) it does moisturize skin; that is general emollient
     performance, covered on [[moisturizing]], not a stretch-mark benefit'
   use: Skin moisturization (cosmetic)
-key_actives: []
+key_actives:
+- cocoa-butter
 name: Palmer's Cocoa Butter Formula Massage Lotion for Stretch Marks
 price:
 - amount: 8.99
@@ -32,7 +33,7 @@ price:
 slug: palmers-cocoa-butter-massage-lotion-stretch-marks
 status: published
 type: product
-updated: '2026-08-21'
+updated: '2026-12-27'
 videos: []
 ---
 

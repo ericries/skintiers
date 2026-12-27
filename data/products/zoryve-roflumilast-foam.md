@@ -28,12 +28,13 @@ images:
 - file: zoryve-roflumilast-foam-dailymed.jpg
   source: DailyMed
   source_url: https://dailymed.nlm.nih.gov/dailymed/image.cfm?name=zoryve-07.jpg&setid=f9e0b4a9-a227-4947-b00c-41fb18d16589&type=img
-key_actives: []
+key_actives:
+- roflumilast
 name: Zoryve (roflumilast foam)
 slug: zoryve-roflumilast-foam
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 ---
 

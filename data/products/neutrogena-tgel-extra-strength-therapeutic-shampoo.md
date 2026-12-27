@@ -20,12 +20,13 @@ images:
 - file: neutrogena-tgel-extra-strength-therapeutic-shampoo-neutrogena.jpg
   source: Neutrogena
   source_url: https://www.neutrogena.com/products/haircare/tgel-therapeutic-shampoo-extra-strength/6809466
-key_actives: []
+key_actives:
+- coal-tar
 name: Neutrogena T/Gel Extra Strength Therapeutic Shampoo (coal tar 1%)
 slug: neutrogena-tgel-extra-strength-therapeutic-shampoo
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 ---
 

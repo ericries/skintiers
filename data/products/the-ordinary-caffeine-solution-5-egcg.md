@@ -18,7 +18,9 @@ images:
 - file: the-ordinary-caffeine-solution-5-egcg-incidecoder.jpg
   source: incidecoder
   source_url: https://incidecoder.com/products/the-ordinary-caffeine-solution-5-egcg
-key_actives: []
+key_actives:
+- caffeine
+- green-tea-egcg
 name: The Ordinary Caffeine Solution 5% + EGCG
 price:
 - amount: 9.2
@@ -29,7 +31,7 @@ price:
 slug: the-ordinary-caffeine-solution-5-egcg
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-27'
 videos: []
 ---
 

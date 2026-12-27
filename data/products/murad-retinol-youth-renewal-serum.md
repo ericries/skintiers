@@ -17,12 +17,13 @@ grades:
     proven" numbers are the brand''s own consumer and clinical-panel studies, not
     independent trials'
   use: Anti-aging (lines, firmness, texture) (cosmetic)
-key_actives: []
+key_actives:
+- retinol
 name: Murad Retinol Youth Renewal Serum
 slug: murad-retinol-youth-renewal-serum
 status: published
 type: product
-updated: '2026-08-23'
+updated: '2026-12-27'
 videos: []
 ---
 

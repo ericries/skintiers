@@ -23,12 +23,13 @@ grades:
     off-label as a short-contact body or face wash, per the evidence on [[fungal-acne]];
     not on this product''s dandruff label'
   use: Fungal acne / Malassezia folliculitis (health, off-label)
-key_actives: []
+key_actives:
+- selenium-sulfide
 name: Selsun Blue Selenium Sulfide 1% Anti-Dandruff Shampoo
 slug: selsun-blue-selenium-sulfide-shampoo
 status: published
 type: product
-updated: '2026-08-21'
+updated: '2026-12-27'
 videos: []
 ---
 

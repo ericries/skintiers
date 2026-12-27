@@ -24,12 +24,13 @@ grades:
     the Malassezia yeast that also drives [[fungal-acne]], and it is one of the better
     off-label options there, but that use is not on this product''s label'
   use: Fungal acne / Malassezia folliculitis (health, off-label)
-key_actives: []
+key_actives:
+- selenium-sulfide
 name: Head & Shoulders Clinical Strength Dandruff Defense (selenium sulfide)
 slug: head-shoulders-clinical-strength-dandruff-defense-selenium-sulfide
 status: published
 type: product
-updated: '2026-08-23'
+updated: '2026-12-27'
 videos: []
 ---
 

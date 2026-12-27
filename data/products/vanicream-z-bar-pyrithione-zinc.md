@@ -26,12 +26,13 @@ images:
 - file: vanicream-z-bar-pyrithione-zinc-incidecoder.jpg
   source: INCIDecoder
   source_url: https://incidecoder.com/products/vanicream-z-bar
-key_actives: []
+key_actives:
+- zinc-pyrithione
 name: Vanicream Z-Bar (pyrithione zinc)
 slug: vanicream-z-bar-pyrithione-zinc
 status: published
 type: product
-updated: '2026-08-24'
+updated: '2026-12-27'
 videos: []
 ---
 

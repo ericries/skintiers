@@ -26,12 +26,13 @@ grades:
     evidence) and matched steroids with fewer side effects, but nearly all of that
     evidence used 2% ketoconazole, twice this product''s strength'
   use: Scalp seborrheic dermatitis (health)
-key_actives: []
+key_actives:
+- ketoconazole
 name: Nizoral Anti-Dandruff Shampoo (ketoconazole 1%)
 slug: nizoral-anti-dandruff-shampoo-ketoconazole-1
 status: published
 type: product
-updated: '2026-08-18'
+updated: '2026-12-27'
 videos:
 - title: Stop Using Your Winter Skincare Routine in Summer   A Dermatologist Explains | Dr. Jenny Liu
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
