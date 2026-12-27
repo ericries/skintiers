@@ -1260,3 +1260,13 @@
   source: Not a product brand and probably NOT worth a page; queued only so the decision
     is recorded once rather than re-made. It is a single clinic practice with no products
     on this site, so the default answer is no page
+- name: Taro Pharmaceuticals
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: clotrimazole-betamethasone-dipropionate-cream
+  source: Named as the manufacturer on the DailyMed principal display panel self-hosted
+    for the clotrimazole and betamethasone cream today, and it is the adverse-event
+    contact on that SPL. Generic manufacturers are probably NOT worth brand pages
+    on this site; queued so the decision is made once and recorded rather than re-made
+    each time a generic label names one

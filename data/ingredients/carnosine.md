@@ -1,4 +1,7 @@
 ---
+aliases:
+- L-Carnosine
+- Beta-alanyl-L-histidine
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Carnosine
@@ -6,7 +9,7 @@ slug: carnosine
 tier: weak
 status: published
 type: ingredient
-updated: '2026-08-08'
+updated: '2026-12-27'
 ---
 
 Carnosine is the N-(beta-alanyl) derivative of L-histidine, a naturally occurring dipeptide found in muscle that scavenges reactive oxygen species and the unsaturated aldehydes produced by lipid peroxidation.[^pubchem] It is marketed in serums and creams as an "anti-glycation" [[anti-aging]] active, on the premise that it blocks the sugar-protein cross-links (advanced glycation end-products, AGEs) blamed for stiffened, discolored collagen, but almost none of that marketing rests on a trial of living human skin.

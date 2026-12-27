@@ -1,4 +1,7 @@
 ---
+aliases:
+- 1,3,7-Trimethylxanthine
+- Guaranine
 analyzed: '2026-08-30'
 assurance: opus
 name: Caffeine
@@ -6,7 +9,7 @@ slug: caffeine
 status: published
 tier: weak
 type: ingredient
-updated: '2026-08-30'
+updated: '2026-12-27'
 ---
 
 Caffeine (INCI name, chemically 1,3,7-trimethylpurine-2,6-dione, a xanthine alkaloid, C8H10N4O2) is used in leave-on cosmetics for periorbital puffiness and dark circles and, at higher concentrations, as an anti-cellulite agent, typically formulated around 1% to 3%.[^pubchem][^herman] Its proposed mechanisms are phosphodiesterase inhibition driving lipolysis and antioxidant activity, but there is no isolated-ingredient, placebo-controlled trial for periorbital appearance, every under-eye study bundles caffeine with other actives, and the one recent placebo-controlled trial of caffeine alone for cellulite found only a modest, non-clearly-separated improvement over a vehicle that also improved.[^lupo][^ahmadraji][^rajabi][^ponto]

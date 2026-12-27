@@ -5260,7 +5260,26 @@
     \ What remains of the 71 is mostly pages whose slug already IS the common name\
     \ (kaolin, caffeine, petrolatum, squalane), so a raw count overstates the work\
     \ by a wide margin; a useful successor row would name the pages a reader would\
-    \ search under a different string, not a count."
+    \ search under a different string, not a count. 2026-12-27 RE-MEASURED: the row\
+    \ says 190 of 237 carry no aliases. It is now 71 of 238 published ingredient pages,\
+    \ so the row has been worked down a long way and its headline number is three\
+    \ cycles stale. Six done this tick, 65 left. WHERE THE ALIASES CAME FROM, because\
+    \ an alias is a naming claim and guessing one is how the earlier collisions happened:\
+    \ the PubChem PUG REST synonyms endpoint, https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/NAME/synonyms/JSON,\
+    \ which is NIH and durable primary, one cheap call per compound. caffeine got\
+    \ 1,3,7-Trimethylxanthine and Guaranine; carnosine got L-Carnosine and Beta-alanyl-L-histidine;\
+    \ arbutin got Beta-arbutin and Arbutoside; ascorbyl-palmitate got L-Ascorbyl 6-palmitate\
+    \ and Ascorbyl monopalmitate; allantoin got 5-Ureidohydantoin and Glyoxyldiureide;\
+    \ adenosine got Adenine riboside. RULES THAT SURVIVED CONTACT, apply them to the\
+    \ remaining 65: skip every DRUG BRAND name PubChem returns, because the brand\
+    \ belongs to the product page and the suite refuses it (adenosine returns Adenocard\
+    \ and Adenoscan, both skipped on exactly that ground); skip transliterations and\
+    \ foreign spellings such as Cafeina and Karnozin, which add nothing a reader would\
+    \ type; and run the collision check against every page name and alias on the site,\
+    \ plus a prefix-ambiguity check, BEFORE writing, then run the FULL pytest suite\
+    \ rather than per-page lint, because alias collisions are cross-page defects that\
+    \ per-page gates cannot see. All six pages here were clean on both. Verified afterwards\
+    \ with sk find: Glyoxyldiureide now resolves to allantoin as an exact alias."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
@@ -6023,3 +6042,13 @@
   discovered_from: ruxolitinib
   source: measured 2026-12-26 by grepping data/*/*.md for ruxolitinib without a [[ruxolitinib]]
     link
+- name: 'Ceramide NP, AP and EOP: do the individual ceramides need their own pages'
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: ceramides
+  source: 'data/ingredients/ceramides.md is tier mid and carries no aliases, while
+    product INCI lists declare the specific forms Ceramide NP, Ceramide AP and Ceramide
+    EOP by name. Decide ONE of two things and record it: either those are aliases
+    of the ceramides page, or they warrant separate pages. Do not do both. This is
+    the next alias-backfill case where the answer is not a synonym lookup'

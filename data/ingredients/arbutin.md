@@ -1,4 +1,7 @@
 ---
+aliases:
+- Beta-arbutin
+- Arbutoside
 analyzed: '2026-08-08'
 assurance: opus
 name: Arbutin
@@ -6,7 +9,7 @@ slug: arbutin
 tier: weak
 status: published
 type: ingredient
-updated: '2026-08-08'
+updated: '2026-12-27'
 videos:
 - title: "#164) Reviewing 5 Affordable Arbutin Products for Skin Brightening"
   creator: 'Chemist Confessions (Victoria Fu and Gloria Lu)'

@@ -1,4 +1,6 @@
 ---
+aliases:
+- Adenine riboside
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Adenosine
@@ -6,7 +8,7 @@ slug: adenosine
 tier: weak
 status: published
 type: ingredient
-updated: '2026-08-08'
+updated: '2026-12-27'
 ---
 
 Adenosine is a purine nucleoside, the same molecule that forms the backbone of ATP (molecular formula C10H13N5O4), sold in leave-on creams and serums as an anti-wrinkle active, usually alongside marketing that also invokes its separate role in wound healing.[^pubchem] The wrinkle evidence is a handful of small trials run or funded by the companies selling the delivery system being tested; the wound-healing story comes from mouse experiments on synthetic drugs that activate the same cell-surface receptors adenosine binds, not from adenosine itself applied to skin.

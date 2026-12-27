@@ -1,4 +1,7 @@
 ---
+aliases:
+- 5-Ureidohydantoin
+- Glyoxyldiureide
 analyzed: '2026-08-08'
 assurance: sonnet
 name: Allantoin
@@ -6,7 +9,7 @@ slug: allantoin
 tier: weak
 status: published
 type: ingredient
-updated: '2026-08-08'
+updated: '2026-12-27'
 ---
 
 Allantoin is a small heterocyclic compound found in comfrey (Symphytum officinale) root and now mostly made synthetically, formulated into cosmetics and OTC drug products typically between 0.5% and 2%.[^cir][^cfr] It has US regulatory recognition as a skin-protectant active ingredient at that same range,[^cfr] and it is common in cosmetic formulas as a supporting "skin-conditioning agent" rather than a headline active, turning up in 1,376 cosmetic products reviewed by the Cosmetic Ingredient Review (CIR) at concentrations up to 2%.[^cir] The evidence that allantoin itself, isolated from the plant material it is traditionally drawn from, drives a soothing effect is thinner than its ubiquity suggests.

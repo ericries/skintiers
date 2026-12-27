@@ -1,4 +1,7 @@
 ---
+aliases:
+- L-Ascorbyl 6-palmitate
+- Ascorbyl monopalmitate
 analyzed: '2026-08-08'
 assurance: opus
 name: Ascorbyl palmitate
@@ -6,7 +9,7 @@ slug: ascorbyl-palmitate
 tier: weak
 status: published
 type: ingredient
-updated: '2026-08-09'
+updated: '2026-12-27'
 ---
 
 Ascorbyl palmitate is a fat-soluble ester of [[ascorbic-acid-vitamin-c]] and palmitic acid, designed to cross skin's lipid barrier more easily than the water-soluble parent vitamin; it is also used as an antioxidant food additive.[^pullar] As an ester it must be hydrolyzed in skin to release active ascorbic acid, and no primary study located here measures how efficiently that conversion happens in human skin. No published human trial has tested ascorbyl palmitate on its own: the one human study combined it with [[sodium-ascorbyl-phosphate]], and a separate cell-culture study in UV-B-exposed human keratinocytes reported it can promote lipid peroxidation and cytotoxicity rather than reduce it.[^khan][^meves]
