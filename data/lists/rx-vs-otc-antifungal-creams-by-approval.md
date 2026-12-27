@@ -13,7 +13,7 @@ type: list
 updated: '2026-12-27'
 ---
 
-Seven antifungal creams on this site, sorted by the thing the counter actually divides them on: whether you need a prescription, and what the FDA approved each one to do. The OTC half is compared among itself on [[otc-antifungal-creams-by-labelled-scope]], and which active has the better trial evidence is a separate question answered on [[otc-antifungals-by-evidence]].
+Eight antifungal creams on this site, sorted by the thing the counter actually divides them on: whether you need a prescription, and what the FDA approved each one to do. The OTC half is compared among itself on [[otc-antifungal-creams-by-labelled-scope]], and which active has the better trial evidence is a separate question answered on [[otc-antifungals-by-evidence]].
 
 > **The prescription line does not mark a stronger drug, a better-reviewed one, or a broader claim.** Butenafine 1% sits on both sides of it at the same strength. The narrowest indication in this whole group belongs to a prescription product. And one prescription cream's own label declines to claim it cures infections better than the clotrimazole on the drugstore shelf.
 
@@ -28,6 +28,10 @@ Seven antifungal creams on this site, sorted by the thing the counter actually d
 ## Prescription, with no claimed cure advantage over a drugstore cream
 
 **[[clotrimazole-betamethasone-dipropionate-cream|Clotrimazole and betamethasone dipropionate]], the combination still called Lotrisone.** Prescription only, on approved abbreviated applications after both brand NDAs were discontinued. What the steroid buys is speed: the label reports a better clinical response than clotrimazole alone at a return visit 3 to 5 days in, and for mycological cure claims only that rates were as good as, or better than, clotrimazole cream. Nothing on it claims the combination clears the fungus more often than the [[lotrimin-af-antifungal-cream|clotrimazole sold over the counter]], and it carries adrenal-suppression figures in adolescents that the OTC cream has no equivalent of.
+
+## Prescription, vehicle-controlled, and never compared with the OTC version of its own class
+
+**[[naftifine-hydrochloride-cream-2|Naftifine hydrochloride 2% cream]], brand Naftin, NDA019599 for the brand and ANDA206901 for the generic.** The only prescription allylamine here, and the only product on this list whose label carries complete-cure figures against a control: mycological cure 72 percent against 16 percent on vehicle in jock itch, 67 against 21 between the toes. All three of its registration trials used its own cream base as the comparator, so none of it bears on whether it beats the terbinafine two shelves over.
 
 ## Over the counter, and genuinely FDA-approved
 

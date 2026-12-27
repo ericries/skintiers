@@ -47,7 +47,7 @@ tier_list:
   tier_labels:
     good: Carries a label indication for ringworm
 type: condition
-updated: '2026-11-27'
+updated: '2026-12-27'
 videos:
 - creator: Dr. Aanchal MD
   creator_slug: dr-aanchal-md
@@ -101,7 +101,7 @@ The classic description is specific enough to be useful. A 2020 review describes
 
 ## See Also
 
-[[athletes-foot]] [[tinea-cruris-jock-itch]] [[tinea-capitis]] [[luliconazole]] [[clotrimazole]] [[tolnaftate]] [[butenafine]] [[terbinafine]] [[topical-corticosteroids]] [[fda-approved-vs-cleared-skincare]]
+[[athletes-foot]] [[tinea-cruris-jock-itch]] [[tinea-capitis]] [[luliconazole]] [[clotrimazole]] [[tolnaftate]] [[butenafine]] [[terbinafine]] [[naftifine-hydrochloride-cream-2]] [[topical-corticosteroids]] [[fda-approved-vs-cleared-skincare]]
 
 ## Sources
 
