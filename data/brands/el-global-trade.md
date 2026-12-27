@@ -11,7 +11,7 @@ name: El Global Trade
 slug: el-global-trade
 status: published
 type: brand
-updated: '2026-11-05'
+updated: '2026-12-27'
 ---
 
 El Global Trade, Ltd. is not a name that appears on a box. It is the FDA applicant of record behind a group of home light and radiofrequency skin devices, filing from Netanya, Israel, with twelve 510(k) clearances between July 2014 and May 2026.[^openfda]
@@ -22,7 +22,8 @@ No founder is named here because none could be verified from a primary source.
 
 ## On this site
 
-- [[currentbody-skin-rf]], cleared as K232424, is the only one of the twelve with a product page
+- [[currentbody-skin-rf]], cleared as K232424, was the first of the twelve to get a product page
+- [[el-global-trade-deepskin-dep100]], a home microcurrent handheld cleared in May 2026, filed under this applicant rather than a shelf brand
 - [[currentbody]] for the consumer brand page
 - [[one-fda-applicant-several-shelf-brands]] puts this alongside the three other device companies on the site that file under one applicant and sell under several names
 

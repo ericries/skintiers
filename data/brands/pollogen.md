@@ -11,7 +11,7 @@ name: Pollogen
 slug: pollogen
 status: published
 type: brand
-updated: '2026-10-29'
+updated: '2026-12-27'
 ---
 
 Pollogen is an Israeli aesthetic-device maker whose radiofrequency platforms go mostly to clinics, with a smaller consumer line alongside them. It describes its own technologies as "Clinically Proven Technologies. Immediate Results. Global Success."[^site] No founder or owner is named here because neither was verified on the page fetched.
@@ -22,7 +22,7 @@ The one device covered here, [[pollogen-stop-u-tripollar]], sits in that over-th
 
 ## See Also
 
-[[pollogen-stop-u-tripollar]], [[home-rf-devices-by-whose-evidence-the-file-rests-on]], [[home-radiofrequency-skin-tightening]], [[fda-approved-vs-cleared-skincare]], [[currentbody]], [[silkn]].
+[[pollogen-stop-u-tripollar]], [[pollogen-geneo-x-elite]], [[home-rf-devices-by-whose-evidence-the-file-rests-on]], [[home-radiofrequency-skin-tightening]], [[fda-approved-vs-cleared-skincare]], [[currentbody]], [[silkn]].
 
 ## Sources
 

@@ -11,7 +11,7 @@ name: reVive Light Therapy
 slug: revive-light-therapy
 status: published
 type: brand
-updated: '2026-10-25'
+updated: '2026-12-27'
 ---
 
 reVive Light Therapy is a skincare device line of LED Technologies, Inc., the company named as applicant on the FDA clearances behind its devices; its four most recent filings, from 2021 and 2022, give a Largo, Florida address.[^fda][^openfda] One company owns both this line and [[dpl]]: all 15 LED Technologies clearances sit under the same applicant, and the device names in them span both brands.[^openfda] The brand's own navigation groups dpl as a pain-relief range, though the FDA record files cosmetic devices under dpl names too.[^site][^openfda]
@@ -19,7 +19,7 @@ reVive Light Therapy is a skincare device line of LED Technologies, Inc., the co
 **On this site**
 
 - Lux Collection: [[revive-light-therapy-lux-clinical]], [[revive-light-therapy-lux-glo]], [[revive-light-therapy-lux-panel]], [[revive-light-therapy-lux-lip-care]], [[revive-light-therapy-lux-spot]]
-- Others: [[revive-light-therapy-wrinkle-and-acne-led-device]] (K223482), [[revive-light-therapy-essentials]], [[revive-light-therapy-led-cleansing-system]]
+- Others: [[revive-light-therapy-wrinkle-and-acne-led-device]] (K223482), [[revive-light-therapy-essentials]], [[revive-light-therapy-led-cleansing-system]], [[revive-light-therapy-lux-sonique]], the sonic cleansing brush with LED built in, and [[revive-perioral]] (K172662), the handheld cleared for the skin around the mouth
 
 **Two things worth knowing before you shop for it.**
 

@@ -8694,7 +8694,22 @@
     \ What remains is retiring three published pages, which is the user's call, so\
     \ a fill tick CANNOT advance this row. Later PRODUCT ticks should read this line\
     \ and move to the next actionable row rather than re-deriving the comparison;\
-    \ it has been measured once and does not need measuring again."
+    \ it has been measured once and does not need measuring again. 2026-12-27: a FOURTH\
+    \ candidate pair found while linking brand pages, and it does not show up in the\
+    \ identical-name test. skin1004-centella-ampoule (name SKIN1004 Madagascar Centella\
+    \ Ampoule, 100 ML, updated 2026-11-12) and skin1004-madagascar-centella-asiatica-100-ampoule\
+    \ (name SKIN1004 Madagascar Centella Asiatica 100 Ampoule, 55 ml, updated 2026-08-07).\
+    \ Both pages describe a SEVEN-INGREDIENT fragrance-free centella ampoule, which\
+    \ is why they look like the same product in two sizes rather than two products.\
+    \ NOT resolved and NOT linked into the brand page, because the names differ and\
+    \ the sizes differ, so this needs someone to check the brand catalogue rather\
+    \ than a string test. The three confirmed pairs are unchanged and still the user's\
+    \ call: la-roche-posay-toleriane with la-roche-posay-toleriane-double-repair-face-moisturizer,\
+    \ paulas-choice-skin-perfecting-2-bha with paulas-choice-skin-perfecting-2-bha-liquid-exfoliant,\
+    \ and paulas-choice-skin-perfecting-8-aha-gel with paulas-choice-skin-perfecting-8-aha-gel-exfoliant.\
+    \ Note what the duplication COSTS, measured today: each brand page links one twin\
+    \ and not the other, so the brand-link audit reads the unlinked twin as a missing\
+    \ link forever and no amount of linking will clear it."
 - name: Cocokind Milky Soft Face and Body Cleanser
   type: product
   priority: 4

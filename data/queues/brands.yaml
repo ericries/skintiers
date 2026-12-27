@@ -1140,7 +1140,30 @@
     \ unlinked. Note this means the row can never reach zero while those pairs stand.\n\
     \nREMAINING TEN, worst first: revive-light-therapy 2, paulas-choice 2 (blocked,\
     \ above), then one each on torriden, therabody, prequel, pollogen, panoxyl, nuface,\
-    \ la-roche-posay, el-global-trade."
+    \ la-roche-posay, el-global-trade. 2026-12-27 RE-MEASURED AND WORKED. The row\
+    \ says 28 brand pages have unlinked products; parsing every published product\
+    \ frontmatter for its brand: field and checking each brand page body for a wikilink\
+    \ to that slug gives 11 pages, not 28. Nine links added across eight pages this\
+    \ tick: el-global-trade gained el-global-trade-deepskin-dep100, panoxyl gained\
+    \ panoxyl-acne-creamy-wash-benzoyl-peroxide-4, pollogen gained pollogen-geneo-x-elite,\
+    \ prequel gained prequel-half-and-half-moisturizer, torriden gained torriden-dive-in-low-molecular-hyaluronic-acid-cream,\
+    \ nuface gained nuface-trinity-plus-device, therabody gained theraface-mask, and\
+    \ revive-light-therapy gained both revive-light-therapy-lux-sonique and revive-perioral.\
+    \ One line was also factually wrong and is fixed: el-global-trade said currentbody-skin-rf\
+    \ was the only one of the twelve clearances with a product page, which stopped\
+    \ being true when the DeepSkin page was written.\\n\\nMIND THE MEASUREMENT, because\
+    \ mine was wrong twice before it was right. Testing for the literal string [[slug\
+    \ on the brand page counts an alias link or a link to a DUPLICATE twin page as\
+    \ a gap. Three of the eleven are not gaps at all: la-roche-posay links la-roche-posay-toleriane\
+    \ and paulas-choice links paulas-choice-skin-perfecting-8-aha-gel and paulas-choice-skin-perfecting-2-bha,\
+    \ and each of those is one half of a KNOWN duplicate pair whose other half carries\
+    \ an identical name:. Those three are the parked duplicate-pages question and\
+    \ must not be linked twice; see the row about three product-page pairs sharing\
+    \ an identical name. Then a prefix heuristic meant to catch that over-corrected\
+    \ and called seven genuine gaps false positives, because lux-spot is not perioral\
+    \ and the Dive-In serum is not the Dive-In cream. The reliable test for a duplicate\
+    \ is an identical name: across two published pages, which returns exactly three\
+    \ pairs."
 - name: 'Brand pages over the 180-word lean standard: 19 of 98'
   type: brand
   priority: 3
