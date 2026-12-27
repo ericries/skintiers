@@ -1081,3 +1081,35 @@ nine with it, zero for twelve without), and it is now the variable that gets the
 Do not look for a way around the refusal. The honest options are to ask the user whether reading
 the browser cookie store should be permitted, or to accept that this lane runs at the cookie-less
 success rate, which is zero for twelve so far.
+
+## PARKED, RANKED SLICE: Dr. Abigail Waldman, cursor 60, rows 61-75 (walked 2026-12-27)
+
+Slice listed in full and title-matched against existing pages; eight of the fifteen rows matched a
+real page. Every matched candidate was then view-checked and **every one came back LOW**, which is
+the finding, not an accident: this creator's 2023 back catalog runs from 23,019 views down to 322,
+so the 30,000 floor excludes the whole slice.
+
+| views | id | title | target page | that page's cards | verdict |
+| --- | --- | --- | --- | --- | --- |
+| 23,019 | `u5XIxBhABCg` | Perioral dermatitis: causes and treatment | `conditions/perioral-dermatitis` | 2 | LOW, skip |
+| 5,856 | `AvnSpBxwB_A` | Hives: Causes and treatment | `conditions/chronic-spontaneous-urticaria` | 0 | LOW but eligible under the zero-card exception, parked unfetched |
+| 1,518 | `s7yhO95N5iw` | Melasma causes, prevention and treatment | `conditions/melasma` | 7 | LOW, skip |
+| 905 | `pQES5oQ2w8U` | Skin Cancer: What you should know | `conditions/skin-cancer-screening` | 2 | LOW, skip |
+| 832 | `RfOLoAOkpFE` | Dry, Chapped Lips: Dermatology tips | `goals/lip-care` | 0 | LOW but eligible under the zero-card exception, parked unfetched |
+| 322 | `B2VqGkR5w1E` | Alix Earle takes Accutane for acne | `ingredients/isotretinoin` | 5 | LOW, skip |
+
+Two of them clear the bar only because the rule says a LOW candidate still counts when it is the
+only match for a page carrying NO video. `goals/lip-care` is the better of the pair, and not only
+because it has zero cards: lips are one of the skin-adjacent categories the user put in scope on
+2026-12-23, and the site has no lip video at all.
+
+Not fetched, and the cursor is deliberately NOT advanced, because this is a ranked-but-blocked
+slice rather than a judged-empty one. The cookie-backed caption call was refused by the
+environment's safety classifier for the third time in this session, and the cookie-less fallback
+had already 429'd 2.7 hours earlier in the video-pull firing, which took the lane's one attempt
+for the day. None of the six is in the transcript cache, so there was nothing to read offline.
+
+Whoever walks this next: start with `RfOLoAOkpFE` on `goals/lip-care`, then `AvnSpBxwB_A`, but
+check first whether that hives explainer is about chronic spontaneous urticaria specifically or
+about acute hives in general. The page is the chronic condition; a general explainer may not
+belong on it, and that judgement needs the transcript.
