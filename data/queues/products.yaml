@@ -9022,3 +9022,28 @@
     drives site grouping; the existing vocabulary is already inconsistent (Devices/Device,
     Sunscreens/Sunscreen, Exfoliants/Exfoliant), so decide the label once and apply
     it to all twelve in one commit.'
+- name: '70 product pages carry key_actives: [] (an EMPTY list, the omnilux images:[]
+    defect class), and 92 more carry no key at all; many have one obvious active with
+    an ingredient page here'
+  type: product
+  priority: 3
+  status: pending
+  discovered_from: opzelura-ruxolitinib-cream
+  source: 'measured 2026-12-26: frontmatter.load(f).get(''key_actives'') across all
+    497 product pages WHY THIS MATTERS AND WHY A KEY TEST WILL NOT FIND IT. An empty
+    list satisfies any check that asks whether the key is PRESENT, which is exactly
+    how omnilux-new-u stayed invisible to the image lane until it was re-counted in
+    Python. Test the VALUE: frontmatter.load(f).get(''key_actives'') and truthiness.
+    THE UNAMBIGUOUS ONES, where the product is named after a single active that already
+    has an ingredient page here, so no research is needed: nizoral-anti-dandruff-shampoo-ketoconazole-1
+    and -2 (ketoconazole), zoryve-roflumilast-cream and -foam (roflumilast), vanicream-z-bar-pyrithione-zinc
+    and selsun-blue-itchy-dry-scalp-pyrithione-zinc (zinc-pyrithione), neutrogena-tgel-therapeutic-shampoo-coal-tar
+    and neutrogena-tgel-extra-strength-therapeutic-shampoo (coal-tar), sorilux-calcipotriene-foam
+    (calcipotriene), opzelura-ruxolitinib-cream (ruxolitinib, DONE 2026-12-26 as the
+    first of the set). WORK IT IN BATCHES OF ABOUT TEN and verify each active resolves
+    with scripts/sk find before writing it, because the slug is not always the obvious
+    one. DO NOT guess an active for a multi-ingredient cosmetic such as a cleansing
+    balm or a moisturiser; an empty key_actives is correct for a product whose identity
+    is not one molecule, and the field should be left empty rather than filled with
+    a plausible-looking ingredient. The 92 pages with no key at all are a separate
+    and lower-priority question, since nothing reads a missing key as a claim.'

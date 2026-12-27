@@ -6,10 +6,6 @@ analyzed: '2026-08-30'
 assurance: opus
 brand: Incyte
 category: Treatments
-images:
-- file: opzelura-ruxolitinib-cream-brand.webp
-  source: OPZELURA (opzelura.com)
-  source_url: https://www.opzelura.com/
 grades:
 - effect: notable
   evidence: established
@@ -31,16 +27,21 @@ grades:
     same boxed warning applies'
   use: For topical treatment of nonsegmental vitiligo (health, FDA-approved, ages
     12+)
-key_actives: []
+images:
+- file: opzelura-ruxolitinib-cream-brand.webp
+  source: OPZELURA (opzelura.com)
+  source_url: https://www.opzelura.com/
+key_actives:
+- ruxolitinib
 name: Opzelura (Ruxolitinib 1.5% Cream)
 slug: opzelura-ruxolitinib-cream
 status: published
 type: product
-updated: '2026-08-30'
+updated: '2026-12-26'
 videos: []
 ---
 
-OPZELURA is the brand name for ruxolitinib 1.5% cream, a prescription topical Janus kinase (JAK) inhibitor made by Incyte, applied twice daily to treat two unrelated conditions: mild-to-moderate atopic dermatitis (ages 2 and up) and nonsegmental vitiligo (ages 12 and up).[^dailymed] It carries the boxed warning shared by the entire JAK inhibitor class.[^dailymed]
+OPZELURA is the brand name for [[ruxolitinib]] 1.5% cream, a prescription topical Janus kinase (JAK) inhibitor made by Incyte, applied twice daily to treat two unrelated conditions: mild-to-moderate atopic dermatitis (ages 2 and up) and nonsegmental vitiligo (ages 12 and up).[^dailymed] It carries the boxed warning shared by the entire JAK inhibitor class.[^dailymed]
 
 > A genuinely effective drug for two conditions with limited topical options, backed by four randomized, vehicle-controlled trials, but not a cosmetic-aisle product. The label carries a boxed warning for serious infections, increased all-cause mortality, malignancy including lymphoma, major adverse cardiovascular events, and thrombosis, based on data from oral JAK inhibitors and reinforced by cases seen in OPZELURA's own trial program.[^dailymed] For atopic dermatitis it is meant for short-term, non-continuous use on limited body surface area, not as an everyday moisturizer substitute; for vitiligo, repigmentation is gradual and the drug does not work for everyone. This is a prescription-only decision to make with a dermatologist, not a self-directed purchase.
 
@@ -66,7 +67,7 @@ The atopic dermatitis label restricts use to short-term, non-continuous treatmen
 
 ## What's In It
 
-- **Active: ruxolitinib phosphate**, equivalent to 15 mg ruxolitinib per gram of cream (1.5%).[^dailymed]
+- **Active: [[ruxolitinib|ruxolitinib phosphate]]**, equivalent to 15 mg ruxolitinib per gram of cream (1.5%).[^dailymed]
 - **Base and preservative system:** cetyl alcohol, dimethicone 350, edetate disodium, glyceryl stearate SE, light mineral oil, medium chain triglycerides, methylparaben, phenoxyethanol, phosphoric acid, polyethylene glycol 200, polysorbate 20, propylene glycol, propylparaben, stearyl alcohol, purified water, white petrolatum, and xanthan gum, as declared on the FDA label.[^dailymed]
 
 **Boxed warning, quoted verbatim:** "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS (MACE), AND THROMBOSIS ... Serious infections leading to hospitalization or death, including tuberculosis and bacterial, invasive fungal, viral, and other opportunistic infections, have occurred in patients receiving Janus kinase inhibitors for inflammatory conditions. Higher rate of all-cause mortality, including sudden cardiovascular death have been observed in patients treated with Janus kinase inhibitors for inflammatory conditions. Lymphoma and other malignancies have been observed in patients treated with Janus kinase inhibitors for inflammatory conditions. Higher rate of MACE (including cardiovascular death, myocardial infarction, and stroke) has been observed in patients treated with Janus kinase inhibitors for inflammatory conditions. Thrombosis, including deep venous thrombosis, pulmonary embolism, and arterial thrombosis, some fatal, have occurred in patients treated with Janus kinase inhibitors for inflammatory conditions."[^dailymed]
