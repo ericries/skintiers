@@ -39,7 +39,7 @@ tier_list:
     tier: good
   title: Athlete's foot treatments by evidence
 type: condition
-updated: '2026-10-26'
+updated: '2026-12-27'
 ---
 
 Athlete's foot (tinea pedis) is a fungal infection of the feet that normally occurs in the outermost layer of the skin, and the skin between the toes is a frequent site, where it can cause pain and itchiness.[^cochrane] It is caused by dermatophyte fungi, the same group of organisms treated by [[terbinafine]], and it is managed with topical antifungals rather than skincare cosmetics.
@@ -66,7 +66,7 @@ The evidence base is a Cochrane review of 67 randomized trials of topical treatm
 
 ## See Also
 
-[[terbinafine]], [[ketoconazole]], [[ciclopirox]], [[luliconazole]], [[tinea-cruris-jock-itch]], [[fungal-acne]], [[seborrheic-dermatitis]].
+[[terbinafine]], [[ketoconazole]], [[ciclopirox]], [[luliconazole]], [[tinea-cruris-jock-itch]], [[fungal-acne]], [[seborrheic-dermatitis]], [[otc-antifungal-creams-by-labelled-scope]], [[rx-vs-otc-antifungal-creams-by-approval]].
 
 ## Sources
 

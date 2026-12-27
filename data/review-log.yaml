@@ -19300,3 +19300,8 @@ yi-2023-microcoring-enlarged-pores-pmid-37218872:
   score: 9
   verdict: publish
   note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). All eight quotations were checked mechanically against the PubMed efetch abstract retrieved this session for PMID 37218872; 8 of 8 matched verbatim. The Remy quotation reused here was checked against the already-verified footnote on remy-2025-microcoring-systematic-review-pmid-40116370. No figure is asserted anywhere on the page because the abstract publishes none, and the absences are enumerated in the footnote from a full read of the abstract rather than assumed. Membership in Remy''s five clinical studies is explicitly NOT claimed; the page states the reference-list limitation in those words.'
+rx-vs-otc-antifungal-creams-by-approval:
+  last_reviewed: '2026-12-27'
+  score: 9
+  verdict: publish
+  note: 'Curatorial list, self-checked in the main loop (no subagents). Every regulatory figure was re-queried from openFDA this session rather than copied from the pages it links: Drugs@FDA products.brand_name MENTAX returned NDA020663 Prescription plus NDA020524 and NDA021408 discontinued, products.brand_name LOTRIMIN ULTRA returned NDA021307 over-the-counter, and the NDC directory for butenafine hydrochloride returned 23 records with no HUMAN PRESCRIPTION DRUG among them. Lamisil AT was re-checked because its product page and the existing OTC list appeared to disagree; they do not. The page says monograph only in contrast clauses and the NDC query confirms NDA020980, so no correction was needed. Label-scope claims are linked to the pages that own them rather than re-quoted. No efficacy claim is made anywhere on the list.'

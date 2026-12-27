@@ -1653,7 +1653,17 @@
     until the structured-INCI field exists; `sk` has no command to change an existing
     row''s priority, so that is a queue edit or a tooling addition rather than something
     a fill tick can do. Three verifications is enough: do not re-measure a fourth
-    time, just skip to the next actionable row.'
+    time, just skip to the next actionable row. 2026-12-27 PREMISE CHECK: the stated
+    blocker mechanism is WRONG, the blocker itself still stands. This row says source_cache.py
+    SKIPS incidecoder as a re-fetchable domain. It does not: there is no incidecoder
+    skip, no SKIP_DOMAINS and no refetchable list anywhere in scripts/source_cache.py.
+    What is true is the consequence, re-measured today: of 640 cached web pages, ZERO
+    carry an incidecoder URL, so there is still no stored ordered INCI to sweep. So
+    do not go looking for a skip to remove; the gap is that nothing has ever piped
+    incidecoder output into the cache, and inci_lookup.py does call source_cache.py
+    put on its result, which means the cache should fill as that tool gets used rather
+    than needing a new field. Re-measure the cached-incidecoder count before deciding
+    this is blocked again.'
 - name: Tinted sunscreens, and what a UV camera cannot tell you about them
   type: list
   priority: 6
@@ -1822,7 +1832,7 @@
     actually approves
   type: list
   priority: 4
-  status: pending
+  status: done
   discovered_from: luzu-luliconazole-1-cream
   source: The site has otc-antifungal-creams-by-labelled-scope and otc-antifungals-by-evidence
     but nothing placing the Rx options beside them. Luzu is approved for interdigital

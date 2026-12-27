@@ -9171,3 +9171,23 @@
     0.5 mg/mL lotion, marketing category ANDA, ANDA076493, Sun Pharmaceutical Industries;
     the brand lotion NDA020010 is Discontinued. The cream page is published; the lotion
     is the same combination in a different vehicle for larger or hair-bearing areas'
+- name: Two Lotrimin Ultra pages describe the same butenafine 1% cream
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: rx-vs-otc-antifungal-creams-by-approval
+  source: lotrimin-ultra-athletes-foot-cream and lotrimin-ultra-butenafine-1-cream
+    are both published and both describe butenafine hydrochloride 1% cream under NDA021307.
+    This is the SHARED_NAMES duplicate-page class that is already parked for the user;
+    queued here so the antifungal cluster carries the instance rather than only the
+    general row. Retiring or merging a published page is the user's call, so do not
+    act on this without it
+- name: Naftifine (Naftin) cream
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: rx-vs-otc-antifungal-creams-by-approval
+  source: 'The prescription allylamine missing from the antifungal cluster: the site
+    holds terbinafine and butenafine but no naftifine product, which leaves the Rx-versus-OTC
+    list without the one Rx allylamine. Verify the approval basis in Drugs@FDA and
+    the NDC directory before writing, as the clotrimazole and betamethasone page did'

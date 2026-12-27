@@ -11,10 +11,10 @@ name: OTC Antifungal Creams by What the Label Actually Claims
 slug: otc-antifungal-creams-by-labelled-scope
 status: published
 type: list
-updated: '2026-10-28'
+updated: '2026-12-27'
 ---
 
-Four antifungal creams from the same aisle, compared on two things the box does not make obvious: whether FDA reviewed the product itself or it rides a monograph, and exactly which part of the foot the label claims to cure. Which drug has the better trial evidence is a different question, ranked on [[otc-antifungals-by-evidence]].
+Four antifungal creams from the same aisle, compared on two things the box does not make obvious: whether FDA reviewed the product itself or it rides a monograph, and exactly which part of the foot the label claims to cure. Which drug has the better trial evidence is a different question, ranked on [[otc-antifungals-by-evidence]], and the prescription creams are placed beside these four on [[rx-vs-otc-antifungal-creams-by-approval]].
 
 > **Regulatory footing does not predict how broad the claim is.** The two FDA-approved products here disagree with each other about the same body site, and the broadest claim on the shelf belongs to a monograph product. Approval tells you a product-specific review happened; it tells you nothing about how confident the label sounds, as [[fda-approved-vs-cleared-skincare]] sets out for devices.
 
