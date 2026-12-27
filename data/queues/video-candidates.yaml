@@ -6685,7 +6685,8 @@
   conflict: null
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 'Short: 21s, below the 90s floor (duration measured, queue row had none)'
 - id: MYiOWPf354A
   title: 'Azelaic Acid + Tretinoin: Can You Use Them Together? | Dermatologist'
   creator: Andrea Suarez (Dr Dray)
@@ -6741,7 +6742,8 @@
   conflict: Own-brand UPF sun-protective clothing line, SOUL-A (wearsoula.com / @wearsoula), founded and promoted by him — apparel, not topical skincare
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: Hashtag-stuffed dermreacts reaction clip, not single-topic education
 - id: GqUntqOrDWM
   title: 'Scary makeup artist #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -7028,7 +7030,8 @@
   conflict: null
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 'Short: 55s, below the 90s floor (duration measured)'
 - id: bc5W52TfEnQ
   title: 'Dermatologist Skincare Empties: What I’d Repurchase & What I’d Skip'
   creator: Andrea Suarez (Dr Dray)
@@ -7217,7 +7220,8 @@
   conflict: Runs extensive Amazon Associates and ShopMy affiliate storefronts, monetizing nearly every product mentioned across videos
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 'Short: 65s, below the 90s floor (duration measured)'
 - id: Kz8SG5XllGg
   title: 'greasy hair? Try this drugstore wash day routine #haircare'
   creator: Dr. Neera Nathan
@@ -7353,7 +7357,8 @@
   conflict: Own-brand UPF sun-protective clothing line, SOUL-A (wearsoula.com / @wearsoula), founded and promoted by him — apparel, not topical skincare
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 'Sponsored: the title carries the partner hashtag CeraVePartner'
 - id: zgHbEGL33O0
   title: 'Baby oil hair hack #dermreacts  #hair  #dermatologist #dermangelo  #reactionvideo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -7503,7 +7508,8 @@
   conflict: ShopMy affiliate storefront linked in nearly every video ('My Holy Grail Products'); own hair-care brand Kerativ Hair (she is Founder/CEO);
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 'Short: 59s, below the 90s floor (duration measured)'
 - id: '7689148529922624781'
   title: 'New cleansing oil alert! 🤍 #kbeauty #koreanskincare #cleansingoil #sk...'
   creator: Kristin Leite (kristingl)
@@ -7640,7 +7646,8 @@
   conflict: null
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 'Short: 27s, below the 90s floor (duration measured)'
 - id: 6QVLVq3d-Dw
   title: 'Dermatologist Shops Walmart: Skincare & Hair Care Worth Buying'
   creator: Andrea Suarez (Dr Dray)
@@ -18479,7 +18486,8 @@
   posted: ''
   duration: 1064
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: Product review; this creator monetizes picks via Amazon and LikeToKnowIt storefronts, so reviews are treated as effectively paid
 - id: GFMiJRkXM3s
   title: '“The worst skincare” #dermreacts  #skincare  #dermatologist #dermangelo  #reactionvideo  '
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -18891,7 +18899,8 @@
   posted: ''
   duration: 1348
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'Picks/haul (Black Friday buy-this-not-that) from a MED creator without product_recs: ok, who also sells her own line'
 - id: ynW010jsj0Q
   title: SPF season is EVERY season, ladies! ☀️🤎
   creator: Dr. Vanita Rattan (Doctor V)
@@ -19361,7 +19370,8 @@
   posted: ''
   duration: 1026
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 'Measles explainer: no matching page on this site'
 - id: VDMNvjBOH_Q
   title: 'HUGE eos advent calendar #skincare #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -19612,7 +19622,8 @@
   posted: ''
   duration: 195
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 'Own-brand promo: a Black Friday discount announcement for her own line'
 - id: lOE7vL48tQE
   title: Best & Worst ANUA Products For Black Skin
   creator: Dr. Vanita Rattan (Doctor V)
@@ -19626,7 +19637,8 @@
   posted: ''
   duration: 1985
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: 'Best/worst picks video from a MED creator without product_recs: ok'
 - id: Mtr4A3vb9wE
   title: Here to many many more years of service to you. All my loveDr V x
   creator: Dr. Vanita Rattan (Doctor V)
