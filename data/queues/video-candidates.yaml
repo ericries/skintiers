@@ -18464,7 +18464,8 @@
   posted: ''
   duration: 1280
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Dr Dray wound-healing explainer; description carries two Amazon product links plus a LikeToKnowIt storefront and states links are commissionable, so the products the advice points at are monetised
 - id: FFrCrW2KBkQ
   title: Affordable Skincare That Actually Works! A Dermatologist Reviews Cetaphil
   creator: Andrea Suarez (Dr Dray)
@@ -18831,7 +18832,8 @@
   posted: ''
   duration: null
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: rating viral trends; ratings/picks format from a creator with an affiliate storefront
 - id: '7709310705480092958'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -19595,7 +19597,8 @@
   posted: ''
   duration: 403
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: waking at 3AM; sleep and wellness, no skincare topic this site has a page for
 - id: yzGXbv4ud6Y
   title: Black Friday - 30% Off!
   creator: Dr. Vanita Rattan (Doctor V)
@@ -19768,7 +19771,8 @@
   posted: ''
   duration: null
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: dollar tree routine stitch; picks format from a creator with a Shop my Favorites affiliate storefront
 - id: '7710717488467627277'
   title: 'Lightweight hydration allllll the way ✨ #oilyskin #dehydratedskin #sk...'
   creator: Ella (@your.estie.ella)
