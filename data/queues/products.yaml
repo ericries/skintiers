@@ -9046,4 +9046,67 @@
     balm or a moisturiser; an empty key_actives is correct for a product whose identity
     is not one molecule, and the field should be left empty rather than filled with
     a plausible-looking ingredient. The 92 pages with no key at all are a separate
-    and lower-priority question, since nothing reads a missing key as a claim.'
+    and lower-priority question, since nothing reads a missing key as a claim. 2026-12-27:
+    worked the named unambiguous set, plus four more, 15 products in one batch (commit
+    b6ff95a). DONE: nizoral-anti-dandruff-shampoo-ketoconazole-1 and -2 (ketoconazole),
+    zoryve-roflumilast-cream and -foam (roflumilast), vanicream-z-bar-pyrithione-zinc
+    and selsun-blue-itchy-dry-scalp-pyrithione-zinc (zinc-pyrithione), selsun-blue-selenium-sulfide-shampoo
+    and head-shoulders-clinical-strength-dandruff-defense-selenium-sulfide (selenium-sulfide,
+    not in the original list but the same shape), neutrogena-tgel-therapeutic-shampoo-coal-tar
+    and neutrogena-tgel-extra-strength-therapeutic-shampoo (coal-tar), sorilux-calcipotriene-foam
+    (calcipotriene), murad-retinol-youth-renewal-serum (retinol), palmers-cocoa-butter-massage-lotion-stretch-marks
+    and palmers-cocoa-butter-skin-therapy-oil (cocoa-butter), the-ordinary-caffeine-solution-5-egcg
+    (caffeine + green-tea-egcg; the page notes the formula carries an EGCG derivative
+    rather than free EGCG, and key_actives is an editorial index, so the pointer stands).
+
+
+    WHAT THE FIELD ACTUALLY BUYS, measured at the render layer rather than assumed:
+    build.py evidence_levels_view auto-derives the "How strong is the evidence?" box
+    only when the product has grades AND _derive_primary_active resolves a key_active
+    to a published ingredient page. All 15 of these were graded, so all 15 were shipping
+    with no evidence box; all 15 now emit class="evlevels", and murad renders the
+    retinoid potency ladder with retinol marked "here" on the mid rung. That is the
+    reason to keep draining this row. There is NO reverse listing on the ingredient
+    page, so do not expect one: I checked all six ingredient renders for new product
+    links and found none.
+
+
+    LEFT ALONE, with reasons: zilxi-minocycline-foam, emrosi-minocycline-extended-release
+    and otezla-apremilast-tablets, because minocycline and apremilast have no ingredient
+    page here (verified with sk find) -- these are ingredient-queue candidates, not
+    product work. medicube-pdrn-pink-collagen-exosome-shot-serum, because it points
+    at the duplicate PDRN ingredient pair that is still the user''s open question.
+    medik8-liquid-peptides, because the only name match is the CLASS page "peptides"
+    and the specific peptides are not established on the page.
+
+
+    RECOUNT 2026-12-27 after the batch: 58 published products carry an empty list
+    (was 70), 92 carry no key at all (unchanged -- I did not touch that half). A name-match
+    scan of all 58 remaining empties turned up only 6 candidates and 4 of them are
+    now done, so the cheap end of this row is EXHAUSTED: what is left is genuinely
+    multi-ingredient cosmetics where an empty key_actives is the correct answer, or
+    products needing a real INCI read. Next pass should start from the 92 no-key-at-all
+    pages instead, and should check whether they are graded first -- an ungraded product
+    gains no evidence box from this work. CORRECTION to the note above, same day (commit
+    dfe4239). I wrote that zilxi-minocycline-foam and emrosi-minocycline-extended-release
+    had to be left alone because minocycline has no ingredient page. It HAS one: minocycline-topical-oral,
+    published. I had tested the bare slug `minocycline`, got False, and reported that
+    as absence -- a failed name guess, which is not evidence of absence, and precisely
+    what this row''s own warning ("the slug is not always the obvious one") was about.
+    Both are now done: key_actives: [minocycline-topical-oral], both graded, both
+    verified emitting class="evlevels" in the render. Running total for 2026-12-27
+    is 17 products, not 15.
+
+
+    The scan that produced the false negative shared the defect, so fix the scan before
+    anyone reuses it: matching each ingredient SLUG read as words against the product
+    name cannot match "Zilxi (minocycline 1.5% foam)" against "minocycline topical
+    oral". Key the scan on ingredient NAMES and ALIASES instead. Re-run that way it
+    surfaced four more candidates and all four were false positives from CLASS pages
+    -- mederma-advanced-scar-gel matched silicone-gel-and-sheeting-for-scars on the
+    words "scar gel" (its actives are allantoin and onion bulb extract), medicube-pdrn
+    and paulas-choice-peptide-booster matched collagen-topical on "collagen", medik8-liquid-peptides
+    matched the class page peptides. So the conclusion in the note above survives:
+    the cheap end of the empty-list half is exhausted. 56 empty, 92 no-key-at-all
+    as of this correction. Apremilast still genuinely has no ingredient page, so otezla-apremilast-tablets
+    stays empty.'
