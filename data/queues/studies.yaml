@@ -3554,3 +3554,17 @@
     unilateral corrugator injection, contralateral muscle-response reduction in 3
     of 5. A structured study page would let other pages cite the figure without re-stating
     the scope limit each time'
+- name: 'Crawford 2007 Cochrane: topical treatments for fungal infections of the foot
+    (PMID 17636672)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: naftifine
+  source: 'Twelve pages on this site cite this review and it has NO study page, while
+    three other Cochrane reviews do (arowojolu-2012, costa-2018, garner-2012). It
+    is the single most load-bearing antifungal citation here: the per-class placebo-controlled
+    pools (allylamines RR 0.33, azoles 0.30, ciclopiroxolamine 0.27, tolnaftate 0.19)
+    and the ONE genuine head-to-head, allylamines against azoles RR 0.63 (95% CI 0.42
+    to 0.94). A structured page would stop four ingredient pages each re-explaining
+    why the per-class pools cannot be read against each other, and should record which
+    trials fed the allylamine pool, which no page here has checked'

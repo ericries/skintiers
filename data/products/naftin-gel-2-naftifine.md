@@ -38,6 +38,8 @@ grades:
     butenafine or an azole, so it does not establish an advantage over a drugstore
     antifungal'
   use: Beating an over-the-counter antifungal (health)
+key_actives:
+- naftifine
 name: Naftin Gel 2% (naftifine hydrochloride)
 slug: naftin-gel-2-naftifine
 status: published

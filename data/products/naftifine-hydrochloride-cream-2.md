@@ -46,6 +46,8 @@ grades:
     with terbinafine, butenafine or any azole, so nothing here supports choosing it
     over an over-the-counter allylamine'
   use: Beating an over-the-counter antifungal (health)
+key_actives:
+- naftifine
 name: Naftifine Hydrochloride Cream 2% (Naftin)
 slug: naftifine-hydrochloride-cream-2
 status: published

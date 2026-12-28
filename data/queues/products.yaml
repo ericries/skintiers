@@ -9288,3 +9288,14 @@
     the Glo Acne row is already blocked on exactly that, and four duplicate-page pairs
     are parked for the user. One row deliberately, not three, so nobody opens three
     pages for what may be two devices'
+- name: Naftifine hydrochloride cream 1% (ANDA205975)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: naftifine
+  source: The other strength, listed in the openFDA NDC directory as cream 10 mg/g
+    under ANDA205975, alongside the 2% cream this site covers. The brand 1% cream
+    NDA019599 strength is Discontinued with the Federal Register note, so the 1% survives
+    only as a generic. Worth a page only if its label carries a DIFFERENT indication
+    set from the 2%, which is the question that made the cream-versus-gel comparison
+    interesting; check the SPL before writing

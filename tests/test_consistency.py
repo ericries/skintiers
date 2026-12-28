@@ -266,3 +266,35 @@ def test_grade_consistency_still_warns_when_both_are_about_treating():
                      "use": "Treating athlete's foot on this label"}]},
         {"tolnaftate": TOLNAFTATE_BODY})
     assert len(warns) == 1 and "notable" in warns[0]
+
+
+NAFTIFINE_BODY = """Intro about naftifine.
+
+## The Rubric
+
+**Athlete's foot between the toes**
+- **Effect size: notable.** Three vehicle-controlled trials point one way.
+- **Evidence quality: solid.** Randomised and double-blind.
+"""
+
+
+def test_grade_consistency_silent_when_one_use_negates_the_other_scope():
+    # the product grades "any site OTHER THAN between the toes" as none, while the
+    # ingredient rubric grades "between the toes" as notable. Same words, opposite
+    # scopes, so this is not a disagreement; it was reported as one because "toes"
+    # overlapped.
+    warns = sklib.check_grade_consistency(
+        {"type": "product", "key_actives": ["naftifine"],
+         "grades": [{"effect": "none", "evidence": "none",
+                     "use": "Any site other than between the toes (health)"}]},
+        {"naftifine": NAFTIFINE_BODY})
+    assert warns == []
+
+
+def test_grade_consistency_still_warns_on_the_same_scope():
+    warns = sklib.check_grade_consistency(
+        {"type": "product", "key_actives": ["naftifine"],
+         "grades": [{"effect": "none", "evidence": "none",
+                     "use": "Athlete's foot between the toes on this label"}]},
+        {"naftifine": NAFTIFINE_BODY})
+    assert len(warns) == 1 and "notable" in warns[0]

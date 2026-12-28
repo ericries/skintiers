@@ -901,6 +901,20 @@ _PREVENTION_RE = re.compile(r"\b(prevent\w*|prophyla\w*|recurrence|maintenance)\
 _TREATMENT_RE = re.compile(r"\b(treat\w*|curing|cures|clearing|clearance|healing)\b")
 
 
+_SCOPE_NEGATION_RE = re.compile(r"\b(other than|apart from|besides|except|outside of|anywhere but)\b")
+
+
+def _negates_scope(text):
+    """True when a use is phrased as everything EXCEPT some named scope.
+
+    A product grade reading "any site other than between the toes" and a rubric
+    heading reading "between the toes" share their keywords and mean opposite
+    things, so overlap alone reports a disagreement between two statements that
+    never disagreed (naftin-gel-2-naftifine, 2026-12-28). Second instance of the
+    same family as _grade_action_class."""
+    return bool(_SCOPE_NEGATION_RE.search((text or "").lower()))
+
+
 def _grade_action_class(text):
     """'prevention', 'treatment', or None when the text does not commit to either.
 
@@ -953,6 +967,8 @@ def check_grade_consistency(metadata, ingredient_bodies):
             use_action, heading_action = _grade_action_class(use), _grade_action_class(heading)
             if use_action and heading_action and use_action != heading_action:
                 continue       # same condition, different question - not a disagreement
+            if _negates_scope(use) != _negates_scope(heading):
+                continue       # one names a scope, the other excludes it
             flip = ((product_effect in _EFFECT_HIGH and ing_effect in _EFFECT_LOW) or
                     (product_effect in _EFFECT_LOW and ing_effect in _EFFECT_HIGH))
             if flip:
