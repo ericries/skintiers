@@ -8,6 +8,11 @@ analyzed: '2026-12-27'
 assurance: sonnet
 brand: Generic (multiple ANDA holders)
 category: Treatments
+images:
+- file: naftifine-hydrochloride-cream-2-dailymed.jpg
+  source: DailyMed (FDA labeling, carton artwork for the 45 g Sun Pharmaceutical
+    ANDA206901 cream this page cites, NDC 51672-1368-6)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a740fc0d-45b3-411f-9dfd-f3d637b8a95f
 comparator: '[[terbinafine]], the allylamine you can buy without a prescription, which
   this product has never been tested against'
 grades:
