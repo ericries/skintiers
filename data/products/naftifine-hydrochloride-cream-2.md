@@ -50,7 +50,7 @@ name: Naftifine Hydrochloride Cream 2% (Naftin)
 slug: naftifine-hydrochloride-cream-2
 status: published
 type: product
-updated: '2026-12-27'
+updated: '2026-12-28'
 videos: []
 ---
 
@@ -88,7 +88,7 @@ Prescription only. The generic 2% cream examined here is supplied by Sun Pharmac
 
 ## See Also
 
-[[terbinafine]], [[butenafine]], [[athletes-foot]], [[tinea-cruris-jock-itch]], [[tinea-corporis-ringworm]], [[rx-vs-otc-antifungal-creams-by-approval]], [[otc-antifungal-creams-by-labelled-scope]], [[lamisil-at-cream-terbinafine-1]].
+[[naftin-gel-2-naftifine]], [[terbinafine]], [[butenafine]], [[athletes-foot]], [[tinea-cruris-jock-itch]], [[tinea-corporis-ringworm]], [[rx-vs-otc-antifungal-creams-by-approval]], [[otc-antifungal-creams-by-labelled-scope]], [[lamisil-at-cream-terbinafine-1]].
 
 ## Sources
 

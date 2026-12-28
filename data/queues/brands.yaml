@@ -1293,3 +1293,14 @@
     contact on that SPL. Generic manufacturers are probably NOT worth brand pages
     on this site; queued so the decision is made once and recorded rather than re-made
     each time a generic label names one
+- name: Legacy Pharma
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: naftin-gel-2-naftifine
+  source: Sponsor of record for all three NAFTIN applications in Drugs@FDA (NDA019356,
+    NDA019599, NDA204286) and the labeler on the gel SPL as Legacy Pharma USA Inc.
+    The site now carries two of its products, naftin-gel-2-naftifine and the generic
+    cream it is compared against. Lean discovery page only, and check first whether
+    a specialty-pharma holder of acquired brands is worth one at all, the same question
+    queued for Taro

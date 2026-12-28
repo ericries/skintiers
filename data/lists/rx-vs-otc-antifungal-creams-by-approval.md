@@ -10,7 +10,7 @@ name: Prescription Versus Over-the-Counter Antifungal Creams, by What the Label 
 slug: rx-vs-otc-antifungal-creams-by-approval
 status: published
 type: list
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 
 Eight antifungal creams on this site, sorted by the thing the counter actually divides them on: whether you need a prescription, and what the FDA approved each one to do. The OTC half is compared among itself on [[otc-antifungal-creams-by-labelled-scope]], and which active has the better trial evidence is a separate question answered on [[otc-antifungals-by-evidence]].
@@ -31,7 +31,7 @@ Eight antifungal creams on this site, sorted by the thing the counter actually d
 
 ## Prescription, vehicle-controlled, and never compared with the OTC version of its own class
 
-**[[naftifine-hydrochloride-cream-2|Naftifine hydrochloride 2% cream]], brand Naftin, NDA019599 for the brand and ANDA206901 for the generic.** The only prescription allylamine here, and the only product on this list whose label carries complete-cure figures against a control: mycological cure 72 percent against 16 percent on vehicle in jock itch, 67 against 21 between the toes. All three of its registration trials used its own cream base as the comparator, so none of it bears on whether it beats the terbinafine two shelves over.
+**[[naftifine-hydrochloride-cream-2|Naftifine hydrochloride 2% cream]], brand Naftin, NDA019599 for the brand and ANDA206901 for the generic.** The only prescription allylamine here, and the only product on this list whose label carries complete-cure figures against a control: mycological cure 72 percent against 16 percent on vehicle in jock itch, 67 against 21 between the toes. All three of its registration trials used its own cream base as the comparator, so none of it bears on whether it beats the terbinafine two shelves over. The same molecule in a gel, [[naftin-gel-2-naftifine|Naftin Gel]], is approved for between the toes only and carries the larger dataset, 1175 subjects across two vehicle-controlled trials.
 
 ## Over the counter, and genuinely FDA-approved
 
