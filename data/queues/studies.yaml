@@ -3276,7 +3276,28 @@
     \ this row has actually produced: the clinical evidence base for a procedure sold\
     \ as an in-office alternative to surgery is one 51-patient single-arm trial plus\
     \ a handful of tiny series. Both hubs now link the new page (goals/micro-coring\
-    \ and goals/enlarged-pores)."
+    \ and goals/enlarged-pores). 2026-12-28: Carruthers 2024 (PMID 38820175) ingested\
+    \ and published, which was the LAST clinical candidate on the reference-list shortlist.\
+    \ Five of the six are now done: Gfrerer 2022, Ahn 2024, Pozner 2021, Yi 2023 and\
+    \ this one. Only Fernandes 2013 remains unresolved as a membership question, and\
+    \ that page already exists and says explicitly it is NOT one of the five.\\n\\\
+    nWHAT THIS ONE ADDS, and it is the most consequential of the five. It is a RETROSPECTIVE\
+    \ COHORT, not a trial, of 13 patients against 13 age- and BMI-matched controls,\
+    \ and EVERY person in BOTH arms had a facelift. The comparison is facelift plus\
+    \ perioral micro-coring against facelift alone, so nothing in it speaks to micro-coring\
+    \ as the standalone in-office procedure it is marketed as. The only quantified\
+    \ outcome is a 6.18 percent decrease in philtrum length; the skin-quality results\
+    \ are reported as significant with no magnitude at all.\\n\\nAND THE SELF-INCLUSION\
+    \ IS NOW RECORDED ON BOTH PAGES: Carruthers KH and Remy K are authors of this\
+    \ paper AND of the review that pools it, read off the two PubMed author lists.\
+    \ The review page now carries that in its own prose rather than only on the queue\
+    \ row.\\n\\nSO THE SHAPE OF THE CLINICAL EVIDENCE IS NOW FULLY VISIBLE, which\
+    \ is what this row was actually for: one 51-patient single-arm trial, two three-patient\
+    \ case series, one 13-patient retrospective cohort in facelift patients, and a\
+    \ manufacturer-authored safety summary with no participant count. That is the\
+    \ base under a procedure sold as an alternative to surgery, and the honest next\
+    \ step is a sentence saying so on goals/micro-coring rather than another study\
+    \ page."
 - name: Ud-Din 2013 silicone gel on striae distensae (PMID 23579949)
   type: study
   priority: 4

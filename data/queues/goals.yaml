@@ -2046,3 +2046,26 @@
     catches slugs and prose asides. A frontmatter field would let the new explainer
     list its own examples and let a tier list weight the design, the way key_actives
     lets the evidence box derive itself
+- name: Say on goals/micro-coring what the five clinical studies actually are
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: carruthers-2024-micro-coring-perioral-rejuvenation-pmid-38820175
+  source: All five clinical candidates from the Remy 2025 reference list now have
+    pages, and the shape is one 51-patient single-arm trial, two three-patient case
+    series, one 13-patient retrospective cohort where every participant also had a
+    facelift, and a manufacturer-authored safety summary with no participant count.
+    goals/micro-coring lists them individually but never says what they add up to.
+    One or two sentences, no new research, and it is the payoff of the whole shortlist
+    exercise
+- name: Scientific Assessment Scale of Skin Quality (SASSQ)
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: carruthers-2024-micro-coring-perioral-rejuvenation-pmid-38820175
+  source: The rating instrument Carruthers 2024 used for its skin-quality endpoints,
+    alongside the Global Aesthetic Improvement Scale. The site grades studies that
+    use these scales but has no page explaining what either measures or how subjective
+    it is; reading-a-split-face-trial is the model for a short methods page. Check
+    first whether goals/reading-a-brands-clinical-claim should carry it as a section
+    instead of a new hub
