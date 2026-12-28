@@ -1863,7 +1863,28 @@
     \ enters the surface text. Linked it by hand. Any tick working this row should\
     \ also grep each hub's footnote definitions against data/studies/ slugs, because\
     \ the most load-bearing citation on a hub is exactly the one most likely to live\
-    \ only in a footnote."
+    \ only in a footnote. 2026-12-27: the row says 33 hubs; scripts/hub_link_gaps.py\
+    \ measures 205 gaps across 94 hubs, now 196 across 92. Three CONDITION hubs worked\
+    \ this tick, six links added: oily-skin gained rosacea, sun-damage-photoaging\
+    \ and the Draelos 2006 niacinamide sebum study; cellulite gained seborrheic-dermatitis\
+    \ and subcision; vitiligo gained atopic-dermatitis. oily-skin and vitiligo are\
+    \ now at zero.\\n\\nTWO OF THE REPORTED GAPS WERE ALIAS DEFECTS, NOT MISSING LINKS,\
+    \ AND FIXING THE ALIAS IS THE RIGHT MOVE. vitiligo was reported as failing to\
+    \ link UVB phototherapy and punch grafting. Following either link would have sent\
+    \ a reader to the wrong page: the first target is goals/phototherapy-atopic-dermatitis,\
+    \ a page explicitly about eczema that was claiming the generic aliases UVB phototherapy\
+    \ and NB-UVB, and the second is goals/punch-excision-and-elevation, about acne-scar\
+    \ surgery, which was claiming punch grafting, a different procedure in vitiligo\
+    \ where it means melanocyte grafting. Both aliases are now removed, nothing linked\
+    \ by them (checked first), and vitiligo dropped to zero gaps without a single\
+    \ link being added to it. EXPECT MORE OF THESE: an over-broad alias on one page\
+    \ shows up as a missing link on every hub that mentions the generic term.\\n\\\
+    nTHE TWO LEFT ON cellulite ARE CLASS 5 AND SHOULD BE LEFT. It names collagen synthesis\
+    \ in an ex-vivo model, which matches the Collagen alias of ingredients/collagen-topical,\
+    \ and glycerol release from adipocytes, which matches Glycerol on ingredients/glycerin.\
+    \ Both aliases are CORRECT for search and wrong for this sentence, so neither\
+    \ should be linked and neither alias should be removed. That is the same-word-different-referent\
+    \ class the scanner documents in its own docstring and cannot catch."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
@@ -2122,3 +2143,16 @@
   status: done
   discovered_from: ruxolitinib
   source: https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22OPZELURA%22
+- name: Audit over-broad aliases that make hub_link_gaps report false missing links
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: vitiligo
+  source: 'Found 2026-12-27 on vitiligo: goals/phototherapy-atopic-dermatitis claimed
+    the generic aliases UVB phototherapy and NB-UVB while being an eczema-specific
+    page, and goals/punch-excision-and-elevation claimed punch grafting while being
+    about acne-scar surgery. Both are now removed and vitiligo went to zero gaps with
+    no link added. The pattern to sweep for: an alias that is a GENERIC procedure
+    or class term on a page scoped to one condition. Run hub_link_gaps.py, and for
+    each reported target ask whether the alias that matched is narrower than the page,
+    before adding any link'

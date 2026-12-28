@@ -29,7 +29,7 @@ tier_list:
     tier: moderate
   title: Vitiligo treatments by evidence
 type: condition
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 
 Vitiligo is "an acquired, chronic, depigmenting disorder of the skin, in which pigment-producing cells (melanocytes) that determine the colour of skin, hair, and eyes are progressively lost," leaving milky-white patches (leukoderma).[^dermnet] It is "currently widely accepted that vitiligo is the result of autoimmune destruction of melanocytes," not a cosmetic pigmentation problem.[^dermnet] This is a medical condition: diagnosis and treatment belong with a dermatologist, and nothing on this page is a substitute for that care.
@@ -58,7 +58,7 @@ Ruxolitinib cream's approval rests on two identically designed phase 3 trials (T
 
 ## See Also
 
-- [[opzelura-ruxolitinib-cream]] for the FDA-approved repigmentation cream and its full trial data and safety warnings, and [[ruxolitinib]] for the molecule itself, which is also approved for atopic dermatitis.
+- [[opzelura-ruxolitinib-cream]] for the FDA-approved repigmentation cream and its full trial data and safety warnings, and [[ruxolitinib]] for the molecule itself, which is also approved for [[atopic-dermatitis]].
 - [[tacrolimus-topical]] and [[topical-corticosteroids]] for the older topical options, still commonly used, especially in combination with phototherapy.
 - [[sunscreen-uv-filters]] for protecting depigmented, unprotected skin from burning, and [[best-sunscreens-daily-wear]] for specific picks.
 

@@ -2,7 +2,6 @@
 aliases:
 - Punch excision
 - punch elevation
-- punch grafting
 - punch techniques for acne scars
 - icepick scar surgery
 analyzed: '2026-10-30'
@@ -26,7 +25,7 @@ name: Punch Excision and Punch Elevation for Acne Scars
 slug: punch-excision-and-elevation
 status: published
 type: goal
-updated: '2026-10-30'
+updated: '2026-12-27'
 ---
 
 Punch excision and punch elevation are small surgical techniques, named among the surgical options for atrophic acne scars alongside needling and subcision.[^narrative] They are reached for when a scar is narrow and deep, and the honest summary is that the technique is better established than its evidence. Neither source read for this page ties either technique to a particular scar subtype, so no such targeting is asserted here; the subtypes themselves are on [[atrophic-acne-scar-subtypes]] and the procedures with their own evidence here are on [[acne-scar-procedures-by-evidence]].

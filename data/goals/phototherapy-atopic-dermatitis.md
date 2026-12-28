@@ -3,15 +3,13 @@ aliases:
 - Phototherapy for atopic dermatitis
 - Phototherapy for eczema
 - Narrowband UVB for eczema
-- NB-UVB
-- UVB phototherapy
 analyzed: '2026-11-15'
 assurance: sonnet
 name: Phototherapy for atopic dermatitis (narrowband UVB and relatives)
 slug: phototherapy-atopic-dermatitis
 status: published
 type: goal
-updated: '2026-11-15'
+updated: '2026-12-27'
 ---
 
 Medical ultraviolet treatment delivered in a clinic, for eczema that topical treatment has not controlled. **This is not a red light mask.** Phototherapy uses ultraviolet, most often narrowband UVB; the consumer devices at [[home-led-light-therapy]] use visible red and blue light and are a different technology for different claims. Conflating them is the single commonest error about this treatment. The condition is at [[atopic-dermatitis]].

@@ -3513,3 +3513,13 @@
   source: One of the three preclinical in vivo porcine studies the Remy 2025 abstract
     counts, identified from its Europe PMC reference list; the site already holds
     Fernandes 2013 as a one-pig study, so this would complete the preclinical side
+- name: 'Detudom 2023: EGCG and L-carnitine for sebum (randomised, 90 subjects)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: oily-skin
+  source: 'Cited on conditions/oily-skin with figures already on that page: 90 people
+    with seborrhea randomised to 5 percent EGCG, 2 percent L-carnitine or the combination,
+    all three cutting sebum significantly from baseline over four weeks at P<0.01.
+    The companion Draelos 2006 niacinamide study already has a page and is now linked
+    from that hub; this one is the other half of the sebum-reducer pair and has none'
