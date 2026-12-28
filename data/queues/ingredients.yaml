@@ -6052,3 +6052,12 @@
     EOP by name. Decide ONE of two things and record it: either those are aliases
     of the ceramides page, or they warrant separate pages. Do not do both. This is
     the next alias-backfill case where the answer is not a synonym lookup'
+- name: Berdazimer
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: zelsuvmi-berdazimer-topical-gel
+  source: Published graded product zelsuvmi-berdazimer-topical-gel carries no key_actives
+    because berdazimer has no ingredient page. A nitric-oxide-releasing topical approved
+    for molluscum contagiosum; pair it with the cantharidin page so the two molluscum
+    options can be compared on their own trials

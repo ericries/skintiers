@@ -27,6 +27,8 @@ images:
 - file: prequel-scar-solutions-stick-brand.jpg
   source: Prequel (brand product page; plain stick on white, no overlay text)
   source_url: https://cdn.shopify.com/s/files/1/0556/1388/2680/files/1-PRQL_PDP_ScarSoultions_CapOn.jpg
+key_actives:
+- silicone-gel-and-sheeting-for-scars
 name: Prequel Scar Solutions Stick (Silicone Scar Stick)
 price:
 - amount: 18.0
@@ -37,7 +39,7 @@ price:
 slug: prequel-scar-solutions-stick
 status: published
 type: product
-updated: '2026-11-20'
+updated: '2026-12-27'
 ---
 
 A silicone-based scar stick, $18 for 5.7 g.[^brand] **Bottom line:** the silicone is real and leads the ingredient list, but the evidence this product borrows from was built on gels and sheets, not sticks, and that gap is the whole question. The case for silicone is at [[silicone-gel-and-sheeting-for-scars]] and is not re-argued.

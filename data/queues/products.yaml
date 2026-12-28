@@ -9175,7 +9175,28 @@
     grades VISIBLE-LIGHT protection minimal and is compared against zinc oxide''s
     UVB and UVA rubrics because both strings contain "protection". Different wavelengths,
     different question. That is the next instance of this family if anyone wants it,
-    and it needs care not to overfit.'
+    and it needs care not to overfit. 2026-12-27, third pass, and this one CHANGES
+    WHAT THE ROW MEANS. The no-key half is not 84 pages of missing data. Breaking
+    the 84 graded no-key products down by category: 54 are DEVICES (51 filed Devices
+    plus 3 filed Device), where key_actives is meaningless because a device has no
+    active; 12 are cleansers and 5 are moisturizers, where this row''s own note already
+    says an empty key_actives is the correct answer for a multi-ingredient product;
+    2 more are sunscreens filed under two different spellings. What is left after
+    that is a handful: 3 Treatments, 3 Vitamin C serums, 1 Exfoliant, 1 Antifungal,
+    1 Lip care, 1 Scar treatment. So the honest remaining scope of this half is roughly
+    a dozen pages, not 84, and most of the 84 should never be filled.\n\nTWO DONE
+    TODAY, both verified rendering an evidence box afterwards: prequel-scar-solutions-stick
+    gets silicone-gel-and-sheeting-for-scars, which its own page supports by noting
+    dimethicone is first in the ingredient order, and jack-black-intense-therapy-lip-balm-spf-25
+    gets avobenzone, octinoxate and petrolatum, the three actives its Drug Facts panel
+    declares verbatim.\n\nBLOCKED ON MISSING INGREDIENT PAGES, now queued: ycanth-cantharidin-topical-solution
+    needs cantharidin, zelsuvmi-berdazimer-topical-gel needs berdazimer, lotrimin-af-miconazole-2-powder-spray
+    needs miconazole. All three are published graded products whose active has no
+    page, so they cannot get an evidence box until the ingredient lane catches up.
+    The three Vitamin C serums are blocked differently, on the parked vitamin-c versus
+    ascorbic-acid-vitamin-c duplicate question, and should not be guessed at.\n\nTAXONOMY
+    DEFECT SPOTTED IN PASSING: the category field carries both Devices and Device,
+    and both Sunscreens and Sunscreen. Any count grouped on category silently splits.'
 - name: Clotrimazole and Betamethasone Dipropionate Lotion (generic Lotrisone lotion,
     ANDA076493)
   type: product
@@ -9217,3 +9238,14 @@
     trials totalling 1175 subjects, larger than any of the cream''s three. Worth a
     page precisely because the same molecule in a different vehicle got a different
     label'
+- name: 'Normalise the product category field: Devices versus Device, Sunscreens versus
+    Sunscreen'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: prequel-scar-solutions-stick
+  source: 'Measured 2026-12-27 while breaking down the key_actives row: among graded
+    no-key products alone, 51 are filed Devices and 3 Device, 2 Sunscreens and 1 Sunscreen.
+    Any grouping or count by category silently splits across the two spellings. Check
+    the whole corpus before editing and keep the plural form, which is what the listing
+    pages use'

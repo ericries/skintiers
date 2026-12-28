@@ -34,11 +34,15 @@ grades:
 image_unresolvable: this SPL publishes no label images (its media list is empty) and
   the product is a drugstore cosmetic-drug hybrid that incidecoder does not index
   under this name. No metered lookup was spent.
+key_actives:
+- avobenzone
+- octinoxate
+- petrolatum
 name: Jack Black Intense Therapy Lip Balm SPF 25 (Black Tea and Blackberry)
 slug: jack-black-intense-therapy-lip-balm-spf-25
 status: published
 type: product
-updated: '2026-10-20'
+updated: '2026-12-27'
 ---
 
 An SPF lip balm is an OTC sunscreen drug, so unlike most lip products it has an FDA label you can read. **Bottom line:** this one declares three actives across two monograph purposes, and the most interesting thing about it is what its label does not claim. Lip context is on [[lip-care]].
