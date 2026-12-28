@@ -556,3 +556,10 @@
   channel: https://www.youtube.com/channel/UC4u0qaMIAgOL8L37RwLcDQA
   conflict: 'Owns and sells a skincare line (Instagram handle @skincarebydrv in her own video descriptions) and routes to it repeatedly inside educational content: in one 9-point acne video she directs viewers to ''our trio blemish range'', ''our AM and PM moisturizers'', her Citrio Blemish Exfoliator and a mineral SPF she calls ''the world''s first mineral SPF 50 formulated for skin of color with no white cast''. Treat ALL product mentions as own-brand promotion. Separately, that video states unsourced figures as fact, including ''99% of sunscreens are chemical sunscreens'' and a claim that bamboo or silk pillowcases reduce fungal growth versus cotton, so relay no statistic from this channel without checking it independently.'
   product_recs: null
+- name: Dr. Danny Guo
+  creator_slug: danny-guo
+  credential: Presents as a dermatologist (channel handle dannyguo.md, videos tagged Dermatologist and CosmeticDermatology); NO credential statement was found in the channel About text or in the video descriptions read, and no register was checked, so this is self-presentation rather than a verified credential
+  tier: MED
+  channel: https://www.youtube.com/channel/UCoJvgRhMLueMGbR98oGyLbg/videos
+  conflict: Posts picks and best-of videos (five sunscreen picks, winter picks, a Costco K-beauty haul). Product links in the description read 2026-12-28 were plain brand and retailer URLs (tower28beauty.com, prequelskin.com, kbeauty.ca, dermshop.ca) with NO affiliate parameters, no storefront link and no commissionable-links disclosure, but only one video's description was read, so monetisation is unestablished rather than ruled out. Treat picks as restricted until a sponsorship scan is run on an actual transcript.
+  product_recs: restricted
