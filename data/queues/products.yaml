@@ -8735,7 +8735,27 @@
     \ and paulas-choice-skin-perfecting-8-aha-gel with paulas-choice-skin-perfecting-8-aha-gel-exfoliant.\
     \ Note what the duplication COSTS, measured today: each brand page links one twin\
     \ and not the other, so the brand-link audit reads the unlinked twin as a missing\
-    \ link forever and no amount of linking will clear it."
+    \ link forever and no amount of linking will clear it. 2026-12-28, THE FOURTH\
+    \ PAIR IS NOW EVIDENCED RATHER THAN SUSPECTED, and the evidence is composition\
+    \ rather than the name. skin1004-centella-ampoule and skin1004-madagascar-centella-asiatica-100-ampoule\
+    \ BOTH describe a seven-ingredient ampoule in which centella asiatica extract\
+    \ sits FOURTH, behind water, glycerin and butylene glycol, with the concentration\
+    \ undisclosed. Two pages carrying the same ingredient order, the same ingredient\
+    \ count and the same undisclosed concentration are either one product under two\
+    \ names or one page with the wrong INCI, and either way a human has to decide.\\\
+    n\\nWHAT DIFFERS, so whoever resolves it can pick the survivor: skin1004-centella-ampoule\
+    \ is newer (updated 2026-11-12), carries THREE prices from the brand (9.50 for\
+    \ 30ml, 13.50 for 55ml, 19.80 for 100ml) and three grades; skin1004-madagascar-centella-asiatica-100-ampoule\
+    \ is older (2026-08-07), carries ONE price from a non-brand source (15.99 for\
+    \ 55 ml), two grades and ONE VIDEO CARD, which is the thing that would be lost\
+    \ in a naive delete. Both carry images.\\n\\nNOTE THAT THE REAL CATALOGUE MAY\
+    \ HOLD BOTH: SKIN1004 does market a Centella Ampoule and a Centella Asiatica 100\
+    \ Ampoule as separate items, so the possibility that these are two genuine products\
+    \ with one wrong INCI is live and is NOT ruled out here. That is exactly why this\
+    \ is for the user rather than a merge.\\n\\nCONSEQUENCE WORTH KNOWING: this pair\
+    \ is the LAST unlinked product on the brand-link row. Every other brand page now\
+    \ links every product it owns, so that row is finished except for this one item,\
+    \ which cannot be linked until the duplicate is settled."
 - name: Cocokind Milky Soft Face and Body Cleanser
   type: product
   priority: 4
