@@ -7,6 +7,11 @@ analyzed: '2026-12-28'
 assurance: sonnet
 brand: Legacy Pharma
 category: Treatments
+images:
+- file: naftin-gel-2-naftifine-dailymed.jpg
+  source: DailyMed (FDA labeling, the 45 g carton panel for the NDA204286 gel this page
+    cites, NDC 83107-023-45)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c6ee055-4031-45a7-8561-ccd989343580
 comparator: '[[naftifine-hydrochloride-cream-2|the 2% cream of the same molecule]],
   which carries a broader body-site indication on a narrower organism list'
 grades:
