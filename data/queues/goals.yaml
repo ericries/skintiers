@@ -1285,7 +1285,7 @@
     evidence'
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: reading-a-brands-clinical-claim
   source: Grounded in two pages shipped this week. strataderm-silicone-scar-gel used
     a split-scalp design and queille-roussel-2026-dermocosmetic-acne-split-face-rct
@@ -2027,7 +2027,7 @@
 - name: Split-face and split-body designs
   type: goal
   priority: 5
-  status: pending
+  status: done
   discovered_from: do-you-need-an-eye-cream
   source: 'Already queued as ''Split-face and split-body study designs: why treating
     one side is stronger''; noting a second page now WANTS it. do-you-need-an-eye-cream
@@ -2036,3 +2036,13 @@
     it in prose instead. The site cites at least three split-face studies (bissett-2005-niacinamide-aging-facial-skin-split-face-rct,
     grimes-2026-malassezin-vs-hydroquinone, draelos-2025-age-inhibiting-moisturizer),
     so the explainer would have real inbound demand.'
+- name: Add a split-design flag to study pages
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: reading-a-split-face-trial
+  source: 27 study pages mention a split-face, split-body or split-scalp design and
+    nothing marks it structurally, so the only way to find them is a grep that also
+    catches slugs and prose asides. A frontmatter field would let the new explainer
+    list its own examples and let a tier list weight the design, the way key_actives
+    lets the evidence box derive itself

@@ -9,7 +9,7 @@ name: Do You Need an Eye Cream?
 slug: do-you-need-an-eye-cream
 status: published
 type: goal
-updated: '2026-12-26'
+updated: '2026-12-27'
 videos: []
 ---
 
@@ -34,7 +34,7 @@ The honest limit is that this site holds no comparison that would settle the que
 
 ## What would actually answer it
 
-A split-face design, which removes between-person variation by giving each participant both treatments, applying the same active in an eye-specific vehicle to one side and in an ordinary facial vehicle to the other, scored on the periorbital area. Until something like that exists, "do you need an eye cream" has no evidence-based answer, and anyone telling you it does is arguing from a three-cadaver thickness ranking.
+A [[reading-a-split-face-trial|split-face design]], which removes between-person variation by giving each participant both treatments, applying the same active in an eye-specific vehicle to one side and in an ordinary facial vehicle to the other, scored on the periorbital area. Until something like that exists, "do you need an eye cream" has no evidence-based answer, and anyone telling you it does is arguing from a three-cadaver thickness ranking.
 
 ## The Evidence
 

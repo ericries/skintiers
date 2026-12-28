@@ -3523,3 +3523,13 @@
     all three cutting sebum significantly from baseline over four weeks at P<0.01.
     The companion Draelos 2006 niacinamide study already has a page and is now linked
     from that hub; this one is the other half of the sebum-reducer pair and has none'
+- name: 'Punga 2015: botulinum toxin spreads to the untreated side (PMID 25766591)'
+  type: study
+  priority: 5
+  status: pending
+  discovered_from: reading-a-split-face-trial
+  source: 'Cited on goals/reading-a-split-face-trial as the published demonstration
+    that a split-face design can fail its own independence assumption: 5 healthy women,
+    unilateral corrugator injection, contralateral muscle-response reduction in 3
+    of 5. A structured study page would let other pages cite the figure without re-stating
+    the scope limit each time'

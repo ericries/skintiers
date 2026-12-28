@@ -11,7 +11,7 @@ name: 'Reading a Brand''s Clinical Claim: Sample Size, Control Arm, and Whether 
 slug: reading-a-brands-clinical-claim
 status: published
 type: goal
-updated: '2026-12-15'
+updated: '2026-12-27'
 videos:
 - title: Do not trust all the marketing you see
   creator: Ella (@your.estie.ella)
@@ -38,7 +38,7 @@ Without one, improvement over twelve weeks tells you that twelve weeks passed. S
 
 [[gopaul-2010-topical-salicin-skin-aging-pmid-20883292]] is the clean example on this site: a company study of its own ingredient, thirty women, no control arm of any kind, concluding the ingredient works.
 
-A control arm is not always a placebo. The strongest version compares against an active alternative, as [[strataderm-silicone-scar-gel]] did against a pressure garment, or lets each patient serve as their own control by treating one side. When a brand's study has no comparator at all, that is usually a choice rather than an impossibility.
+A control arm is not always a placebo. The strongest version compares against an active alternative, as [[strataderm-silicone-scar-gel]] did against a pressure garment, or lets each patient serve as their own control by treating one side ([[reading-a-split-face-trial]]). When a brand's study has no comparator at all, that is usually a choice rather than an impossibility.
 
 ### 2. Who employed the authors?
 

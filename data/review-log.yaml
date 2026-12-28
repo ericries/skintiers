@@ -19310,3 +19310,8 @@ naftifine-hydrochloride-cream-2:
   score: 9
   verdict: publish
   note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). Written from three primary payloads only: the DailyMed SPL for ANDA206901 (set id a740fc0d-45b3-411f-9dfd-f3d637b8a95f), the openFDA Drugs@FDA record for the NAFTIN applications and the NDC directory for naftifine. Seven of seven quotations matched the fetched JSON after normalising the SPL half-inch and greater-than-or-equal glyphs, and every one of the 24 trial figures and arm sizes on the page was string-matched against the label text. The fourth grade records that no active-controlled trial exists on this label, which was established by reading the whole clinical studies section rather than assumed. No price asserted. key_actives is deliberately absent because naftifine has no ingredient page yet; that is queued.'
+reading-a-split-face-trial:
+  last_reviewed: '2026-12-27'
+  score: 9
+  verdict: publish
+  note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). The only external source is PMID 25766591, fetched from PubMed this session; all five quotations matched the abstract verbatim and the footnote states the scope limit in words, that five women and an injected toxin establish contralateral spread for that treatment and NOT that topical products cross the midline. Everything else on the page is either a methodological statement that needs no citation or a pointer to this site''s own study pages, which are linked rather than re-quoted. The count of 27 split-design study pages is a measured file count, described as pages that mention the design.'
