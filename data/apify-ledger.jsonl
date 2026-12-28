@@ -3,3 +3,4 @@
 {"date": "2026-11-03", "key": "www.gmc-uk.org/api/gmc/print/registrant", "target": "https://www.gmc-uk.org/api/gmc/print/registrant?no=6054227", "actor": "rag-web-browser", "cu": 0.0122, "used": true, "note": ""}
 {"date": "2026-11-17", "key": "www.currentbody.com currentbody skin led light therapy mask series 2 price", "target": "https://www.currentbody.com CurrentBody Skin LED Light Therapy Mask Series 2 price", "actor": "rag-web-browser", "cu": 0.0, "used": false, "note": ""}
 {"date": "2026-12-23", "key": "www.cosrx.com/products/the-vitamin-c-23-serum", "target": "https://www.cosrx.com/products/the-vitamin-c-23-serum", "actor": "rag-web-browser", "cu": 0.0, "used": true, "note": ""}
+{"date": "2026-12-28", "key": "revive-light-therapy.com/products/glo-acne", "target": "https://revive-light-therapy.com/products/glo-acne", "actor": "rag-web-browser", "cu": 0.0, "used": false, "note": ""}

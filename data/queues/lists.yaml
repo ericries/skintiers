@@ -2591,3 +2591,15 @@
     NOT demonstrated, and luzu-luliconazole-1-cream is interdigital only as well.
     athletes-foot already carries Moccasin-type tinea pedis as an alias, so extend
     that hub or build the list from these labels rather than opening a new hub'
+- name: Does a brand FDA Cleared filter facet match its FAQ claim
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: revive-light-therapy-lux-spot
+  source: 'Observed 2026-12-28 in the cached reVive collection listing: a merchandising
+    filter labelled FDA Cleared shows a count of 1 across 15 products while the same
+    page''s FAQ answers Are all reVive devices FDA-cleared with Yes, every device
+    across the catalog. A filter count is a shop tag rather than a regulatory statement,
+    so the gap needs checking before it is written up. The site already holds home-led-light-therapy
+    and fda-approved-vs-cleared-skincare, so this belongs as a section or a list only
+    if the facet turns out to track clearances across more than one brand'

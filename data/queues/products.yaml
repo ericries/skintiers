@@ -7778,7 +7778,33 @@
     the existing revive-light-therapy-lux-glo page, which is the Lux Glo. Device pages
     need an FDA 510(k) check: look the clearance up in the openFDA device endpoint
     and state the cleared indication rather than the brand''s marketing one, as the
-    other LED pages here do'
+    other LED pages here do 2026-12-28, NOT WRITTEN, and the reason is identity rather
+    than effort. The product is real: the cached brand collection listing carries
+    ''Glo Acne : Blue Light Therapy for Acne Treatment'' at a regular price of 39.00
+    USD, sale 23.40, with one review. What could not be established is whether it
+    is a DISTINCT device or a renamed one. The site already publishes revive-light-therapy-lux-spot,
+    a 39.00 USD reVive handheld whose page records that the brand''s poof Acne Treatment
+    URL now serves Lux Spot and calls it the third reVive naming change this site
+    has had to resolve. Two catalogue entries at an identical price, both pocket handhelds
+    for acne, from a maker with a documented history of renaming, is exactly the shape
+    that produced the four duplicate-page pairs already parked for the user.\n\nWHAT
+    WAS CHECKED. openFDA 510k, applicant LED Technologies, returns 15 clearances and
+    NONE is named Glo Acne; the closest acne entry is K223482 reVive Light Therapy
+    Wrinkle and Acne LED Device, which already has a page. A plain fetch of revive-light-therapy.com/products/glo-acne
+    returns a Verifying your connection interstitial, which is not data. The gate
+    ALLOWED one Apify web-fetch and it TIMED OUT, so the one attempt per item is spent
+    and the specs, wavelength and session length are unresolved.\n\nWHAT WOULD CLOSE
+    THIS: a successful read of the product page, specifically whether it states a
+    different wavelength set from Lux Spot (the catalogue labels Glo Acne as blue
+    light while the Lux Spot page describes blue and red), and whether it names a
+    K number. If it turns out to be the same device under a new name, the right action
+    is a note on revive-light-therapy-lux-spot, NOT a second page.\n\nONE MORE THING
+    WORTH A LOOK, recorded rather than asserted: the same cached listing shows a merchandising
+    filter labelled FDA Cleared with a count of 1 across 15 products, while the page
+    copy says every device in the catalogue is an independently reviewed OTC Class
+    II medical device. A filter count is a shop tag and not a regulatory statement,
+    so this is not a contradiction on its face, but it is checkable and the brand''s
+    own facet is the thing that disagrees with its own FAQ.'
 - name: 'Butenafine 1% cream generics: 17 OTC ANDAs reference Lotrimin Ultra''s NDA'
   type: product
   priority: 4
@@ -9249,3 +9275,16 @@
     Any grouping or count by category silently splits across the two spellings. Check
     the whole corpus before editing and keep the plural form, which is what the listing
     pages use'
+- name: 'reVive acne-device line: Clinical Acne, Clinical XL and Essentials Acne'
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: revive-light-therapy-lux-spot
+  source: 'The cached brand collection listing names four blue-light acne devices
+    at four price points: Essentials Acne 59.00, Clinical Acne 99.00, Clinical XL
+    199.00 and Glo Acne 39.00. The site covers revive-light-therapy-essentials, which
+    may or may not be the Essentials Acne, and none of the other three under those
+    names. RESOLVE IDENTITY BEFORE WRITING ANYTHING: this maker renames products,
+    the Glo Acne row is already blocked on exactly that, and four duplicate-page pairs
+    are parked for the user. One row deliberately, not three, so nobody opens three
+    pages for what may be two devices'
