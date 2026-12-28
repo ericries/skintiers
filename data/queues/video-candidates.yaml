@@ -2389,7 +2389,8 @@
   conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
   posted: '2026-08-27'
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: 'Injectable filler around the lips: non-topical procedure territory, which is a later phase by prior user decision'
 - id: 95gTFMPgTyU
   title: Kelis Just Launched A Sunscreen Brand…And It’s Already A Mess
   creator: James Welsh
@@ -3073,7 +3074,8 @@
   conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
   posted: '2026-09-08'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: Reaction clip from a creator whose picks are monetised through an affiliate storefront, so picks are treated as effectively paid
 - id: 2Dvb-RDDusQ
   title: Skin Deep & Unfiltered Podcast —
   creator: Dr. Lindsey Zubritsky (DermGuru)
@@ -3257,7 +3259,8 @@
   conflict: null
   posted: '2026-08-28'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: Travel routine haul, not single-topic education; the same creator's previous clip also carried a link-in-bio and a bit.ly referral
 - id: nVBemOpNLIg
   title: BEST OF AMAZON PRIME DAY SKINCARE 2026! | THE BUDGET DERM REVIEWS
   creator: Dr. Maren Locke (The Budget Dermatologist)
@@ -3489,7 +3492,8 @@
   conflict: 'Past paid brand-consultant roles: Kiehl''s (''NEW US Consulting Dermatologist'', ~5yr-old campaign) and Clinique Derm Pro spokesperso; no YouTube; TikTok/IG intake'
   posted: '2026-04-28'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: 'Brand segment: caption tags lorealparis and frames thirty days of consecutive use of that brand''s product'
 - id: dVa9OdLZRH8
   title: Sunscreens and other skincare I've been enjoying (Clarins ad)
   creator: Michelle Wong (Lab Muffin)
@@ -3675,7 +3679,8 @@
   conflict: Runs an in-house 'Apothecary' and 'Shop' tied to Boutik Dermatology (her own practice's product line) — treat any product endorsem
   posted: '2024-01-01'
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: 'Own-practice promo: the caption tags her own clinic, Boutik Dermatology by ObiohaMD'
 - id: '7176275159970483502'
   title: 🧼 Cleansing. Truly the 🚀 point for all things skin. Cleansing your fa...
   creator: Ranella Hirsch
@@ -18456,7 +18461,8 @@
   posted: '2026-11-17'
   duration: 23
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 23s, below the 25-second floor this lane sets for a cardable clip
 - id: Qd17ufUyjks
   title: 20 Skin Signs of Infectious Diseases You Should Know | Dermatologist Explains
   creator: Andrea Suarez (Dr Dray)
@@ -18560,7 +18566,8 @@
   posted: '2026-11-18'
   duration: 11
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 11s, below the 25-second floor this lane sets for a cardable clip
 - id: '7709592962837007629'
   title: 'Dream team! #daughter #family #dadlife '
   creator: Dr. Chris Tomassian
@@ -18574,7 +18581,8 @@
   posted: '2026-11-18'
   duration: 10
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 10s, below the 25-second floor this lane sets for a cardable clip
 - id: '7708970519508438286'
   title: 'Target skincare routine for the next time you go shopping #targetfind...'
   creator: Dr. Chris Tomassian
@@ -18588,7 +18596,8 @@
   posted: '2026-11-17'
   duration: 16
   feed_rank: 4
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 16s, below the 25-second floor this lane sets for a cardable clip
 - id: '7708812546710523150'
   title: CBS this morning 🙌🙌
   creator: Dr. Chris Tomassian
@@ -18602,7 +18611,8 @@
   posted: '2026-11-16'
   duration: 7
   feed_rank: 5
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 7s, below the 25-second floor this lane sets for a cardable clip
 - id: '7709501036309794062'
   title: Good skincare is an investment in yourself, and I'm here to support t...
   creator: Fatima Fahs
@@ -18631,7 +18641,8 @@
   posted: '2026-11-17'
   duration: 9
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 9s, below the 25-second floor this lane sets for a cardable clip
 - id: '7708767926739946766'
   title: 'Just a few things on the agenda 💁‍♀️ Consider this your reminder: Ski...'
   creator: Fatima Fahs
@@ -18675,7 +18686,8 @@
   posted: '2026-11-17'
   duration: 13
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 13s, below the 25-second floor this lane sets for a cardable clip
 - id: '7708854481961733406'
   title: Dear Santa, I’m ready to give up ingrown hairs, irritation, constant ...
   creator: Dr. Ife Rodney (@driferodney)
@@ -19104,7 +19116,8 @@
   posted: '2026-11-20'
   duration: 7
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 7s, below the 25-second floor this lane sets for a cardable clip
 - id: '7710094322380623117'
   title: 'MD perks 🤷‍♂️ '
   creator: Dr. Chris Tomassian
@@ -19118,7 +19131,8 @@
   posted: '2026-11-20'
   duration: 18
   feed_rank: 2
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 18s, below the 25-second floor this lane sets for a cardable clip
 - id: '7710066376504839438'
   title: 'Night 1 Vegas was so fun! @SkinCeuticals #vegas #skincare #formula1 '
   creator: Dr. Chris Tomassian
@@ -19132,7 +19146,8 @@
   posted: '2026-11-20'
   duration: 11
   feed_rank: 3
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 11s, below the 25-second floor this lane sets for a cardable clip
 - id: 8fxtO7TXYvI
   title: 'How to reduce cancer risk? Biggest cancer myths busted with oncologist Dr Sachin Trivedi '
   creator: Dr. Aanchal MD
@@ -19415,7 +19430,8 @@
   posted: '2026-11-21'
   duration: 9
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 9s, below the 25-second floor this lane sets for a cardable clip
 - id: '7710425051828440350'
   title: 'Most insane experience yet tbh @SkinCeuticals #formula1 #vegasgp #fer...'
   creator: Dr. Chris Tomassian
@@ -19429,7 +19445,8 @@
   posted: '2026-11-21'
   duration: 14
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 14s, below the 25-second floor this lane sets for a cardable clip
 - id: '7710374707157257485'
   title: 'Qualifiers let’s go! F1 Vegas let’s gooo @SkinCeuticals #skincare #f1...'
   creator: Dr. Chris Tomassian
@@ -19578,7 +19595,8 @@
   posted: '2026-11-21'
   duration: 5
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 5s, below the 25-second floor this lane sets for a cardable clip
 - id: '7710285213137456415'
   title: 🖇️ Comment DPP to watch this episode of Dr. Pimple Popper @Sandra Lee...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
@@ -19755,7 +19773,8 @@
   posted: '2026-11-22'
   duration: 11
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 11s, below the 25-second floor this lane sets for a cardable clip
 - id: '7710723164224965902'
   title: 'No sleep 🏎️ #f1vegas #vegas #ferrari #paddockclub '
   creator: Dr. Chris Tomassian
@@ -19769,7 +19788,8 @@
   posted: '2026-11-21'
   duration: 7
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: Recorded duration 7s, below the 25-second floor this lane sets for a cardable clip
 - id: '7708620651514416398'
   title: 'Rating my skincare empties part 1 #skincare #empties #emptiesreview '
   creator: Jenn Lexi (@jennlexi_)
