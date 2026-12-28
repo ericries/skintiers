@@ -1275,7 +1275,29 @@
     can be verified against it, and a re-fetch returned a Cloudflare interstitial.
     The prose now attributes board certification to his own site rather than asserting
     it, since NPI confirms the DO credential, the dermatology specialty and the active
-    Idaho license but not board certification.'
+    Idaho license but not board certification. 2026-12-28, AND THIS CORRECTS THE ORDERING
+    I PUT ON THIS ROW YESTERDAY. Two pages done (whitney-bowe, cassandra-bankson),
+    eight remain, and SEVEN OF THE EIGHT HAVE NOTHING TO LINK, so this row is nearly
+    finished rather than two thirds undone.\n\nTHE ORDERING I LEFT YESTERDAY WAS WRONG
+    because it counted cards by SURNAME. Ron Robinson was listed at 14 cards; he has
+    ZERO. All fourteen belong to Dr. Caroline Robinson, a different person who has
+    her own page and already links six pages in her prose. David Kim was listed at
+    3; he has zero by creator_slug. Count on the card''s creator_slug field, which
+    is what identifies the creator, not on a surname and not on the page name either,
+    because a page named David Kim (dermatologist) never matches a creator string.\n\nRE-MEASURED
+    ON creator_slug: eight pages link nothing, and only cassandra-bankson had any
+    cards, four, now linked. adam-friedman, anjali-mahto, david-kim-dermatologist,
+    heather-d-rogers, peter-lio, renee-rouleau and ron-robinson have no cards at all.
+    I also checked whether any of them has a product or brand on the site to link
+    instead, including BeautyStat for Robinson and Doctor Rogers for Rogers: nothing.
+    So for those seven the correct state is a lean credential card with no links,
+    and the row should be CLOSED rather than worked.\n\nONE REAL DEFECT FOUND AND
+    FIXED, worth looking for elsewhere: whitney-bowe carried the sentence ''No product,
+    ingredient, or video on this site currently cites her, so no on-site page is linked
+    here'' while FIFTEEN cards of hers sat on twelve pages. That is an unsupported
+    absence claim of exactly the kind this project keeps hitting. A grep for that
+    boilerplate across data/people found only one other page carrying it, ron-robinson,
+    where it is TRUE (zero cards, no BeautyStat products here), so it was left alone.'
 - name: 'valerie-george: SCC Vice President-Elect office missing, and an employer
     discrepancy to resolve'
   type: person
