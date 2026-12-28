@@ -61,6 +61,16 @@ videos:
   related: [enlarged-pores, salicylic-acid, retinoids, niacinamide, sulfur, oily-skin, tretinoin]
   thesis: Board-certified dermatologist Dr. Aleksandra Brown explains that sebaceous filaments are normal collections of oil inside pores, that everyone has them, and that they cannot be removed permanently, so the realistic goal is making them less visible rather than clearing them. Her routine is a salicylic acid cleanser, then alternating a salicylic acid toner with a retinoid on separate nights rather than layering both unless skin is unusually tolerant or oily, plus a weekly sulfur or clay mask and a 2 to 5 percent niacinamide serum in the morning for very oily skin. She tells viewers to skip pore strips, harsh scrubs and do-it-yourself sebaceous filament masks, because any improvement lasts a day or two while the risk of barrier disruption does not.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Day 3 part 2: how do you get rid of acne?'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  platform: TikTok
+  url: https://www.tiktok.com/@jennlexi_/video/7682541046772911373
+  posted: '2026-09-06'
+  related: [salicylic-acid, benzoyl-peroxide, acne, retinoids]
+  thesis: Esthetician Jenn Lexi, who identifies herself as licensed but not a dermatologist, splits acne treatment by what the pore is doing. Salicylic acid is the prevention ingredient in her framing, because it is oil soluble and can get inside a clogged pore and break up the plug that becomes a blackhead or whitehead, which she says surface exfoliants cannot reach. Benzoyl peroxide is for the pore that has already clogged and turned red and painful, and she argues against the strongest strength on the shelf, saying 10 percent is not necessarily more effective and that 2 to 5 percent gets the same result with less irritation.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 A blackhead is an open comedo: a hair follicle plugged with keratin (skin cell debris) and sebum, its opening dilated enough to expose the plug to air. It is not trapped dirt. StatPearls describes the mechanism directly: "Oxidized lipids and melanin within the comedo contribute to its characteristic dark black color."[^1] A closed comedo (whitehead) is the same plug under an intact skin surface, so it stays white. Neither responds to scrubbing the way dirt does, because there's no dirt to scrub out.
