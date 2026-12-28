@@ -19330,3 +19330,8 @@ naftifine:
   score: 9
   verdict: publish
   note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). Every efficacy figure is read from the two DailyMed SPLs fetched this session (ANDA206901 cream, NDA204286 gel) and is reproduced with its arm sizes on the two product pages, which quote the tables verbatim; the four of-N phrasings here are faithful derivations from the table headers rather than quotes. The Cochrane allylamine figure is reused from the verified footnote on clotrimazole, and the page states explicitly that it did NOT read the review''s included-trial list and therefore does not claim any naftifine trial fed that pooled estimate. Tier good matches the rubric and the siblings terbinafine, butenafine, clotrimazole, ketoconazole, tolnaftate, luliconazole and ciclopirox, all of which sit at good. No head-to-head claim anywhere on the page.'
+naftifine-hydrochloride-cream-1:
+  last_reviewed: '2026-12-28'
+  score: 9
+  verdict: publish
+  note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). Every quotation was checked against the DailyMed SPL for ANDA205975 fetched this session; after replacing one elided quote with its full sentence, all ten match verbatim. The central claim of the page is an ABSENCE and it was established by listing the label''s own section keys rather than by failing to find something: there is no clinical studies section and no efficacy result under any heading. The comparison with the 2% cream cites that page''s own verified record rather than re-quoting its tables. No price asserted, and the page says why.'

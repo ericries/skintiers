@@ -2615,3 +2615,16 @@
     so CHECK WHETHER THAT PAGE SHOULD CARRY THIS as a section before opening a list.
     If it becomes a list, rank by whether the file reports a control arm, since LightStim''s
     is single-arm'
+- name: 'Same molecule, two labels, two eras: where the older format claims more'
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: naftifine-hydrochloride-cream-1
+  source: Grounded in three pages now published. Naftifine 1% cream claims tinea pedis
+    unrestricted and three organisms on an unnumbered label with NO clinical studies
+    section; naftifine 2% claims interdigital pedis and one organism while printing
+    three vehicle-controlled trials; the 2% gel claims three organisms and one body
+    site. The same inversion shows on clotrimazole-betamethasone, where the discontinued
+    brand NDAs sit beside marketed ANDAs. Build it only from labels already recorded
+    here, and state plainly that a broader claim on an older label is a labelling
+    artefact rather than evidence

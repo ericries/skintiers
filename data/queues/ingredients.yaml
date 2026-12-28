@@ -6061,3 +6061,14 @@
     because berdazimer has no ingredient page. A nitric-oxide-releasing topical approved
     for molluscum contagiosum; pair it with the cantharidin page so the two molluscum
     options can be compared on their own trials
+- name: Microsporum canis
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: naftifine-hydrochloride-cream-1
+  source: Named in the naftifine 1% label's in vitro list alongside Trichophyton tonsurans,
+    as organisms the drug kills in a dish while the label says their clinical significance
+    is unknown. The site has condition hubs for tinea corporis, cruris, pedis and
+    capitis but no page for the ORGANISMS, so a reader cannot tell which dermatophyte
+    a given label covers. Decide once whether organisms get pages at all, or whether
+    this belongs as a section on tinea-corporis-ringworm

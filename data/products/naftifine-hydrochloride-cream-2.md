@@ -90,7 +90,7 @@ Prescription only. The generic 2% cream examined here is supplied by Sun Pharmac
 
 ## See Also
 
-[[naftin-gel-2-naftifine]], [[terbinafine]], [[butenafine]], [[athletes-foot]], [[tinea-cruris-jock-itch]], [[tinea-corporis-ringworm]], [[rx-vs-otc-antifungal-creams-by-approval]], [[otc-antifungal-creams-by-labelled-scope]], [[lamisil-at-cream-terbinafine-1]].
+[[naftin-gel-2-naftifine]], [[naftifine-hydrochloride-cream-1]], [[terbinafine]], [[butenafine]], [[athletes-foot]], [[tinea-cruris-jock-itch]], [[tinea-corporis-ringworm]], [[rx-vs-otc-antifungal-creams-by-approval]], [[otc-antifungal-creams-by-labelled-scope]], [[lamisil-at-cream-terbinafine-1]].
 
 ## Sources
 

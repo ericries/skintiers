@@ -13,7 +13,7 @@ type: ingredient
 updated: '2026-12-28'
 ---
 
-Naftifine hydrochloride is a synthetic allylamine antifungal, sold in the US by prescription only as a 1% and 2% cream and a 2% gel.[^ndc] It is the allylamine most people have never heard of, because the one they can buy without a prescription is [[terbinafine]]. The products are [[naftifine-hydrochloride-cream-2]] and [[naftin-gel-2-naftifine]].
+Naftifine hydrochloride is a synthetic allylamine antifungal, sold in the US by prescription only as a 1% and 2% cream and a 2% gel.[^ndc] It is the allylamine most people have never heard of, because the one they can buy without a prescription is [[terbinafine]]. The products are [[naftifine-hydrochloride-cream-2]], [[naftin-gel-2-naftifine]] and the older [[naftifine-hydrochloride-cream-1]], whose label claims more and publishes less.
 
 ## The Rubric
 
