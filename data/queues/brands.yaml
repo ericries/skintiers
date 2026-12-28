@@ -1304,3 +1304,14 @@
     cream it is compared against. Lean discovery page only, and check first whether
     a specialty-pharma holder of acquired brands is worth one at all, the same question
     queued for Taro
+- name: LED Intellectual Properties, LLC
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: lightstim-for-wrinkles
+  source: 'The 510(k) applicant of record for LightStim K120775, and the site already
+    treats applicant identity as load-bearing: the disclosure list carries a One applicant,
+    two brand names section for LED Technologies covering the dpl and reVive ranges,
+    and one-fda-applicant-several-shelf-brands exists as a page. Check openFDA for
+    how many clearances sit under this applicant and which shelf brands they carry
+    before deciding whether it earns a page or a line on the existing one'

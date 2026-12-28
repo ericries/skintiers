@@ -2297,7 +2297,7 @@
 - name: Place LightStim for Wrinkles on the LED disclosure list
   type: list
   priority: 4
-  status: pending
+  status: done
   discovered_from: lightstim-for-wrinkles
   source: 'FOUND 2026-12-04 on shipping data/products/lightstim-for-wrinkles.md. That
     list ranks LED clearances by what their file publishes and does not yet include
@@ -2603,3 +2603,15 @@
     so the gap needs checking before it is written up. The site already holds home-led-light-therapy
     and fda-approved-vs-cleared-skincare, so this belongs as a section or a list only
     if the facet turns out to track clearances across more than one brand'
+- name: LED device files that report a clinical study at all
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: home-led-devices-by-what-the-file-publishes
+  source: 'Found while placing LightStim on the disclosure list: K120775 reports an
+    8-week study in 40 participants with Fitzpatrick Wrinkle Scale means of 5.73 and
+    4.54, and the disclosure list''s own prose says almost nothing else in the category
+    publishes a study at all. The site already holds manufacturer-authored-studies-by-what-they-disclosed,
+    so CHECK WHETHER THAT PAGE SHOULD CARRY THIS as a section before opening a list.
+    If it becomes a list, rank by whether the file reports a control arm, since LightStim''s
+    is single-arm'
