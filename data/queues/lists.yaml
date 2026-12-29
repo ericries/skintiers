@@ -2663,3 +2663,12 @@
     for undiagnosed rashes, and conditions/tinea-cruris-jock-itch already quotes the
     stewardship advice against the class. Build it from the two labels already recorded
     here'
+- name: Add the terbinafine spray's two separate claim sets to the approval list
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: lamisil-at-spray-terbinafine-1
+  source: rx-vs-otc-antifungal-creams-by-approval already covers butenafine on both
+    sides of the counter; NDA021124 is the parallel case of one approval sold as two
+    cartons with different Uses panels, and the monograph M005 terbinafine creams
+    are a third

@@ -9339,3 +9339,20 @@
     of the system-carries-the-part rule the new goal page explains. The site covers
     sciton-zoomscan but no Sciton system page; check what the Summary publishes about
     output before deciding, since the LED disclosure list shows how much that varies
+- name: Terbinafine 1% creams listed under OTC monograph M005 rather than an NDA (Athlete
+    Foot Cream, Beautivity LLC, NDC 85398-006)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: lamisil-at-spray-terbinafine-1
+  source: 'openFDA NDC directory, queried 2026-12-29: three terbinafine products carry
+    marketing_category ''OTC MONOGRAPH DRUG'' with application_number M005, against
+    seven NDA records for the brand products'
+- name: PHARMBANNER Tinea Versicolor Cream (terbinafine 1%, NDC 83818-024, monograph
+    M005)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: lamisil-at-spray-terbinafine-1
+  source: 'openFDA NDC directory 2026-12-29: a monograph-listed terbinafine cream
+    whose brand name claims tinea versicolor, a condition the site covers at pityriasis-versicolor'
