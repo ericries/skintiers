@@ -60,6 +60,18 @@ type: product
 updated: '2026-07-31'
 key_actives:
 - azelaic-acid
+videos:
+- title: If you haven't started an azelaic acid, take this as your sign
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  platform: TikTok
+  url: https://www.tiktok.com/@your.estie.ella/video/7724442805493337357
+  posted: '2026-12-28'
+  related: [azelaic-acid, salicylic-acid, acne, rosacea]
+  thesis: Licensed esthetician Ella walks through how to start azelaic acid, and names the Paula's Choice 10% Azelaic Acid Booster as one she likes for oily, acne prone skin because it carries a little salicylic acid as well and was reformulated to feel less gritty than prescription strength azelaic. She frames azelaic acid as a skin regulator rather than an exfoliant or a retinoid, so in her account it prevents future clogs and redness more than it clears what is already there. She says any purge is usually mild and tapers off after roughly two to four weeks, puts best results at six to eight weeks, suggests starting every other day for two to three weeks if skin is sensitive before building to daily, and notes the benefit stops when the treatment stops.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Paula's Choice 10% Azelaic Acid Booster is a leave-on gel-cream that lists azelaic acid as its second ingredient at a labeled 10%, combined with a labeled 0.5% salicylic acid (BHA), sold in a 30 ml (1 fl oz) tube.[^dermstore][^pceu][^pc]

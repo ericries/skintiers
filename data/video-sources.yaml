@@ -73,7 +73,7 @@
   channel: https://www.tiktok.com/@your.estie.ella
   product_recs: ok
   conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
-  last_pulled: '2026-12-27'
+  last_pulled: '2026-12-29'
 - name: Dr. Shereene Idriss
   creator_slug: shereene-idriss
   backfill_cursor: 75
@@ -457,7 +457,7 @@
   channel: https://www.tiktok.com/@jennlexi_
   product_recs: restricted
   conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
-  last_pulled: '2026-12-28'
+  last_pulled: '2026-12-29'
 - name: Doctorly
   creator_slug: doctorly
   backfill_cursor: 75

@@ -20013,7 +20013,8 @@
   posted: '2026-12-21'
   duration: 88
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: makeup tutorial, no matching page
 - id: '7721629490920656134'
   title: ad| How do you use retinoids and acids together? In a cream intention...
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -20237,7 +20238,8 @@
   posted: '2026-12-28'
   duration: 117
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: picks video from an affiliate-storefront creator, treated as effectively paid
 - id: '7724018337302252813'
   title: 'Three moisturizer picks by a beauty product developer #kbeauty #korea...'
   creator: Kristin Leite (kristingl)
@@ -20419,7 +20421,8 @@
   posted: '2026-12-29'
   duration: 54
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: comment-PRODUCTS funnel to her own product list, treated as link-in-bio monetization
 - id: '7723645963591486751'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
   creator: Dr. Sheila Farhang (dr.sheila_derm)

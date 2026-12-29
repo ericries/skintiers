@@ -94,6 +94,16 @@ videos:
   related: [acne, salicylic-acid, glycolic-acid, retinoids, hyaluronic-acid, anti-aging-perimenopause]
   thesis: 'Dermatologist Dr. Alexis Stephens maps hormonal breakouts onto the four phases of the menstrual cycle and suggests changing the routine phase by phase: gentler hydration during the period itself, resuming retinoids and introducing new actives in the days after it when she says skin sensitivity is lowest, and reaching for salicylic or glycolic acid from roughly day 15 as progesterone rises and oil production picks up. She also argues breakouts should be treated at the root rather than symptomatically, and makes dietary claims about dairy and androgens that go further than the evidence on this page supports.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: 'Part 3: Watch this if you have hormonal acne'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  platform: TikTok
+  url: https://www.tiktok.com/@jennlexi_/video/7724562341290855694
+  posted: '2026-12-29'
+  related: [oily-skin, skin-barrier-repair, acne]
+  thesis: 'Licensed esthetician Jenn Lexi explains how the menstrual cycle changes skin in the days around ovulation: estrogen peaks and, she says, raises hydration and barrier function, while rising testosterone stimulates the sebaceous glands to produce more oil. Her central point is that oily skin and hydrated skin are not the same thing, because the oil sits on the surface while water sits underneath, so mistaking shine for hydration leads people to cleanse and exfoliate harder until the barrier is disrupted. She suggests clearing excess oil while keeping hydration up with glycerin, panthenol, beta glucan, hyaluronic acid and ceramides, and says throughout that this is general information rather than individual advice.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
