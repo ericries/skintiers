@@ -1,4 +1,6 @@
 ---
+aliases:
+- sulfacetamide sodium
 analyzed: '2026-09-13'
 name: Sodium sulfacetamide
 slug: sodium-sulfacetamide

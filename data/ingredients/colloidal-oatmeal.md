@@ -1,4 +1,6 @@
 ---
+aliases:
+- Avena sativa
 tier: mid
 analyzed: '2026-07-28'
 assurance: opus

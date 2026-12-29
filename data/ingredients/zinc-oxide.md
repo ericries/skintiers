@@ -1,4 +1,6 @@
 ---
+aliases:
+- ZnO
 analyzed: '2026-07-28'
 assurance: opus
 name: Zinc oxide

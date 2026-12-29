@@ -1,4 +1,7 @@
 ---
+aliases:
+- petroleum jelly
+- white petrolatum
 tier: best
 analyzed: '2026-07-27'
 assurance: opus

@@ -5279,7 +5279,17 @@
     \ plus a prefix-ambiguity check, BEFORE writing, then run the FULL pytest suite\
     \ rather than per-page lint, because alias collisions are cross-page defects that\
     \ per-page gates cannot see. All six pages here were clean on both. Verified afterwards\
-    \ with sk find: Glyoxyldiureide now resolves to allantoin as an exact alias."
+    \ with sk find: Glyoxyldiureide now resolves to allantoin as an exact alias. RE-MEASURED\
+    \ 2026-12-29: 65 of 239 published ingredient pages carry no aliases, not 190 of\
+    \ 237, so most of this row is already done. Eight more cleared this tick, all\
+    \ grounded in each page's own text rather than invented: TiO2, ZnO, petroleum\
+    \ jelly and white petrolatum, sulfacetamide sodium, vitamin A palmitate, Avena\
+    \ sativa, HOCl, dilute bleach. Two candidates were REFUSED by the collision check\
+    \ and are worth recording so nobody retries them: Differin and adapalene 0.1%\
+    \ belong to the differin and differin-adapalene-0-1-gel pages, and pyrithione\
+    \ zinc belongs to vanicream-z-bar-pyrithione-zinc. The rule that keeps holding:\
+    \ an alias must appear in the page's own prose and must not already be another\
+    \ page's name."
 - name: 'Alpha-arbutin vs arbutin: the hub ranks ''arbutin'' weak, but products declare
     alpha-arbutin'
   type: ingredient
