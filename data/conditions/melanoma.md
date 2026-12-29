@@ -37,6 +37,16 @@ videos:
   related: [sun-damage-photoaging, sunscreen-uv-filters]
   thesis: Board-certified dermatologist Heather Woolery-Lloyd reports that the US Food and Drug Administration has formally withdrawn its 2015 Sunlamp Products proposal, a rule that would have barred anyone under 18 from indoor tanning and required tanning salons to supply user manuals and collect signed risk acknowledgement forms. She says the agency justified the withdrawal by pointing to more than 8,000 public comments weighing medical concerns against personal choice and the burden on small businesses. She also relays the American Academy of Dermatology's objection, which cites data that tanning before age 20 raises melanoma risk by 47 percent, and a 2025 study from Northwestern and UCSF reporting that indoor tanning produces more severe DNA damage in skin cells than natural ageing does in non tanners twice the age.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Dermatologist Explains the new Melanoma Vaccine
+  creator: Dr. Daniel Sugai
+  creator_slug: daniel-sugai
+  credential: Board-certified dermatologist
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=N6cGTABKuwA
+  posted: '2026-09-23'
+  related: [skin-cancer-screening, sunscreen-uv-filters]
+  thesis: 'Board-certified dermatologist Dr. Daniel Sugai explains what the personalized melanoma vaccine is and is not: a treatment for patients whose high-risk melanoma has already been surgically removed, made by sequencing that patient''s own tumor and building an mRNA therapy against its mutations, then given together with pembrolizumab rather than instead of it. He says the phase three trial included more than 1,100 patients and found the combination significantly better than pembrolizumab alone at preventing recurrence and distant spread, while cautioning that the complete results have not yet been presented, overall survival follow-up is continuing, and the treatment is not FDA approved. He adds that the vaccine does not replace sunscreen, skin checks, and early detection.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
