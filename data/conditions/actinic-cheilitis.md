@@ -11,7 +11,7 @@ name: Actinic Cheilitis (sun damage on the lip)
 slug: actinic-cheilitis
 status: published
 type: condition
-updated: '2026-10-24'
+updated: '2026-12-29'
 ---
 
 Actinic cheilitis is precancerous sun damage on the lip, almost always the lower one. What it looks like, why it matters and how to avoid it are on [[lip-care]], which also carries the malignant transformation figures; this page covers the part that page stops at, which is what the treatments actually achieve.
@@ -36,7 +36,7 @@ A 2025 systematic review and meta-analysis is the best available synthesis, regi
 
 **A conflict worth naming.** One author of the review declares honoraria for lectures from Biofrontera, a company in the photodynamic therapy business, described as outside the submitted work; several others declare consulting and speaking relationships with pharmaceutical companies.[^sr] The review is methodologically careful and PROSPERO-registered, and that disclosure belongs next to a result that assesses PDT.
 
-**Nothing here is a product you can buy.** None of the treatments named above has a page on this site yet, because all of them are clinic procedures or prescription drugs rather than the over-the-counter products this site grades. The one thing a reader controls is upstream: lip photoprotection, on [[lip-care]].
+**Nothing here is a product you can buy.** Every treatment named above is a clinic procedure or a prescription drug rather than the kind of over-the-counter product this site grades. Of them, [[imiquimod]] has a page here, and the ranking for the same drugs on facial and scalp lesions is on [[actinic-keratosis-treatments-by-evidence]]; the lasers, photodynamic therapy and diclofenac gel do not. The one thing a reader controls is upstream: lip photoprotection, on [[lip-care]].
 
 ## See Also
 

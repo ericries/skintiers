@@ -2069,3 +2069,11 @@
     it is; reading-a-split-face-trial is the model for a short methods page. Check
     first whether goals/reading-a-brands-clinical-claim should carry it as a section
     instead of a new hub
+- name: Photodynamic therapy for actinic keratosis and actinic cheilitis
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: actinic-keratosis-treatments-by-evidence
+  source: Named by NCI for AK, and the firmest randomised finding on the actinic-cheilitis
+    page is laser-primed MAL-PDT beating MAL-PDT alone on recurrence, odds ratio 0.22;
+    filed as a procedure the way micro-coring is

@@ -6094,3 +6094,19 @@
     a third contains betamethasone dipropionate, which DOES have its own page, so
     the class is covered unevenly. Give it a potency class from a cited source rather
     than from memory, the way betamethasone-dipropionate records US class II-III
+- name: Tirbanibulin 1% ointment (Klisyri)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: actinic-keratosis-treatments-by-evidence
+  source: The only randomised comparison this site has read in actinic keratosis (morello-vicente-2025)
+    tests it after cryotherapy; neither it nor cryotherapy has a page, which is the
+    largest gap in the AK ranking
+- name: Diclofenac sodium 3% gel for actinic keratosis
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: actinic-keratosis-treatments-by-evidence
+  source: Named by the National Cancer Institute among AK options as quoted on the
+    actinic-keratosis hub, and it carries the lowest pooled clearance rate (0.53)
+    in the 2025 actinic cheilitis review quoted on actinic-cheilitis
