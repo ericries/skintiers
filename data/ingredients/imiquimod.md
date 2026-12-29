@@ -3,7 +3,6 @@ aliases:
 - Imiquimod
 - imiquimod cream
 - Aldara
-- Zyclara
 - imiquimod 5%
 - immune response modifier
 analyzed: '2026-10-30'

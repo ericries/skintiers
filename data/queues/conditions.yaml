@@ -2182,3 +2182,11 @@
   source: Hong 2025 (PMID 40683357) is a phase 3 trial of two non-surgical treatments
     for it, and sk find returns no page; the melanoma hub covers the disease family
     but not this in-situ form
+- name: External genital and perianal warts
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: zyclara-imiquimod-3-75-cream
+  source: Zyclara 3.75% carries an FDA indication for it backed by two placebo-controlled
+    trials in 601 subjects per its label; sk find returns no hub, and the figures
+    were deliberately left unread for the product page
