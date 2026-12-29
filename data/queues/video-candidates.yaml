@@ -456,19 +456,6 @@
   posted: ''
   feed_rank: 7
   status: pending
-- id: hWMSwBRNBhs
-  title: Can You Actually Get Rid of Sebaceous Filaments?
-  creator: Dr. Aleksandra Brown, DO, FAAD
-  creator_slug: aleksandra-brown
-  credential: Board-certified dermatologist (DO, FAOCD, FAAD), practicing at River Ridge Dermatology / HCA Virginia (LewisGale), Blacksburg VA
-  channel: https://www.youtube.com/channel/UC52c6a0gfbhuVCdHYZQAzuQ
-  platform: YouTube
-  tier: HIGH
-  product_recs: ok
-  conflict: null
-  posted: ''
-  feed_rank: 8
-  status: pending
 - id: 6p6IDHvT3Bs
   title: 'PEPTIDES: WHAT TO LAYER & WHAT TO SEPARATE'
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -2654,32 +2641,6 @@
   feed_rank: 2
   status: skipped
   skip_reason: 'already carded: its url is on a page, so the row is stale (url-matched 2026-12-21)'
-- id: '7683170880867880205'
-  title: 'Day 3 part 3: what ingredients treat acne? #acne #acnetreatment #acne...'
-  creator: Jenn Lexi (@jennlexi_)
-  creator_slug: jennlexi
-  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
-  channel: https://www.tiktok.com/@jennlexi_
-  platform: TikTok
-  tier: MED
-  product_recs: restricted
-  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
-  posted: '2026-09-08'
-  feed_rank: 3
-  status: pending
-- id: '7682541046772911373'
-  title: 'Day 3 part 2: how do you get RID of ance? #acne #acnetreatment #salic...'
-  creator: Jenn Lexi (@jennlexi_)
-  creator_slug: jennlexi
-  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
-  channel: https://www.tiktok.com/@jennlexi_
-  platform: TikTok
-  tier: MED
-  product_recs: restricted
-  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
-  posted: '2026-09-06'
-  feed_rank: 4
-  status: pending
 - id: '7682429178305694989'
   title: 'The most slept on ingredient #rejuall #pdrncopperpeptides #copperpept...'
   creator: Jenn Lexi (@jennlexi_)
@@ -3048,20 +3009,6 @@
   feed_rank: 3
   status: skipped
   skip_reason: EGF product pitch from a creator whose picks route through an affiliate storefront, so treated as effectively paid
-- id: '7683579188250463502'
-  title: Replying to @W Accutane skincare routine explained by a beauty produc...
-  creator: Kristin Leite (kristingl)
-  creator_slug: kristin-leite
-  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
-  channel: https://www.tiktok.com/@kristingl
-  platform: TikTok
-  tier: MED
-  product_recs: null
-  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
-  posted: '2026-09-09'
-  feed_rank: 4
-  status: pending
-  duration: 59
 - id: '7683241067101048077'
   title: 'My face when I opened the jar to find a capsule cream: 😮 I was about ...'
   creator: Kristin Leite (kristingl)
@@ -7111,19 +7058,6 @@
   conflict: Own-brand UPF sun-protective clothing line, SOUL-A (wearsoula.com / @wearsoula), founded and promoted by him — apparel, not topical skincare
   posted: ''
   feed_rank: 9
-  status: pending
-- id: N6cGTABKuwA
-  title: Dermatologist Explains the new Melanoma Vaccine
-  creator: Dr. Daniel Sugai
-  creator_slug: daniel-sugai
-  credential: Board-certified dermatologist
-  channel: https://www.youtube.com/@danielsugaimd
-  platform: YouTube
-  tier: HIGH
-  product_recs: restricted
-  conflict: Chief Medical Officer of hair-growth-serum brand REYUS; advisory-board member of Bubble Skincare; periodic disclosed paid brand partnerships
-  posted: ''
-  feed_rank: 6
   status: pending
 - id: _stenu5Nq6I
   title: Darkness in between thighs | causes, things to avoid, treatment
@@ -12736,19 +12670,6 @@
   feed_rank: 3
   status: skipped
   skip_reason: 'already carded: its url is on a page, so the row is stale (url-matched 2026-12-21)'
-- id: '7695913809784933646'
-  title: I care more that you work your cleanser in long enough than I do what...
-  creator: Ella (@your.estie.ella)
-  creator_slug: your-estie-ella
-  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
-  channel: https://www.tiktok.com/@your.estie.ella
-  platform: TikTok
-  tier: MED
-  product_recs: ok
-  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
-  posted: '2026-10-12'
-  feed_rank: 4
-  status: pending
 - id: '7695781072834940174'
   title: If your makeup brushes haven’t been properly cleaned in months, you d...
   creator: Ella (@your.estie.ella)
@@ -19029,20 +18950,6 @@
   feed_rank: 3
   status: skipped
   skip_reason: 'promo: caption opens ''Sales:'' and tags the brand Remedy Science, a purchase directive with a brand at-tag'
-- id: '7709120811730324750'
-  title: Just because you get a breakout doesn’t mean your skincare routine is...
-  creator: Ella (@your.estie.ella)
-  creator_slug: your-estie-ella
-  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
-  channel: https://www.tiktok.com/@your.estie.ella
-  platform: TikTok
-  tier: MED
-  product_recs: ok
-  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
-  posted: '2026-11-17'
-  duration: 64
-  feed_rank: 4
-  status: pending
 - id: '7708897768353336590'
   title: A healthy barrier heals quickly and that can be the biggest differenc...
   creator: Ella (@your.estie.ella)
@@ -19835,3 +19742,829 @@
   feed_rank: 0
   status: skipped
   skip_reason: already carded on the site; false-pending row, prune_ingested runs only inside --scan and the scan has been skipping on the pending-queue gate
+- id: '7724447987094654239'
+  title: Birthday party season comes with a lot of balloons, so here's a quick...
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@draegeanchan
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
+  posted: '2026-12-28'
+  duration: 6
+  feed_rank: 0
+  status: pending
+- id: '7724076958132243742'
+  title: Three things breastfeeding moms should avoid, and at least one is pro...
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@draegeanchan
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
+  posted: '2026-12-27'
+  duration: 75
+  feed_rank: 1
+  status: pending
+- id: '7723705798613896479'
+  title: A pre-trip mom hack you can do at your kitchen counter before you lea...
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@draegeanchan
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
+  posted: '2026-12-26'
+  duration: 32
+  feed_rank: 2
+  status: pending
+- id: '7723335166847913247'
+  title: Skincare during pregnancy and breastfeeding comes with a lot of confl...
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@draegeanchan
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
+  posted: '2026-12-25'
+  duration: 39
+  feed_rank: 3
+  status: pending
+- id: '7722964320836914463'
+  title: DIY bassinet in under 15 seconds 🫶
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@draegeanchan
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
+  posted: '2026-12-24'
+  duration: 14
+  feed_rank: 4
+  status: pending
+- id: '7722592804882451742'
+  title: A straight answer on whether chemical sunscreen is safe, because the ...
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@draegeanchan
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Founder/owner of active postpartum skincare brand "More Than Nine" (cleanser, exfoliator, moisturizer, balm) — an ongoing own-bran
+  posted: '2026-12-23'
+  duration: 35
+  feed_rank: 5
+  status: pending
+- id: '7724560128862735630'
+  title: 'Skincare worth your money! #skincare #dermatologist #beauty '
+  creator: Dr. Chris Tomassian
+  creator_slug: chris-tomassian
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.tomassian
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
+  posted: '2026-12-29'
+  duration: 14
+  feed_rank: 0
+  status: pending
+- id: '7721484880441380109'
+  title: ''
+  creator: Dr. Chris Tomassian
+  creator_slug: chris-tomassian
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.tomassian
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
+  posted: '2026-12-20'
+  duration: 47
+  feed_rank: 1
+  status: pending
+- id: '7721126433006816526'
+  title: 'Sorry not sorry #dermatologist #doctor #drtomassian'
+  creator: Dr. Chris Tomassian
+  creator_slug: chris-tomassian
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.tomassian
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
+  posted: '2026-12-19'
+  duration: 33
+  feed_rank: 2
+  status: pending
+- id: '7720387353163943181'
+  title: ''
+  creator: Dr. Chris Tomassian
+  creator_slug: chris-tomassian
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.tomassian
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
+  posted: '2026-12-17'
+  duration: 10
+  feed_rank: 3
+  status: pending
+- id: '7719757452362665229'
+  title: 'Exfoliation night #nightroutine #exfoliate #dermatologist #glassskin '
+  creator: Dr. Chris Tomassian
+  creator_slug: chris-tomassian
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.tomassian
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
+  posted: '2026-12-16'
+  duration: 24
+  feed_rank: 4
+  status: pending
+- id: '7719385550595181838'
+  title: 'Skincare uncomplicated ✅#skincare #beauty #dermatologist '
+  creator: Dr. Chris Tomassian
+  creator_slug: chris-tomassian
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.tomassian
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: Bio includes a business/booking contact email suggesting managed brand partnerships; no confirmed own-brand line or affiliate stor
+  posted: '2026-12-15'
+  duration: 10
+  feed_rank: 5
+  status: pending
+- id: '7724347230261497101'
+  title: Let me be clear, I love full beat 💄 But I think you should be wearing...
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  channel: https://www.tiktok.com/@dermydoctor
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Promotes her own curated product box, Dermy Doc Box (@dermy.doc.box), with link-in-bio callouts in the caption tail (observed 2026-10-29 on clip 7686867010508164366, posted 2026-09-18) - treat her product picks and seasonal recommendations as own-product promotion
+  posted: '2026-12-28'
+  duration: 57
+  feed_rank: 0
+  status: pending
+- id: '7723239763586731294'
+  title: Some feelings may have been hurt in the making of this pyramid. Sorry...
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  channel: https://www.tiktok.com/@dermydoctor
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Promotes her own curated product box, Dermy Doc Box (@dermy.doc.box), with link-in-bio callouts in the caption tail (observed 2026-10-29 on clip 7686867010508164366, posted 2026-09-18) - treat her product picks and seasonal recommendations as own-product promotion
+  posted: '2026-12-25'
+  duration: 27
+  feed_rank: 1
+  status: pending
+- id: '7722865024535891214'
+  title: I can't help with the family drama, but I can help with what it does ...
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  channel: https://www.tiktok.com/@dermydoctor
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Promotes her own curated product box, Dermy Doc Box (@dermy.doc.box), with link-in-bio callouts in the caption tail (observed 2026-10-29 on clip 7686867010508164366, posted 2026-09-18) - treat her product picks and seasonal recommendations as own-product promotion
+  posted: '2026-12-24'
+  duration: 11
+  feed_rank: 2
+  status: pending
+- id: '7722485451084352781'
+  title: If you've been trying to scrub away those little bumps on your arms, ...
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  channel: https://www.tiktok.com/@dermydoctor
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Promotes her own curated product box, Dermy Doc Box (@dermy.doc.box), with link-in-bio callouts in the caption tail (observed 2026-10-29 on clip 7686867010508164366, posted 2026-09-18) - treat her product picks and seasonal recommendations as own-product promotion
+  posted: '2026-12-23'
+  duration: 58
+  feed_rank: 3
+  status: pending
+- id: '7722132582162271502'
+  title: File this under things that sound questionable until a dermatologist ...
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  channel: https://www.tiktok.com/@dermydoctor
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Promotes her own curated product box, Dermy Doc Box (@dermy.doc.box), with link-in-bio callouts in the caption tail (observed 2026-10-29 on clip 7686867010508164366, posted 2026-09-18) - treat her product picks and seasonal recommendations as own-product promotion
+  posted: '2026-12-22'
+  duration: 57
+  feed_rank: 4
+  status: pending
+- id: '7721760185974344974'
+  title: Consider this your permission slip to rethink your skincare investmen...
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  channel: https://www.tiktok.com/@dermydoctor
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Promotes her own curated product box, Dermy Doc Box (@dermy.doc.box), with link-in-bio callouts in the caption tail (observed 2026-10-29 on clip 7686867010508164366, posted 2026-09-18) - treat her product picks and seasonal recommendations as own-product promotion
+  posted: '2026-12-21'
+  duration: 4
+  feed_rank: 5
+  status: pending
+- id: '7721881296263335169'
+  title: '#cooltonedmakeup #paleskinmakeup '
+  creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
+  creator_slug: hannah-english
+  credential: Skincare educator
+  channel: https://www.tiktok.com/@hannahcollingwoodenglish
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
+  posted: '2026-12-21'
+  duration: 88
+  feed_rank: 0
+  status: pending
+- id: '7721629490920656134'
+  title: ad| How do you use retinoids and acids together? In a cream intention...
+  creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
+  creator_slug: hannah-english
+  credential: Skincare educator
+  channel: https://www.tiktok.com/@hannahcollingwoodenglish
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
+  posted: '2026-12-21'
+  duration: 58
+  feed_rank: 1
+  status: pending
+- id: '7721587608467361045'
+  title: 'smoky plum blush? #cooltonedmakeup #paleskinmakeup '
+  creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
+  creator_slug: hannah-english
+  credential: Skincare educator
+  channel: https://www.tiktok.com/@hannahcollingwoodenglish
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
+  posted: '2026-12-21'
+  duration: 71
+  feed_rank: 2
+  status: pending
+- id: '7720165539737357589'
+  title: bought it from CWH!!
+  creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
+  creator_slug: hannah-english
+  credential: Skincare educator
+  channel: https://www.tiktok.com/@hannahcollingwoodenglish
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
+  posted: '2026-12-17'
+  duration: 12
+  feed_rank: 3
+  status: pending
+- id: '7720003634179656980'
+  title: ''
+  creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
+  creator_slug: hannah-english
+  credential: Skincare educator
+  channel: https://www.tiktok.com/@hannahcollingwoodenglish
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
+  posted: '2026-12-16'
+  duration: 25
+  feed_rank: 4
+  status: pending
+- id: '7719255314243128596'
+  title: 'more thoughts: 🧪 the crystallide peptide is one of the things medik8 ...'
+  creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
+  creator_slug: hannah-english
+  credential: Skincare educator
+  channel: https://www.tiktok.com/@hannahcollingwoodenglish
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Co-developed/formulated the Tbh Skincare 'Rebound' Serum and Toner (product-formulation partnership) — her endorsement of that spe; no YouTube; TikTok/IG intake
+  posted: '2026-12-14'
+  duration: 80
+  feed_rank: 5
+  status: pending
+- id: '7720037195117006111'
+  title: New year, healthier scalp, better hair habits. 👏🏾 If 2026 was filled ...
+  creator: Dr. Ife Rodney (@driferodney)
+  creator_slug: ife-rodney
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.iferodney
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
+  posted: '2026-12-16'
+  duration: 18
+  feed_rank: 0
+  status: pending
+- id: '7717007697731751181'
+  title: Consider this your reminder to put yourself on your holiday wish list...
+  creator: Dr. Ife Rodney (@driferodney)
+  creator_slug: ife-rodney
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.iferodney
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
+  posted: '2026-12-08'
+  duration: 56
+  feed_rank: 1
+  status: pending
+- id: '7715580207004011807'
+  title: Oddly satisfying to watch, but even more rewarding when you understan...
+  creator: Dr. Ife Rodney (@driferodney)
+  creator_slug: ife-rodney
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.iferodney
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
+  posted: '2026-12-04'
+  duration: 11
+  feed_rank: 2
+  status: pending
+- id: '7711508273303768350'
+  title: Why do we call it laser hair reduction instead of laser hair removal?...
+  creator: Dr. Ife Rodney (@driferodney)
+  creator_slug: ife-rodney
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.iferodney
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: Founder & CEO of own hair-care brand, BLCK Hair Care (@blckhaircare), promoted in her Instagram bio — a product-formulation/owners
+  posted: '2026-11-23'
+  duration: 26
+  feed_rank: 3
+  status: pending
+- id: '7724562341290855694'
+  title: 'Part 3: WATCH this if you have hormonal acne #hormonalacne #acne #hor...'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  channel: https://www.tiktok.com/@jennlexi_
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
+  posted: '2026-12-29'
+  duration: 177
+  feed_rank: 0
+  status: pending
+- id: '7724168131244985614'
+  title: 'Understanding your skin during your period part 2 of 4 #menstralcycle...'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  channel: https://www.tiktok.com/@jennlexi_
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
+  posted: '2026-12-28'
+  duration: 140
+  feed_rank: 1
+  status: pending
+- id: '7723848944110882062'
+  title: 'Understanding hormonal acne part 1 of 4 #hormonalacne #acne #hormones...'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  channel: https://www.tiktok.com/@jennlexi_
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
+  posted: '2026-12-27'
+  duration: 113
+  feed_rank: 2
+  status: pending
+- id: '7722687432843382030'
+  title: PHA, niacinamide and glutathione in one toner for texture, excess oil...
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  channel: https://www.tiktok.com/@jennlexi_
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
+  posted: '2026-12-24'
+  duration: 152
+  feed_rank: 3
+  status: pending
+- id: '7722673949313633549'
+  title: L-glutathione might be one of the most underrated antioxidants in ski...
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  channel: https://www.tiktok.com/@jennlexi_
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
+  posted: '2026-12-24'
+  duration: 116
+  feed_rank: 4
+  status: pending
+- id: '7721961783082126623'
+  title: 'Hot take: We need to lower our expectations around skincare👀 #skincar...'
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  channel: https://www.tiktok.com/@jennlexi_
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Runs #ad sponsored posts (e.g. TruSkin) and Target skincare hauls/reviews; prefer her educational ingredient-category and barrier-repair explainers, and treat product recommendations as effectively promotional (skip).'
+  posted: '2026-12-23'
+  duration: 202
+  feed_rank: 5
+  status: pending
+- id: '7724418187101605134'
+  title: Top 5 hydrating serums I’ve been recommending the most to my friends ...
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@kristingl
+  platform: TikTok
+  tier: MED
+  product_recs: null
+  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
+  posted: '2026-12-28'
+  duration: 117
+  feed_rank: 0
+  status: pending
+- id: '7724018337302252813'
+  title: 'Three moisturizer picks by a beauty product developer #kbeauty #korea...'
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@kristingl
+  platform: TikTok
+  tier: MED
+  product_recs: null
+  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
+  posted: '2026-12-27'
+  duration: 81
+  feed_rank: 1
+  status: pending
+- id: '7723709862626069773'
+  title: 'Milky toner for acne-prone skin #kbeauty #koreanskincare #milkytoner ...'
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@kristingl
+  platform: TikTok
+  tier: MED
+  product_recs: null
+  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
+  posted: '2026-12-26'
+  duration: 89
+  feed_rank: 2
+  status: pending
+- id: '7723294639456931102'
+  title: 'HPT vs NMN skincare #kbeauty #koreanskincare #antiaging #antiagingski...'
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@kristingl
+  platform: TikTok
+  tier: MED
+  product_recs: null
+  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
+  posted: '2026-12-25'
+  duration: 106
+  feed_rank: 3
+  status: pending
+- id: '7722955993063165198'
+  title: To be clear, all of these Azelaic Acid serums are in my rotation BUT ...
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@kristingl
+  platform: TikTok
+  tier: MED
+  product_recs: null
+  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
+  posted: '2026-12-24'
+  duration: 109
+  feed_rank: 4
+  status: pending
+- id: '7722558348394106126'
+  title: I might get flak for touching the dropper to my face BUT at least you...
+  creator: Kristin Leite (kristingl)
+  creator_slug: kristin-leite
+  credential: Beauty product developer and skincare educator (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@kristingl
+  platform: TikTok
+  tier: MED
+  product_recs: null
+  conflict: runs an Amazon affiliate storefront and does sponsored posts - strongly prefer educational / how-to / ingredient-explainer videos; be very cautious with any product recommendation
+  posted: '2026-12-23'
+  duration: 38
+  feed_rank: 5
+  status: pending
+- id: '7724004789293534477'
+  title: I take my anti-aging very seriously. 💁🏻‍♀️
+  creator: Dr. Mamina Turegano
+  creator_slug: mamina-turegano
+  credential: Board-certified in dermatology, internal medicine and dermatopathology; practices at Sanova Dermatology, Metairie, Louisiana
+  channel: https://www.tiktok.com/@dr.mamina
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: null
+  posted: '2026-12-27'
+  duration: 20
+  feed_rank: 0
+  status: pending
+- id: '7722546275274558750'
+  title: Routines that make a difference. Comment PRODUCTS for everything in t...
+  creator: Dr. Mamina Turegano
+  creator_slug: mamina-turegano
+  credential: Board-certified in dermatology, internal medicine and dermatopathology; practices at Sanova Dermatology, Metairie, Louisiana
+  channel: https://www.tiktok.com/@dr.mamina
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: null
+  posted: '2026-12-23'
+  duration: 11
+  feed_rank: 1
+  status: pending
+- id: '7721805194920529182'
+  title: The full breakdown of the drugstore sunscreens I purchased in Japan ⬇...
+  creator: Dr. Mamina Turegano
+  creator_slug: mamina-turegano
+  credential: Board-certified in dermatology, internal medicine and dermatopathology; practices at Sanova Dermatology, Metairie, Louisiana
+  channel: https://www.tiktok.com/@dr.mamina
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: null
+  posted: '2026-12-21'
+  duration: 5
+  feed_rank: 2
+  status: pending
+- id: '7720698582252162334'
+  title: Send this to someone who does their holiday shopping the week before ...
+  creator: Dr. Mamina Turegano
+  creator_slug: mamina-turegano
+  credential: Board-certified in dermatology, internal medicine and dermatopathology; practices at Sanova Dermatology, Metairie, Louisiana
+  channel: https://www.tiktok.com/@dr.mamina
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: null
+  posted: '2026-12-18'
+  duration: 9
+  feed_rank: 3
+  status: pending
+- id: '7720052643581775135'
+  title: 'He’s right where he wants to be. '
+  creator: Dr. Mamina Turegano
+  creator_slug: mamina-turegano
+  credential: Board-certified in dermatology, internal medicine and dermatopathology; practices at Sanova Dermatology, Metairie, Louisiana
+  channel: https://www.tiktok.com/@dr.mamina
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: null
+  posted: '2026-12-16'
+  duration: 29
+  feed_rank: 4
+  status: pending
+- id: '7719666336405654798'
+  title: 10 days until Christmas gives you plenty of time to grab some of my f...
+  creator: Dr. Mamina Turegano
+  creator_slug: mamina-turegano
+  credential: Board-certified in dermatology, internal medicine and dermatopathology; practices at Sanova Dermatology, Metairie, Louisiana
+  channel: https://www.tiktok.com/@dr.mamina
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: null
+  posted: '2026-12-15'
+  duration: 220
+  feed_rank: 5
+  status: pending
+- id: '7721047252181011725'
+  title: Meet the peptide dream team! 3% Matrixyl 3000 for elasticity and plum...
+  creator: Dr. Michelle Henry, MD FAAD
+  creator_slug: michelle-henry-md-faad
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@skindoctoks
+  platform: TikTok
+  tier: MED
+  product_recs: restricted
+  conflict: 'Past paid brand-consultant roles: Kiehl''s (''NEW US Consulting Dermatologist'', ~5yr-old campaign) and Clinique Derm Pro spokesperso; no YouTube; TikTok/IG intake'
+  posted: '2026-12-19'
+  duration: 51
+  feed_rank: 0
+  status: pending
+- id: '7724525654611365151'
+  title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, makeup and ...
+  creator: Dr. Sheila Farhang (dr.sheila_derm)
+  creator_slug: sheila-farhang
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.sheila_derm
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
+  posted: '2026-12-29'
+  duration: 54
+  feed_rank: 0
+  status: pending
+- id: '7723645963591486751'
+  title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, beauty, and...
+  creator: Dr. Sheila Farhang (dr.sheila_derm)
+  creator_slug: sheila-farhang
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.sheila_derm
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
+  posted: '2026-12-26'
+  duration: 28
+  feed_rank: 1
+  status: pending
+- id: '7723273037289704718'
+  title: 🖇️ Comment BREAKOUT for my diet and supplement recs for hormonal acne...
+  creator: Dr. Sheila Farhang (dr.sheila_derm)
+  creator_slug: sheila-farhang
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.sheila_derm
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
+  posted: '2026-12-25'
+  duration: 21
+  feed_rank: 2
+  status: pending
+- id: '7722902087989857567'
+  title: 🖇️ Comment LONGEVITY for the full list of derm-approved products for ...
+  creator: Dr. Sheila Farhang (dr.sheila_derm)
+  creator_slug: sheila-farhang
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.sheila_derm
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
+  posted: '2026-12-24'
+  duration: 51
+  feed_rank: 3
+  status: pending
+- id: '7722306394786925837'
+  title: 🖇️ Comment CLINICAL to get my list of derm-approved recommendations f...
+  creator: Dr. Sheila Farhang (dr.sheila_derm)
+  creator_slug: sheila-farhang
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.sheila_derm
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
+  posted: '2026-12-23'
+  duration: 46
+  feed_rank: 4
+  status: pending
+- id: '7721926290097425695'
+  title: 🖇️ Comment TRET for my full tretinoin and azelaic acid guide from a d...
+  creator: Dr. Sheila Farhang (dr.sheila_derm)
+  creator_slug: sheila-farhang
+  credential: Board-certified dermatologist
+  channel: https://www.tiktok.com/@dr.sheila_derm
+  platform: TikTok
+  tier: HIGH
+  product_recs: restricted
+  conflict: Self-describes as a "Key Opinion Leader for industry beauty companies" (per her own practice bio) and most sampled TikTok videos e; no YouTube; TikTok/IG intake
+  posted: '2026-12-22'
+  duration: 70
+  feed_rank: 5
+  status: pending
+- id: '7724442805493337357'
+  title: 'If you haven’t started an azelaic acid, take this as your sign 🪧 #cre...'
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@your.estie.ella
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
+  posted: '2026-12-28'
+  duration: 302
+  feed_rank: 0
+  status: pending
+- id: '7723999470274448653'
+  title: Yes, the cream has isopropyl myristate but that doesn’t guarantee any...
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@your.estie.ella
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
+  posted: '2026-12-27'
+  duration: 173
+  feed_rank: 1
+  status: pending
+- id: '7723693049536187661'
+  title: 'We’re all going to have glowing skin in 2027 right? ✨ #cleansewithme ...'
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@your.estie.ella
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
+  posted: '2026-12-26'
+  duration: 142
+  feed_rank: 2
+  status: pending
+- id: '7722631042124844302'
+  title: Of course this is on top of the essentials - cleanser, moisturizer, *...
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@your.estie.ella
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
+  posted: '2026-12-23'
+  duration: 18
+  feed_rank: 3
+  status: pending
+- id: '7722152888025304334'
+  title: 'Go slow. Start with the basics and move up from there  #creatorsearch...'
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@your.estie.ella
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
+  posted: '2026-12-22'
+  duration: 240
+  feed_rank: 4
+  status: pending
+- id: '7721823474368449805'
+  title: We have @Dr.Althea US & @COSRX Official in store at Walmart plus Dr. ...
+  creator: Ella (@your.estie.ella)
+  creator_slug: your-estie-ella
+  credential: Licensed esthetician (NOT a dermatologist or cosmetic chemist)
+  channel: https://www.tiktok.com/@your.estie.ella
+  platform: TikTok
+  tier: MED
+  product_recs: ok
+  conflict: non-credentialed but credibility-vetted 2026-08-14 (reviewed acne/peptide content was science-aligned) - her NON-SPONSORED product picks and favorites videos are eligible; still run the sponsorship scan and reject any sponsored/affiliate/gifted video
+  posted: '2026-12-21'
+  duration: 145
+  feed_rank: 5
+  status: pending

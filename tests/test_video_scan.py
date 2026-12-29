@@ -77,3 +77,27 @@ def test_fmt_date_normalizes_yyyymmdd():
     assert vs.fmt_date("NA") == ""
     assert vs.fmt_date("") == ""
     assert vs.fmt_date(None) == ""
+
+
+def test_pullable_can_sweep_one_platform_at_a_time():
+    """The two lanes starve independently: on 2026-12-29 the YouTube backlog was
+    363 pending rows while TikTok was down to 5, so a tick must be able to refill
+    the thin lane without re-detecting hundreds of rows for the deep one."""
+    vs = _load()
+    roster = [
+        {"slug": "yt", "channel": "https://www.youtube.com/@a/videos"},
+        {"slug": "tt", "channel": "https://www.tiktok.com/@b"},
+        {"slug": "gone", "channel": "https://www.youtube.com/@c/videos",
+         "channel_broken": True},
+    ]
+    youtube, tiktok = vs._pullable(roster, False)
+    assert [c["slug"] for c in youtube] == ["yt"]
+    assert [c["slug"] for c in tiktok] == ["tt"]
+
+    youtube, tiktok = vs._pullable(roster, False, skip_youtube=True)
+    assert youtube == []
+    assert [c["slug"] for c in tiktok] == ["tt"]
+
+    youtube, tiktok = vs._pullable(roster, True)
+    assert [c["slug"] for c in youtube] == ["yt"]
+    assert tiktok == []

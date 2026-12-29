@@ -251,14 +251,19 @@ def refresh_from_roster(entry, by_slug):
     return out
 
 
-def _pullable(roster, skip_tiktok):
-    """Return (youtube, tiktok) lists of pullable, non-muted creators."""
+def _pullable(roster, skip_tiktok, skip_youtube=False):
+    """Return (youtube, tiktok) lists of pullable, non-muted creators.
+
+    The two lanes drain at very different rates, so either can be skipped: when
+    one platform's queue is hundreds of rows deep and the other has run dry,
+    sweeping only the thin lane is the whole useful part of a tick.
+    """
     youtube, tiktok = [], []
     for r in roster:
         if r.get("channel_broken"):
             continue
         p = _platform(r)
-        if p == "youtube":
+        if p == "youtube" and not skip_youtube:
             youtube.append(r)
         elif p == "tiktok" and not skip_tiktok:
             tiktok.append(r)
@@ -324,7 +329,7 @@ def do_scan(args):
     YouTube runs at full concurrency; TikTok at low concurrency (rate limits),
     with browser cookies. Self-heals by pruning already-carded pending entries."""
     roster = yaml.safe_load(ROSTER.read_text(encoding="utf-8"))
-    youtube, tiktok = _pullable(roster, args.skip_tiktok)
+    youtube, tiktok = _pullable(roster, args.skip_tiktok, args.skip_youtube)
 
     ingested = ingested_ids()
     queue = prune_ingested(load_queue(), ingested)
@@ -381,6 +386,10 @@ def main(argv=None):
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--tiktok-cookies", default="chrome")
     ap.add_argument("--skip-tiktok", action="store_true")
+    ap.add_argument("--skip-youtube", action="store_true",
+                    help="with --scan: sweep only the TikTok channels (use when the "
+                         "YouTube queue is already hundreds of rows deep and the "
+                         "TikTok lane has run dry)")
     ap.add_argument("--dry-run", action="store_true",
                     help="with --scan: sweep and report, but do not write the queue")
     ap.add_argument("--list-pending", type=int, metavar="N",
