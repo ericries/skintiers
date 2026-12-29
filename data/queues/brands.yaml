@@ -1322,3 +1322,11 @@
     and one-fda-applicant-several-shelf-brands exists as a page. Check openFDA for
     how many clearances sit under this applicant and which shelf brands they carry
     before deciding whether it earns a page or a line on the existing one'
+- name: BeautyStat
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: ron-robinson
+  source: Founded 2019 per the CEW profile cited on the Ron Robinson page; its lead
+    product is queued, and a brand page would be the link target that person page
+    lacks

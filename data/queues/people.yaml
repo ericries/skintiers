@@ -1297,7 +1297,16 @@
     here'' while FIFTEEN cards of hers sat on twelve pages. That is an unsupported
     absence claim of exactly the kind this project keeps hitting. A grep for that
     boilerplate across data/people found only one other page carrying it, ron-robinson,
-    where it is TRUE (zero cards, no BeautyStat products here), so it was left alone.'
+    where it is TRUE (zero cards, no BeautyStat products here), so it was left alone.
+    RE-MEASURED 2026-12-29 by parsing every published person page for wikilinks: the
+    count is now 7, not 16, and every page named in the original row except renee-rouleau,
+    adam-friedman and heather-d-rogers has been fixed. The remaining seven, worst
+    first by body length: ron-robinson (149 words, fixed this tick), renee-rouleau
+    (123), adam-friedman (102), heather-d-rogers (95), anjali-mahto (67), peter-lio
+    (60), david-kim-dermatologist (55). None carries a video card. Note the real blocker
+    on ron-robinson was not prose: the site had no BeautyStat page to link to, so
+    the fix was to cite the composition of his lead product and link the ascorbic
+    acid pages, then queue the product and the brand.'
 - name: 'valerie-george: SCC Vice President-Elect office missing, and an employer
     discrepancy to resolve'
   type: person

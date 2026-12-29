@@ -9375,3 +9375,12 @@
     does NOT state which imiquimod concentration the trial used. The 5% strength is
     the one registered under ANDA201994, which is all the NDC record establishes.
     Do not write that Hong 2025 used 5% unless the full text says so.'
+- name: BeautyStat Universal C Skin Refiner
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: ron-robinson
+  source: Brand page fetched and cached 2026-12-29 (research-cache/web/0e0da21a86da2b53.md),
+    which states 20% pure L-Ascorbic acid; incidecoder lists 8 ingredients with L-ascorbic
+    acid second. Founder Ron Robinson has a person page that currently links to no
+    product of his
