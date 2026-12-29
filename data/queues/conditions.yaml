@@ -2174,3 +2174,11 @@
     or class term on a page scoped to one condition. Run hub_link_gaps.py, and for
     each reported target ask whether the alias that matched is narrower than the page,
     before adding any link'
+- name: Lentigo maligna
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: hong-2025-radiotherapy-vs-imiquimod-lentigo-maligna-pmid-40683357
+  source: Hong 2025 (PMID 40683357) is a phase 3 trial of two non-surgical treatments
+    for it, and sk find returns no page; the melanoma hub covers the disease family
+    but not this in-situ form

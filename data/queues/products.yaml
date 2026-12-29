@@ -9356,3 +9356,22 @@
   discovered_from: lamisil-at-spray-terbinafine-1
   source: 'openFDA NDC directory 2026-12-29: a monograph-listed terbinafine cream
     whose brand name claims tinea versicolor, a condition the site covers at pityriasis-versicolor'
+- name: Zyclara (imiquimod 3.75% cream, NDA022483, Bausch Health US)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: hong-2025-radiotherapy-vs-imiquimod-lentigo-maligna-pmid-40683357
+  source: 'openFDA NDC directory 2026-12-29: brand Zyclara, marketing_category NDA,
+    application NDA022483, 37.5 mg/g, labeler Bausch Health US LLC; the imiquimod
+    ingredient page names the brand but no product page exists'
+- name: Imiquimod 5% cream, generic (ANDA201994, Glenmark)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: hong-2025-radiotherapy-vs-imiquimod-lentigo-maligna-pmid-40683357
+  source: 'openFDA NDC directory 2026-12-29: 50 mg/g imiquimod under ANDA201994, labeler
+    Glenmark Pharmaceuticals Inc USA; this is the strength used for lentigo maligna
+    off label in Hong 2025 CORRECTION to this row''s source line: the Hong 2025 abstract
+    does NOT state which imiquimod concentration the trial used. The 5% strength is
+    the one registered under ANDA201994, which is all the NDC record establishes.
+    Do not write that Hong 2025 used 5% unless the full text says so.'
