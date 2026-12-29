@@ -9329,3 +9329,13 @@
     only as a generic. Worth a page only if its label carries a DIFFERENT indication
     set from the 2%, which is the question that made the cream-versus-gel comparison
     interesting; check the SPL before writing
+- name: Sciton Joule 1064nm System and Accessories (K251077)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: handpieces-and-accessories-in-the-fda-database
+  source: The newest Sciton clearance, decided 2025-12-19, and the one whose device
+    name literally reads and Accessories, which is the cleanest published example
+    of the system-carries-the-part rule the new goal page explains. The site covers
+    sciton-zoomscan but no Sciton system page; check what the Summary publishes about
+    output before deciding, since the LED disclosure list shows how much that varies

@@ -19335,3 +19335,8 @@ naftifine-hydrochloride-cream-1:
   score: 9
   verdict: publish
   note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). Every quotation was checked against the DailyMed SPL for ANDA205975 fetched this session; after replacing one elided quote with its full sentence, all ten match verbatim. The central claim of the page is an ABSENCE and it was established by listing the label''s own section keys rather than by failing to find something: there is no clinical studies section and no efficacy result under any heading. The comparison with the 2% cream cites that page''s own verified record rather than re-quoting its tables. No price asserted, and the page says why.'
+handpieces-and-accessories-in-the-fda-database:
+  last_reviewed: '2026-12-28'
+  score: 9
+  verdict: publish
+  note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). The row''s premise was re-verified rather than trusted: the openFDA 510k endpoint queried on applicant Sciton returns 23 clearances today and a search of every returned device name for the string zoom returns nothing. All three K numbers cited (K081352, K101916, K251077) were checked against the device names in that same response, including the JOULE 1064nm System and Accessories name that carries the page''s central point. The two contrast cases cite this site''s own verified pages rather than re-deriving them: the NuFACE attachment''s own clearance K212947 and the Geneo applicator''s cleared massage-by-vibration wording. No claim about any specific device''s efficacy anywhere on the page.'

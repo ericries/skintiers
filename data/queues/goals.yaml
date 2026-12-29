@@ -1342,7 +1342,7 @@
     own'
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: sciton-zoomscan
   source: GROUNDED IN A VERIFIED FINDING. Sciton holds 23 clearances and none names
     ZoomScan, because it is a handpiece sold within a Joule or Profile system; the

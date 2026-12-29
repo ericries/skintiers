@@ -2640,3 +2640,14 @@
     options at all. Check post-inflammatory-erythema for whether it carries a tier_list
     before building one here; the site already holds vascular-laser and redness pages
     that would populate it
+- name: Device pages where the site names a part but the clearance names a system
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: handpieces-and-accessories-in-the-fda-database
+  source: 'The new goal page uses three cases: Sciton ZoomScan with no clearance of
+    its own, the NuFACE Trinity+ Wrinkle Reducer attachment which has K212947, and
+    the Geneo X Elite applicator whose cleared claim is massage by mechanical vibration.
+    A list would need a SWEEP of the 60-plus device pages to find the rest; run that
+    sweep first and only build the list if the count is worth it, otherwise note the
+    finding on the goal page instead'

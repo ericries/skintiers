@@ -57,7 +57,7 @@ tier_list:
     mid: '510(k) clearance: equivalent to an existing device, no efficacy required'
     weak: 'Unapproved drug: never FDA-reviewed for safety or efficacy'
 type: list
-updated: '2026-12-04'
+updated: '2026-12-29'
 ---
 
 Four different things get called FDA something on a skincare label, and they require wildly different amounts of evidence. This page ranks them by the only question that matters to a buyer: **how much proof did the FDA actually demand before this could be sold?** Every rung below is illustrated by a product or ingredient already profiled here, with its primary document cited on that page.
@@ -87,6 +87,8 @@ Four different things get called FDA something on a skincare label, and they req
 Both registries are free and public. For drugs, DailyMed carries the label and states the marketing category, which is where NDA, OTC Monograph and unapproved drug are distinguished. For devices, the openFDA 510(k) database gives the clearance record, and accessdata.fda.gov hosts the clearance letter and any summary. Every regulatory claim on this site was established that way.
 
 ## See Also
+
+[[handpieces-and-accessories-in-the-fda-database]], for why searching a handpiece or attachment by name so often returns nothing.
 
 [[delgocitinib]] [[clotrimazole]] [[tolnaftate]] [[revive-light-therapy-essentials]] [[foreo-espada-blue-light-pen]] [[nuface-trinity-microcurrent-device]] [[home-use-skincare-devices-by-evidence]] [[avar-sodium-sulfacetamide-10-sulfur-5]]
 
