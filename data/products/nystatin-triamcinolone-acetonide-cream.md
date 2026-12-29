@@ -7,6 +7,12 @@ analyzed: '2026-12-28'
 assurance: sonnet
 brand: Generic (multiple ANDA holders)
 category: Treatments
+images:
+- file: nystatin-triamcinolone-acetonide-cream-dailymed.jpg
+  source: DailyMed (FDA labeling, the 15 g CREAM carton artwork in the SPL this page
+    cites, NDC 51672-1263-1, manufactured by Taro; the same SPL also carries the
+    ointment carton, which is not this product)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2fd97fc5-cae5-43dd-a3c7-c9a03876153e
 comparator: '[[clotrimazole-betamethasone-dipropionate-cream]], the other antifungal
   and steroid combination, which covers tinea while this one does not'
 grades:

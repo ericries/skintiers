@@ -6,6 +6,11 @@ analyzed: '2026-12-28'
 assurance: sonnet
 brand: Generic (multiple ANDA holders)
 category: Treatments
+images:
+- file: naftifine-hydrochloride-cream-1-dailymed.jpg
+  source: DailyMed (FDA labeling, the 90 g carton artwork in the ANDA205975 SPL this
+    page cites, NDC 51672-1362-8, manufactured by Taro)
+  source_url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d50961c2-e97f-4583-91d6-7cafd25a8c3d
 comparator: '[[naftifine-hydrochloride-cream-2|the 2% cream of the same molecule]],
   which claims LESS on a label that publishes more'
 grades:
