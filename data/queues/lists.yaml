@@ -2628,3 +2628,15 @@
     brand NDAs sit beside marketed ANDAs. Build it only from labels already recorded
     here, and state plainly that a broader claim on an older label is a labelling
     artefact rather than evidence
+- name: 'Post-inflammatory erythema and PIH: do the acne-scars headings need their
+    own tier lists'
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: acne-scars
+  source: conditions/acne-scars names both as bold section headings and now links
+    both pages, but it points PIH treatment at hyperpigmentation and brightening while
+    PIE gets a sentence saying persistent cases go to pulsed-dye lasers with no ranked
+    options at all. Check post-inflammatory-erythema for whether it carries a tier_list
+    before building one here; the site already holds vascular-laser and redness pages
+    that would populate it

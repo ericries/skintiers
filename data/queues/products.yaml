@@ -8755,7 +8755,17 @@
     \ is for the user rather than a merge.\\n\\nCONSEQUENCE WORTH KNOWING: this pair\
     \ is the LAST unlinked product on the brand-link row. Every other brand page now\
     \ links every product it owns, so that row is finished except for this one item,\
-    \ which cannot be linked until the duplicate is settled."
+    \ which cannot be linked until the duplicate is settled. 2026-12-29 CORRECTION:\
+    \ ingredients/vitamin-c and ingredients/ascorbic-acid-vitamin-c should NOT be\
+    \ on this row's retirement list, and earlier notes that grouped them with the\
+    \ duplicates were wrong. They are a parent and a child, not two copies: Vitamin\
+    \ C (forms and derivatives) covers the family, Ascorbic acid (vitamin C) covers\
+    \ the single molecule, and both are tier mid. Linking rule used on conditions/acne-scars\
+    \ and conditions/melasma today: a generic mention in a list of actives links the\
+    \ overview page, a sentence about L-ascorbic acid specifically links the molecule.\
+    \ Nothing to retire here. The genuine duplicate questions on this row are unchanged:\
+    \ the three identical-name product pairs and the SKIN1004 ampoule pair, which\
+    \ matches on composition."
 - name: Cocokind Milky Soft Face and Body Cleanser
   type: product
   priority: 4

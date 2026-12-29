@@ -1884,7 +1884,25 @@
     \ and glycerol release from adipocytes, which matches Glycerol on ingredients/glycerin.\
     \ Both aliases are CORRECT for search and wrong for this sentence, so neither\
     \ should be linked and neither alias should be removed. That is the same-word-different-referent\
-    \ class the scanner documents in its own docstring and cannot catch."
+    \ class the scanner documents in its own docstring and cannot catch. 2026-12-29:\
+    \ two more condition hubs worked, five links added, 206 gaps down to 201. acne-scars\
+    \ gained post-inflammatory-hyperpigmentation and post-inflammatory-erythema, both\
+    \ of which it had been NAMING in bold section headings while linking neither,\
+    \ plus vitamin C. melasma gained reading-a-split-face-trial on the sentence that\
+    \ describes a split-face trial, plus vitamin C.\\n\\nA CORRECTION TO SOMETHING\
+    \ THIS PROJECT HAS BEEN TREATING AS A DUPLICATE. ingredients/vitamin-c and ingredients/ascorbic-acid-vitamin-c\
+    \ are NOT a duplicate pair and should not be on the retirement list. Their names\
+    \ say what they are: Vitamin C (forms and derivatives) is the overview of the\
+    \ whole family, Ascorbic acid (vitamin C) is the single molecule. Both are tier\
+    \ mid. The right rule is the one the surrounding prose already follows: a generic\
+    \ mention in a list of actives, sitting beside retinoids, links the OVERVIEW page,\
+    \ and a sentence about L-ascorbic acid specifically links the molecule. acne-scars\
+    \ was linked to the molecule first and retargeted to the overview on exactly that\
+    \ reasoning.\\n\\nSTILL FALSE POSITIVES ON THESE TWO, left deliberately: acne-scars\
+    \ names collagen in 'depressions from lost collagen', which is the protein and\
+    \ not ingredients/collagen-topical, and melasma names sulfur inside a description\
+    \ of cysteamine and skin type as a plain noun. All three are the same-word-different-referent\
+    \ class the scanner documents as uncatchable."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition
