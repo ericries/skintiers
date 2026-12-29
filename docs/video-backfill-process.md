@@ -1113,3 +1113,22 @@ Whoever walks this next: start with `RfOLoAOkpFE` on `goals/lip-care`, then `Avn
 check first whether that hives explainer is about chronic spontaneous urticaria specifically or
 about acute hives in general. The page is the chronic condition; a general explainer may not
 belong on it, and that judgement needs the transcript.
+
+## The Waldman slice, walked to completion (2026-12-29)
+
+The parked slice above was fetched and closed the next firing. Both caption calls succeeded
+WITHOUT cookies, 2.7 hours after a refusal, which is the part worth remembering: the standing
+advice to skip a firing when a sibling firing has refused recently does not hold. A refusal
+predicts nothing about an attempt a couple of hours later, and once the first fetch landed the
+second landed immediately after it.
+
+| id | outcome |
+| --- | --- |
+| `RfOLoAOkpFE` | CARDED on `goals/lip-care`, which had no video at all. Clean marker scan; Vaseline and Aquaphor appear only as examples of petrolatum. Her advice: avoid balms with camphor, menthol, phenol or alcohol, do not exfoliate lips, keep retinoids and salicylic acid off them, petrolatum at night, SPF 30 by day, a humidifier in winter. |
+| `AvnSpBxwB_A` | READ AND REJECTED. Clean marker scan, genuinely educational, but it is an ACUTE hives narrative (her daughter's four-day episode) and the only page it could go on is `conditions/chronic-spontaneous-urticaria`, which is defined as hives recurring past six weeks with no identifiable trigger. Its closing chronic section lists physical, autoimmune, vasculitic and idiopathic causes, and the physical urticarias are inducible rather than spontaneous, so it does not even land on CSU specifically. The site has no acute-hives page and this lane does not create pages. |
+
+So the zero-card exception pulled two LOW candidates into play and one of them was right. Do not
+read "page has no video" as "any topical video will do": the hives rejection is the same shape as
+the 2026-12-17 acne mistake, caught before carding rather than after.
+
+Cursor advanced to 75, the slice now being judged rather than blocked.

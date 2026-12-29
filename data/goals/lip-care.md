@@ -44,6 +44,18 @@ tier_list:
     slug: squalane
 type: goal
 updated: '2026-10-24'
+videos:
+- title: 'Dry, Chapped Lips: Dermatology tips'
+  creator: Dr. Abigail Waldman (Dr. Abby)
+  creator_slug: abigail-waldman
+  credential: Abigail H. Waldman, MD, FAAD; Associate Professor of Dermatology at Harvard Medical School; Director of the Mohs and Dermatologic Surgery Center at Brigham and Women's Hospital / Dana-Farber Brigham Cancer Center
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=RfOLoAOkpFE
+  posted: '2023-03-16'
+  related: [petrolatum, sunscreen-uv-filters, retinoids, salicylic-acid, dry-skin]
+  thesis: 'Board-certified dermatologist Dr Abigail Waldman explains why lips chap: the stratum corneum on the lip is very thin, so water evaporates out of it readily, and dry winter air and lip licking both speed that loss. She says you cannot be addicted to lip balm in any pharmacological sense, but that balms containing camphor, menthol, phenol or alcohol irritate the lip and drive a cycle of wanting more, and she advises against exfoliating lips or letting retinoids and salicylic acid from the rest of a routine reach them. Her own routine is petrolatum such as petroleum jelly or Aquaphor at night to seal moisture in, a lip product with SPF 30 during the day reapplied after eating, and a humidifier in the bedroom in winter.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 Lip care covers three different asks that get sold as one: lips that are chapped and sore, lips you want to keep comfortable, and lips you want to look fuller. Only the first two have evidence on this page, and one of them has a serious tail risk that lip-balm marketing never mentions.
