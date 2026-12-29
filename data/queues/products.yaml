@@ -8765,7 +8765,21 @@
     \ overview page, a sentence about L-ascorbic acid specifically links the molecule.\
     \ Nothing to retire here. The genuine duplicate questions on this row are unchanged:\
     \ the three identical-name product pairs and the SKIN1004 ampoule pair, which\
-    \ matches on composition."
+    \ matches on composition. 2026-12-29, NEW EVIDENCE from the brand maintenance\
+    \ lane. site_health --type brand now proposes linking paulas-choice-skin-perfecting-2-bha-liquid-exfoliant\
+    \ and paulas-choice-skin-perfecting-8-aha-gel-exfoliant from the Paula's Choice\
+    \ brand page. That task was DECLINED this tick: the brand page already links the\
+    \ twin of each, and both twins carry a byte-identical name, so acting on it would\
+    \ print the same product name twice on one brand page and show the duplication\
+    \ to readers instead of fixing it. The lane will keep re-proposing it until the\
+    \ retirement is decided. Also measured today, and useful for deciding WHICH page\
+    \ to keep: in two of the pairs the older page has NO brand field at all (paulas-choice-skin-perfecting-2-bha\
+    \ and la-roche-posay-toleriane), while the newer twin carries one. The skin1004\
+    \ pair differs: its two names are not identical (SKIN1004 Madagascar Centella\
+    \ Asiatica 100 Ampoule against SKIN1004 Madagascar Centella Ampoule), so that\
+    \ pair rests on composition rather than name. Every unlinked brand product on\
+    \ the whole site is one of these four duplicates, so this decision is the only\
+    \ thing blocking that lane."
 - name: Cocokind Milky Soft Face and Body Cleanser
   type: product
   priority: 4

@@ -11,7 +11,7 @@ name: dpl (LED Technologies)
 slug: dpl
 status: published
 type: brand
-updated: '2026-10-25'
+updated: '2026-12-29'
 ---
 
 dpl is one of two device lines sold by LED Technologies, Inc., the other being [[revive-light-therapy]]; both sit under the same single applicant across all 15 of the firm's clearances.[^openfda] The applicant address on those filings moves over time, from Boulder and Coralville to Greenwood Village, Colorado on the 2017 to 2019 filings that cover the dpl devices here, and Largo, Florida on the four most recent.[^openfda] No founder is named here: the only individuals in the company's FDA filings are a compliance manager and a specification contact, which does not establish who founded it.
@@ -26,6 +26,7 @@ The FDA record is the usable source instead. LED Technologies holds 15 device cl
 - [[dpl-spotlite]]: a blue and red LED acne device whose only human study is a 16-person usability test.
 - [[dpl-faceware]]: a five-wavelength face device cleared against three of the firm's own earlier products.
 - [[dpl-nuve]]: a 2010 clearance whose Summary names no irradiance, treatment area or wavelength heading at all.
+- [[dpl-nuve-for-wrinkles]]: the 2015 follow-on to the Nuve, K141181, which widens the cleared indication from the eye area to the whole face.
 - [[dpl-ii-panel]]: a 2017 full-face panel cleared for wrinkles, and one of three filings from this firm the site has read that publish an actual irradiance figure.
 - [[dpl-spectralite]]: its battery-powered sibling, cleared four days later for the eye area only, from a predicate that covered the whole face.
 - [[dpl-iia-panel]]: the 2018 successor to the II Panel, which adds a blue LED and an acne claim while dropping the irradiance figure its predecessor published.

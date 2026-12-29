@@ -7635,7 +7635,8 @@
   conflict: Own-brand UPF sun-protective clothing line, SOUL-A (wearsoula.com / @wearsoula), founded and promoted by him — apparel, not topical skincare
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 62s Short, below the 90s floor
 - id: d-w-Nzj0Wdg
   title: 'Don’t stare at my fridge! #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
@@ -7702,7 +7703,8 @@
   conflict: Chief Medical Officer of hair-growth-serum brand REYUS; advisory-board member of Bubble Skincare; periodic disclosed paid brand partnerships
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 19s Short, below the 90s floor
 - id: N0GrKrGdDY8
   title: How to prevent tanning during swimming
   creator: Dr. Aanchal MD
@@ -7743,7 +7745,8 @@
   conflict: Runs a paid cosmetics-industry consulting/science-communication practice (BeautySciComm, e-summits, mentorship cohorts) and is Patreon-suppo
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 7.6 hour E-Summit conference recording, not a single-topic explainer
 - id: pAEKEjUnUms
   title: '#skincare #dermatologist  #skincareroutine #skincaretips #bodycareroutine #bodycare'
   creator: Dr. Jenny Liu (Jenny Liu, MD, FAAD)
@@ -7756,7 +7759,8 @@
   conflict: Runs an Amazon affiliate storefront (amazon.com/shop/derm.talk); recurring disclosed paid brand partnerships (Shiseido, SkinCeutic
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 14s Short, below the 90s floor
 - id: jSA8ryZbTsE
   title: How Long Does a Scalp Serum Take to Improve Hair Volume and Density?
   creator: Dr. Joyce Park (Tea with MD)
@@ -7769,7 +7773,8 @@
   conflict: ShopMy affiliate storefront linked in nearly every video ('My Holy Grail Products'); own hair-care brand Kerativ Hair (she is Founder/CEO);
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 8s teaser clip, below the 90s floor
 - id: '7689478038232272142'
   title: 'Hydrating vs Moisturizing #skincaretips #oilyskin #dryskin #kbeauty #...'
   creator: Kristin Leite (kristingl)
@@ -7811,7 +7816,8 @@
   conflict: Runs extensive Amazon Associates and ShopMy affiliate storefronts, monetizing nearly every product mentioned across videos
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 53s Short from an affiliate-storefront creator, below the floor and ineligible anyway
 - id: M86aDIj4pDU
   title: Trader Joe’s skincare routine from a derm! stitch with livininhisglory
   creator: Dr. Neera Nathan
