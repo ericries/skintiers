@@ -2651,3 +2651,15 @@
     A list would need a SWEEP of the 60-plus device pages to find the rest; run that
     sweep first and only build the list if the count is worth it, otherwise note the
     finding on the goal page instead'
+- name: Antifungal and steroid combinations, by what their labels actually approve
+  type: list
+  priority: 5
+  status: pending
+  discovered_from: nystatin-triamcinolone-acetonide-cream
+  source: 'Two are now published and they do not overlap the way people assume: clotrimazole
+    with betamethasone covers inflammatory tinea in patients 17 and older with adrenal-suppression
+    figures from its own trials, while nystatin with triamcinolone covers cutaneous
+    candidiasis and makes no dermatophyte claim. Both carry a steroid, both get prescribed
+    for undiagnosed rashes, and conditions/tinea-cruris-jock-itch already quotes the
+    stewardship advice against the class. Build it from the two labels already recorded
+    here'

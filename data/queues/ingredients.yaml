@@ -6072,3 +6072,25 @@
     capitis but no page for the ORGANISMS, so a reader cannot tell which dermatophyte
     a given label covers. Decide once whether organisms get pages at all, or whether
     this belongs as a section on tinea-corporis-ringworm
+- name: Nystatin
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: nystatin-triamcinolone-acetonide-cream
+  source: 'The polyene half of the combination cream published today, and the site
+    has no page for it. Material is already quoted on that product page from the DailyMed
+    SPL: binds sterols in the fungal cell membrane, specific anticandidal activity
+    against Candida species, explicitly not active against bacteria, protozoa, trichomonads
+    or viruses, and not absorbed from intact skin. The page would let other pages
+    stop restating why a nystatin combination is the wrong reach for a dermatophyte
+    rash, and it is the active the product page cannot name in key_actives today'
+- name: Triamcinolone acetonide
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: nystatin-triamcinolone-acetonide-cream
+  source: The steroid half, which the site currently handles only through the class
+    page topical-corticosteroids. Two published products now contain it by name and
+    a third contains betamethasone dipropionate, which DOES have its own page, so
+    the class is covered unevenly. Give it a potency class from a cited source rather
+    than from memory, the way betamethasone-dipropionate records US class II-III

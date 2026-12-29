@@ -19340,3 +19340,8 @@ handpieces-and-accessories-in-the-fda-database:
   score: 9
   verdict: publish
   note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). The row''s premise was re-verified rather than trusted: the openFDA 510k endpoint queried on applicant Sciton returns 23 clearances today and a search of every returned device name for the string zoom returns nothing. All three K numbers cited (K081352, K101916, K251077) were checked against the device names in that same response, including the JOULE 1064nm System and Accessories name that carries the page''s central point. The two contrast cases cite this site''s own verified pages rather than re-deriving them: the NuFACE attachment''s own clearance K212947 and the Geneo applicator''s cleared massage-by-vibration wording. No claim about any specific device''s efficacy anywhere on the page.'
+nystatin-triamcinolone-acetonide-cream:
+  last_reviewed: '2026-12-28'
+  score: 9
+  verdict: publish
+  note: 'Main-loop draft with self-verification instead of an Opus critic subagent (standing instruction: no subagents). All thirteen quotations matched the DailyMed SPL for ANDA062364 fetched this session, verbatim. The page''s central point is handled as an ABSENCE OF A CLAIM rather than a claim of absence: the label describes nystatin''s activity as specific to Candida and excludes bacteria, protozoa, trichomonads and viruses, and it says nothing about dermatophytes, so the page says the label makes no dermatophyte claim rather than asserting the drug has no dermatophyte activity. Brand discontinuation verified in Drugs@FDA across all three MYCOLOG-II applications, and the ANDA marketing category across 26 NDC listings. No price asserted.'

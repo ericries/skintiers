@@ -40,7 +40,7 @@ tier_list_reviewed:
   read for this page tests it on candidal intertrigo, so it is not graded on this
   hub)
 type: condition
-updated: '2026-11-01'
+updated: '2026-12-29'
 ---
 
 Intertrigo is a rash in a skin fold. A 2014 clinical review defines it as "a superficial inflammatory dermatitis occurring on two closely opposed skin surfaces as a result of moisture, friction, and lack of ventilation", worsened by perspiration, urine and faeces.[^review] The fold is the cause; *Candida* is the frequent passenger.
@@ -64,6 +64,8 @@ On how common it is, a 2016 survey of dermatomycoses in Japan analysed 6,776 cas
 The steroid-antifungal combination deserves naming rather than recommending. Nystatin with triamcinolone is widely dispensed and appears repeatedly in the openFDA listing.[^ndc] Nothing read for this page compares it against nystatin alone in intertrigo, so this hub reports that the combination exists and is common, and grades neither.
 
 ## See Also
+
+[[nystatin-triamcinolone-acetonide-cream]], the prescription nystatin and steroid combination whose approved indication is cutaneous candidiasis.
 
 - [[tinea-cruris-jock-itch]], the dermatophyte infection in the same body region
 - [[clotrimazole]] and [[ketoconazole]], the two named topicals with pages here
