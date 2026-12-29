@@ -100,6 +100,16 @@ videos:
   related: [tretinoin, retinoids, adapalene, isotretinoin]
   thesis: 'Answering a viewer question, board-certified dermatologist Andrea Suarez separates two things that often get merged: whether topical retinoids like tretinoin are PROVEN harmful in pregnancy, and why they are nonetheless not recommended. She says there is no established evidence that topical retinoids harm a developing baby, and points to their very low systemic absorption, singling out adapalene as absorbed so little that it was cleared for over-the-counter sale. Her explanation for the blanket advice is that nobody will ever run the study, because deliberately testing for fetal harm is unethical, so the guidance is precautionary rather than evidence-based. She still describes the standing recommendation as avoiding them, and the practical upshot she gives is that the risk is very low rather than that the drug is cleared for use, which is a distinction worth keeping intact when discussing it with a clinician.'
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Three things breastfeeding moms should avoid
+  creator: Dr. Aegean Chan
+  creator_slug: aegean-chan
+  credential: Board-certified dermatologist
+  platform: TikTok
+  url: https://www.tiktok.com/@draegeanchan/video/7724076958132243742
+  posted: '2026-12-27'
+  related: [hair-loss-thinning, vitamin-c, lactic-acid, retinoids, sunscreen-uv-filters, hyperpigmentation]
+  thesis: Board-certified dermatologist Dr Aegean Chan lists three habits she says breastfeeding mothers should drop. She says biotin hair gummies do not stop postpartum shedding, which follows the hormone drop after birth, and that regrowth shows up as tiny baby hairs at the hairline one to two months after the shedding starts. She also says vitamin C serum prevents dark spots better than it fades existing ones, suggests a gentle lactic acid a couple of nights a week alongside strict sunscreen, and argues that the strict pregnancy rules do not carry over after birth because little of a facial cream reaches the bloodstream and less still the milk, which is why she uses a retinoid and has Botox while nursing.
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
