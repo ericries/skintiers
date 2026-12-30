@@ -8356,7 +8356,8 @@
   conflict: null
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 52s Short, below the 90s floor
 - id: ivkDDeSnLbE
   title: Why Are Your Eyebrows Thinning? 10 Causes You Need to Know
   creator: Andrea Suarez (Dr Dray)
@@ -8451,7 +8452,8 @@
   conflict: Runs an Amazon affiliate storefront (amazon.com/shop/derm.talk); recurring disclosed paid brand partnerships (Shiseido, SkinCeutic
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 47s Short, below the 90s floor
 - id: uzGQpQyj6Q4
   title: Can’t Fill Your Azelaic Acid Prescription? A Dermatologist Explains Your Options
   creator: Dr. Joyce Park (Tea with MD)
