@@ -9471,3 +9471,19 @@
   source: 'openFDA 2026-12-30: the OAP code holds 118 clearances between 2007 and
     2026, with Capillus at 7 and Theradome at 5, the two largest holders after Lexington;
     the site covers no laser cap at all'
+- name: Men's Rogaine Extra Strength 5% minoxidil solution (NDA020834)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: minoxidil
+  source: The exact product whose label the new minoxidil page quotes for the vertex-only
+    indication and the no-frontal-baldness warning; openFDA set id ccaecec5-5348-4b24-9190-5464c50f6d80,
+    labeler Kenvue
+- name: Women's Rogaine 5% foam (NDA021812), dosed once daily
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: minoxidil
+  source: Same application as the men's foam but once-daily dosing and no vertex-only
+    wording, which is the sex-difference the minoxidil page names; openFDA label effective
+    2024-11-13

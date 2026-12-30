@@ -1330,3 +1330,11 @@
   source: Founded 2019 per the CEW profile cited on the Ron Robinson page; its lead
     product is queued, and a brand page would be the link target that person page
     lacks
+- name: Rogaine (Kenvue)
+  type: brand
+  priority: 5
+  status: pending
+  discovered_from: minoxidil
+  source: sk find returns no page for Rogaine or Kenvue, yet the brand holds all three
+    minoxidil NDAs the new ingredient page cites (019501, 020834, 021812) and will
+    shortly have product pages under it
