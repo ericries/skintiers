@@ -20049,7 +20049,8 @@
   posted: '2026-12-21'
   duration: 58
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: caption begins with 'ad|', a disclosed sponsored post
 - id: '7721587608467361045'
   title: 'smoky plum blush? #cooltonedmakeup #paleskinmakeup '
   creator: Hannah English (@ms_hannah_e / Hannah Collingwood English)
@@ -20429,7 +20430,8 @@
   posted: '2026-12-19'
   duration: 51
   feed_rank: 0
-  status: pending
+  status: skipped
+  skip_reason: product promo for a named peptide serum from a MED creator with product_recs restricted
 - id: '7724525654611365151'
   title: 🖇️ Comment PRODUCTS for all of my derm-approved skincare, makeup and ...
   creator: Dr. Sheila Farhang (dr.sheila_derm)

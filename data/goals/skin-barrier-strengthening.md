@@ -122,6 +122,16 @@ videos:
   related: [oily-skin, seborrheic-dermatitis, acne, retinoids, isotretinoin, skin-barrier-repair]
   thesis: Board-certified dermatologist Dr. Andrea Suarez (Dr Dray) explains how often you actually need to wash your face and why over-cleansing backfires. She notes that cleansing once a day is the non-negotiable minimum, to remove sunscreen, makeup, sweat, and oxidized sebum that would otherwise irritate the skin, but that each wash also strips some barrier lipids and drives water loss, so washing twice a day mainly suits oily, acne-prone, or seborrheic-dermatitis skin, while dry or sensitive skin, or skin adjusting to a retinoid or isotretinoin, often does better cleansing only once. She also debunks the idea that you must rinse off a nighttime moisturizer, petroleum jelly, or retinoid in the morning, since a retinoid has already bound its receptors and washing will not undo it, and warns that a squeaky-clean feeling is a sign of a stripped barrier.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Understanding your skin during your period, part 2 of 4
+  creator: Jenn Lexi (@jennlexi_)
+  creator_slug: jennlexi
+  credential: Esthetician (self-identified); not a dermatologist or cosmetic chemist
+  platform: TikTok
+  url: https://www.tiktok.com/@jennlexi_/video/7724168131244985614
+  posted: '2026-12-28'
+  related: [hormonal-acne, acne, retinoids, azelaic-acid, benzoyl-peroxide, salicylic-acid]
+  thesis: 'Licensed esthetician Jenn Lexi explains what the follicular phase, the stretch just after a period ends, does to skin and how to use it. She says rising estrogen supports collagen, moisture retention and the skin barrier, so skin tends to look more hydrated and feel less sensitive than it did during the period itself. Her practical point is about timing rather than products: the harsher acne actives she lays off while skin is dehydrated, naming benzoyl peroxide, salicylic acid, glycolic acid and retinoids, are the ones she reintroduces in this window, and she keeps treating preventively even when skin is clear.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 
