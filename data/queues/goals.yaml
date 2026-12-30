@@ -1597,7 +1597,7 @@
     means'
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358
   source: 'GROUNDED 2026-11-30 in data/studies/meng-2022-facial-skin-thickness-high-frequency-ultrasound-pmid-35710358.md.
     Brands routinely cite ultrasound or other instrument readings behind firmness,
@@ -1608,7 +1608,16 @@
     has no way to judge it without knowing what the instrument reports and at what
     precision. Build this from the measurement literature, not from brand copy, and
     check first whether an existing hub should own it as a section per the toner and
-    fragrance-free precedents'
+    fragrance-free precedents RESOLVED 2026-12-29 as a SECTION on reading-a-brands-clinical-claim
+    rather than a new hub, which is what this row''s own source line asked for by
+    naming the toner and fragrance-free precedents. That page already owns how to
+    read a brand clinical claim at 2,234 words and had no instrument check in it.
+    The new section asks three things of an instrument claim: at which site, how large
+    the association is, and whether a figure with units exists at all. Meng 2022 was
+    fetched FIRST HAND from NCBI efetch for this, not carried over from the study
+    page, after an attempt to cite it as re-read was correctly refused: the abstract
+    reports no absolute thickness in millimetres for any of its eight sites, which
+    is the sharpest fact on the page.'
 - name: 'A See Also link is navigational, not a ranking claim: teach site_health the
     difference'
   type: goal
@@ -2077,3 +2086,11 @@
   source: Named by NCI for AK, and the firmest randomised finding on the actinic-cheilitis
     page is laser-primed MAL-PDT beating MAL-PDT alone on recurrence, odds ratio 0.22;
     filed as a procedure the way micro-coring is
+- name: 'Cutometer and other skin elasticity instruments: what the reading means'
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: null
+  source: The new instrument section on reading-a-brands-clinical-claim covers ultrasound
+    thickness only; firmness and elasticity claims usually cite a cutometer or similar
+    suction device, and no page here explains what those report or at what precision
