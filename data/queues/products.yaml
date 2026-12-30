@@ -4104,10 +4104,12 @@
 - name: HairMax LaserComb 41 (K142573)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: foreo-faq-302
   source: named as the secondary predicate in the FAQ 302 510(k) Summary; the older
     laser comb the category is built on, with no page here
+  resolved_reason: 'auto-reconciled: a product page already exists for ''HairMax LaserComb
+    41 (K142573)'' (queue_reconcile)'
 - name: Clotrimazole 1% / betamethasone dipropionate 0.05% cream (Lotrisone)
   type: product
   priority: 5
@@ -4181,11 +4183,13 @@
 - name: Lamisil AT Spray (terbinafine 1%, NDA021124)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: lamisil-at-cream-terbinafine-1
   source: a separate FDA approval from the cream (NDA021124 vs NDA020980), listed
     in 120 g cans; the site covers no antifungal spray and the format changes how
     the dose reaches the skin
+  resolved_reason: 'auto-reconciled: a product page already exists for ''Lamisil AT
+    Spray (terbinafine 1%, NDA021124)'' (queue_reconcile)'
 - name: Delgocitinib cream (Anzupgo) for chronic hand eczema
   type: product
   priority: 5
@@ -4857,12 +4861,14 @@
 - name: Zyclara (imiquimod 3.75% and 2.5% cream)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: imiquimod
   source: NDA022483 (Bausch), approved 2010-03-25, DailyMed setid 28cd9b5b-680b-480f-b33d-9c5b52bbf03d
     published 2026-02-16. A different dosing regimen and a different cleared field
     size from the 5% cream graded on imiquimod; read its own label rather than inheriting
     the 5% trial figures
+  resolved_reason: 'auto-reconciled: a product page already exists for ''Zyclara (imiquimod
+    3.75% and 2.5% cream)'' (queue_reconcile)'
 - name: Pevaryl (econazole nitrate topical antifungal)
   type: product
   priority: 5
@@ -9394,15 +9400,17 @@
 - name: Zyclara (imiquimod 3.75% cream, NDA022483, Bausch Health US)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: hong-2025-radiotherapy-vs-imiquimod-lentigo-maligna-pmid-40683357
   source: 'openFDA NDC directory 2026-12-29: brand Zyclara, marketing_category NDA,
     application NDA022483, 37.5 mg/g, labeler Bausch Health US LLC; the imiquimod
     ingredient page names the brand but no product page exists'
+  resolved_reason: 'auto-reconciled: a product page already exists for ''Zyclara (imiquimod
+    3.75% cream, NDA022483, Bausch Health US)'' (queue_reconcile)'
 - name: Imiquimod 5% cream, generic (ANDA201994, Glenmark)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: hong-2025-radiotherapy-vs-imiquimod-lentigo-maligna-pmid-40683357
   source: 'openFDA NDC directory 2026-12-29: 50 mg/g imiquimod under ANDA201994, labeler
     Glenmark Pharmaceuticals Inc USA; this is the strength used for lentigo maligna
@@ -9410,6 +9418,8 @@
     does NOT state which imiquimod concentration the trial used. The 5% strength is
     the one registered under ANDA201994, which is all the NDC record establishes.
     Do not write that Hong 2025 used 5% unless the full text says so.'
+  resolved_reason: 'auto-reconciled: a product page already exists for ''Imiquimod
+    5% cream, generic (ANDA201994, Glenmark)'' (queue_reconcile)'
 - name: BeautyStat Universal C Skin Refiner
   type: product
   priority: 5
@@ -9429,11 +9439,13 @@
 - name: Aldara (imiquimod 5% cream, NDA020723)
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: zyclara-imiquimod-3-75-cream
   source: The 5% strength's own trial programme is cited on the new Zyclara page for
     contrast; openFDA carries its label (SPL 1505cf54-37da-4b2b-9812-6ffd6a01a7c7)
     and the brand has no product page
+  resolved_reason: 'auto-reconciled: a product page already exists for ''Aldara (imiquimod
+    5% cream, NDA020723)'' (queue_reconcile)'
 - name: Imiquimod 5% cream, Sun Pharmaceutical (ANDA200173) and Glenmark (ANDA201994)
     carton photos
   type: product

@@ -2094,3 +2094,11 @@
   source: The new instrument section on reading-a-brands-clinical-claim covers ultrasound
     thickness only; firmness and elasticity claims usually cite a cutometer or similar
     suction device, and no page here explains what those report or at what precision
+- name: 'Severity of Alopecia Tool (SALT) score: what the number means'
+  type: goal
+  priority: 5
+  status: pending
+  discovered_from: blume-peytavi-2026-cinainu-paediatric-alopecia-areata-pmid-40668972
+  source: SALT is the primary endpoint in the alopecia areata trials this site is
+    starting to read, and sk find returns no page; a reader meeting a 26.3% relative
+    SALT change has no way to judge it

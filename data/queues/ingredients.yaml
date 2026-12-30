@@ -6120,3 +6120,12 @@
   source: Named by the National Cancer Institute among AK options as quoted on the
     actinic-keratosis hub, and it carries the lowest pooled clearance rate (0.53)
     in the 2025 actinic cheilitis review quoted on actinic-cheilitis
+- name: Cinainu (topical botanical solution for alopecia areata)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: blume-peytavi-2026-cinainu-paediatric-alopecia-areata-pmid-40668972
+  source: Subject of the RAAINBOW phase II/III trial (PMID 40668972); the abstract
+    does not name its four botanical extracts, so an ingredient page would have to
+    establish the composition from the trial registration or the manufacturer before
+    grading anything
