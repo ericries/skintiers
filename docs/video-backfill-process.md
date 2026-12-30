@@ -1132,3 +1132,28 @@ read "page has no video" as "any topical video will do": the hives rejection is 
 the 2026-12-17 acne mistake, caught before carding rather than after.
 
 Cursor advanced to 75, the slice now being judged rather than blocked.
+
+## Tanya Kormeili, rows 61-75, judged empty (2026-12-29)
+
+This slice is a clinic's marketing channel rather than a back catalogue of explainers, and the
+view counts say so plainly. Of fifteen rows, three had titles that could be education and all
+three were LOW by two orders of magnitude: "Skincare Myths" at 40 views, "Tips for clear skin"
+at 56, "Derm Doctor Reacts to Skin Care Products" at 145. The rest are patient testimonials,
+CoolSculpting and Emsella promos, a clinic welcome, and SEO titles built around "Best
+Dermatologist in Santa Monica".
+
+The demand-driven fallback was run properly and also came up empty. `video_gaps.py --type
+condition` lists 22 condition pages with no video; the two closest to her stated expertise,
+`skin-tags` and `sebaceous-hyperplasia`, returned no matching upload from her channel. The
+nearest hits were mole removal (80 views) and a DPN explainer (13,398 views, her best in this
+search). DPN has no page here and this lane does not create pages, and a mole-removal video does
+not belong on a skin-tags page: different lesion, same error shape as the acute-hives clip that
+was rejected for the chronic urticaria page on 2026-12-29.
+
+No caption fetch was spent, because nothing reached the point of being worth one. The cursor
+advances to 75 under the 2026-12-05 rule, since this slice was judged rather than blocked.
+
+WORTH KNOWING BEFORE WALKING HER AGAIN: she is HIGH tier on credential, a board-certified
+dermatologist, and her channel is still a practice-promotion feed at this depth. Four slices have
+now been walked. Expect LOW views and marketing titles rather than evergreen teaching, and spend
+the tick on the demand-driven fallback early rather than ranking the slice first.
