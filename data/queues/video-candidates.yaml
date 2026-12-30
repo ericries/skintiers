@@ -7872,7 +7872,8 @@
   conflict: Runs an own-brand practice storefront (Derm Rejuvenation Institute, Shopify); treat specific product picks as commercially incentivized.
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 5s Short, below the 90s floor
 - id: uRJAUljoqKc
   title: Back to the computer 💻🤓
   creator: Tanya Kormeili, MD, FAAD
@@ -7941,7 +7942,8 @@
   conflict: Founder of own-brand haircare line (Rhute); TikTok Shop affiliate/product storefront; recurring disclosed sponsored posts (No7, La Roche Pos
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 18s Short, below the 90s floor
 - id: CssCLZ_Og3I
   title: 'Prequel vs Remedy: A Dermatologist Compares Their Best Skincare Products'
   creator: Dr. Aleksandra Brown, DO, FAAD
@@ -7968,7 +7970,8 @@
   conflict: null
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 8s Short, below the 90s floor
 - id: j8LDR9OivSs
   title: Do You Really Need Expensive Anti-Aging Skincare? Dermatologist Q&A
   creator: Andrea Suarez (Dr Dray)
@@ -8011,7 +8014,8 @@
   conflict: Own-brand UPF sun-protective clothing line, SOUL-A (wearsoula.com / @wearsoula), founded and promoted by him — apparel, not topical skincare
   posted: ''
   feed_rank: 6
-  status: pending
+  status: skipped
+  skip_reason: 67s Short, below the 90s floor
 - id: _Q8JMaZ1mjM
   title: '“Rejected” Lip Giller #dermreacts  #skincare  #dermatologist #dermangelo'
   creator: Dr. Angelo Landriscina (DermAngelo)
