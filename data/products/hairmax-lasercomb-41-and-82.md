@@ -8,6 +8,11 @@ analyzed: '2026-12-30'
 assurance: sonnet
 brand: HairMax
 category: Devices
+image_unresolvable: No photograph of the LaserComb 41 or 82 was found. incidecoder does not index laser
+  devices and returned MISS. The brand's own all-products collection, fetched 2026-12-30, lists the Actonis
+  18, the Ultima 12 Classic, the Ultima 9 Classic and a kit, none of which is the 41 or the 82, so the
+  photographs available there are of different devices with different laser counts. Using one would
+  misrepresent what the image shows.
 comparator: '[[home-led-light-therapy]], the LED category this sits next to, which
   is a different technology cleared under different product codes'
 grades:

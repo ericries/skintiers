@@ -10,10 +10,10 @@ name: Prescription Versus Over-the-Counter Antifungal Creams, by What the Label 
 slug: rx-vs-otc-antifungal-creams-by-approval
 status: published
 type: list
-updated: '2026-12-28'
+updated: '2026-12-30'
 ---
 
-Eight antifungal creams on this site, sorted by the thing the counter actually divides them on: whether you need a prescription, and what the FDA approved each one to do. The OTC half is compared among itself on [[otc-antifungal-creams-by-labelled-scope]], and which active has the better trial evidence is a separate question answered on [[otc-antifungals-by-evidence]].
+Eight antifungal creams on this site, plus the spray that shares a brand with one of them, sorted by the thing the counter actually divides them on: whether you need a prescription, and what the FDA approved each one to do. The OTC half is compared among itself on [[otc-antifungal-creams-by-labelled-scope]], and which active has the better trial evidence is a separate question answered on [[otc-antifungals-by-evidence]].
 
 > **The prescription line does not mark a stronger drug, a better-reviewed one, or a broader claim.** Butenafine 1% sits on both sides of it at the same strength. The narrowest indication in this whole group belongs to a prescription product. And one prescription cream's own label declines to claim it cures infections better than the clotrimazole on the drugstore shelf.
 
@@ -36,6 +36,8 @@ Eight antifungal creams on this site, sorted by the thing the counter actually d
 ## Over the counter, and genuinely FDA-approved
 
 **[[lamisil-at-cream-terbinafine-1|Lamisil AT]], terbinafine 1%, NDA020980, and [[lotrimin-ultra-athletes-foot-cream|Lotrimin Ultra]], butenafine 1%, NDA021307.** Both were reviewed as products, not accepted under a standing rule for the ingredient. "Full prescription strength" on the Lamisil AT carton describes the regulatory route accurately for once, which is unusual enough on a drugstore box to be worth saying.
+
+**[[lamisil-at-spray-terbinafine-1|Lamisil AT Spray]], terbinafine 1%, NDA021124, is the same brand under a separate approval, and it complicates the tidy picture above.** One approval ships as two cartons whose Uses panels differ: the athlete's foot can claims the toe web, jock itch and ringworm, while the jock itch can claims jock itch alone. The spray also declines what the cream claims, stating that effectiveness on the bottom or sides of the foot is unknown. So "FDA-approved" does not even fix the claim set within one brand and one strength, let alone across the counter.
 
 ## Over the counter, and riding the monograph
 

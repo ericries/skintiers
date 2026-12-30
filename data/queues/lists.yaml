@@ -1663,7 +1663,24 @@
     incidecoder output into the cache, and inci_lookup.py does call source_cache.py
     put on its result, which means the cache should fill as that tool gets used rather
     than needing a new field. Re-measure the cached-incidecoder count before deciding
-    this is blocked again.'
+    this is blocked again. METHOD CORRECTED 2026-12-30, and the stated blocker is
+    the wrong one. The row says the test is blocked because source_cache skips incidecoder.
+    It does not need incidecoder: 360 product pages already carry a parseable comma
+    run of 9 or more ingredients in their own prose, so the test runs entirely on-site
+    with no fetching. WHAT THE TEST ACTUALLY SHOWS, and why this was not published
+    as a list today: a naive comma-run heuristic has a real false-positive rate. the-ordinary-caffeine-solution-5-egcg
+    scored a 10-item alphabetical tail and the matched line is not an ingredient list
+    at all, it is a sentence from a literature review listing ingredient CATEGORIES.
+    Each candidate has to be read. Narrowing to lines that actually say inactive ingredients
+    gives 72 pages, of which 7 look substantially alphabetical, and the near-misses
+    at 10 of 11 and 4 of 7 are ambiguous without reading the label. ONE VERIFIED TRUE
+    POSITIVE so far: retin-a-micro-tretinoin-gel-microsphere, 11 of 11 alphabetical
+    under the line ''Inactive ingredients, per the FDA label''. THE DISTINCTION THE
+    LIST WOULD HAVE TO MAKE, and which the row does not yet draw: for an OTC monograph
+    drug, alphabetical inactive-ingredient order is the labelling convention, so position
+    carries no concentration information at all; for a cosmetic, INCI is concentration-ordered
+    down to 1 percent and an alphabetical tail is a brand choice. Those are two different
+    facts and a single ranked list would blur them.'
 - name: Tinted sunscreens, and what a UV camera cannot tell you about them
   type: list
   priority: 6
@@ -2666,7 +2683,7 @@
 - name: Add the terbinafine spray's two separate claim sets to the approval list
   type: list
   priority: 5
-  status: pending
+  status: done
   discovered_from: lamisil-at-spray-terbinafine-1
   source: rx-vs-otc-antifungal-creams-by-approval already covers butenafine on both
     sides of the counter; NDA021124 is the parallel case of one approval sold as two
