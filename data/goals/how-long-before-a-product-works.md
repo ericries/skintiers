@@ -50,6 +50,16 @@ videos:
   related: [retinoids]
   thesis: On how long to give a retinoid before deciding it is not working, licensed esthetician Ella says the first two to three months are an adjustment period in which redness, dryness, irritation and flaking are normal, and she characterises that phase as some thinning of the skin barrier rather than damage. She says that over the longer term a retinoid thickens the skin and results keep improving, so there is no need to keep climbing in strength indefinitely. Her view is that skin does not get used to a product but simply ages, and she pairs the retinoid with daily broad spectrum sunscreen as the other preventative step.
   note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+- title: Let me be clear, I love full beat, but wear it because you want to
+  creator: Fatima Fahs
+  creator_slug: fatima-fahs
+  credential: Dermatologist (MD)
+  platform: TikTok
+  url: https://www.tiktok.com/@dermydoctor/video/7724347230261497101
+  posted: '2026-12-28'
+  related: [exfoliation, sunscreen-uv-filters, acne, hyperpigmentation]
+  thesis: 'Dermatologist Dr Fatima Fahs gives four pieces of advice for relying less on makeup, and the last one answers how long to wait: she says to give a new skincare product four to six weeks before deciding whether it works, rather than switching straight away. The other three are to treat what you are covering rather than cover it, naming a vascular laser for redness, a prescription plan for acne and an in office laser for pigmentation; to stop over exfoliating, since too much produces the opposite of the glow it is meant to give; and to swap foundation for a tinted sunscreen, which she says preserves collagen while the tint evens tone without clogging pores.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
 
 ---
 

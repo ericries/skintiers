@@ -20271,7 +20271,8 @@
   posted: '2026-12-27'
   duration: 81
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: picks video from an affiliate-storefront creator, treated as effectively paid
 - id: '7723709862626069773'
   title: 'Milky toner for acne-prone skin #kbeauty #koreanskincare #milkytoner ...'
   creator: Kristin Leite (kristingl)
@@ -20454,7 +20455,8 @@
   posted: '2026-12-26'
   duration: 28
   feed_rank: 1
-  status: pending
+  status: skipped
+  skip_reason: 28s comment-PRODUCTS funnel to her own product list, treated as link-in-bio monetization
 - id: '7723273037289704718'
   title: 🖇️ Comment BREAKOUT for my diet and supplement recs for hormonal acne...
   creator: Dr. Sheila Farhang (dr.sheila_derm)
