@@ -9443,3 +9443,19 @@
   source: The new imiquimod 5% page is marked image_unresolvable because no single
     carton represents several ANDA holders; if either holder's DailyMed SPL carries
     carton artwork it would settle the page's photo
+- name: HairMax LaserComb Lux 9 (K110233 and K103368, the predicates)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: hairmax-lasercomb-41-and-82
+  source: Named as the two predicate devices in the K142573 Summary; the equivalence
+    chain for the 41 and 82 runs through them, so what their own files publish decides
+    what the newer clearance rests on
+- name: Capillus and Theradome laser caps (OAP product code)
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: hairmax-lasercomb-41-and-82
+  source: 'openFDA 2026-12-30: the OAP code holds 118 clearances between 2007 and
+    2026, with Capillus at 7 and Theradome at 5, the two largest holders after Lexington;
+    the site covers no laser cap at all'
