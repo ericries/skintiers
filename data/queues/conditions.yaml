@@ -1902,7 +1902,20 @@
     \ names collagen in 'depressions from lost collagen', which is the protein and\
     \ not ingredients/collagen-topical, and melasma names sulfur inside a description\
     \ of cysteamine and skin type as a plain noun. All three are the same-word-different-referent\
-    \ class the scanner documents as uncatchable."
+    \ class the scanner documents as uncatchable. RE-MEASURED 2026-12-29 with scripts/hub_link_gaps.py:\
+    \ 202 gaps across 94 hubs, not 33 hubs, so the row undercounted by a wide margin\
+    \ and the figure has grown as pages were added. Seven genuine links closed this\
+    \ tick across three condition hubs, leaving 194 across 92: frontal-fibrosing-alopecia\
+    \ now links topical-corticosteroids, tacrolimus-topical and pimecrolimus in its\
+    \ treatment-ladder sentence; folliculitis links itraconazole and fluconazole where\
+    \ it names the oral antifungals; tinea-cruris-jock-itch links inverse-psoriasis\
+    \ and candidal-intertrigo in its differential sentence. TWO FALSE POSITIVES CONFIRMED\
+    \ in the same pass, both already predicted by the script's own docstring: the\
+    \ folliculitis hit on clindamycin-topical points INSIDE a source footnote, where\
+    \ a wikilink does not belong because footnotes record what the source says; and\
+    \ the jock-itch hit on psoriasis is the substring of inverse psoriasis, a different\
+    \ referent. Expect roughly that ratio: of nine candidates inspected, seven were\
+    \ real."
 - name: 'basal-cell-carcinoma: add BCC subtypes and the H-zone to the page''s OWN
     prose'
   type: condition

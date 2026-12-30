@@ -49,7 +49,7 @@ Jock itch is tinea cruris, the same dermatophyte infection as [[athletes-foot]] 
 
 ## How to know you have this
 
-The honest answer is that you often cannot be certain by looking. The same review warns that "Clinical diagnosis without testing may be unreliable because other conditions can resemble tinea infections", giving the example that "tinea corporis can be confused with eczema".[^afp] In the groin that ambiguity matters more than elsewhere, because inverse psoriasis, seborrhoeic dermatitis, candidal intertrigo and simple friction rash all occupy the same folds. A rash that is itchy, scaly and spreading outward from the crease is consistent with tinea cruris; persistent uncertainty is a reason to have it looked at rather than to keep trying creams.
+The honest answer is that you often cannot be certain by looking. The same review warns that "Clinical diagnosis without testing may be unreliable because other conditions can resemble tinea infections", giving the example that "tinea corporis can be confused with eczema".[^afp] In the groin that ambiguity matters more than elsewhere, because [[inverse-psoriasis|inverse psoriasis]], seborrhoeic dermatitis, [[candidal-intertrigo|candidal intertrigo]] and simple friction rash all occupy the same folds. A rash that is itchy, scaly and spreading outward from the crease is consistent with tinea cruris; persistent uncertainty is a reason to have it looked at rather than to keep trying creams.
 
 ## Jock itch gets a shorter course than athlete's foot
 

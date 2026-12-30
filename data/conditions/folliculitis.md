@@ -43,7 +43,7 @@ tier_list_reviewed:
 - fur-ingrown-concentrate
 - fur-ingrown-eliminator-serum
 - tend-skin-the-skin-care-solution
-updated: '2026-10-20'
+updated: '2026-12-29'
 videos:
 - title: 'This is NOT acne: folliculitis, self care and treatment'
   creator: Dr. Laura Soong
@@ -71,7 +71,7 @@ Most folliculitis is infection of the hair follicle itself, most often bacterial
 
 ## What actually works
 
-For bacterial folliculitis, mild cases often clear on their own within days with good hygiene; more extensive disease responds to antiseptic washes, [[benzoyl-peroxide]], or a topical/oral antibiotic prescribed by a clinician.[^dermnet][^statpearls] Recurrent bacterial folliculitis is often managed with dilute bleach ([[sodium-hypochlorite]]) washes to reduce Staph colonization on the skin. For Malassezia (fungal) folliculitis, the direction reverses: topical antifungals such as [[ketoconazole]], [[ciclopirox]], or [[selenium-sulfide]] are first-line, oral antifungals (itraconazole or fluconazole) are used when topical treatment fails to clear it, and the routine should also stop occlusive moisturizers and any antibiotics that may be feeding the yeast overgrowth.[^dermnet][^statpearls] [[salicylic-acid]] can help as an adjunct exfoliant but does not treat either underlying cause.
+For bacterial folliculitis, mild cases often clear on their own within days with good hygiene; more extensive disease responds to antiseptic washes, [[benzoyl-peroxide]], or a topical/oral antibiotic prescribed by a clinician.[^dermnet][^statpearls] Recurrent bacterial folliculitis is often managed with dilute bleach ([[sodium-hypochlorite]]) washes to reduce Staph colonization on the skin. For Malassezia (fungal) folliculitis, the direction reverses: topical antifungals such as [[ketoconazole]], [[ciclopirox]], or [[selenium-sulfide]] are first-line, oral antifungals ([[itraconazole]] or [[fluconazole]]) are used when topical treatment fails to clear it, and the routine should also stop occlusive moisturizers and any antibiotics that may be feeding the yeast overgrowth.[^dermnet][^statpearls] [[salicylic-acid]] can help as an adjunct exfoliant but does not treat either underlying cause.
 
 ## What's overhyped
 
