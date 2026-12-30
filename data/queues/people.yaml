@@ -1606,4 +1606,20 @@
     that entry is verifying against a paraphrase. Sweep research-cache/web for entries
     whose body reads as prose summary rather than captured markup, starting with the
     person pages that cite a creator''s own site, and record which pages depend on
-    them'
+    them SWEEP DONE 2026-12-30. Of 641 entries in research-cache/web, 24 have bodies
+    that read as written summaries rather than captures, and EVERY ONE is cited by
+    a live page: 18 product pages, 4 brand pages, 2 person pages. The two person pages
+    were handled this tick. ranella-hirsch cited Doximity for her medical school,
+    internship, residency and board certification; Doximity is an aggregator this
+    site does not cite as a footnote AND its cache entry is a summary, so those claims
+    were REMOVED rather than restated, the NPI record was re-queried first-hand to
+    keep what it does support, and the footnote records exactly what was dropped and
+    why. dustin-portela already carried a caveat; a second re-fetch on 2026-12-30
+    returned the same Cloudflare interstitial at 5,667 bytes, so the entry cannot
+    be replaced and nothing was overwritten with a block page. STILL OPEN, for the
+    product and brand ticks: cetaphil (2 pages), danessamyricksbeauty, lovelyskin,
+    vanicream, laroche-posay-me, aestura (2), heimish, target (2: roc and skinceuticals),
+    anua, a313.eu, frenchpharmacy, prequelskin (2), eucerinus, klairscosmetics, tower28beauty
+    for products; bauschhealth, isntree, firstaidbeauty, maelove for brands. The giveaway
+    phrases are ''the page indicates'', ''appears to'', ''no pricing'', and a first
+    line that names the page rather than reproducing it.'
