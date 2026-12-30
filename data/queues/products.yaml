@@ -9413,3 +9413,12 @@
   source: The 5% strength's own trial programme is cited on the new Zyclara page for
     contrast; openFDA carries its label (SPL 1505cf54-37da-4b2b-9812-6ffd6a01a7c7)
     and the brand has no product page
+- name: Imiquimod 5% cream, Sun Pharmaceutical (ANDA200173) and Glenmark (ANDA201994)
+    carton photos
+  type: product
+  priority: 5
+  status: pending
+  discovered_from: imiquimod-5-cream-generic
+  source: The new imiquimod 5% page is marked image_unresolvable because no single
+    carton represents several ANDA holders; if either holder's DailyMed SPL carries
+    carton artwork it would settle the page's photo
