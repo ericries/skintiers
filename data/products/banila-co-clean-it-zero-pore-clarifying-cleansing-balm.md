@@ -23,14 +23,14 @@ key_actives: []
 name: Banila Co Clean It Zero Tea-Tree EX Pore Clarifying Cleansing Balm
 price:
 - amount: 22.0
-  as_of: '2026-09-26'
+  as_of: '2026-12-30'
   currency: USD
   size: 100 mL
   source: ^banila
 slug: banila-co-clean-it-zero-pore-clarifying-cleansing-balm
 status: published
 type: product
-updated: '2026-09-25'
+updated: '2026-12-30'
 ---
 
 Banila Co Clean It Zero Tea-Tree EX Pore Clarifying Cleansing Balm is the oily and combination-skin version of the brand's [[banila-co-clean-it-zero-cleansing-balm-original|Clean It Zero]] oil-to-milk balm: the same first-step [[double-cleansing|oil cleanse]] that dissolves makeup and sunscreen, with tea tree and a little salicylic acid added and an oily-skin, pore-clarifying pitch. Banila Co lists it at $22.00.[^banila]
@@ -47,7 +47,7 @@ The formula leads with two emollient esters (cetyl ethylhexanoate and ethylhexyl
 
 The removal claim is the one that holds up, and it is the same case as every oil cleanser: an oil-based first cleanse removes water-resistant sunscreen and long-wear makeup a foaming wash leaves behind, the trial evidence set out on [[double-cleansing]]. Nothing about this product's removal is specific to oily skin; that framing is positioning.
 
-The "pore clarifying" and "excess sebum" story rests on the tea tree and salicylic acid. [[salicylic-acid]] and its derivative [[capryloyl-salicylic-acid-lha|capryloyl salicylic acid]] do have real evidence for unclogging pores, but as leave-on treatments at working concentrations, not sitting low on the list of a balm that is on the skin for under a minute and then rinsed away. Tea tree oil has some evidence for acne as a leave-on, but again is a rinse-off trace here. So this cleanses as well as the Original and no better for pores; if oily or acne-prone skin is the actual concern, the treatment belongs in a leave-on step (see [[blackheads-comedones-congestion]] and [[oily-skin]]), not a cleanser.
+The "pore clarifying" and "excess sebum" story rests on the tea tree and salicylic acid. [[tea-tree-oil]] makes the same point about itself, and grades the ingredient weak: the trial behind its acne reputation tested a leave-on gel, which does not grade a wash. [[salicylic-acid]] and its derivative [[capryloyl-salicylic-acid-lha|capryloyl salicylic acid]] do have real evidence for unclogging pores, but as leave-on treatments at working concentrations, not sitting low on the list of a balm that is on the skin for under a minute and then rinsed away. Tea tree oil has some evidence for acne as a leave-on, but again is a rinse-off trace here. So this cleanses as well as the Original and no better for pores; if oily or acne-prone skin is the actual concern, the treatment belongs in a leave-on step (see [[blackheads-comedones-congestion]] and [[oily-skin]]), not a cleanser.
 
 > **Bottom line.** A competent oil-to-milk cleansing balm for oily and combination skin whose real value, like the [[banila-co-clean-it-zero-cleansing-balm-original|Original]], is removing makeup and sunscreen. The tea tree and salicylic acid make the marketing, not the results, in a rinse-off format, and like the Original it contains added fragrance where many balms are fragrance-free.
 

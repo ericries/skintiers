@@ -4083,11 +4083,24 @@
     claims refresh
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: tea-tree-oil
-  source: the clearest on-site product declaring Melaleuca alternifolia; the new tea-tree-oil
-    page argues a rinse-off extract does not inherit the 5% leave-on gel evidence,
-    which that product page should state
+  source: 'the clearest on-site product declaring Melaleuca alternifolia; the new
+    tea-tree-oil page argues a rinse-off extract does not inherit the 5% leave-on
+    gel evidence, which that product page should state DONE 2026-12-30. Price re-verified
+    at the brand site and UNCHANGED at $22.00 for 100 mL: the page''s structured data
+    carries price 2200 in cents, six $22.00 occurrences in the body, and availability
+    true. The as_of date moves to today to record the re-check rather than implying
+    a new price. Source page cached (research-cache/web/debd6e518601e29f.md). A caution
+    for whoever re-checks it next: this is a 1.85 MB Shopify page carrying dozens
+    of related products, so a bare grep for ''out of stock'' returns 146 hits that
+    belong to OTHER items on the page; the structured availability field is the one
+    to read. On the claims half of the row, the page already argued that the tea tree
+    and salicylic acid are marketing in a rinse-off format, so what was actually missing
+    was the LINK to tea-tree-oil, which now carries the non-inheritance point and
+    the weak grade. key_actives deliberately left empty: the page''s own verdict is
+    that those actives are not doing the work, so listing them would manufacture an
+    evidence box the product has not earned.'
 - name: HairMax LaserComb 41 (K142573)
   type: product
   priority: 5
@@ -4176,11 +4189,19 @@
 - name: Delgocitinib cream (Anzupgo) for chronic hand eczema
   type: product
   priority: 5
-  status: pending
+  status: done
   discovered_from: zirwas-2026-ruxolitinib-cream-chronic-hand-eczema
   source: the other topical JAK inhibitor with a chronic hand eczema indication; delgocitinib
     is already cited on fda-approved-vs-cleared-skincare as an NDA approval but has
-    no product page
+    no product page RESOLVED 2026-12-30 WITHOUT a product page, deliberately. data/ingredients/delgocitinib.md
+    is named 'Delgocitinib (topical, Anzupgo)', runs 1,776 words, already quotes the
+    label indication verbatim and carries a Rubric and an Evidence section with the
+    trial numbers, and holds the Anzupgo alias. Unlike imiquimod, where separate product
+    pages earn their place because the brand carries a discontinued NDA, three strengths
+    and three trial programmes, Anzupgo is one product at one strength, 20 mg/g, with
+    one indication under NDA219155 held by LEO Pharma. A product page would restate
+    the ingredient page, which the standing rule forbids. If a second delgocitinib
+    product or strength appears, revisit.
 - name: 'Pulsaderm Wrinkle Mask 28 (K163329, 510(k) Summary, Pulsaderm LLC, cleared
     2017-04-14, product code OHS) - the red-light sibling of the already-covered Pulsaderm
     Acne Mask 28; its filing is a Summary, so the basis is readable. Source: openFDA
