@@ -1718,7 +1718,7 @@
     list
   type: goal
   priority: 4
-  status: pending
+  status: done
   discovered_from: label-words-alcohol-free-fragrance-free-hypoallergenic
   source: 'FOUND 2026-12-04. The EU fragrance-allergen labelling rule is now explained
     on label-words-alcohol-free-fragrance-free-hypoallergenic with the thresholds
@@ -1747,7 +1747,19 @@
     than by CAS, since one entry can carry several CAS numbers, as the replaced Citral
     entry does with geranial and neral. Do NOT take the count from a blog, and if
     the table cannot be read cleanly, say so and leave the figure out again rather
-    than rounding to 80.'
+    than rounding to 80. DONE 2026-12-30: 44 numbered entries, reference numbers 328
+    to 371, contiguous and with no repeats. THE METHOD IS THE REUSABLE PART, because
+    the row''s blocker was real: eur-lex.europa.eu returns HTTP 202 with ZERO bytes
+    to curl for the HTML, the PDF and the plain TXT alike, which is a bot-mitigation
+    response and not data. The document is served properly by the EU Publications
+    Office cellar endpoint, https://publications.europa.eu/resource/cellar/d2ce789e-2c4b-11ee-95a2-01aa75ed71a1
+    with an Accept of application/xhtml+xml and Accept-Language eng, returning 339
+    KB of official XHTML in which every Annex entry is a table row whose first cell
+    is its reference number. Counting rows is then exact and needs no PDF extraction
+    at all. Cached at research-cache/web/bacc169381842a97.md. ONE PRECISION POINT
+    recorded on the page itself: the unit is ENTRIES, not substances, since 11 of
+    the 44 name several chemical names or stereoisomers in one identification cell,
+    so anyone citing 44 should say entries.'
 - name: Add cosmeceutical to the label-words page, since FDA publishes a position
     on it
   type: goal
