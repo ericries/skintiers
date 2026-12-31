@@ -6129,3 +6129,19 @@
     does not name its four botanical extracts, so an ingredient page would have to
     establish the composition from the trial registration or the manufacturer before
     grading anything
+- name: Ritlecitinib (Litfulo, oral JAK inhibitor for severe alopecia areata)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: alopecia-areata
+  source: One of the three drugs FDA-approved for severe alopecia areata, verified
+    first-hand from its openFDA label 2026-12-30; the new alopecia-areata hub cannot
+    rank them because none has a page
+- name: Deuruxolitinib (Leqselvi, oral JAK inhibitor, adults only)
+  type: ingredient
+  priority: 5
+  status: pending
+  discovered_from: alopecia-areata
+  source: One of the three drugs FDA-approved for severe alopecia areata, verified
+    first-hand from its openFDA label 2026-12-30; the new alopecia-areata hub cannot
+    rank them because none has a page
