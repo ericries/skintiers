@@ -2203,3 +2203,12 @@
   source: Zyclara 3.75% carries an FDA indication for it backed by two placebo-controlled
     trials in 601 subjects per its label; sk find returns no hub, and the figures
     were deliberately left unread for the product page
+- name: Facial warts (verruca plana and common warts on the face)
+  type: condition
+  priority: 5
+  status: pending
+  discovered_from: patch-testing
+  source: 'A 163,131-view DermTV explainer on facial warts was the highest-ranked
+    candidate in the Schultz slice and had nowhere to go: sk find returns no warts
+    page. The site also has an unqueued-until-now gap here, since external genital
+    warts was queued from the Zyclara page for the same reason'

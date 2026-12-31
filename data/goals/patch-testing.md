@@ -11,6 +11,18 @@ slug: patch-testing
 status: published
 type: goal
 updated: '2026-11-13'
+videos:
+- title: Skincare Product Allergies (DermTV Epi 495)
+  creator: Dr. Neal Schultz (DermTV)
+  creator_slug: neal-schultz
+  credential: Dermatologist, host of DermTV.com
+  platform: YouTube
+  url: https://www.youtube.com/watch?v=7KB35Lkz-Vs
+  posted: '2013-04-24'
+  related: [contact-dermatitis, sensitive-skin, label-words-alcohol-free-fragrance-free-hypoallergenic]
+  thesis: 'Dermatologist Dr Neal Schultz walks through what to do after an allergic reaction to a skincare product, and his account of finding the culprit INGREDIENT is the part worth watching. He says the dermatologist contacts the manufacturer, which sends samples of the individual ingredients identified only by code to protect proprietary information, the doctor tests the patient against all of them, and the company reveals the name once told which code reacted. Before that stage he describes the simpler detective work: reactions usually begin within the first ten days of a new product, so stopping everything and reintroducing products one area at a time narrows down which one is responsible.'
+  note: Verified from the video's transcript (yt-dlp, read in full); no sponsorship.
+
 ---
 
 The only way to find out which ingredient is causing a reaction. Patch testing is a dermatology procedure, not a product or a home test, and this page exists because it is the real answer to the commonest unanswerable question in skincare. The conditions it diagnoses are at [[contact-dermatitis]].
